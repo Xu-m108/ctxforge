@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "id": "page-scanner",
+      "name": "Page Structure Scanner",
+      "description": "扫描页面结构、元素定位与触发的 API，输出 page-map。",
+      "path": ".opencode/skills/page-scanner/SKILL.md",
+      "tokens": 2529,
+      "triggers": [
+        "扫描页面",
+        "页面结构",
+        "页面侦察",
+        "元素定位",
+        "page map",
+        "page-map",
+        "扫描 web 页面",
+        "为 e2e 准备页面地图"
+      ],
+      "antiTriggers": ["生成测试代码"],
+      "scenarios": { "testing": 0.8, "e2e": 1.0, "frontend": 0.4 }
+    },
+    {
+      "id": "test-case-xmind",
+      "name": "Test Case Xmind Generator",
+      "description": "根据需求文档生成测试点与测试用例，确认后输出 Xmind。",
+      "path": ".opencode/skills/test-case-xmind/SKILL.md",
+      "tokens": 3713,
+      "triggers": [
+        "测试点",
+        "生成测试点",
+        "写测试点",
+        "测试用例",
+        "xmind",
+        "评审用例",
+        "根据需求写用例"
+      ],
+      "antiTriggers": ["生成测试代码", "扫描页面"],
+      "scenarios": { "testing": 1.0, "e2e": 0.7 }
+    },
+    {
+      "id": "test-code-generator",
+      "name": "Test Code Generator",
+      "description": "按需求目录生成 API / E2E 测试代码与 cases.json。",
+      "path": ".opencode/skills/test-code-generator/SKILL.md",
+      "tokens": 3391,
+      "triggers": [
+        "生成测试",
+        "写测试代码",
+        "tests 目录",
+        "api 测试",
+        "e2e 测试代码",
+        "playwright",
+        "生成 cases.json"
+      ],
+      "antiTriggers": ["扫描页面结构", "只生成测试点"],
+      "scenarios": { "testing": 0.9, "e2e": 1.0 }
+    },
+    {
+      "id": "test-knowledge-archive",
+      "name": "Test Knowledge Archive",
+      "description": "测试验证完成后归档证据、回写知识库与索引。",
+      "path": ".opencode/skills/test-knowledge-archive/SKILL.md",
+      "tokens": 3234,
+      "triggers": [
+        "归档",
+        "知识库",
+        "验证记录",
+        "沉淀测试结果",
+        "更新测试知识库",
+        "测试结果归档",
+        "归档测试结果"
+      ],
+      "antiTriggers": ["生成测试代码"],
+      "scenarios": { "testing": 0.6, "docs": 1.0 }
+    }
+  ],
+  "scenarios": {
+    "testing": {
+      "name": "测试设计与交付",
+      "description": "测试点、用例、断言、回归",
+      "keywords": ["测试", "测试点", "测试用例", "用例", "断言", "回归", "e2e"],
+      "fileGlobs": ["tests/**", "test/**", "*.test.js", "*.spec.js"],
+      "projectSignals": {
+        "dependencies": ["@playwright/test", "vitest", "jest", "mocha"]
+      },
+      "skillWeights": {
+        "page-scanner": 0.8,
+        "test-case-xmind": 1.0,
+        "test-code-generator": 0.9,
+        "test-knowledge-archive": 0.6
+      }
+    },
+    "e2e": {
+      "name": "端到端测试",
+      "description": "浏览器、页面、Playwright",
+      "keywords": ["e2e", "端到端", "playwright", "浏览器", "页面结构", "页面"],
+      "fileGlobs": ["e2e/**", "playwright.config.*"],
+      "projectSignals": {
+        "dependencies": ["@playwright/test"]
+      },
+      "skillWeights": {
+        "page-scanner": 1.0,
+        "test-case-xmind": 0.7,
+        "test-code-generator": 1.0
+      }
+    },
+    "docs": {
+      "name": "知识归档",
+      "description": "文档、归档、知识库、复盘",
+      "keywords": ["归档", "知识库", "文档", "沉淀", "验证记录", "readme", "adr", "复盘"],
+      "fileGlobs": ["docs/**", "README.md", "**/README.md"],
+      "skillWeights": {
+        "test-knowledge-archive": 1.0
+      }
+    },
+    "frontend": {
+      "name": "前端页面",
+      "description": "页面、组件、样式、交互",
+      "keywords": ["前端", "页面", "组件", "样式", "react", "vue", "交互"],
+      "fileGlobs": ["src/**", "public/**", "app/**"],
+      "skillWeights": {
+        "page-scanner": 0.4
+      }
+    }
+  },
+  "flows": {
+    "test-delivery": {
+      "name": "测试交付流程",
+      "description": "从页面侦察到测试设计、代码生成、知识归档的固定流程",
+      "triggers": ["完整测试交付流程", "测试交付", "从需求到测试", "生成测试并归档"],
+      "steps": [
+        { "skill": "page-scanner", "phase": "recon", "required": false, "optional": true },
+        { "skill": "test-case-xmind", "phase": "design", "required": true },
+        { "skill": "test-code-generator", "phase": "code", "required": true },
+        { "skill": "test-knowledge-archive", "phase": "archive", "required": true }
+      ]
+    }
+  },
+  "routing": {
+    "topK": 3,
+    "threshold": 0.25,
+    "margin": 0.08,
+    "highConfidence": 0.6,
+    "relativeThreshold": 0.85,
+    "maxCandidates": 8,
+    "maxTokens": 12000,
+    "scenarioThreshold": 0.15,
+    "flowThreshold": 0.6,
+    "fusion": "weighted",
+    "rrfK": 60,
+    "vectorThreshold": 0.2,
+    "weights": {
+      "scenario": 0.35,
+      "keyword": 0.45,
+      "vector": 0.1,
+      "usage": 0.1
+    },
+    "fallback": {
+      "enabled": true,
+      "candidates": 3,
+      "searchLimit": 5
+    }
+  }
+}

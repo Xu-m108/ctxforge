@@ -1,0 +1,27 @@
+{
+  "name": "ctxforge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "分层上下文路由与裁剪：让 Agent 只加载当前任务需要的技能",
+  "type": "module",
+  "bin": {
+    "ctxforge": "./bin/ctxforge.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/ctxforge.js",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "demo": "node bin/ctxforge.js demo",
+    "audit": "node bin/ctxforge.js audit",
+    "route": "node bin/ctxforge.js route"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md"
+  ],
+  "license": "MIT"
+}
