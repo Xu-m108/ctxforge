@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-python-sdk-backup-recovery",
+  "bodyHash": "sha256:3c416524c5406bf5a38906ab89ab08438988ff73820f5dd1a6702b1dfceace4c",
+  "examples": [
+    "帮我给 Python SDK 定一套数据备份与恢复策略，明确 RPO/RTO、保留周期和备份存储位置。",
+    "Python SDK 的全量/增量备份任务怎么配成功告警，备份文件完整性校验按什么周期做？",
+    "我要在隔离环境演练 Python SDK 恢复流程，需要记录恢复耗时和哪些数据一致性校验项？",
+    "备份或恢复策略变更后，Python SDK 的预案更新、演练结果和问题项归档怎么通知相关方？",
+    "发布窗口外要调整 Python SDK 生产备份配置，变更审批和回滚点确认应按什么顺序做？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e70e9c25afed73f982f69b683979428a7cd9eb890771611264244cc6f51d82f7",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:30.350Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:121"
+      ]
+    },
+    "warning": null
+  }
+}

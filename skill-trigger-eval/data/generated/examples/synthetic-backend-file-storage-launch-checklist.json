@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-backend-file-storage-launch-checklist",
+  "bodyHash": "sha256:2364c7b339339111cfdbebe90857e7129c9d813e9d3134f9fc43417a00c09bdf",
+  "examples": [
+    "文件存储服务上线前有检查项没通过，能临时豁免吗？需要补什么审批记录？",
+    "上线窗口内按Checklist复核后再发布文件存储服务，发布完还要检查核心链路并留存检查记录，这个流程怎么走？",
+    "文件存储服务上线涉及REST/gRPC接口契约和错误码时，新增字段怎么保持向后兼容？破坏性变更要不要走版本升级和迁移计划？",
+    "文件存储服务上线前帮我列检查项：版本/配置差异、依赖、容量、权限、监控告警和回滚点都要覆盖。",
+    "文件存储服务的预发或灰度环境冒烟验证怎么做？要确认核心指标、日志和告警都正常。",
+    "文件存储服务上线检查有项没通过、负责人也没确认，能先发布吗？临时豁免要什么审批记录？",
+    "文件存储服务发布窗口内，按 Checklist 复核后再执行发布，完成后查核心链路并留存记录，流程怎么走？",
+    "文件存储服务新增字段或接口时，REST/gRPC 版本兼容怎么保证？破坏性变更要走什么升级和迁移计划？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:550031a45ed7575a88150cbd3c8dfe1c6fcd3c80bef15f41f4b0d11a166a8204",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:46.674Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:123",
+        "contains_skill_name",
+        "length:122"
+      ]
+    },
+    "warning": null
+  }
+}

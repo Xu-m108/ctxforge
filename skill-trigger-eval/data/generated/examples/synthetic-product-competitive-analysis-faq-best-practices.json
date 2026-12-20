@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-competitive-analysis-faq-best-practices",
+  "bodyHash": "sha256:2abe98cd12a1f5cd8af62b5c31a39906c5f2f63178391450cc94d007f61a7516",
+  "examples": [
+    "竞品分析常被问到的报错和踩坑，按什么场景分类整理才方便查？",
+    "每个常见问题除了原因，还要写推荐做法、示例和检查步骤吗？",
+    "怎么在问答里标清适用和不适用场景，避免把特定经验当通用规则？",
+    "最佳实践清单里权限、安全和性能注意事项该怎么补，链接放哪些流程？",
+    "FAQ 多久校对一次版本和链接，过期条目是标注还是直接下线？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1b16fd9c91e3dd8cf8520b3b6dc2c7f9331f364d7824140d7e940187175f14e1",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:31.021Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:121"
+      ]
+    },
+    "warning": null
+  }
+}

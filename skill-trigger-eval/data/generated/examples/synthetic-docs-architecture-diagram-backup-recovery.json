@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-architecture-diagram-backup-recovery",
+  "bodyHash": "sha256:c66736d5d0cdfd15b1453c740a1bf650390ee0b284778884991ef4e8533486bc",
+  "examples": [
+    "架构图相关的数据要备份，数据范围、保留周期和 RPO/RTO 目标怎么定？",
+    "全量备份和增量备份任务都配了，成功告警和备份文件完整性校验怎么做？",
+    "想在隔离环境演练一次恢复，恢复耗时和数据一致性该怎么记录？",
+    "恢复的时候会不会用旧备份把生产新数据覆盖了？操作前要确认什么？",
+    "备份策略改了，预案要更新并通知相关方，演练问题怎么归档跟踪？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0e1326f3323098c48ada312caadd2e0f99b823f3088fd2af9f721cf5c3e7f78e",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:57.830Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:131"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "skillId": "oncall-handbook",
+  "categoryName": "运维与故障",
+  "split": "dev",
+  "bodyHash": "sha256:88dec886359c1b21c3e9d59c79475baade243073b4eed38981e9c9094afc6454",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "On-call 值班时告警响应、交接和升级路径该按什么流程走？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "On-call 值班遇到告警后，响应时限和升级路径怎么定？请结合 SLO 与告警阈值说明。",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:54:45.599Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

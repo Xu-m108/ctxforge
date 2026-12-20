@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-metric-dictionary-launch-checklist",
+  "bodyHash": "sha256:ec615ffe60b2000f76a2fd086fd6f4c3e72946c3b2e12cdb01ddecd101fc45c3",
+  "examples": [
+    "指标口径字典准备在数据平台发布，预发或灰度环境要先做哪些冒烟验证，核心指标、日志和告警怎么确认？",
+    "这次口径变更后，指标字典要同步更新哪些内容，怎么通知下游避免同名指标出现多种计算方式？",
+    "上线检查项还有没通过的、负责人也没确认，能不能先带风险上线？临时豁免要走什么审批记录？",
+    "指标口径字典上线完成后，检查清单要留存哪些变更证据？如果核心链路异常，按回滚点怎么快速恢复？",
+    "Can you draft a data platform metric definition dictionary launch checklist with smoke checks and rollback points?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:534242032851c19362baeda4bea1a319546577c1721814a4002c0f1caaa3a6b7",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:50.733Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

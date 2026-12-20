@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-release-npm-package-standard-process",
+  "categoryName": "发布与部署",
+  "split": "dev",
+  "bodyHash": "sha256:451548b9f17f11cb5d9e379080860ac65f3133aaf061e59175998de5b57a57f7",
+  "slotBType": "english",
+  "slotBLang": "en",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "发 npm 包前要检查哪些项，灰度验证和回滚怎么安排？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "english",
+      "lang": "en",
+      "text": "What's the standard process for releasing an npm package, including pre-release checks, canary verification, and rollback?",
+      "spec": {
+        "type": "english",
+        "lang": "en",
+        "instruction": "B：一条自然的英文用户请求，用英文询问正文所描述的流程/做法（english，纯英文，8–30 个英文单词，不要出现中文）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:37.398Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

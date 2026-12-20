@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-postmortem-report-backup-recovery",
+  "bodyHash": "sha256:082c179ce64fc42c65e3af92c21c0b7e46487c0c4b1b73eb17b8bc827ffd3b27",
+  "examples": [
+    "我们要定备份策略，先帮我明确数据范围、保留周期、RPO/RTO 目标和存储位置。",
+    "帮我配置全量备份和增量备份任务，加上成功告警，并安排定期校验备份文件完整性。",
+    "准备在隔离环境做一次恢复演练，帮我记录恢复耗时、数据一致性校验结果和失败处理方式。",
+    "备份策略改完后要更新预案并通知相关方，演练结果和问题项该怎么归档跟踪？",
+    "我们每天都有备份，但一直没做过恢复演练，只留着备份文件这样可靠吗？多久要检查一次可读性？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9f83f673f9292c320040dabb5fa84f91a7fc90f5130ea0ae3e3a8a196504077b",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:53.002Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:131"
+      ]
+    },
+    "warning": null
+  }
+}

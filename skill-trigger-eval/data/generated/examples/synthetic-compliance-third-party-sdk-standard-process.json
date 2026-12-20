@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-third-party-sdk-standard-process",
+  "bodyHash": "sha256:bfbbd1aeb638bb74a9536b56724fc6786f85ed47bda30afe888cca0086aea0f3",
+  "examples": [
+    "我们要接入新的第三方 SDK，先帮我把数据范围、系统边界、责任人和合规负责人确认清楚，再按标准操作流程推进。",
+    "第三方 SDK 的标准操作流程里，前置校验和权限确认没做完能不能操作关键步骤？每一步结果怎么保存？",
+    "调用第三方 SDK 时遇到超时、重复提交或权限不足，兜底步骤是什么，什么情况要暂停并升级给负责人？",
+    "第三方 SDK 操作完成后，怎么核对输出结果、通知相关方，并把关键编号、时间和操作人归档到工单？",
+    "第三方 SDK 联调时想把生产数据复制到测试环境，按最小权限、脱敏和审批要求该怎么操作？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5c30559c55787dc6674b4ecd693cd4388ad2db07ce0d6e1666330a5f192e5c54",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:59.015Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:128"
+      ]
+    },
+    "warning": null
+  }
+}

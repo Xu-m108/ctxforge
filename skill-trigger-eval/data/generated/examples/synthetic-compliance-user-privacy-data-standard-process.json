@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-user-privacy-data-standard-process",
+  "bodyHash": "sha256:5248f8ebf025b90694eb12aabe931af23e6cd1d2cf8a028d240f80a0db46fa65",
+  "examples": [
+    "我操作时碰到数据不一致这个异常分支，该按什么兜底步骤处理，什么时候暂停升级给负责人？",
+    "要把生产数据复制到测试环境做问题排查，按规范得先完成哪些脱敏和审批留痕？",
+    "What does pre-validation check in user privacy data SOP?",
+    "供应商评估时涉及个人信息保护，按流程要准备哪些数据分级和审计日志材料？",
+    "完成用户隐私数据操作后，怎么核对输出结果、通知相关方，并把关键编号和操作人归档到工单？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ac5996d59b92294a7718429cfbbf7c53111ea884a1d5cd97caf4c20130942572",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:36.167Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

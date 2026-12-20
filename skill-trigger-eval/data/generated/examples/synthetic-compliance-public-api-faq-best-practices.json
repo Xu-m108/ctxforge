@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-public-api-faq-best-practices",
+  "bodyHash": "sha256:0996cd8cc00620a42d35cefc02bfc554db8154edbee55ad112d32ba2c7c51559",
+  "examples": [
+    "对外 API 的常见问题能不能按场景分类整理，每个问题都补上原因、推荐做法、示例和检查步骤？",
+    "Can you draft the FAQ part for our 对外 API covering 最小权限、职责分离和审批留痕?",
+    "对外 API 涉及个人信息和合规安全时，数据分级、脱敏、加密、审计日志这些注意事项该怎么整理进问答？",
+    "别把特定场景的经验当通用规则，帮我在对外 API 问答里补上适用限制、反例和替代方案。",
+    "生产数据明文复制到测试环境前，对外 API 相关的问答里该提醒做哪些脱敏和审批？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1d49557d7750163a8e6ca5db6a73bbcb4a66d439d7b61612c7ad50fe9293c33a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:10.157Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-pricing-strategy-standard-process",
+  "bodyHash": "sha256:bc82acc3d7c5b1b9fe37cd90a6d629576b3a4ddba9ce6d4034bd1afac715a658",
+  "examples": [
+    "定价策略调整时，怎么先梳理输入、输出、参与角色和当前状态？",
+    "执行定价策略标准步骤前，前置校验和权限确认要检查哪些内容？",
+    "定价策略操作遇到超时、重复提交或权限不足，兜底和升级给谁？",
+    "定价策略完成后怎么核对输出结果与预期一致，并通知相关方归档？",
+    "操作记录要留哪些关键编号、时间和操作人，才能追溯定价策略变更？",
+    "What should we do if a pricing strategy run hits a timeout or duplicate submission during the SOP?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b9132a5b41e499a80b0fb889683d8dd7b1ff21205ce5e72360b4a5c972d6fd5f",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:48.422Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

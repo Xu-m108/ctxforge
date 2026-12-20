@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-go-service-faq-best-practices",
+  "bodyHash": "sha256:62146400e2f7c6cfd85bfdfcead617ab4713f6b288666d535219d92e19df6fbb",
+  "examples": [
+    "Go 微服务发布到 canary 通道前，怎么核对语义化版本、制品签名和回滚点？",
+    "Write Go microservice FAQ for canary rollout and rollback.",
+    "发布窗口外要改生产环境的 Go 微服务，变更单和回滚预案该怎么准备？",
+    "我们的 Go 微服务 FAQ 有些过期条目，怎么按维护人和更新时间做校对淘汰？",
+    "给我一份 Go 微服务权限、安全和性能注意事项清单，并链接到排障手册。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e6d6b4f09d1c8f420610babdfab3f162f450f224663cd2bfe01efd86d9664aa3",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:19.228Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

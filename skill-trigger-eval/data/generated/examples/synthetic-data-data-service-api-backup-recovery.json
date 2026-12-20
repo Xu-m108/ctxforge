@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-service-api-backup-recovery",
+  "bodyHash": "sha256:7bf2fad618a5930b0f6642e119b4b88743bf4d10aa0bd2485f5e5e9335df890d",
+  "examples": [
+    "我们数据服务 API 的备份范围、保留周期和 RPO/RTO 还没定，能帮我按规范理一下并确认加密和访问权限吗？",
+    "数据平台的全量/增量备份任务怎么配成功告警，还要定期做备份文件完整性校验？",
+    "恢复演练要在隔离环境按步骤做，需要记录恢复耗时、数据一致性校验和失败处理方式吗？",
+    "备份或恢复策略变更后，怎么更新预案、通知相关方，并把演练结果和问题项归档跟踪？",
+    "How to avoid old backups overwriting production data?",
+    "数据平台里事实表、维度表的分区备份，怎么结合保留周期和冷热分层来定范围？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5708685f1db24443a0e8a5d42fd6c28ec29b32dcdf9ecc06d2295dc3ad790dda",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:02.368Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

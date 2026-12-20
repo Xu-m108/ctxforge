@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-asset-requisition-launch-checklist",
+  "bodyHash": "sha256:596f15a5715174adb8986e89389f7b9ca742d27d927b77c778a3f9a4f2cb6f90",
+  "examples": [
+    "资产领用上线前帮我把版本差异、依赖、容量、权限和监控告警逐项列成Checklist。",
+    "预发环境冒烟验证要确认哪些核心指标、日志和告警才算通过？",
+    "有检查项没过但业务催着上线，临时豁免该怎么走审批并留下记录？",
+    "上线窗口内发布完成后还要复核核心链路吗？检查记录怎么留存？",
+    "Can you prepare a go-live checklist for the asset checkout rollout with owners and rollback points?",
+    "发布后核心指标异常，按回滚点恢复的步骤和负责人怎么安排？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a379ae02d42ab37794b66a1586cf43da206b425657c0b986ceb96470ae90ac5a",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:34.681Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

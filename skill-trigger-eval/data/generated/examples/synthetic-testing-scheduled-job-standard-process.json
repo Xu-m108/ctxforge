@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-scheduled-job-standard-process",
+  "bodyHash": "sha256:306d18316e4bbd7e723550bc01fc23bc2497f667ce57f11ee2bccbddf9a8f588",
+  "examples": [
+    "执行定时任务前的前置校验和权限确认具体怎么做？关键步骤每一步要保存哪些结果？",
+    "定时任务遇到超时、重复提交、权限不足或数据不一致这些异常分支时，兜底步骤和升级给负责人的路径该怎么走？",
+    "请按冒烟测试和回归测试的要求，帮我给这个定时任务列一下测试点、用例优先级以及断言和预期结果。",
+    "提交定时任务相关缺陷时，怎么按缺陷分级写清环境、前置条件、复现步骤、实际结果和预期结果？",
+    "Can you outline the scheduled task SOP inputs, outputs, roles, pre-check, and how to archive the operation trace?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3ed397cda0122c33142ba2a5605d375e5b013229ded0e05430ea266becffbf54",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:05.352Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

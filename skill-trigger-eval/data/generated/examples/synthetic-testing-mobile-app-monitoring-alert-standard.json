@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-mobile-app-monitoring-alert-standard",
+  "bodyHash": "sha256:785d9ab6efd8d26f66efdbc96ca0d93b03f38c120de9ce012e46fe861518994c",
+  "examples": [
+    "帮我梳理移动端 App监控告警要观测的成功率、延迟、饱和度和业务量指标，以及对应的日志字段。",
+    "移动端 App的指标采集、看板和告警规则怎么配？阈值、持续时间、分级和抑制规则帮我一起定一下。",
+    "给移动端 App监控告警绑定接收人、值班群和升级路径时，告警说明和排查手册链接要怎么补？",
+    "移动端 App告警上线前怎么做模拟触发验证，确认告警可达、可读、可处理？",
+    "最近移动端 App监控误报漏报比较多，帮我按规范复盘一下并调整告警阈值和抑制规则。",
+    "Confirm mobile App monitoring scope, environment, acceptance?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d36317d6b5b8927ecca9776f467f762692cd9bb7088e6569ba5de4b3b8212154",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:18.824Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

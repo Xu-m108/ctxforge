@@ -1,0 +1,24 @@
+{
+  "skillId": "crm-lifecycle-config",
+  "bodyHash": "sha256:baf65580cbb60096bf59121d6cf97496285223d3b05daae221c0ec5f9b11acb1",
+  "examples": [
+    "CRM里把客户生命周期状态从 lead 流转到 qualified 的规则该怎么配？",
+    "改CRM状态流转配置前，怎么确认哪些字段被下游流程共用、历史数据兼容？",
+    "帮我整理一份状态流转配置变更评审要附的差异对比、影响评估和回退步骤。",
+    "在测试环境验证状态流转时，正常路径、异常分支和权限边界分别怎么测？",
+    "生产配置改完发现异常，按什么步骤回退并通知使用方更新台账？",
+    "How do I back up current CRM lifecycle settings before changing lead-to-qualified rules?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3013c56ea98ec955d8d360018c9e8936c7c04af3c0f9a3a93d6002b7d5c6e5c9",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:30.110Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-payment-logs-faq-best-practices",
+  "bodyHash": "sha256:6085ed83b3c0861128444859852e261d8cd83f18214baca1e1e4097ad8cfc5e4",
+  "examples": [
+    "我们准备整理支付交易日志的常见问题与最佳实践，能帮我按使用场景分类列出最常被问的问题和报错吗？",
+    "支付交易日志的FAQ里，每个问题都要写原因、推荐做法和检查步骤，能给我一个示例模板吗？",
+    "请帮我把支付交易日志最佳实践清单补上权限、安全和性能注意事项，并链接到相关排障手册。",
+    "Please flag outdated payment transaction log FAQ entries and note update time and maintainer.",
+    "支付交易日志涉及个人信息保护和等保测评，FAQ里要提醒数据分级、脱敏、加密和审计日志，能帮我补一版吗？",
+    "生产数据不能明文复制到测试环境，支付交易日志的常见问题里这条边界情况该怎么写原因和替代方案？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:257dfd08fd60bba083ec198b75027a911a873d75682aa8ba6f0f69bcac67a4d7",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:44.719Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-competitive-analysis-performance-checklist",
+  "bodyHash": "sha256:f8cd166ebdc9ac56cb6cf83313f2485f8cdda4af7ae12141f39de620847a3e0b",
+  "examples": [
+    "优化竞品分析性能前，怎么明确延迟、吞吐、资源占用和错误率的性能目标并采集基线压测数据？",
+    "竞品分析接口慢，怎么用监控、火焰图、慢查询和链路追踪定位瓶颈，并按收益成本排序？",
+    "竞品分析性能优化逐项实施后怎么做回归压测，确认吞吐延迟改善且功能稳定性不下降？",
+    "竞品分析优化记录里要写哪些前后对比、容量结论和遗留风险，上线后还要观察哪些核心指标？",
+    "没有基线和压测数据的竞品分析性能优化能不能直接上线，为什么不能先改代码或配置？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:09bf48828d10cb0359f3a1fae233098652b391a6b7ced3336385c0d0be26b192",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:41.129Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:144"
+      ]
+    },
+    "warning": null
+  }
+}

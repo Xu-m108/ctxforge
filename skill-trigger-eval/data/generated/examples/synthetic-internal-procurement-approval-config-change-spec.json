@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-procurement-approval-config-change-spec",
+  "bodyHash": "sha256:d67eb457a8f656b9c5b427308fa9d6977379347641379bea1e0a85a49d253e9c",
+  "examples": [
+    "采购审批配置要改了，变更前怎么记录配置基线和备份旧值？",
+    "我想调整采购审批的一个审批开关，怎么在预发环境验证权限边界和异常分支？",
+    "采购审批配置变更评审要附哪些材料？差异对比和回退步骤够吗？",
+    "采购审批的共享配置项要变更，怎么确认下游依赖方不受影响？",
+    "How should I roll back a procurement approval config change if something breaks during the change window?",
+    "采购审批配置变更生效后，怎么核对关键业务流并更新配置台账？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9e9e16e68abe0ef83b8fea52c88b14bd0d5d8b0b3367c07fd51d4fd5af3f5b30",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:23.583Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

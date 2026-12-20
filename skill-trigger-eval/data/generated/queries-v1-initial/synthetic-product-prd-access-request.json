@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-product-prd-access-request",
+  "categoryName": "产品与需求",
+  "split": "test",
+  "bodyHash": "sha256:c46677111c65bdcf3713f65683298ca57b75bce7c5c2e16ec20042308fea0f22",
+  "slotBType": "english",
+  "slotBLang": "en",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "需求要改的话，得把原因、影响范围和拍板人记下来吧？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "english",
+      "lang": "en",
+      "text": "How should I document a requirement change so everyone knows the reason, impact, and decision maker?",
+      "spec": {
+        "type": "english",
+        "lang": "en",
+        "instruction": "B：一条自然的英文用户请求，用英文询问正文所描述的流程/做法（english，纯英文，8–30 个英文单词，不要出现中文）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:47.243Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-quality-rule-troubleshooting-guide",
+  "bodyHash": "sha256:4eac26637ecb81fb1857e159832a232d9779ccb979314cc638b02f27770af6cd",
+  "examples": [
+    "数据质量规则报故障了，能按故障排查流程先收集故障现象和影响范围，再列排查假设吗？",
+    "分区数据质量校验失败，最近变更过任务调度，该怎么定位根因？先别盲目重启吧？",
+    "Fact table data quality rule failed—how do I triage it with logs and monitoring metrics and confirm impact scope?",
+    "生产环境想回滚数据质量规则相关的调度任务，需要双人复核吗？每一步时间线怎么记录？",
+    "指标口径变更后，指标字典和下游通知要怎么同步，避免同名指标出现多种计算方式？",
+    "维度表任务重跑后核心指标恢复了，怎么按数据血缘确认再观察一个监控周期并输出复盘？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9f793d1a4d7c4f41a6d2c198518e7915d9b226dc23d30e8ee5d140015f8de6f9",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:45.077Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

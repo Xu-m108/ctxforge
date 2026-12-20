@@ -1,0 +1,24 @@
+{
+  "skillId": "deploy-readiness-checklist",
+  "bodyHash": "sha256:28e6fdf3faef273aa9d934c5161108dce5128227b4471339565bdf48cb3b9a1e",
+  "examples": [
+    "新服务第一次上线前，发布前检查清单都包括哪些项？",
+    "生产变更在发布窗口外做，变更单和回滚点要注意什么？",
+    "灰度发布能不能直接放全量，监控至少要观察多久？",
+    "回滚完以后变更单里还要补哪些原因和验证记录？",
+    "预发验证时核心指标和日志怎么记录，结果怎么留档？",
+    "How do I do a deploy readiness check for a new service?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:183e6145b722326d4c503172d67d00025f6618b505389b47029ed0f6df19dab1",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:29.568Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

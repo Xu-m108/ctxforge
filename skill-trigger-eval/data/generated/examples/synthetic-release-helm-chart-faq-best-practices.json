@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-helm-chart-faq-best-practices",
+  "bodyHash": "sha256:2c33ceeecf007c9c940b14ea3f9cbfda718fffa6801c30379c1bc2ad308c65f6",
+  "examples": [
+    "帮我整理一份 Helm Chart 常见问题 FAQ，按场景分类，每个问题要带原因、推荐做法和示例。",
+    "发布窗口外要变更生产环境的 Helm Chart，变更单和回滚点得提前怎么确认才能发布？",
+    "Helm Chart 的语义化版本号、预发布标签和制品库里的版本标签怎么用才合规？",
+    "那些过期的 Helm Chart 问答条目，我该按什么标准标注更新时间、维护人和更新周期？",
+    "灰度批次发布 Helm Chart 时权限和安全上有哪些易错点？给个反例和替代方案吧。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:227d81bced76c220a0e4dc1a731ba18e6ff092df3a9c6600a356704a90cb877a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:28.212Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:130"
+      ]
+    },
+    "warning": null
+  }
+}

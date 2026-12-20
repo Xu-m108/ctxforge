@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-android-app-faq-best-practices",
+  "bodyHash": "sha256:dc0c0ac41538da97725cb9d20c3d5a97aea1ba87c6c1f87d9393a0d918e880de",
+  "examples": [
+    "给 Android 应用的 stable/canary 发布通道和制品签名补一份最佳实践清单，并标清适用和不适用场景。",
+    "我们有个 Android 应用变更要赶在发布窗口外改生产环境，变更单和回滚点得提前怎么确认？",
+    "有同事把 Android 常见问题里的特定场景经验当成通用规则了，帮我补上限制条件和替代方案。",
+    "请按版本和链接校对 Android 应用常见问题，标更新时间与维护人，把过期问答下线或淘汰。",
+    "Need Android release checklist: stable/canary and rollback?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:982e4571b2a0e9c4e856229da1221003a5f47b9df6a8e8b804c64ebad3661584",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:19.970Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-scheduled-job-access-request",
+  "bodyHash": "sha256:2824e8f32341e25d6db5137ff675e97e58d4d3be7572f4340cfd3e5cba397234",
+  "examples": [
+    "定时任务申请权限时，在权限平台要填哪些系统或对象名称、权限级别、审批人和业务理由？",
+    "How to file a scheduled-task permission request with expiry?",
+    "审批通过后，怎么按指引完成授权或账号配置，并验证权限可用后记录工单号？",
+    "定时任务权限到期前怎么评估续期，不再需要时如何回收权限并归档？",
+    "给定时任务新增字段或接口时，怎么保持向后兼容，破坏性变更要走哪些版本升级与迁移计划？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b2f94fd3b7a3163cb116dbfcc2128b32b6a7c6484135126fa6640608bbd10584",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:21.494Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

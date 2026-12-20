@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-react-component-launch-checklist",
+  "bodyHash": "sha256:914e3756dbfff40cbd356ebdc944cfd18c71eefe3d4224227cacd8d776b8a97b",
+  "examples": [
+    "我们组 React 组件要上线了，检查清单里版本与配置差异、依赖、容量和权限这几项怎么逐项标注负责人和结论？",
+    "组件上线前无障碍要核什么？语义化标签、键盘焦点和对比度在检查清单里按什么标准算通过？",
+    "首屏性能、懒加载、构建产物，还有 i18n 和埋点参数，这些都要在上线检查清单里先复核一遍吗？",
+    "What staging smoke checks, monitoring alerts and rollback point should I confirm before releasing a React component?",
+    "有个上线检查项没通过、负责人也没确认，能临时豁免上线吗？需要留什么审批记录？",
+    "前端代码、日志或埋点参数里能不能写敏感信息？接口鉴权是不是必须在服务端完成？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b031663427ef8ac75a3b0fb0b996da4dac2bdecad5d8d111de2fcd221a4f445c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:09.583Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

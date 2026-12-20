@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-data-warehouse-fact-table-launch-checklist",
+  "categoryName": "数据平台",
+  "split": "test",
+  "bodyHash": "sha256:ba910012521e9eff325a2f97058c3125c8d7b5c5f41c2c8c58318594ac054f02",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "数仓事实表上线前，帮我列一份检查清单逐项确认负责人。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "数仓事实表上线前帮我过一遍 checklist，rollback point 和监控告警都要确认。",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:43.739Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

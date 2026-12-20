@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-membership-benefit-monitoring-alert-standard",
+  "bodyHash": "sha256:9858dc5d7fbfa72148ecd0960ca0ca94a2875845b9d68137ba66cdb255765e73",
+  "examples": [
+    "会员权益方案的成功率、延迟、饱和度和业务量，看板和告警规则该怎么配？",
+    "给会员权益方案配告警阈值时，持续时间、分级和抑制规则怎么设才不容易误报？",
+    "告警接收人、值班群和升级路径怎么绑定到会员权益方案的告警上？",
+    "新加的会员权益方案告警没有排查手册链接，能直接上线吗？",
+    "怎么模拟触发验证会员权益方案的告警可达、可读、可处理，并定期复盘误报漏报？",
+    "Who should receive the membership benefits alert, and what escalation path should we attach before enabling it?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0a7769544e0d3ef56e0deddc11c43a3e0630cdea3b864c0774484d203b057da3",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:48.422Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

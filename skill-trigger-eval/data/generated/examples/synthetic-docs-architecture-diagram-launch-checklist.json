@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-architecture-diagram-launch-checklist",
+  "bodyHash": "sha256:42761bafe41089380878147ba0848e96f920342e5e8bd234c9e19df34b011b40",
+  "examples": [
+    "先列一下这次架构图上线的检查项，把版本差异、依赖、容量、权限和回滚点都覆盖到。",
+    "逐项核对前先确认每项的负责人和结论，未通过的建整改跟踪，不能带风险上线。",
+    "发布前在预发或灰度环境做冒烟验证，确认核心指标、日志和告警都正常。",
+    "上线窗口内再按清单复核一遍，然后执行发布，完成后检查核心链路。",
+    "这次有个检查项要临时豁免，帮我把审批记录补上，避免后面说不清。",
+    "Keep the completed architecture diagram go-live checklist as evidence and restore from the rollback point if needed."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:78c3e38e5ef3b1ab1e85c1ab371e39157e816c02212c9be2963c2f0bec332704",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:35.538Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

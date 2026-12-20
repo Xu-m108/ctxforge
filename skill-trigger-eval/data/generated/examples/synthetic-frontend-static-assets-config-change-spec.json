@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-static-assets-config-change-spec",
+  "bodyHash": "sha256:34c7ff7f5b51e6ec49b8d7e9bb13015d630c5bc7a99788c5d484f330fd096a8e",
+  "examples": [
+    "我要改静态资源的配置，怎么先记录当前配置基线和依赖方，再备份旧配置快照？",
+    "静态资源配置变更在测试环境验证时，需要覆盖哪些正常路径、异常分支和兼容性？",
+    "帮我列一份静态资源配置变更评审要附的差异对比、影响范围和回退步骤清单。",
+    "How should I roll out a static asset config change with gradual activation and a rollback step if something goes wrong?",
+    "共享配置项改动前怎么确认下游依赖，生效后要核对哪些关键业务流？",
+    "静态资源相关配置里哪些地方不能写敏感信息，前端日志和埋点参数要怎么检查？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:02a89d99f0f6b16b49665f4a4fdf1eaf33f217bdb39b8d3810a259287c137799",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:51.254Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

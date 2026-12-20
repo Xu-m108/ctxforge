@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-prod-database-config-change-spec",
+  "bodyHash": "sha256:1363ae8180312003d4794debb83525ddf11bc3a34855ecf7e5e7b62c5530a615",
+  "examples": [
+    "我要改生产数据库的配置，先帮我把当前配置基线、字段含义和依赖方记录下来，并备份旧配置或导出快照。",
+    "这次生产数据库配置变更要在预发环境验证哪些正常路径、异常分支和兼容性？权限边界怎么测？",
+    "提交生产数据库配置变更评审要附哪些材料？差异对比、影响范围、回退步骤和生效时间都帮我列一下。",
+    "What should I include in the production database config change review and rollback steps?",
+    "在变更窗口内小步保存后怎么观察生效情况？如果异常，按回退步骤恢复后还要更新配置台账吗？",
+    "改共享配置项前要怎么确认下游依赖？生产环境批量推送前怎么核对权限和影响范围？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a3c7850f26b0699d385a0801276e17d8618478f4f722642f37a911960400eaaf",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:54.662Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

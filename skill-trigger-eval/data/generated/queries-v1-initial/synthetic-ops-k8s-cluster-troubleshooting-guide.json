@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-ops-k8s-cluster-troubleshooting-guide",
+  "categoryName": "运维与故障",
+  "split": "test",
+  "bodyHash": "sha256:ab242067ac77909d97689416437d2ba2890980c791b12ab632a780134a471128",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "处理集群故障时，每做一步都得看监控，出问题马上按预案回退。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "Kubernetes 集群故障排查时，变更窗口内做破坏性操作前必须双人复核并准备回滚方案吗？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:39.712Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

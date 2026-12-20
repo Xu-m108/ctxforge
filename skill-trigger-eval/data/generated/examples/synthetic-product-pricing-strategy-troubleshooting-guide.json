@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-pricing-strategy-troubleshooting-guide",
+  "bodyHash": "sha256:4870fc6f7af8283b4e3005c18e5825d2819eee9d4e33e5b2bf1b86f5dfa88ef5",
+  "examples": [
+    "定价策略现在报错率飙升，我该先收集哪些故障现象、报错信息和影响范围？",
+    "最近一次变更后定价策略出问题了，怎么结合监控指标、日志和链路来列出排查假设？",
+    "定位到根因后，最小化修复、隔离、降级和回滚按什么顺序执行，并记录时间线？",
+    "核心指标恢复后还要观察多久，故障排查记录和 RCA 里必须写清哪些内容？",
+    "生产环境要执行高风险恢复操作，双人复核和每步时间点记录具体怎么做？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:746f1516a91b68e6cd29297726d5996a809f53ad18c84d8e0b018763ebac515f",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:04.883Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:126"
+      ]
+    },
+    "warning": null
+  }
+}

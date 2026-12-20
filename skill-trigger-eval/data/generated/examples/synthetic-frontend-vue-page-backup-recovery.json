@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-vue-page-backup-recovery",
+  "bodyHash": "sha256:05e8e04e69045d714461fb97174799274027ab95641820fb7b435192f6e8c98d",
+  "examples": [
+    "我想给 Vue 页面正式定一套数据备份方案，麻烦按全量/增量把任务配置好，保留周期和 RPO/RTO 也一起确认清楚。",
+    "备份任务跑通了，但还没做过恢复演练，能不能在隔离环境里按步骤走一遍，记录恢复耗时和数据一致性校验结果？",
+    "How should I set up integrity checks and success alerts for Vue page backups, including encryption and retention?",
+    "执行恢复操作之前，我要怎么确认目标环境和覆盖范围，避免拿旧备份把生产的新数据覆盖掉？",
+    "a11y 检查的时候我担心前端日志和埋点参数里带了敏感信息，Vue 页面这块该怎么排查才稳妥？",
+    "备份或恢复策略调整之后，预案要怎么更新并通知相关方，演练结果和问题项又该怎么归档跟踪？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a68fc8114003d1577538a7b67080d1bdb86a71eb7992b2da605996fb5518e125",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:18.529Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

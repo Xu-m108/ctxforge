@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-search-service-review-acceptance-spec",
+  "bodyHash": "sha256:2259bf18dc114f5eea24e559d5987c860cb4ae5d0f9ebfd57f692c122c2434a8",
+  "examples": [
+    "搜索推荐服务上线前要准备哪些评审材料，检查项和测试证据怎么整理才不漏？",
+    "评审会上发现关键待办还没关闭，能不能先进入下一阶段？结论、责任人和截止时间该怎么记录？",
+    "帮我按验收标准列一份搜索推荐服务的评审检查项，包含风险说明和签字确认要求。",
+    "Search recommendation regression defect report: key fields?",
+    "搜索推荐服务的自动化测试、冒烟测试和回归测试完成后，测试报告和质量度量要写哪些内容？",
+    "评审记录归档后，遗留项和待办怎么跟踪复核，签字确认前还要补哪些测试证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:81d2b5933479a64942024cbc34704016b0a23e3dc5ceee0d034d2f12a6dccf04",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:51.567Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

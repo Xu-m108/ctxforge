@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-api-gateway-config-performance-checklist",
+  "bodyHash": "sha256:84ef862d77eafcb01cb64a04ddb5c7d3716f838189655a913133920e9a635ae2",
+  "examples": [
+    "API 网关配置性能优化前，延迟P95/P99、吞吐和错误率这些基准指标和压测数据要怎么采集？",
+    "用火焰图和链路追踪定位API网关配置瓶颈后，怎么按收益/成本排序优化项？",
+    "API gateway config: canary vs stable, where's rollback point?",
+    "优化API网关配置后做回归压测，怎么确认吞吐/延迟改善且功能正确性不下降？",
+    "API网关配置按灰度批次发布时，变更单和发布窗口要怎么提前安排？",
+    "API网关配置的制品发布到制品库时，版本号要不要按major.minor.patch和预发布标签来标？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e7ed901b1b296acb8de10dfd5cea4aa826a5bd722e9685410580161d971575eb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:39.242Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

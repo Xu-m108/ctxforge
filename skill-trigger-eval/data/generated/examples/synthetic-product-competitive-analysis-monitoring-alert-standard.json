@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-competitive-analysis-monitoring-alert-standard",
+  "bodyHash": "sha256:8ecf8338a4f70921290ef6ab7144c57e32ec4cd02477b4844c646a512e226931",
+  "examples": [
+    "竞品分析的看板该盯哪些核心指标，成功率和延迟的阈值怎么按基线定？",
+    "告警规则里持续时间和分级怎么配，才能避免业务量波动导致的误报？",
+    "帮我把告警接收人、值班群和升级路径补全，再挂上排查手册链接。",
+    "上线前怎么模拟触发验证告警可达、可读、可处理，并留验证记录？",
+    "关键告警的抑制规则怎么写，才不会把真正需要升级的问题压掉？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6b241fac98beb4e420f563ee0689547c71429d0c775fb43175f50db5778715cd",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:31.006Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:131"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-employee-account-backup-recovery",
+  "bodyHash": "sha256:ae77581bae5a2be22dc043011fe1114ef43af1fd2cb849c8abec4c6ddc3f2320",
+  "examples": [
+    "员工账号数据备份要设置多长的保留周期和 RPO/RTO，备份存储位置和加密权限怎么定？",
+    "在隔离环境演练员工账号数据恢复时，怎么记录恢复耗时、数据一致性校验和失败处理方式？",
+    "恢复员工账号数据前，怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？",
+    "员工账号备份策略变更后，预案更新、通知相关方和演练问题归档跟踪怎么做？",
+    "把生产数据复制到测试环境或个人设备做恢复测试时，脱敏和审批要求是什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8b6c4f0e749f9be27e9e0516feff41403750affc872baaaac77f9136226a24ce",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:03.495Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:132"
+      ]
+    },
+    "warning": null
+  }
+}

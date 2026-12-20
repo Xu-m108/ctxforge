@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-newcomer-guide-review-acceptance-spec",
+  "bodyHash": "sha256:f21ec307f324f62ee8276cc8dffa282ab6b0df7b76e931e12cf2bac2b550e0ad",
+  "examples": [
+    "帮我准备新人指南评审验收材料，把目标、范围、方案、检查项、测试证据和风险说明都列全。",
+    "新人指南评审会要怎么组织，才能逐项核对验收标准并记下结论、待办、负责人和截止时间？",
+    "评审发现的问题整改后，我怎么跟踪复核，并在全部通过后完成验收单签字确认？",
+    "评审验收记录归档后，上线或交付后的效果复盘周期和遗留项补充该怎么安排？",
+    "新人指南评审没通过，或者关键待办还没关闭，为什么不能进入下一阶段，该怎么留痕？",
+    "The new-hire guide review passed verbally—what must be documented before we move to the next phase?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1e4dadcb25c65b37e1b2a5750c79ddc78c1964f9d8c20f6e7b766291cdaa51f5",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:43.084Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-frontend-react-component-standard-process",
+  "categoryName": "前端与规范",
+  "split": "dev",
+  "bodyHash": "sha256:1c34268c23f57f2a9f1618a4f6abeec9a42b565bb63a47d06ba4d3237de91286",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "React 组件的开发流程该按哪些标准步骤执行和留痕？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "React 组件接入时，Props/State、无障碍 a11y 和埋点这些检查项分别怎么过？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:43.742Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

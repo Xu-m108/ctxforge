@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-auth-center-standard-process",
+  "bodyHash": "sha256:23c60f0eb47fe8d247bda0abf5dce639be1039a188115bc886c63ac3d11f9c56",
+  "examples": [
+    "帮我把鉴权中心这次接口变更按标准操作流程过一遍，先做前置校验和权限确认，再记录关键步骤结果。",
+    "鉴权中心里遇到重复提交和超时分支，我该怎么按兜底步骤处理，什么时候暂停升级给负责人？",
+    "鉴权中心新增字段要保证向后兼容，REST/gRPC 接口契约和错误码版本兼容怎么检查？",
+    "Auth center API change: how to verify idempotency, retries, rate limiting, and circuit breaking?",
+    "鉴权中心操作后怎么核对输出结果并把关键编号、时间、操作人归档到工单，保证可追溯？",
+    "鉴权中心要做破坏性变更，版本升级和迁移计划怎么安排，事务一致性和缓存、消息队列链路追踪怎么确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:990105d157e09cfc0032c32acfbc31e273869fe09d2bf8c0813a68eccb301573",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:25.642Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

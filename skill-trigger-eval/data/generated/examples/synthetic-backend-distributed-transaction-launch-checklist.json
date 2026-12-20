@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-backend-distributed-transaction-launch-checklist",
+  "bodyHash": "sha256:4070ff60debca38bffe8961628d3eb661b73302d9ebe85ed25037ad850770dd4",
+  "examples": [
+    "分布式事务上线前在预发或灰度做冒烟验证，核心指标、日志和告警都要确认，具体怎么查？",
+    "上线窗口内按 Checklist 复核后再发布，发布后还要检查核心链路并留存检查记录，对吧？",
+    "新增字段或接口要保持向后兼容，破坏性变更得走版本升级和迁移计划，分布式事务上线时怎么落地？",
+    "预发环境冒烟验证应该检查哪些核心指标、日志和告警？帮我列个清单。",
+    "Is an open distributed transaction checklist item a blocker?",
+    "上线时如果接口新增字段，REST/gRPC 契约怎么保证向后兼容？",
+    "灰度发布后核心链路异常，怎么按回滚点快速恢复并保留检查记录？",
+    "分布式事务里超时、重试、幂等和限流降级这些项，Checklist 的通过标准怎么写？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1dc86d2fc91e842217c1991eefd7a60bc36a43ac0190ee47e47509f1da83d0e7",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:22.914Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:151",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

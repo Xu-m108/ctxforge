@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-backend-rest-api-access-request",
+  "categoryName": "后端与架构",
+  "split": "test",
+  "bodyHash": "sha256:871af1b06c34c2942d50d1948fed0e6e9db34d698bb67f7e1ea471f9fc8693d6",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "我想按团队规范走一遍 REST API 权限申请流程",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "能帮我 check 一下 REST API 权限申请流程吗，顺便补个 error code 和接口示例？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文名词（cross-lingual，中英混合，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:46.869Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-mini-program-launch-checklist",
+  "bodyHash": "sha256:c1c761c9222147fb633b9a132e7e62d9cf9acafe6b54c92c9bc6bd37328546b1",
+  "examples": [
+    "我们小程序这周要发版了，帮我把上线检查清单里的版本配置差异、依赖和监控告警这些检查项列出来，并标好负责人和通过标准。",
+    "预发环境做冒烟验证时要看哪些核心指标、日志和告警？回滚点一般怎么提前确认？",
+    "检查项还没全部通过但老板想先发，临时豁免需要补什么审批记录？",
+    "帮我核对一下前端代码、日志和埋点参数里有没有敏感信息，接口鉴权是不是已经在服务端做了。",
+    "上线前无障碍这块的语义化标签、键盘焦点和对比度，我应该怎么逐项核对并把检查记录留下来？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8ab1764a19f4eee75c55ae95003e6cdbb5ea8baa3d9080502f7a1badcc8474d0",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:27.813Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:202"
+      ]
+    },
+    "warning": null
+  }
+}

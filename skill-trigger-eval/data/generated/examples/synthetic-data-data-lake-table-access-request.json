@@ -1,0 +1,27 @@
+{
+  "skillId": "synthetic-data-data-lake-table-access-request",
+  "bodyHash": "sha256:034b633b85a3fd31d3bc0c735de5b62dfd7e1c811fb2d66824ab061b909226d8",
+  "examples": [
+    "我要申请数据湖表权限，在权限平台里申请人、权限范围和有效期该怎么填？",
+    "临时申请一个数据湖表的高权限，工单里审批人和到期时间怎么写才符合最小权限？",
+    "数据湖表权限的审批链路走到一半了，我怎么跟踪进度，通过后还要做哪些授权或账号配置？",
+    "数据湖表权限到期前怎么评估续期？不再需要时回收后要确认令牌、密钥和访问入口失效吗？",
+    "数据湖表的权限分级和冷热分层怎么对应？申请 permission level 时按什么口径填？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:724704add02409190349dee1532f0a89e72be5e59d3a8cc3fc83ba2a9f4d817d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:21.333Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content",
+        "api_error:chat completion 响应缺少文本 content",
+        "length:124"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-product-prd-config-change-spec",
+  "categoryName": "产品与需求",
+  "split": "test",
+  "bodyHash": "sha256:d846d40118a39c7c7a787f2c353832f23d31b2009fa7fce03aac09299171225b",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "PRD 里的配置项要改动，评审材料和回退准备该怎么弄？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "改 PRD 配置前先 export 一份 baseline，再走 review 并准备好 rollback 步骤",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:59:06.648Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-user-privacy-data-troubleshooting-guide",
+  "bodyHash": "sha256:09be2c0597f1294d7ed5d5b7f8b80e2d3b48052cbb52f381a319d8abb24d1dec",
+  "examples": [
+    "生产环境隐私数据故障排查时，先确认影响范围和最近变更，再判断能不能重启，这个顺序怎么把握？",
+    "用户隐私数据报错后，日志、监控指标和配置差异怎么对照，才能列出“症状→可能原因”并逐项验证？",
+    "定位根因后如果要做隔离、降级或回滚，最小化修复和时间线记录分别有什么要求？",
+    "排查用户隐私数据故障时，生产环境高风险操作的双人复核、最小权限和审批留痕具体怎么执行？",
+    "要复现故障得把生产用户隐私数据放到测试环境，脱敏、审批和禁止明文复制怎么合规处理？",
+    "What should I log when reporting a privacy data incident?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:211a2a2a12b21974c0d9883a52ba38660b4af976a268d23fa9125324cd00cef4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:38.752Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

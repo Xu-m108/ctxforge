@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-web-page-performance-checklist",
+  "bodyHash": "sha256:e3e06401de3d1b00a4c56aef4c6c8d8afa3d113463839f7a29ec1a218f361640",
+  "examples": [
+    "做Web前端页面性能优化时，先采集优化前的延迟和吞吐基线，再压测一轮，流程怎么走？",
+    "首页加载慢，用火焰图和慢查询定位瓶颈，再按收益和成本排优化项，具体怎么操作？",
+    "缓存命中率优化后要回归压测，确认P95延迟下降且功能没坏，应该怎么安排？",
+    "Draft a defect report: environment, preconditions, repro steps, actual vs expected for the Web page issue.",
+    "前端页面的冒烟测试和回归测试里，用例优先级、断言和预期结果该怎么定？",
+    "Web前端页面性能优化上线前，优化前后对比、容量结论和遗留风险要怎么记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0d49a0ebb60757c4ff6647957bd024023baa870d9f9ae36de4960ddd7d213b83",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:16.772Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

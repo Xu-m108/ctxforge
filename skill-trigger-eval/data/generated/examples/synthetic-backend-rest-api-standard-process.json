@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-rest-api-standard-process",
+  "bodyHash": "sha256:4a428aa17ac2b0ff01d04503557c263e98ba0a03d3d7473ec9a71911b995ccb4",
+  "examples": [
+    "帮我按 REST API 标准操作流程梳理这次订单接口变更的输入输出、参与角色和对象编号。",
+    "How do I handle timeout and idempotent retry in the REST API standard operating procedure?",
+    "接口新增字段怎么保持向后兼容？如果要做破坏性变更，版本升级和迁移计划该按什么步骤走？",
+    "REST/gRPC 接口契约里的错误码和版本兼容，前置校验具体要核对哪些项？",
+    "遇到重复提交、权限不足或数据不一致这种异常分支，兜底步骤是什么，什么时候该暂停升级给负责人？",
+    "操作完成后怎么核对输出和预期一致，并把关键编号、时间、操作人归档到工单？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7a8758b31864f7ee803fcbee30c035fe2e041f9896464757d4bfb672f41f7a98",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:58.738Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

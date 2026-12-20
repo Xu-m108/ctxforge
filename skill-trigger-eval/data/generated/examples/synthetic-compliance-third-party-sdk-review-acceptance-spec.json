@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-third-party-sdk-review-acceptance-spec",
+  "bodyHash": "sha256:9d833d237d2ad6d4d7cab2e23706008abaeba3750c337f2a8d85fcee3470920e",
+  "examples": [
+    "我们准备接入一个第三方 SDK，帮我按评审与验收规范列一份评审材料清单和检查项，可以吗？",
+    "第三方 SDK 评审会开完了，待整改项怎么跟踪复核，验收单上需要谁签字确认？",
+    "接入第三方 SDK 前，最小权限、职责分离和审批留痕这几项要怎么落到检查项里？",
+    "What evidence does third-party SDK supplier evaluation need?",
+    "生产数据别明文复制到测试环境，第三方 SDK 测试确需用生产数据时脱敏和审批怎么走？",
+    "第三方 SDK 上线后按约定周期复盘效果，遗留项和评审记录归档要注意什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:362642dc658506a9a26928f9dc819bcad8eafc0b1b05c4e92aabc7e2f4074460",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:00.022Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

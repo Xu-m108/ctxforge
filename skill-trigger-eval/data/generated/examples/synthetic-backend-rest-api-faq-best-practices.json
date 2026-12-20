@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-rest-api-faq-best-practices",
+  "bodyHash": "sha256:ca5b56ac8b54435a64bd2c97401928346fdf8f0670e848b6a0943a18e35384a7",
+  "examples": [
+    "帮我梳理 REST API 最常见的报错和踩坑做法，按场景分类，并给出推荐做法和检查步骤。",
+    "我们打算给 REST 接口新增字段，怎么保证向后兼容、不破坏现有调用方？",
+    "Give me a REST API best-practice checklist covering timeout, retry and idempotency.",
+    "Can you draft an FAQ for REST/gRPC 接口契约和错误码，并标清适用与不适用场景？",
+    "REST API 的幂等、限流降级和链路追踪要注意什么，容量评估该看哪份指引？",
+    "我们想定期维护这份 FAQ，怎么标注更新时间、维护人，并把过期问答淘汰下线？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f39e4f9d6f129eb75fbb6f28b04bb8288d6bc85ef56abc595a77ffd8ac60c992",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:00.802Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

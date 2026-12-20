@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-realtime-job-launch-checklist",
+  "bodyHash": "sha256:f867e4ec954c64896f0b86d8d287ec0f791dd33f2c3eb76a95c3fd8c19a689b0",
+  "examples": [
+    "实时计算任务上线前，版本/配置差异、依赖和容量这些检查项怎么逐项核对并标注负责人？",
+    "在预发环境做冒烟验证时，核心指标、日志和监控告警要重点确认哪些内容？",
+    "Can you give me the real-time task launch checklist for rollback points, dependencies, and alert checks?",
+    "上线窗口内按清单复核后发布，完成后怎么复查核心链路并留存检查记录？",
+    "检查项没全通过想临时豁免，需要补什么审批记录才不算带风险上线？",
+    "指标口径变更后，指标字典和下游通知怎么同步，避免同名指标出现多种计算方式？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:47aec8b38176a368f6efd3684418e7260ac2f777c80c87eaae7fb3a4047cc165",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:30.039Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-mobile-h5-backup-recovery",
+  "bodyHash": "sha256:5814db309a0d46726804400c350bd04a09c7c6f39b67c99ee919da325109b68c",
+  "examples": [
+    "移动端 H5 备份前，RPO/RTO、保留周期和备份存储位置要怎么一起确认？加密和访问权限要注意什么？",
+    "全量/增量备份任务怎么配置成功告警？备份文件完整性校验多久做一次比较合适？",
+    "恢复演练是不是必须在隔离环境做？要记录恢复耗时、数据一致性校验和失败处理方式吗？",
+    "用旧备份恢复生产数据前，怎么确认目标环境和覆盖范围，避免覆盖新数据？",
+    "备份或恢复策略变更后，预案更新、相关方通知和演练问题归档分别怎么做？",
+    "How to keep H5 sensitive data out of code, logs, tracking?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3548b0387027fe52587bda3b421c0dd26b188638e2fb1fe9b360264f51ebcb98",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:36.222Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

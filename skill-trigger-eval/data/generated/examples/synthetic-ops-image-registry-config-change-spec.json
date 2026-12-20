@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-image-registry-config-change-spec",
+  "bodyHash": "sha256:9556548a73a817aac748d77f16e37a8976b0d33310fad7f768ea81799f6fc81f",
+  "examples": [
+    "容器镜像仓库的配置要改了，改之前怎么记录当前基线并备份旧配置或导出快照？",
+    "How should I verify container image registry config changes in the pre-prod environment before review?",
+    "提交容器镜像仓库配置变更评审时，差异对比、影响范围、回退步骤和生效时间要写到多细？",
+    "变更窗口里改完配置，小步保存后怎么观察生效情况？异常时按什么步骤回退？",
+    "容器镜像仓库的共享配置项要动，怎么确认下游依赖方和权限边界？",
+    "容器镜像仓库配置生效后要核对哪些关键业务流，配置台账什么时候更新？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6f108a53b7ba6317909380bfb81d497f77303d720043b79de68f4e65dfea08c0",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:10.092Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

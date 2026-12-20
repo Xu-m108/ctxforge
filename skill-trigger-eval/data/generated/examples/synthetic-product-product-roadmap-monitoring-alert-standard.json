@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-product-roadmap-monitoring-alert-standard",
+  "bodyHash": "sha256:9390807eb1e16092d7e56133e2510ba8a2b0761f4ac97791737e6266fa3b740b",
+  "examples": [
+    "版本路线图监控要梳理哪些核心指标和日志字段，成功率延迟饱和度业务量怎么定？",
+    "告警规则怎么设置阈值、持续时间和分级，还要配抑制规则避免噪声？",
+    "告警接收人、值班群和升级路径怎么绑定，告警说明里要放排查手册链接吗？",
+    "怎么用模拟触发验证告警可达可读可处理，并定期复盘误报漏报？",
+    "没有接收人说明或排查入口的告警为什么不能直接上线？",
+    "How should I set alert thresholds and duration based on baselines, and which alerts need an escalation path?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1b4dc5e02a47e617382fa5df9b6874300faee8e7e1dbaf6feeec9573c205ab02",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.450Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

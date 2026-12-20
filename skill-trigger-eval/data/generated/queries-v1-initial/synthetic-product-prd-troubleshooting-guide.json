@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-product-prd-troubleshooting-guide",
+  "categoryName": "产品与需求",
+  "split": "test",
+  "bodyHash": "sha256:703294174a41bf28276d1bf296653798d7630fd352a55422587a281525d55fba",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "帮我把上线前确认埋点和指标口径这步换个说法理一下",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "PRD里的验收标准和埋点指标口径没对齐，上线前该怎么核查？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:47.036Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

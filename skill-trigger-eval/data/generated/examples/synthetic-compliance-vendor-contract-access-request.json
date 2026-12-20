@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-vendor-contract-access-request",
+  "bodyHash": "sha256:7c43b9d6b595a917f11bb222c614c926628ebe941d70a2f7c7afe583831d3491",
+  "examples": [
+    "我要申请供应商合同权限，工单里怎么填申请人、权限范围、用途和有效期才符合最小权限原则？",
+    "提交供应商合同权限申请后，怎么跟踪审批链路和留痕，审批通过后账号配置怎么避免共用账号？",
+    "临时供应商合同权限到期前怎么评估续期，不再需要时怎么回收并确认令牌、密钥和访问入口同步失效？",
+    "How do I request supplier contract access with least privilege?",
+    "生产数据不能明文复制到测试环境，供应商合同权限申请里这种场景要完成哪些脱敏和审批？",
+    "权限回收后除了停账号，还要怎么确认相关令牌、密钥和访问入口都失效，并把工单号归档？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ea5e30361e3bd3224eed94ee5bfbd0b89737f387f39c432bb97ec6a3c2629986",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:13.145Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

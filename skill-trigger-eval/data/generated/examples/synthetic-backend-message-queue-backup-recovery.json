@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-message-queue-backup-recovery",
+  "bodyHash": "sha256:ae2d8cbaaed84d5ba70a8e377e9edc77673b23a2117e5ab347e7df71819c8456",
+  "examples": [
+    "消息队列的数据备份范围、保留周期和 RPO/RTO 目标该怎么定？",
+    "帮我配置全量和增量备份任务，并加上备份成功告警，定期做完整性校验",
+    "How do I validate our message queue backup file integrity before restore?",
+    "恢复演练要在隔离环境里跑，恢复耗时和数据一致性校验该怎么记录？",
+    "备份策略变更后要更新恢复预案并通知相关方，具体流程是什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a8044d23fa3e1d0dfefca6b71969f44f5449bfd8570f93554577b0522c7222be",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:06.500Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

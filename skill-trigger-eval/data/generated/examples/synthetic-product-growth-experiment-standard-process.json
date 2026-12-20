@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-growth-experiment-standard-process",
+  "bodyHash": "sha256:79f2c040957a0ba656d513dbcd568ce31f88ff8b3c8b532ba6f2649cd2c6a3ec",
+  "examples": [
+    "增长实验开始前要梳理哪些输入输出和参与角色，对象编号记在哪？",
+    "执行关键步骤前的前置校验和权限确认具体怎么做，结果怎么留痕？",
+    "遇到重复提交或者数据不一致，按什么兜底步骤处理，什么时候升级？",
+    "操作到一半权限不足，是暂停还是换人，负责人怎么通知？",
+    "增长实验做完后怎么核对输出和预期，并把工单记录归档？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1622771dc6e07be0678a82ffda51fdc2478867595c773ea99f4a42b664bc8ff1",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:31.022Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:125"
+      ]
+    },
+    "warning": null
+  }
+}

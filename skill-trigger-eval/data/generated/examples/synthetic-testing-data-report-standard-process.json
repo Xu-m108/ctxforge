@@ -1,0 +1,36 @@
+{
+  "skillId": "synthetic-testing-data-report-standard-process",
+  "bodyHash": "sha256:fe623acaa3f82b93a8a66151bbedaa208c3cadb4ae3ec172fc66d348521867ab",
+  "examples": [
+    "Can you check the data report SOP pre-check, permission, and key ID logging?",
+    "提交缺陷时按缺陷分级与提交规范写清环境、前置条件、复现步骤、实际和预期结果，帮我看看这条够不够？",
+    "冒烟测试里遇到数据不一致，按SOP是暂停升级负责人，还是继续核对输出结果并通知相关方？",
+    "帮我把数据报表的输入、输出和参与角色理一遍，再记录需要处理的对象编号。",
+    "报表任务权限不足或数据不一致时，按异常分支怎么处理，什么时候暂停并升级给负责人？",
+    "What are the SOP steps for data report prep and pre-checks?",
+    "帮我整理数据报表测试报告要点，要包含冒烟测试、回归测试和缺陷分级吗？",
+    "提交缺陷时帮我补全环境、前置条件、复现步骤、实际结果和预期结果，别只写有问题。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7d6f748b1772ce4852649e8c319b144557a84f1077645e1e0fd6d82e543386eb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:44.782Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:145",
+        "length:165",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-growth-experiment-launch-checklist",
+  "bodyHash": "sha256:3886aee0194e49c2dd705f7100daeafe2f76788363ab662a22585a2083d5591f",
+  "examples": [
+    "增长实验上线前，版本和配置差异、依赖、容量这些检查项怎么列全？",
+    "清单里每项谁来确认结论，未通过的项怎么做整改跟踪？",
+    "预发或灰度环境的冒烟验证要覆盖哪些核心指标、日志和告警？",
+    "上线窗口内复核完再发布，发布后还要检查哪些核心链路？",
+    "有检查项没过但想临时豁免，审批记录和回滚点该怎么留？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6a8599a21274da03e97ceb253b86b2bbc1af037ba86433fd767454f9e22b1a97",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:31.022Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:136"
+      ]
+    },
+    "warning": null
+  }
+}

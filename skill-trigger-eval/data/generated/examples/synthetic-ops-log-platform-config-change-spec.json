@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-log-platform-config-change-spec",
+  "bodyHash": "sha256:a015f38e7b342af5445dda3dc15fb8e58cc1ac406a61baecd8c045cc9fccefdc",
+  "examples": [
+    "日志平台配置变更前，旧配置怎么备份并导出快照，字段含义和依赖方要记哪些？",
+    "预发环境改完日志检索配置，怎么验证正常路径、异常分支和权限边界？",
+    "日志平台配置变更评审要附差异对比、影响范围、回退步骤和生效时间，具体怎么写？",
+    "Verify SLO and alert thresholds after log config change?",
+    "共享配置项修改后，怎么确认下游依赖并核对关键业务流，再决定是否批量推送？",
+    "变更窗口内小步保存后异常了，怎么按回退步骤恢复，值班交接和配置台账怎么更新？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:331e231984806457e8a7628d38935b234c1ea577119dc5d998ecc203ecf89edb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:04.785Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-internal-internal-im-bot-config-change-spec",
+  "bodyHash": "sha256:47792feef2ec4a9eb0e573e2967e6524ad09906b1e56e3c69310b2aedf9e17e0",
+  "examples": [
+    "改 IM 机器人配置前，当前基线、字段含义和依赖方要记录到什么程度？",
+    "配置快照备份后，在预发环境要验证哪些正常路径、异常分支和权限边界？",
+    "提交机器人配置变更评审时，差异对比、影响范围和回退步骤怎么附才完整？",
+    "During the change window, how should I roll out the internal IM bot config in small steps and watch for anomalies?",
+    "共享配置项改动前，怎么确认下游依赖不会因为字段或开关变化受影响？",
+    "配置生效后要核对哪些关键业务流，异常时按什么步骤回退并更新配置台账？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:60196ea8bee8d5ad48a12de128c3f444c421e6a8967be8419e19a0c3aa1b3d89",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:35:30.682Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: "
+      ]
+    },
+    "warning": null
+  }
+}

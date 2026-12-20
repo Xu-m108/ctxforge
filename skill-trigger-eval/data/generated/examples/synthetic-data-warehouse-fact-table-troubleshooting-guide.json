@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-warehouse-fact-table-troubleshooting-guide",
+  "bodyHash": "sha256:7671555a504c93d6e16278c5808b048678a88d606e1eb0b4d33cb48367e826e4",
+  "examples": [
+    "数据平台数仓事实表报错，我先收集哪些故障现象、发生时间和影响范围，再找值班联系人确认日志监控权限？",
+    "数仓事实表口径变更后下游同名指标计算方式不一致，怎么同步更新指标字典并通知下游？",
+    "Fact table rerun failed: should I check data quality first?",
+    "事实表链路和配置差异对不上，怎么按“症状→可能原因”列排查假设并逐项验证？",
+    "生产环境要对数仓事实表做隔离或回滚时，双人复核和每步时间点记录有什么要求？",
+    "事实表故障恢复后，怎么观察一个监控周期验证核心指标，并输出排查记录、根因和改进项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c7c526915bba173d27472b4288620ecd1c0982b8f85509484e1540d59a573461",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:23.407Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-monitoring-alert-launch-checklist",
+  "bodyHash": "sha256:78101372ad96bc880ec89c43ef3e25bac684207dbd42111154d2cfd5f6cc4890",
+  "examples": [
+    "上线检查清单里版本差异、依赖、容量这几项，负责人和通过标准怎么逐项核对？",
+    "检查项没全部通过，想申请临时豁免的话需要什么审批记录？",
+    "灰度时告警阈值一直触发，我该按回滚点回滚，还是先查 SLO 和日志检索？",
+    "生产环境操作前怎么确认权限和影响范围，破坏性操作要准备哪些备份和回滚方案？",
+    "上线窗口复核 checklist 后，核心链路再检查一遍要留存哪些检查记录当变更证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:42c8cbfa9b29c10c1c9c547a6383f58b54fe437651ac2f141cbe52806984e42a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:07.064Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:123"
+      ]
+    },
+    "warning": null
+  }
+}

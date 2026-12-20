@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-audit-logs-access-request",
+  "bodyHash": "sha256:6cd81602bf0ef7c39cb85cf6a80cce3f3777ab582a8697bb97b32be277a21dcb",
+  "examples": [
+    "我要申请安全审计日志的访问权限，在权限平台提交工单时申请人、权限范围和有效期该怎么填？",
+    "临时申请安全审计日志的高权限，审批链路里的业务理由和到期时间怎么写才符合最小权限？",
+    "安全审计日志权限批下来后，怎么验证权限可用并记录工单号，到期前还要评估续期吗？",
+    "申请安全审计日志权限时，审批通过后的账号配置要注意不共用账号并启用哪些安全选项？",
+    "把生产环境的安全审计日志数据复制到测试环境做分析，需要走什么脱敏和审批流程？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f91000a7935c65dff9daf24d4d3842d34cea7bf290c5c08b273b8115aef85f43",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:14.043Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:131"
+      ]
+    },
+    "warning": null
+  }
+}

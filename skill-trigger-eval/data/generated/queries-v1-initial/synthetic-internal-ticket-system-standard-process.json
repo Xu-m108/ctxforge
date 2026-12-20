@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-internal-ticket-system-standard-process",
+  "categoryName": "内部系统与流程",
+  "split": "test",
+  "bodyHash": "sha256:b06e2c006c3686221344c130e60911cd589abb4d5dd1c0a52d379712d05b2190",
+  "slotBType": "english",
+  "slotBLang": "en",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "想走一遍工单申请、审批、开通到回收的完整流程，该注意啥？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "english",
+      "lang": "en",
+      "text": "What is the standard process for submitting a ticket, getting approval, provisioning access, and later revoking it?",
+      "spec": {
+        "type": "english",
+        "lang": "en",
+        "instruction": "B：一条自然的英文用户请求，用英文询问正文所描述的流程/做法（english，纯英文，8–30 个英文单词，不要出现中文）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:36.966Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

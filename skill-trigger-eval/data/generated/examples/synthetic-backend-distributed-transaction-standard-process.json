@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-distributed-transaction-standard-process",
+  "bodyHash": "sha256:510969d2e2c764aebbe8d412eeb24a09ef816ebec7277840433c96e053d1c35e",
+  "examples": [
+    "我这边要处理一笔分布式事务，怎么按标准操作流程梳理输入输出、参与角色和当前状态，并把对象编号记下来？",
+    "分布式事务关键步骤执行时碰到重复提交和超时，兜底步骤该怎么走，什么情况下要暂停并升级给负责人？",
+    "REST/gRPC 接口契约新增字段，错误码和版本兼容怎么保证向后兼容？破坏性变更要走什么迁移计划？",
+    "For transaction consistency with cache, MQ, and tracing, what pre-checks and post-checks should I run?",
+    "分布式事务操作中遇到未定义状态，是不是要先停止确认？前置校验和操作留痕分别要记录什么？",
+    "触发限流降级或熔断后，分布式事务一致性怎么核对？容量预期不够时按容量评估与限流降级指引怎么调？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f179a74959d985b2a5143bdb80a172adbaa14cb3722eecf3dcc938a8ef4e3b41",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:21.014Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

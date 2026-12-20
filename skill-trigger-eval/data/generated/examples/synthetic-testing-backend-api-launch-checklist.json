@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-backend-api-launch-checklist",
+  "bodyHash": "sha256:d1efd878cee55347fdc9193a3413b7b703e7d807afd9d5ebb7eb0797a961e3db",
+  "examples": [
+    "预发或灰度环境做冒烟验证时，要确认核心指标、日志和告警正常，具体检查顺序是什么？",
+    "上线窗口内按清单复核后执行发布，完成后还要检查哪些核心链路并留存检查记录？",
+    "Draft backend API launch checklist with owners and rollback.",
+    "临时豁免没有审批记录能不能上线？上线后检查清单要保留作变更证据，异常时按回滚点恢复，这些边界怎么处理？",
+    "缺陷分级提交时，描述要含环境、前置条件、复现步骤、实际结果和预期结果，测试报告里的质量度量怎么填？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b4857f7a04813418c49615ea1b757369f11e7675411884fe5097b5d7327f4181",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:23.882Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

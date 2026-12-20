@@ -1,0 +1,24 @@
+{
+  "skillId": "release-internal-npm",
+  "bodyHash": "sha256:a2924afc5a27fbd19df712b78cb15ce47012d40543d30264817aae2302307f04",
+  "examples": [
+    "我要把公司内部组件包发到内部 npm registry，发布前得确认哪些检查项和回滚点？",
+    "How do I publish our design-system package to the internal npm registry without missing the release window?",
+    "Canary 灰度发组件包的时候，放量前至少要观察多久才不算直接全量？",
+    "发布窗口外要发生产环境的组件包，变更单和审批该怎么提前走？",
+    "组件包发布后冒烟指标异常，怎么按回滚预案回到上一稳定版本并补记录？",
+    "内部 npm 发布时 scope 约定和 token 申请审批按什么流程来？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5d73d7d4871ba7af02f3d195b5feca9789422f8a5f047b1e9f4ea414227ba72b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:29.425Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

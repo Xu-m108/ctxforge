@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-architecture-diagram-performance-checklist",
+  "bodyHash": "sha256:4ce93a8e8ba3885bc215150639008355a0836187a227c4af6dacbd7b3dac7cac",
+  "examples": [
+    "架构图接口 P95 延迟太高，先采集优化前的基准指标和压测数据再动代码吗？",
+    "用火焰图和慢查询定位瓶颈，优化项按收益和成本怎么排序？",
+    "缓存命中率上不去，是不是该先看链路追踪再决定加缓存？",
+    "优化做完要回归压测，确认吞吐提升但功能正确性和稳定性没下降。",
+    "上线后核心指标要持续观察多久？优化前后对比和容量结论怎么记录？",
+    "Latency P99 is bad; can you help me find the bottleneck with flame graphs and slow query logs before optimizing?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:adb64bc76777f9c2443525bdbc8021e3e46359a04bba71062aab983a7c9b4473",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:57.830Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

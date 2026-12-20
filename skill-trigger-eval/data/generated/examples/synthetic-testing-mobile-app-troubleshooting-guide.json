@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-mobile-app-troubleshooting-guide",
+  "bodyHash": "sha256:b269a48f0b480d3d9cfc45b0f4afc6f313c961c6e9e028c3cf090a06a33344e6",
+  "examples": [
+    "移动端 App 线上突然报错，用户反馈影响面很大，我该怎么收集故障现象、报错信息和最近变更？",
+    "排查移动端 App 故障时，监控指标、日志和链路都看了，怎么按“症状→可能原因”列排查假设并逐项验证？",
+    "生产环境移动端 App 要执行回滚或降级，高风险操作怎么双人复核并记录每步时间点和结果？",
+    "移动端 App 故障根因定位后，怎么确认核心指标恢复并观察一个监控周期，再输出故障排查记录和改进项？",
+    "提交移动端 App 缺陷时，怎么按缺陷分级写清环境、前置条件、复现步骤、实际结果和预期结果？",
+    "How to run smoke/regression tests after mobile app fix?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6fcc59b1da7e47d1498ae842b00193b8ecea792cc9365993f6a3b7dd0cc0329a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:07.359Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

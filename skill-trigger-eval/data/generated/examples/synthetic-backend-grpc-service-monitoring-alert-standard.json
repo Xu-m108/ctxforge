@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-grpc-service-monitoring-alert-standard",
+  "bodyHash": "sha256:e4287091c0c6873ea47f925bdaaeda3be427677ec46733004cd219c7c49f3f27",
+  "examples": [
+    "gRPC 服务上线前要配监控告警，成功率、延迟、饱和度、业务量这几个核心指标和日志字段该怎么梳理？",
+    "帮我看看这个 gRPC 服务的告警规则，阈值、持续时间、分级和抑制规则怎么设才不至于半夜误报刷屏？",
+    "新加了一个 gRPC 接口，告警接收人、值班群和升级路径还没绑，告警说明和排查手册链接该怎么补？",
+    "配 gRPC 服务告警的抑制规则时，怎么避免把关键告警一起压掉？升级路径是不是要按告警分级分别配？",
+    "gRPC 接口要新增字段或者改错误码，怎么保持向后兼容，同时把看板和告警规则一起更新？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2fb3ba829028e330c76fa6471bce19e6786c005645c62ce974f6d2637dc9db52",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:02.947Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:151"
+      ]
+    },
+    "warning": null
+  }
+}

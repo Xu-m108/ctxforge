@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-sync-pipeline-standard-process",
+  "bodyHash": "sha256:98dd243c27c3ac43fb3401c7957ed1325f22fab3cc31d36b65f310a409a6a90c",
+  "examples": [
+    "数据同步管道上线前，前置校验和权限确认具体要检查哪些项？",
+    "同步事实表和维度表时发现分区数据不一致，异常分支该怎么兜底和升级？",
+    "Pre-checks before rerunning a failed data sync pipeline?",
+    "指标口径变更后，指标字典和下游通知要怎么同步更新？",
+    "数据平台补数流程里，冷热分层和权限分级需要留哪些操作记录？",
+    "数据生命周期调整时，分区和数据血缘要怎么记录并归档？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e5371aa120e91227794ebdb086e374ff2ce8dc25c5b4ed9d13ae0df8f2e6875b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:29.799Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

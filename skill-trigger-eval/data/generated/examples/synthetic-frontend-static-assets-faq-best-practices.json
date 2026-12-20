@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-frontend-static-assets-faq-best-practices",
+  "bodyHash": "sha256:166ef757d98dee94f8b07dbf4d1b7b540cd5b7e6ccf0e34f593fd63db53bb64d",
+  "examples": [
+    "帮我给懒加载和构建产物相关的首屏性能问题写一节内容，要包含原因、推荐做法和可执行的检查步骤。",
+    "无障碍里的语义化标签、键盘焦点和对比度问题，能整理成最佳实践清单并标注哪些场景不适用吗？",
+    "组件的Props/State和副作用老出问题，能给我列一份常见坑点加可执行的检查步骤吗？",
+    "无障碍这块总遇到键盘焦点和对比度的问题，帮我出一份a11y检查清单，并标注适用和不适用场景。",
+    "埋点参数和前端日志里能不能带用户手机号？接口鉴权是不是必须放服务端，帮我把权限和安全注意事项理清楚。",
+    "FAQ内容该多久校对一次版本和链接，过期问答怎么标注下线，帮我定个更新周期和维护人。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:691795506bafee97eccbcc870a6f713bfc107ef6eaad4d0e6d79a662536b7803",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:54.794Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:121",
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:136"
+      ]
+    },
+    "warning": null
+  }
+}

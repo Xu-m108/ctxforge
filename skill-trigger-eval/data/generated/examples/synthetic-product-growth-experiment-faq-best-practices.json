@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-growth-experiment-faq-best-practices",
+  "bodyHash": "sha256:0e949fde2cc28221ebe75cf46796e5ed195c85bf41642f2743e94222ded717db",
+  "examples": [
+    "团队想把增长实验常见问题和踩坑做法整理成FAQ，应该按什么场景分类并写清原因和推荐做法？",
+    "每个增长实验FAQ条目除了答案，还要补哪些可执行的检查步骤和推荐做法？",
+    "What examples and applicability boundaries should each growth experiment FAQ answer include?",
+    "增长实验最佳实践里怎么补充权限、安全和性能注意事项，并链接到标准流程或排障手册？",
+    "能把某个增长实验场景的经验直接当成通用规则吗，怎么标清限制条件和替代方案？",
+    "增长实验的FAQ多久按反馈和版本变化更新一次，过期问答和失效链接怎么处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:827d147c22e25406dc056457fe516d1327099192cd4d88ad8b21ed1a1b1f6223",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:53.281Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

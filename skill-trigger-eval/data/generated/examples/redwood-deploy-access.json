@@ -1,0 +1,24 @@
+{
+  "skillId": "redwood-deploy-access",
+  "bodyHash": "sha256:5ab251f8d40b2a36ee39463ebd3dd6c9ef332826a2e6a5e3c78a97483eeef9c3",
+  "examples": [
+    "我要给 billing 服务申请 redwood 部署平台访问权限，需要准备哪些材料、找谁审批？",
+    "redwood 权限申请提交后 SLA 是多久，审批卡住了该走什么升级路径？",
+    "临时 redwood 部署平台权限到期前要怎么评估续期，不再需要时如何回收？",
+    "申请 redwood access 时成本中心和资产编号是必填的吗，漏了会退回吗？",
+    "How do I request redwood access for billing, and who approves it?",
+    "审批通过后，redwood 权限怎么确认最小化并设置账号安全选项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:80cc9865485eaf13810e977f9a503904fc34a8f87e0feaaf49dc0aecfbfdbc1b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:33.045Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

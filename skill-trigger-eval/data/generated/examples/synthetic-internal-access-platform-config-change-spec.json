@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-access-platform-config-change-spec",
+  "bodyHash": "sha256:16c8808457bc8c33cf6ac1e3583e9a84925c01e8480ee56092e919655f66ecfa",
+  "examples": [
+    "我要改权限申请平台的生产配置，变更前要怎么记录当前配置基线、字段依赖并导出旧配置快照？",
+    "权限申请平台的配置变更需要在测试环境验证哪些内容，正常路径、异常分支、权限边界还是兼容性？",
+    "提交配置变更评审时需要附上哪些材料，差异对比、影响范围、回退步骤和生效时间够吗？",
+    "权限申请平台的共享配置项要改，怎么确认下游依赖方不受影响？",
+    "配置在变更窗口生效后应该怎么小步观察，异常时又怎么按回退步骤恢复并更新配置台账？",
+    "What should a config change review include for the permission request platform, and how do we roll back safely?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9c9f1624aed0228774e95051a81d9bcb95df5d8f665b82d5956b9e5af37285cd",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.454Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

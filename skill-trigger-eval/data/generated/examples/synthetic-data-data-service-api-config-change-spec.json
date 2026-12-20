@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-service-api-config-change-spec",
+  "bodyHash": "sha256:8d923d28d968c6fc2f4fc65b8f370087cd516eb26548da8674a677477e62bc63",
+  "examples": [
+    "我要改数据服务 API 的字段开关，生产变更前怎么记录配置基线和备份旧配置？",
+    "提交数据服务 API 配置变更评审要附哪些材料？差异对比、影响范围和回退步骤够吗？",
+    "How should I validate a data service API config change in staging before submitting the change review?",
+    "数据平台里共享配置项改了，怎么确认下游依赖并更新配置台账？",
+    "数据服务 API 配置灰度生效时出现异常，按什么回退步骤恢复并核对关键业务流？",
+    "指标口径变了要同步更新指标字典通知下游，怎么避免同名指标出现多种计算方式？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7eb17fdad79fa4ee33274c015423c2e4503dfb3de4765ad594bfddcdbb316e03",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:57.963Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

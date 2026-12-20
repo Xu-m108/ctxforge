@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-scheduled-job-standard-process",
+  "bodyHash": "sha256:461f5e841ec001e399b7c4fe7c67b63ac39805f992ec1e6b267e59df1d610445",
+  "examples": [
+    "帮我梳理这个定时任务的输入输出、参与角色和上下游系统，并记录需要处理的对象编号。",
+    "定时任务遇到重复提交或权限不足时，兜底步骤是什么，什么情况下要暂停并升级给负责人？",
+    "定时任务新增字段时想保持向后兼容，哪些情况算破坏性变更、需要版本升级和迁移计划？",
+    "定时任务超时重试后出现数据不一致，怎么按幂等、事务一致性和链路追踪来排查并留痕归档？",
+    "给这个定时任务做容量预期和限流降级评估时，前置校验要先确认哪些接口契约和调用方权限？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4915d08504befc9e976ffac9b138193f5a811401f591440b7b86a8d14e6922e8",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:19.437Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:129"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-cloud-bucket-troubleshooting-guide",
+  "bodyHash": "sha256:7f5e4144f0e9719c8a0e7aafb6f440ed345ea100725a83763bace4752ce177ba",
+  "examples": [
+    "云存储桶突然报错，先别重启，帮我收集故障现象、错误码、发生时间和影响范围，并核对最近变更。",
+    "云存储桶排查时，怎么按症状→可能原因列出假设，再逐项核对监控指标、日志、链路和配置差异？",
+    "云存储桶定位到根因后要做隔离、降级或回滚，按预案该怎么记录时间线并做双人复核？",
+    "云存储桶故障排查中，生产数据明文复制到测试环境或个人设备有什么限制？脱敏审批、最小权限和审计日志怎么留痕？",
+    "云存储桶恢复后要验证核心指标并观察一个监控周期，输出RCA、故障排查记录和后续改进项，我该检查哪些内容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7f25b37d9af31c30e56bd5a1b0002ce25b59a773e63a363a6552b176b633c519",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:01.237Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:190"
+      ]
+    },
+    "warning": null
+  }
+}

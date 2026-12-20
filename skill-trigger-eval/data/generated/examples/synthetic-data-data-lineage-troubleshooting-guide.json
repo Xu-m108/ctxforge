@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-data-lineage-troubleshooting-guide",
+  "bodyHash": "sha256:86333fc61b598ff55590179c0815832df3f6b8bd23e3f03cb0faef1a536d68cc",
+  "examples": [
+    "数据平台的数据血缘图谱出故障了，我该怎么按标准流程从故障现象排查到根因，先收集哪些信息？",
+    "事实表和维度表的分区血缘对不上，任务调度重跑后还是没恢复，我该先查日志还是先做隔离？",
+    "指标口径变更后下游还在用旧算法，我要怎么更新指标字典并通知下游，避免同名指标出现多种计算方式？",
+    "数据血缘图谱故障的 RCA 复盘里，时间线、隔离/降级/回滚记录和双人复核要怎么写清楚？",
+    "数据质量校验任务一直报错，怀疑跟冷热分层或权限分级改过有关，能帮我列排查假设逐项验证吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ce8b65fd9a0e094fbf23a1b4a1000514d474e0cef00bee7cb8cb7b2e0d91e9e3",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:12.136Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:122"
+      ]
+    },
+    "warning": null
+  }
+}

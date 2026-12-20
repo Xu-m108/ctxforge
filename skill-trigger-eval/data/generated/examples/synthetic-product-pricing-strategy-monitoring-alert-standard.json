@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-pricing-strategy-monitoring-alert-standard",
+  "bodyHash": "sha256:0f9ff6aa80670a3d3ded3bd79d9a2ac498bf3d8f8a3dd74ef9e52add830ba036",
+  "examples": [
+    "定价策略要观测哪些核心指标和日志字段，成功率、延迟、饱和度和业务量怎么配置？",
+    "告警规则的阈值、持续时间、分级和抑制规则怎么设置，才能避免噪声？",
+    "告警接收人、值班群和升级路径怎么绑定，告警说明和排查手册链接放在哪里？",
+    "怎么用模拟触发验证告警可达、可读、可处理，并定期复盘误报漏报？",
+    "关键告警没有接收人或排查入口能不能直接上线，阈值怎么基于基线设定？",
+    "How should I configure a pricing strategy alert with a sustained threshold, severity level, and escalation path?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:386eef1d94713d0995441318c02c48b48a5573e7e95b72434fa11a78d4604c2b",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:04.895Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

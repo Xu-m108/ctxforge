@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-docs-tech-design-doc-troubleshooting-guide",
+  "categoryName": "文档与知识",
+  "split": "test",
+  "bodyHash": "sha256:4dac848a69fae76c99552b6b803a936fba35747ac7805330d8e861c9e7fa8aa8",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "我要写份故障排查手册，先把提纲和引用来源理清楚。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "发布前把目录索引、版本记录和适用范围补齐，并通知目标读者。",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:45.473Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-data-metric-dictionary-backup-recovery",
+  "bodyHash": "sha256:db604f71966b2bc366dddb5a2368f76ca38560f1b15a69f6f5e17d48ca4f0aa9",
+  "examples": [
+    "恢复演练要在隔离环境怎么安排？恢复耗时、数据一致性校验和失败处理方式都要记录吗？",
+    "用旧备份恢复前，怎么确认目标环境和覆盖范围，避免覆盖生产新数据？",
+    "口径变更后，指标字典和下游通知怎么同步更新，避免同名指标出现多种计算方式？",
+    "只创建备份不做恢复演练靠谱吗？备份文件定期校验可读性和完整性具体怎么做？",
+    "指标口径字典的数据范围、保留周期和RPO/RTO目标该怎么定？",
+    "帮我把指标口径字典的全量/增量备份任务配好，并加上成功告警可以吗？",
+    "恢复演练要在隔离环境里做哪些检查，恢复耗时和数据一致性怎么记录？",
+    "How to check backup integrity for metric caliber dictionary?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7d6ed4d1033929bbc085ca4b0af93ed279b10f39a7a8ae6784ddc440e1612e9d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:53.096Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:135"
+      ]
+    },
+    "warning": null
+  }
+}

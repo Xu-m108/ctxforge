@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-compliance-office-network-standard-process",
+  "bodyHash": "sha256:1b7bb9746e374bfdd284cedea02be22caefd8ef61a7e505a3ebc281576808afd",
+  "examples": [
+    "生产数据要明文复制到测试环境前，按数据分级、脱敏和审批留痕要求，需要补哪些审计日志？",
+    "办公网络这块要按标准操作流程处理，前置校验和权限确认先做哪些？",
+    "遇到重复提交或权限不足这种异常分支，兜底步骤和升级路径怎么走？",
+    "Office network SOP: what's the fallback for timeout?",
+    "把生产数据复制到测试环境前，脱敏和审批留痕要怎么做到合规？",
+    "办公网络操作做完后，怎么核对输出结果并把记录归档到工单？",
+    "做第三方供应商评估时，个人信息保护和等保测评要查哪些检查项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:57c5996d8d599ec422a4bac60c4db3b90af69a9b7e4f1f849c4b40281047d7dd",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:49.232Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 7,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:146",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:150",
+        "contains_skill_name",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

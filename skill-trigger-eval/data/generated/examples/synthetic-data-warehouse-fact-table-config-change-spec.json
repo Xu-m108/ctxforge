@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-warehouse-fact-table-config-change-spec",
+  "bodyHash": "sha256:8ffc20b65fd36d11d84d35856eef576924780f988fc12323e2e9af6387f16259",
+  "examples": [
+    "我要改事实表的分区和字段配置，动生产前应该先备份哪些基线信息、依赖方和旧值？",
+    "事实表配置准备提交变更评审，评审材料里差异对比、影响范围、回退步骤和生效时间分别要写到什么程度？",
+    "先在预发环境改字段开关，正常路径、异常分支、权限边界和兼容性该怎么验证才算通过？",
+    "变更窗口里事实表配置小步保存后，我该观察哪些关键业务流，发现异常怎么按回退步骤恢复并更新配置台账？",
+    "共享配置项要改开关前，怎么确认下游依赖并在生产配置里备份记录旧值？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0ac1f89e9ce42489313cc94e003b433bc348299b14b7c7b9cdf27eb6fa926f36",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:19.301Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:178"
+      ]
+    },
+    "warning": null
+  }
+}

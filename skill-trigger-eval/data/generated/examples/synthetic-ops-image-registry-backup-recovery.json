@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-image-registry-backup-recovery",
+  "bodyHash": "sha256:2a27e752e271aca6f30da2520c83a8755a1ebd5d82a6f1a72be79ae42c2347b6",
+  "examples": [
+    "容器镜像仓库想上全量加增量备份，保留周期和RPO/RTO怎么定，加密和访问权限要确认哪些？",
+    "帮我整理镜像仓库备份任务的告警配置和备份文件完整性校验检查项，要能落到具体操作。",
+    "恢复演练在隔离环境怎么走？恢复耗时和数据一致性校验结果要记录哪些？",
+    "Registry backup change: runbook updates and who to notify?",
+    "旧备份恢复生产前，怎么确认目标环境和覆盖范围，避免覆盖新数据？",
+    "变更窗口内调整镜像仓库备份策略，值班交接和升级路径要注意什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:087abe7af180b60b50739a45e12a76dada30e4180357cf8a825062b780e9a825",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:11.862Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

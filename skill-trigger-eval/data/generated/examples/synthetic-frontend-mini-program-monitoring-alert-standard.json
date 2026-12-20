@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-mini-program-monitoring-alert-standard",
+  "bodyHash": "sha256:6619307ca38fa9987d310933824ead59cddb875c939d6d49d8b8042e664a6f67",
+  "examples": [
+    "小程序监控告警配置时，核心指标和日志字段怎么梳理？成功率和延迟要覆盖吗？",
+    "给小程序监控看板配告警规则时，阈值、持续时间、分级和抑制规则怎么定才不产生太多噪声？",
+    "告警接收人、值班群和升级路径要怎么绑定，才能保证关键告警有人处理？",
+    "怎么用模拟触发验证小程序告警可达、可读、可处理？误报漏报怎么定期复盘并调整规则？",
+    "没有接收人、说明或排查入口的小程序告警，能不能直接上线？",
+    "How can I avoid sensitive data in mini program logs/tracking?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:04a0bb625e80ed9c56fc27a954e3ef9bb4046c4a990169a65cf07f64bbd16b88",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:36.417Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

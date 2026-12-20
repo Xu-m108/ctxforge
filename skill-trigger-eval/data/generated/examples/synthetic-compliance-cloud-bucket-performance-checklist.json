@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-cloud-bucket-performance-checklist",
+  "bodyHash": "sha256:d4a38f2e9160d939815926fe1b583486e5eef920db45cbcce83276dba16e2d5b",
+  "examples": [
+    "给云存储桶做性能优化前，怎么采集延迟P95/P99、吞吐、资源占用和错误率的基线数据？",
+    "云存储桶性能优化时，怎么用火焰图、慢查询和缓存命中率定位瓶颈，再按收益/成本排优化项？",
+    "云存储桶性能优化改完配置后，回归压测要确认吞吐/延迟改善且功能正确性与稳定性不下降，怎么验证？",
+    "云存储桶性能优化上线后，优化前后对比、容量结论和遗留风险要记录哪些内容，并持续观察哪些核心指标？",
+    "云存储桶性能优化涉及生产数据时，不能明文复制到测试环境或个人设备，脱敏、审批留痕和职责分离具体怎么做？",
+    "Cloud bucket optimization: least privilege and audit logs?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b02aec8636390248e2de6d0f530263e1aafcff6c03b38e295651f1e8b3925562",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:04.064Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

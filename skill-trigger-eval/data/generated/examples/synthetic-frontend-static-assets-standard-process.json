@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-static-assets-standard-process",
+  "bodyHash": "sha256:354b1e8b314553e55df7a72671f4543b9e5c8d286fb394b93dd7b13a0b548d1b",
+  "examples": [
+    "这个懒加载模块的埋点参数里带了用户手机号，前端代码要不要清理掉？",
+    "How do I handle a timeout or repeated submission in the static asset SOP, and when should I escalate?",
+    "无障碍检查里语义化标签、键盘焦点和对比度这块，组件规范要求怎么验收？",
+    "首屏性能优化后构建产物和 i18n 资源怎么核对，异常分支要留痕吗？",
+    "组件 Props/State 和副作用改完，怎么记录操作留痕并通知上下游角色？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ec3c9513698545d468490a2b767919f79f85d380efdbd0a97354ff360f0761fb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:48.173Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-launch-announcement-config-change-spec",
+  "bodyHash": "sha256:1315e6859c059966b320f7db7b1a0c18e5e18416b394e64caa29c7c92c0746ee",
+  "examples": [
+    "准备改上线公告的配置，先帮我记录当前基线、字段含义、依赖方并导出旧配置快照。",
+    "这个开关配置要在预发环境验证哪些内容？正常路径、异常分支、权限边界和兼容性都要测吗？",
+    "提交配置变更评审时，差异对比、影响范围、回退步骤和生效时间该怎么准备？",
+    "How should I roll out a shared production config change safely without pushing it to everyone at once?",
+    "生产配置生效后发现关键业务流不对，按回退步骤恢复后配置台账怎么更新？",
+    "共享配置项影响下游依赖，修改前除了备份还要跟哪些依赖方确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:de49c1378b2e61e748bc637c89b6bcea85097b588fc263cb3fce84caf7d9729c",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:42.187Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

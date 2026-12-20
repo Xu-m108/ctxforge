@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-internal-internal-im-bot-launch-checklist",
+  "bodyHash": "sha256:1d37ff4b8df2f474da98d54f7d1e492f68a742688d55a284a42a719e9d592fd9",
+  "examples": [
+    "内部 IM 机器人上线前，版本和配置差异、依赖、容量这些检查项分别谁来确认？",
+    "灰度环境冒烟时，IM 机器人的核心指标、日志和告警要看到什么才算通过？",
+    "上线检查表里还有一项权限没确认，能不能先发版再补整改？",
+    "What rollback point should we record for the internal IM bot release, and who signs off on each checklist item?",
+    "上线窗口内按清单复核后发布，完成后还要再查哪些核心链路并留存记录？",
+    "临时豁免的 IM 机器人上线检查项，审批记录和回滚点要怎么留作变更证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5a38a43062bc46d5111d4f0b9050cd0fc645cbc323878dc17d70860ac6f750f8",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:35:30.681Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: "
+      ]
+    },
+    "warning": null
+  }
+}

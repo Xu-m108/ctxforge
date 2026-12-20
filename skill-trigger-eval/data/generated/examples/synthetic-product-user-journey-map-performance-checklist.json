@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-user-journey-map-performance-checklist",
+  "bodyHash": "sha256:eafb3fd1bcd6c21e7faeaa1a21cb512e6f7a0868bce2d6a62501123e60078432",
+  "examples": [
+    "用户旅程地图性能优化前要明确哪些延迟、吞吐、资源占用和错误率基准指标？",
+    "怎么用监控、火焰图、慢查询和链路追踪定位用户旅程地图的性能瓶颈，并按收益成本排序？",
+    "用户旅程地图优化后怎么做回归压测，确认吞吐和延迟改善但功能正确性没下降？",
+    "没有基线和压测数据的情况下，能不能直接上线用户旅程地图的性能优化？",
+    "用户旅程地图优化前后对比、容量结论和遗留风险应该怎么记录，上线后要持续观察什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2dea87d03872a6c4de3ff062a751673483183e341bc76a1aa575de57c7a9d7cc",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:31.354Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:142"
+      ]
+    },
+    "warning": null
+  }
+}

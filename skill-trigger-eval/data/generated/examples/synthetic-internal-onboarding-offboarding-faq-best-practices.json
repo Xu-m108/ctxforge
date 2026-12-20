@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-onboarding-offboarding-faq-best-practices",
+  "bodyHash": "sha256:7f4b69e5a1cc445485341c8af496ca157d369dbc246baf6447e6051601f04de5",
+  "examples": [
+    "入职离职手续里最常被问到的报错和踩坑做法，帮我按场景整理成FAQ。",
+    "给每个入职离职问题补上原因、推荐做法和可执行的检查步骤，并标注不适用场景。",
+    "离职当天账号忘了回收，这类临时权限过期怎么处理才符合规范？",
+    "帮我列一份入职离职手续的最佳实践清单，加上权限、安全和性能方面的注意事项。",
+    "How should I write FAQ entries for onboarding and offboarding, including examples and when each entry doesn't apply?",
+    "这份入职离职问答里有些链接过期了，怎么按维护人和更新时间淘汰旧条目？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e1c9223903005d632c88ef75ecc85bf7366279b66f0c14c4b2c5e9da15563394",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:29.829Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

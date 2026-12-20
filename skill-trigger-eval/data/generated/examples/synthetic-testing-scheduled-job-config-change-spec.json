@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-scheduled-job-config-change-spec",
+  "bodyHash": "sha256:69c2bb93fbae7d07c1f211c05c1434633338e4cd6ab5028bb741d28ba72273f2",
+  "examples": [
+    "我想改一个定时任务的触发频率，改之前怎么记录当前配置基线、备份旧配置并导出快照？",
+    "定时任务配置放到测试环境验证时，除了正常路径，还要覆盖哪些异常分支和权限边界？",
+    "提交定时任务配置变更评审时，差异对比、影响范围、回退步骤和生效时间要写哪些内容才算完整？",
+    "Changing a scheduled task's config in production—how should I roll it out in small steps and roll back if it fails?",
+    "共享配置项改动前要确认哪些下游依赖，配置生效后怎么核对关键业务流？",
+    "提缺陷时除了写“有问题”，环境、前置条件、复现步骤、实际结果和预期结果具体该怎么填？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:553703784e678cf3292a7dd202aba51907661be30cef08e198b719d67dda701f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:08.764Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

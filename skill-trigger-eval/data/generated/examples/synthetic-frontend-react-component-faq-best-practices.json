@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-react-component-faq-best-practices",
+  "bodyHash": "sha256:49768fed462441bcecbac590cdc6cb812a9369b4bcb3b68edd2e37a0be1aa0cb",
+  "examples": [
+    "帮我整理 React 组件常见问题 FAQ，按状态管理、Props/State 和副作用分类，每个问题写清原因、推荐做法和检查步骤。",
+    "无障碍这块，React 组件里语义化标签、键盘焦点和对比度检查该怎么做？给我一份最佳实践清单和易错点示例。",
+    "请帮我检查 React 组件的 i18n 和埋点接入注意事项，尤其是敏感信息能不能写进前端代码或埋点参数？",
+    "我们想把 React 组件常见问题做成可维护的问答，需要标注维护人和更新时间并淘汰过期问答，这流程该怎么定？",
+    "遇到 React 组件问题时，怎么判断是通用规则还是特定场景经验？请给出限制条件和替代方案，并链接排障手册。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9b5d2ed3d81f910486206546762f84819fc140ffea680c45d257b7591ecd8bfd",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:16.443Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:121"
+      ]
+    },
+    "warning": null
+  }
+}

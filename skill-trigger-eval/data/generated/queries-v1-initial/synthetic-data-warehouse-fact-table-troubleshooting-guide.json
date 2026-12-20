@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-data-warehouse-fact-table-troubleshooting-guide",
+  "categoryName": "数据平台",
+  "split": "test",
+  "bodyHash": "sha256:be965260a3645df0040d7907aa3f35aac380d486023764308aa601fb57273c4d",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "上线前帮我确认下调度任务的依赖和失败告警有没有配好",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "分区字段和数据血缘要登记成什么样，能给我个检查清单吗",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:40.376Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

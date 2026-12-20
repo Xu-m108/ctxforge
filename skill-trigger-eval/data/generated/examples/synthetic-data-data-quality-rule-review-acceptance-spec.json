@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-data-quality-rule-review-acceptance-spec",
+  "bodyHash": "sha256:1bbe831eadbcd2bd417b40e9f6b29912be65fb0911b73c2ff59dda9d7f4a12d1",
+  "examples": [
+    "准备数据质量规则评审材料时，目标、范围、方案、检查项、测试证据和风险说明都要齐吗？",
+    "这次数据质量规则评审的结论、待办、负责人和截止时间，帮我逐项记到评审记录里，别只口头确认。",
+    "Can we move the data quality rule review to the next stage while key to-dos are still open?",
+    "评审数据质量规则时，事实表、维度表、分区和数据血缘这些检查项要怎么核对？",
+    "数据质量校验任务调度重跑后，测试证据和风险说明要怎么补进验收材料并完成签字归档？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ce9ea5da5ec0fe8cdf6112254243f514d99543712366772340b539d92d74eac6",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:50.178Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

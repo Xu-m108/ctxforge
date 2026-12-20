@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-mobile-app-config-change-spec",
+  "bodyHash": "sha256:ee95937282bcb7eb057987d2435bf9051e5d892c9ac36da83662632f16a3ad23",
+  "examples": [
+    "移动端 App 要改配置前，怎么记录当前配置基线、字段含义和依赖方，并导出快照备份？",
+    "帮我把这次移动端 App 配置变更的测试点、用例优先级和断言预期结果列出来，覆盖正常路径、异常分支和权限边界。",
+    "What diff, impact scope, rollback steps, and effective time should go into a mobile app config change review?",
+    "共享配置项变更前怎么确认下游依赖？生产配置旧值备份后，怎么在预发环境验证兼容性？",
+    "变更窗口里小步保存并灰度生效后，怎么核对关键业务流，异常时按回退步骤恢复并更新配置台账？",
+    "提交移动端 App 配置缺陷时，描述里要写清环境、前置条件、复现步骤、实际结果和预期结果吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:417efa09e706d6886884f0368d1952af36887922c1517384a65b9a705c7b9038",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:07.141Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

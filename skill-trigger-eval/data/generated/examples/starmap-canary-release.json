@@ -1,0 +1,24 @@
+{
+  "skillId": "starmap-canary-release",
+  "bodyHash": "sha256:33718da16bb5c38ad2ea43501e0ed42be0e5b8c00c20a42839f4fbbdb164a815",
+  "examples": [
+    "帮我登记一下星图发布平台灰度通道这次发布的目标版本、发布窗口和影响范围，变更单里关键时间点怎么写？",
+    "发布前检查清单具体要核对哪些项？依赖版本、环境配置、制品完整性、回滚点和值班安排都要看吗？",
+    "在预发或灰度通道验证时，我应该盯哪些核心指标和日志，验证结果记在哪里？",
+    "灰度阶段能不能直接一次放量到全量？至少需要观察多久才合适？",
+    "生产发布后指标异常，按回滚预案恢复上一稳定版本后，变更单里还要补哪些记录？",
+    "Can you help me check the canary release steps, rollback point, and change ticket approval?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:660964edf08d21c8e030141120f7da9eed282ba1ef52074d23ec83a0313759a8",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:31.106Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-user-profile-tag-faq-best-practices",
+  "bodyHash": "sha256:4a72c5701dc253da6fc7cd1390cd27266d532f2198603908bf5268c5208bec4a",
+  "examples": [
+    "用户画像标签的常见问题想整理成FAQ，按场景分类，每个问题要写原因、推荐做法和检查步骤，怎么组织比较清楚？",
+    "用户画像标签涉及数据生命周期和冷热分层，写最佳实践清单时权限分级和安全注意事项要覆盖哪些？",
+    "Draft a 用户画像标签 FAQ covering 易错点、反例 and 不适用场景",
+    "任务调度失败重跑之后分区数据对不上，这个用户画像标签的报错在FAQ里原因和检查步骤怎么写？",
+    "用户画像标签的FAQ多久校对一次，过期条目怎么标注下线，维护人和更新时间标在哪？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b4f1d7771a2765aee8c41d2303d6b6232754da784e6aab8f35884c6392bb3a52",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:40.604Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

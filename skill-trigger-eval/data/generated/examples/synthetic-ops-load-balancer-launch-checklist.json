@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-load-balancer-launch-checklist",
+  "bodyHash": "sha256:a92208acc9030ae9d8202bdbc789198336f4e6abdd385401f8d290ecdd5d889f",
+  "examples": [
+    "生产环境负载均衡器上线前怎么确认权限和影响范围？破坏性操作是否必须有备份和回滚方案？",
+    "灰度环境冒烟验证后，负载均衡器上线时怎么按清单复核并留存检查记录？",
+    "Can you walk me through the load balancer go-live checklist, including capacity, permissions, and rollback points?",
+    "负载均衡器上线时有个检查项没通过，想临时豁免的话审批记录该怎么走？",
+    "上线后负载均衡器出现异常，怎么按回滚点快速恢复并把检查清单留作变更证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dca2862e671d3f07fac193706b0ef21261afe429f49db593c186503cd27775ed",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:12.212Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

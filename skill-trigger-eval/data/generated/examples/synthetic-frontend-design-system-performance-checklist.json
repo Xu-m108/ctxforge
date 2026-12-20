@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-design-system-performance-checklist",
+  "bodyHash": "sha256:10e486129f1c3787bbca725c7c3831558be20c2fd80ffabaa7ae595327c79ab3",
+  "examples": [
+    "帮我给设计系统组件做一次优化前的基线采集，重点记录 P95/P99 延迟、吞吐和资源占用。",
+    "先用火焰图和慢查询把设计系统首屏的瓶颈定位出来，再按收益和成本排一下优化顺序。",
+    "组件优化改完后跑一轮回归压测，确认吞吐和延迟确实改善、功能正确性和稳定性没下降。",
+    "帮我检查这个设计系统组件的无障碍，语义化标签、键盘焦点和对比度都要过一遍。",
+    "Check front-end lazy loading, build artifacts, and i18n before the release.",
+    "上线前再核对埋点参数和接口鉴权，敏感信息不能写进前端代码、日志或埋点，鉴权必须在服务端完成。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:495e87a072d4400e524690a99a692483f8f17b47de05ec251415e27f59fa2e9f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:43.858Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

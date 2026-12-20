@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-data-lineage-performance-checklist",
+  "bodyHash": "sha256:58d366879adb89a2556804f91ae1f02f3c3e7ab2deb57c9131d870dfeb7eaccf",
+  "examples": [
+    "数据血缘图谱优化前，延迟P95、吞吐和资源占用这些基准指标怎么定？基线和压测数据怎么采？",
+    "数据血缘图谱压测时吞吐上不去，能按火焰图、慢查询和链路追踪帮我定位瓶颈，再排一下优化项优先级吗？",
+    "数据血缘图谱优化完要做回归压测，帮我确认延迟P99和错误率有没有改善，同时别让功能正确性下降。",
+    "上线后数据血缘图谱的核心指标还要持续观察哪些？如果口径变了，指标字典和下游通知要怎么同步？",
+    "数据血缘图谱的冷热分层和权限分级会不会影响性能？优化时怎么评估容量和缓存命中率？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c7a38b05ee6a8bcaaaad0db77d65eefd23547de33a5e3db9f9d292c6b71c3250",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:05.245Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:145"
+      ]
+    },
+    "warning": null
+  }
+}

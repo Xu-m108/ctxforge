@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-third-party-sdk-launch-checklist",
+  "bodyHash": "sha256:293e8b100750e8c2b76f78057effb0cf2be32dab0074ff89f8b9a58784b9d125",
+  "examples": [
+    "帮我列一份第三方 SDK 上线前的检查项，要覆盖版本/配置差异、依赖、容量、权限、监控告警和回滚点。",
+    "Can you review the third-party SDK launch checklist by item, mark owners and conclusions, and track failed items?",
+    "第三方 SDK 在预发或灰度环境跑完冒烟后，帮我确认核心指标、日志和监控告警是否正常。",
+    "上线窗口内按第三方 SDK 的 Checklist 复核后再发布，发布完成后复查核心链路并留好检查记录。",
+    "第三方 SDK 上线时，临时豁免检查项需要哪些审批记录？最小权限、职责分离和审批留痕怎么留证据？",
+    "第三方 SDK 上线前，帮我准备个人信息保护、等保测评和供应商评估材料，并对照数据安全与隐私合规手册、第三方供应商评估表检查。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d258afa50ebea0bb8bf3fce3897f23f760b1f9d0def2419172f94090fa52177f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:57.276Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-message-queue-launch-checklist",
+  "bodyHash": "sha256:5b90c2c15ece9f60cbf65d587f1aa3bd6cef789a9dd4939d3bca8678b12f273f",
+  "examples": [
+    "帮我列一份消息队列上线前的检查清单，版本配置差异、容量、权限和监控告警都要覆盖。",
+    "预发环境对消息队列做冒烟验证，要确认哪些核心指标、日志和告警才算通过？",
+    "上线窗口内 checklist 的每个检查项，负责人和结论怎么标注，未通过的项怎么建整改跟踪？",
+    "消息队列新增字段想保持向后兼容，破坏性变更要走怎样的版本升级和迁移计划？",
+    "检查项没全过但想临时豁免上线，需要什么审批记录，回滚点又该怎么准备？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5c79a726ed735dd286a34f5118d2a565fb91bbc55a7a1f00a008c89814ad167a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:04.225Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:133"
+      ]
+    },
+    "warning": null
+  }
+}

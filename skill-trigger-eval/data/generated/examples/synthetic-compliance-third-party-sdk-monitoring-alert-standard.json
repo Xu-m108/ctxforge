@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-compliance-third-party-sdk-monitoring-alert-standard",
+  "bodyHash": "sha256:16ff14e27556aa1218bfaa1cf5a931f41f801f423b878f01d6910c1b48a34bc2",
+  "examples": [
+    "帮我把第三方SDK要观测的成功率、延迟、饱和度和业务量，以及日志字段先梳理清楚。",
+    "第三方SDK告警阈值、持续时间和分级怎么设，抑制规则怎么加才不会产生一堆噪声？",
+    "第三方SDK告警的接收人、值班群、升级路径和排查手册链接该怎么绑定补齐？",
+    "How do I use a simulated trigger to verify third-party SDK alerts are reachable, readable, and actionable?",
+    "第三方SDK告警上线后，怎么定期复盘误报/漏报并按基线调整告警阈值？",
+    "想把生产数据复制到测试环境排查第三方SDK告警，脱敏、审批、最小权限和审计日志分别要注意什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:69aaa5eeaa3cdd9a40ce27ad549cc52d398e5e34ace6f46914e09461f29b65a9",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:06.436Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:无法从模型输出中解析 JSON（期望 array）: [\"给第三方 SDK 配监控时，成功率、延迟、饱和度和业务量这些指标及日志字段怎么梳理？\",\"How to set third-party SDK thresholds, duratio"
+      ]
+    },
+    "warning": null
+  }
+}

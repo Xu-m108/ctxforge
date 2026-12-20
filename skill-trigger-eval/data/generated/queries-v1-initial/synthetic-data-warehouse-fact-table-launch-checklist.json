@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-data-warehouse-fact-table-launch-checklist",
+  "categoryName": "数据平台",
+  "split": "test",
+  "bodyHash": "sha256:c981509c2dade357d8e75181743acfbd60fb4ef691bcd99a223c1657a626e4de",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "上线前先在测试环境跑一遍全链路验证，顺便看看性能表现怎么样。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "fact table 发布到 prod 前，先在 staging 跑一遍全链路验证，再 check 下 performance。",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文名词（cross-lingual，中英混合，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:41.173Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

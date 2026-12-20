@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-go-service-performance-checklist",
+  "bodyHash": "sha256:f0581bb300f60ab722e839465f45964f63164e56cae0b04dd7517d62a198c167",
+  "examples": [
+    "给Go微服务做性能优化上线前，基准指标里的延迟P95/P99和吞吐要怎么采基线？",
+    "Go微服务性能优化时，瓶颈定位步骤里火焰图和慢查询先看哪个？",
+    "How do I regression load test Go microservice optimizations and compare throughput and P99 latency?",
+    "发布窗口外要动生产环境的Go微服务性能优化变更，变更单和回滚点应该提前怎么确认？",
+    "性能优化改完后回归压测要确认吞吐和延迟改善，还得保证功能正确性和稳定性不下降吧？",
+    "用stable/canary发布通道灰度Go微服务优化版本时，制品签名和预发布标签要怎么核对？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d3df5cf1076a1532981232655c0a8c79a1a1b5d785ddb8a3e0362824c88c6a5d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:20.847Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

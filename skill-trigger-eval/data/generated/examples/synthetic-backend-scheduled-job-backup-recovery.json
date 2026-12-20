@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-scheduled-job-backup-recovery",
+  "bodyHash": "sha256:54813d9b3d66e4bc568c7e3a9d66961c31c76d36e16467efa97a7d2e82c808dd",
+  "examples": [
+    "定时任务的数据备份范围、保留周期和 RPO/RTO 目标怎么定？还要确认备份存储位置和加密访问权限。",
+    "全量备份和增量备份任务怎么配置成功告警？备份文件完整性按什么周期校验比较合适？",
+    "准备在隔离环境演练恢复流程时，恢复耗时、数据一致性校验和失败处理方式要记录哪些检查项？",
+    "恢复操作前怎么确认目标环境和覆盖范围，避免用旧备份覆盖生产环境的新数据？",
+    "定时任务备份接口新增字段时，怎么保证 REST/gRPC 接口契约和错误码的版本兼容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e89543f3cca8f5a19751635dee85defc5f1162316fe50fa370e74648cde9e8d4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:23.646Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:136"
+      ]
+    },
+    "warning": null
+  }
+}

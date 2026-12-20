@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-sync-pipeline-launch-checklist",
+  "bodyHash": "sha256:821961127139958f973e50f9f13c3733d06227374a265f0b193d31efa747fb97",
+  "examples": [
+    "给数据同步管道做上线前检查时，版本配置差异、依赖、容量和权限该怎么逐项核对？",
+    "预发环境冒烟验证要确认哪些核心指标、日志和监控告警才算通过？",
+    "上线检查清单有项没通过，能走临时豁免带风险上线吗？",
+    "数据同步管道上线后要留存哪些检查记录，异常时回滚点怎么用？",
+    "List data sync pipeline launch quality checks/rerun?",
+    "数据同步管道上线前指标口径变了，指标字典和下游通知要怎么同步？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:56ceda81078d0d59d4b74d14d202d87c6ca3e4ea5be5a4d8d7b8f5770e944b64",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:37.057Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

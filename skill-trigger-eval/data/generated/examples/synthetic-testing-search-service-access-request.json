@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-search-service-access-request",
+  "bodyHash": "sha256:23d5d37acfcbf1ba631495a603730836d91dd202e1ca0af18d228ae7aef8e9a1",
+  "examples": [
+    "帮我给搜索推荐服务提一个权限申请工单，权限范围只给测试环境只读，有效期两周，审批人填我们组长。",
+    "搜索推荐服务的临时高权限申请到期了，怎么确认相关令牌、密钥和访问入口都同步失效并完成回收？",
+    "提交搜索推荐服务权限申请时，申请人、使用人和审批链路应该怎么填才符合最小权限原则？",
+    "回归测试时发现搜索推荐服务权限配置有缺陷，缺陷描述里的环境、前置条件、复现步骤和预期结果怎么写才规范？",
+    "审批通过后怎么按指引完成搜索推荐服务的授权和账号配置，做到不共用账号并启用必要安全选项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ab78047b12d4a8716baf19b9a56f432d44d65c7685058cddaf4f6b98dcd6112a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:45.891Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:158"
+      ]
+    },
+    "warning": null
+  }
+}

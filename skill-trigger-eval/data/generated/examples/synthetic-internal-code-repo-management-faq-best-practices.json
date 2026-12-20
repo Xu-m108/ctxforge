@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-code-repo-management-faq-best-practices",
+  "bodyHash": "sha256:bf33e649c1561f3facaac109f31630bc1f4e433b8e6519ed8de131acd2f8aeda",
+  "examples": [
+    "代码仓库管理常见问题和报错按场景分类整理，FAQ 里原因和推荐做法怎么写？",
+    "每个问答怎么标注适用场景和不适用场景，避免把特定经验当通用规则？",
+    "最佳实践清单里权限、安全和性能注意事项怎么补充并链接排障手册？",
+    "FAQ 内容多久更新一次，过期问答和失效链接怎么标注下线？",
+    "How should I maintain the code repository FAQ and retire outdated best-practice entries?",
+    "用户反馈的易错点和反例要记录维护人和更新时间吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:636f986ad5d0c1c3878067ad6d0e27210e20d4254efa6c4a4a9af35a61cc6c63",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:20.053Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

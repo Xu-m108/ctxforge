@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-android-app-review-acceptance-spec",
+  "bodyHash": "sha256:aa22dcd31286d31f40b84670250e6bd4243be32703df708b6e55cf5254cf1644",
+  "examples": [
+    "我们准备发一个 Android 应用的新版本，评审前要准备哪些材料、检查项和测试证据？",
+    "待整改项的结论、责任人和截止时间怎么记，没关闭能验收签字吗？",
+    "发布通道用 stable 还是 canary，制品签名和发布窗口要怎么确认？",
+    "生产环境变更要走变更审批，回滚点和灰度批次在发布前怎么定？",
+    "How to archive review records and follow up remaining items?",
+    "版本号按语义化版本走，预发布标签和制品库记录怎么核对？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:17e60582053d002e8685a835a8d6e52dc850dd820fcee1ef6182e9835299763f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:17.094Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

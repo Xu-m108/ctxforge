@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-ticket-system-backup-recovery",
+  "bodyHash": "sha256:b34d4054d487cb289cece6a16335c8023146e3942d0cc06e67c3eb82b7a9a9b8",
+  "examples": [
+    "工单系统的数据备份要覆盖哪些数据范围、保留周期和 RPO/RTO 目标？",
+    "怎样配置全量备份和增量备份任务，并设置备份成功告警？",
+    "备份文件多久校验一次完整性？只做备份不做恢复演练有什么风险？",
+    "要在隔离环境演练工单系统恢复，怎么记录恢复耗时和数据一致性校验？",
+    "恢复操作前怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？",
+    "How should I set RPO/RTO, retention, and encryption for ticket system backups?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:704c082c68221bbf6638953f76a672dc50c63bf349f989f3da1250401d1994ec",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.452Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

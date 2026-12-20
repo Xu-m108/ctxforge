@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-internal-internal-im-bot-standard-process",
+  "bodyHash": "sha256:808922e9b6760c706cd1f99fc71d8a763d04c021df7c284f8c1195ae832c53b6",
+  "examples": [
+    "内部 IM 机器人这次要处理的对象和编号，输入输出、参与角色该怎么先梳理清楚？",
+    "执行 IM 机器人关键步骤前，前置校验和权限确认分别要留下什么记录？",
+    "机器人重复提交或者超时了，按兜底步骤处理到哪一步该停下来升级给负责人？",
+    "机器人操作完成后，输出结果和预期不一致，通知相关方前还要核对哪些内容？",
+    "遇到没定义过的机器人状态，能不能先继续跑关键步骤，还是必须先停下来确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:880822d9e14dfe0e370bcdc52b049ceb53652050da128b60ae704cd55b1e44ec",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:35:30.681Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "length:125"
+      ]
+    },
+    "warning": null
+  }
+}

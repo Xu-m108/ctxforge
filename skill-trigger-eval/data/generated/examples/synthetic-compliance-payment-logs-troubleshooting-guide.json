@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-payment-logs-troubleshooting-guide",
+  "bodyHash": "sha256:3de7dc5b03e221734ba01d0698784773ae7f3c86b8e61fc86cb7785c36b51702",
+  "examples": [
+    "支付交易日志里冒出一批错误码，我该怎么先确认故障现象和影响范围再往下排查？",
+    "排查支付交易日志故障时能不能直接重启服务？现场日志和监控证据要怎么保留？",
+    "生产环境做隔离、降级或回滚需要双人复核吗？每步时间线和结果要记什么？",
+    "After a payment transaction log incident, what should my RCA write-up cover — timeline, root cause, and follow-up items?",
+    "想把生产支付交易日志拷到测试环境复现，脱敏处理和数据分级审批该怎么走？",
+    "故障复盘后要交哪些排查记录和改进项？还需要对照安全事件上报流程和第三方供应商评估表吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4cfeaa07746b742bd4fdd46c46de7f4905f12e3351a871bd7db74f19ff84c6a8",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:40.013Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-auth-center-review-acceptance-spec",
+  "bodyHash": "sha256:2b39c68d79f94e5a461d3ea2fc16388c309de81b4f0b5c1da44c5dbf728ea0de",
+  "examples": [
+    "帮我准备权限中心评审会材料，要包含目标、范围、方案、检查项和风险说明。",
+    "Can you draft the acceptance criteria and sign-off checklist for the permission center review, including test evidence?",
+    "评审后有几个待整改项，能帮我建个跟踪表，记录结论、负责人和截止时间吗？",
+    "权限中心的缺陷描述怎么写才规范？要包含环境、前置条件、复现步骤、实际结果和预期结果。",
+    "权限中心验收前，帮我列一下冒烟测试和回归测试要覆盖的测试点、用例优先级和预期结果。",
+    "验收单签字确认以后，评审记录归档和上线后的复盘周期怎么安排比较合适？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:eea598fa878080034d3de354b7d00af67d6978c353cf0f8d6f30ec85eb19952a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:56.403Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

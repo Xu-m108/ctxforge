@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-grpc-service-access-request",
+  "bodyHash": "sha256:e26aa736fc347b4e128e171133c650312637eb937fbc27e290e550d6a6bf51da",
+  "examples": [
+    "我要给 gRPC 服务申请临时访问权限，权限范围和到期时间该怎么填才符合最小权限要求？",
+    "How to file gRPC permission ticket with approver and reason?",
+    "gRPC 服务权限审批通过后，账号配置和必要安全选项要检查哪些？",
+    "权限到期前怎么评估续期？不再需要时回收权限要确认哪些令牌和访问入口失效？",
+    "新增 gRPC 接口字段时，怎么保证 REST/gRPC 契约向后兼容？破坏性变更要走什么版本升级和迁移计划？",
+    "同事说可以借用他账号先开通 gRPC 服务高权限，这样绕过审批有什么风险？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:47e7dd1b7158fda255f70ca54dcc69ae65e843317ea9038578cd505d42b51368",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:03.141Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-open-platform-api-standard-process",
+  "bodyHash": "sha256:fcb938c3ef1d323234c7da543ee2b731eb2a7d83ab73dd311802f0dc6a37ea79",
+  "examples": [
+    "帮我按SOP梳理开放平台 API这次变更的输入、输出和参与角色，并记下要处理的对象编号。",
+    "开放平台 API执行前要做哪些前置校验和权限确认？超时或重复提交怎么按兜底步骤处理？",
+    "Open platform API: list pre-checks and permissions first, then log each step.",
+    "开放平台API回归测试的缺陷描述要写清环境、前置条件、复现步骤、实际结果和预期结果，给我个检查清单吧。",
+    "开放平台 API关键步骤遇到数据不一致时，是先暂停升级给负责人，还是继续？操作留痕要记哪些编号和时间？",
+    "开放平台API冒烟测试完成后，怎么核对输出与预期一致，并通知相关方归档到工单？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fbb4765adfda1dee4d98f679780f15b1805a30c69ad4679b39abfd97d11b74b4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:16.392Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

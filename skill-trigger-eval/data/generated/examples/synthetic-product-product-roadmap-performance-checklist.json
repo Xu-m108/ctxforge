@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-product-roadmap-performance-checklist",
+  "bodyHash": "sha256:3d42ee2c1a29dfad0fcf40bfc50500fa23bf51d26883a1c76540756b91d72527",
+  "examples": [
+    "版本路线图性能优化前，延迟 P95/P99、吞吐、资源占用和错误率的基线怎么采集？",
+    "怎么用监控、火焰图、慢查询和链路追踪定位瓶颈并按收益成本排序？",
+    "逐项优化后回归压测要确认哪些吞吐延迟和稳定性指标？",
+    "没有基线和压测数据的优化为什么不能直接上线，代码或配置改动前该做什么？",
+    "性能优化后怎么评估缓存命中率和容量结论，遗留风险怎么记录？",
+    "How do I preserve correctness and observability during optimization and compare before/after load test results?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4262e675f89bb8c359d66e61a4cf89eb6c4d1fecaf0c6caaf99027f308c1f408",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.449Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

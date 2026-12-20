@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-docker-image-faq-best-practices",
+  "bodyHash": "sha256:29100c6617ea5420ba7ba449a1c2b3c4355f76a0b26972d6894fd791044b6319",
+  "examples": [
+    "请帮我整理一份 Docker 镜像常见问题 FAQ，按场景分类并写明原因、推荐做法和检查步骤。",
+    "给 Docker 镜像常见问题条目补上适用和不适用场景，并链接到相关排障手册和标准流程。",
+    "发布 Docker 镜像前，帮我核对语义化版本标签、stable/canary 发布通道和制品签名是否齐全。",
+    "我们打算在发布窗口外发布 Docker 镜像，先帮我列变更审批和回滚点确认的检查项。",
+    "请定期校对 Docker 镜像问答里的版本和链接，把过期条目标注或下线，并写明维护人和更新时间。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:04edfa2d20a597a73696777498573d983166b835365256019122c88833133d97",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:09.760Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:128"
+      ]
+    },
+    "warning": null
+  }
+}

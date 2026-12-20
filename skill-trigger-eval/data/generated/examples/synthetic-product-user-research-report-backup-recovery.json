@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-user-research-report-backup-recovery",
+  "bodyHash": "sha256:eca6830c050f870d8527cba677859fa211eeb244b54b0900807e75f709439f9d",
+  "examples": [
+    "用户调研报告的数据要备份，数据范围、保留周期和 RPO/RTO 目标应该怎么定？",
+    "全量和增量备份任务怎么配成功告警，备份文件完整性多久校验一次？",
+    "恢复演练要在隔离环境做，恢复耗时和数据一致性校验结果怎么记录？",
+    "如果要用旧备份恢复生产，怎么先确认目标环境和覆盖范围，避免把新数据盖掉？",
+    "备份策略改了之后，预案更新和相关方通知要包含哪些内容，演练问题怎么归档？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9d0885aad97a8a6af8f7713fb147e51cae7351e1bbd90a8c964806d1d558a3fd",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:18.523Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:137"
+      ]
+    },
+    "warning": null
+  }
+}

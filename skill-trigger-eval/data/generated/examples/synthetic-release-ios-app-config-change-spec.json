@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-ios-app-config-change-spec",
+  "bodyHash": "sha256:f2b649f98bb8cdd12ebe0d94604dd80e493d0e70b1089702a257f760cbfe5751",
+  "examples": [
+    "iOS 应用要改生产配置开关，改之前怎么先备份当前配置基线和旧值？",
+    "Can I submit the iOS app config change review with a diff comparison, impact scope and rollback steps?",
+    "在预发环境验证 iOS 应用配置变更时，异常分支和权限边界要怎么测？",
+    "stable 和 canary 发布通道的灰度批次怎么分批生效，回滚点怎么提前定？",
+    "iOS app 配置变更完成后，配置台账要补哪些字段和依赖方信息？",
+    "iOS 应用发布时，制品库里的制品签名和语义化版本预发布标签怎么核对？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e858e351c2c0255621daeb38473b3d6b674d422a2e816428aae019fddb63a070",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:09.775Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

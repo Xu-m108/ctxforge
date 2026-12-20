@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-micro-frontend-standard-process",
+  "bodyHash": "sha256:6f7b0e33830bcb01cbe0ad846cb5d32675b38dd3275b0d2b119d649f10deb222",
+  "examples": [
+    "微前端子应用上线前的前置校验和权限确认，按标准操作流程应该先做哪几步？",
+    "微前端子应用遇到超时、重复提交或权限不足时，异常分支的兜底步骤和升级路径怎么走？",
+    "帮我排查组件里的 Props/State 和副作用，确认没把敏感信息写进前端日志或埋点参数。",
+    "微前端子应用做无障碍检查时，语义化标签、键盘焦点和对比度这些检查项怎么逐项过？",
+    "How do I check micro-frontend sub-app lazy loading and build output for first-screen performance?",
+    "i18n 和埋点接入后，怎么核对微前端子应用的输出结果并通知相关方、留痕归档？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:100184057c9061ba279b04b7e5521ddfc0957961392eada50e5f95ac2738f0a6",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:54.138Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

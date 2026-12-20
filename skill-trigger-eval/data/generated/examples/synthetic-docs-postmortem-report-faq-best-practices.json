@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-postmortem-report-faq-best-practices",
+  "bodyHash": "sha256:aa49ca9239e0339e19365043a9186a17ff046d20a61efedd4e8b169ba38b55cd",
+  "examples": [
+    "帮我收集大家用故障复盘报告时最常问的问题、报错和踩坑做法，再按场景分类整理。",
+    "每个常见问题都要写清原因、推荐做法、示例和可执行检查步骤，并标注适用和不适用场景。",
+    "帮我补一份最佳实践清单，加上权限、安全和性能注意事项，并链接到相关标准流程或排障手册。",
+    "内容要按反馈和版本变化定期更新，标注更新时间和维护人，过期问答怎么淘汰？",
+    "这个做法只在我们团队某个场景下有效，能直接当成通用规则写进常见问答吗？",
+    "Please proofread the FAQ versions and links regularly, and mark or remove stale entries."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:cb1e42d433941e36f60d775ee4c5423094bd2c1fb6aa5473219415f8ffb6f6fe",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:53.015Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

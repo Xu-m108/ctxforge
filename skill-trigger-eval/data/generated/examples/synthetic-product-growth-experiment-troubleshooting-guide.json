@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-growth-experiment-troubleshooting-guide",
+  "bodyHash": "sha256:9cde3077aa275bd5afe9600b0f8944084d3c660e3c82e3848887bfb07515a5e5",
+  "examples": [
+    "增长实验出故障时，先收集哪些现象、报错和影响范围，怎么确认最近变更？",
+    "排查时怎么按症状列可能原因，并用监控、日志和链路逐项验证？",
+    "定位到根因后，最小化修复和隔离措施怎么选，什么时候走回滚降级？",
+    "生产环境要重启或清理现场前，双人复核和时间线记录怎么做？",
+    "核心指标恢复后要观察多久，故障记录里根因和改进项怎么写？",
+    "How do I triage a growth experiment incident from symptoms to root cause without restarting services or losing evidence?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:694c44079988001edbd7aca81b0ac3968bedefbcab59f2358cffe7ea1f1aa6c9",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:31.022Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

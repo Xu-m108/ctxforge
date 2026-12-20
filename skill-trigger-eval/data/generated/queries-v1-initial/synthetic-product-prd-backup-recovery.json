@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-product-prd-backup-recovery",
+  "categoryName": "产品与需求",
+  "split": "dev",
+  "bodyHash": "sha256:64982da1a19215c0a730a6f818ac7cbe42e576fa4e87884c3cff97dce444f696",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "上线之后把目标完成得怎么样复盘一下，结论留到需求库里。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "PRD评审时怎么确认依赖、风险和灰度验证方式？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:49.452Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

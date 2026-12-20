@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-user-profile-tag-launch-checklist",
+  "bodyHash": "sha256:d87e36d9f5a46ddb3e7f7bd7a621ee7fad8ef59dab9b64b16c4c0b037714b372",
+  "examples": [
+    "帮我把用户画像标签这次上线的检查清单列出来，版本配置差异、依赖、容量、权限这几项都要标负责人和结论。",
+    "预发环境冒烟验证发现核心指标不对，这版用户画像标签还能按窗口发布吗？",
+    "用户画像标签上线前有个检查项没通过，想申请临时豁免，需要走什么审批记录？",
+    "Check user profile tag checklist rollback point and alerts?",
+    "指标口径改了，用户画像标签上线前怎么同步更新指标字典并通知下游？",
+    "上线后出异常，按用户画像标签 checklist 的回滚点快速恢复并留存检查记录，怎么操作？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ac1cb9e2e451c9c3f938cdbd7b8e9e6b2b6c12ee4ff0a097783fa349a4c94c1f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:40.982Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

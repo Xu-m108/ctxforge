@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-prd-performance-checklist",
+  "bodyHash": "sha256:e9dfe8b2b1ebea531fd71dd3d8d6f35eb59955f57c1d2abf290fbcc71768e1b2",
+  "examples": [
+    "优化 PRD 核心链路前，延迟 P95/P99、吞吐和错误率的基线数据该怎么采集？",
+    "用火焰图和慢查询定位到瓶颈后，优化项按收益和成本应该怎么排序？",
+    "每改完一项都要回归压测吗，怎么确认吞吐上去了但功能正确性没降？",
+    "帮我整理这次性能优化的前后对比、容量结论和遗留风险，上线后还要盯哪些核心指标？",
+    "How should I use flame graphs and slow query logs to find the bottleneck in the PRD core path?",
+    "缓存命中率低导致的延迟问题，优化时要注意哪些边界才不影响稳定性？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e9ce8ced53ccf643224574cf90c733f11a77f85ac666e622d28a44c606fb394c",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:10.468Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

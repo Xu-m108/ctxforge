@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-help-center-review-acceptance-spec",
+  "bodyHash": "sha256:2ac1cf9335d87a1969ac82746ea0606a0da85c0d17408b922695434955db4be4",
+  "examples": [
+    "帮我整理用户帮助中心这次改版的评审材料，目标、范围、检查项、测试证据和风险说明都要齐。",
+    "我要发起用户帮助中心验收评审，帮我拟一下要邀请的负责人和相关方，以及评审议程。",
+    "评审时发现的待整改项怎么记？结论、负责人和截止时间都要落到评审记录里。",
+    "用户帮助中心这批评审还有两个关键待办没关闭，能直接进入下一阶段吗？",
+    "帮我起草验收单的签字确认栏，并说明评审记录归档后多久做一次上线效果复盘。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:73d61c577b68bf058a971d6b2e70596757233a5e7dac7d2ece640505dfdb3a01",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:19.101Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:146"
+      ]
+    },
+    "warning": null
+  }
+}

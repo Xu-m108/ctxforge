@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-competitive-analysis-access-request",
+  "bodyHash": "sha256:e6e33269ec2cf4c892b67f0cdde962f25cb1418a587ae40ca17f462a961ea91b",
+  "examples": [
+    "我要申请竞品分析的权限，先帮我理清申请人、使用人、权限范围、用途和有效期。",
+    "竞品分析权限在权限平台提交时，系统对象、权限级别、审批人和业务理由分别怎么填？",
+    "竞品分析权限审批通过后怎么完成授权和账号配置，工单号和验证结果记在哪？",
+    "竞品分析权限快到期了，怎么评估续期，不再需要时怎么回收并归档？",
+    "临时申请竞品分析的高权限，能不能借用同事账号，到期时间必须怎么写？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:aaf201a1632392fddf8ecd002b880116d94bd8a0cafee287ff9c77e8081e4f86",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:41.129Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:136"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-office-network-monitoring-alert-standard",
+  "bodyHash": "sha256:dfd7deed9cf6bd57c4342be10e09a80def6d6db6e535b94078da321a61a447ff",
+  "examples": [
+    "给办公网络的告警规则设阈值和持续时间时，怎么配分级和抑制规则才不会天天被噪声淹没？",
+    "告警规则配好了，但还没绑接收人、值班群和升级路径，这种能直接上线吗？",
+    "How do I simulate a trigger to confirm the office network alerts actually reach the on-call group and are actionable?",
+    "办公网络监控每月复盘误报漏报之后，阈值基线和告警抑制规则一般怎么调整？",
+    "排查告警要把生产日志复制到测试环境，是不是得先做脱敏并按职责分离走审批留痕？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5e6367f31f070ff3884da6a5a6aa303028d23ad96e703617778f96157c18322b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:46.659Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

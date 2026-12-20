@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-testing-push-service-standard-process",
+  "bodyHash": "sha256:8527907154824febebfa09796741337185fe1882c3b600db6969160a8aa65d71",
+  "examples": [
+    "For the message push service SOP, what checks must I log before archiving?",
+    "消息推送服务这个缺陷描述得补上环境、前置条件、复现步骤、实际结果和预期结果，顺便按缺陷分级规范定个级。",
+    "消息推送服务里遇到超时、重复提交或数据不一致的异常分支，兜底步骤怎么走，什么时候该升级给负责人？",
+    "Can you run smoke and regression tests for the message push service SOP and log defects with reproduction steps?",
+    "消息推送服务操作完成后，帮我把关键编号、时间和操作人留痕，并归档到工单或文档里。",
+    "这条针对消息推送服务的缺陷描述只写了“有问题”，帮我补上环境、前置条件、复现步骤、实际结果与预期结果。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c9f0e908507fb95b9c05511e43bd88a37fa6642d0809913bb3a885b9c70fc773",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:45.046Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:132",
+        "copied_from_body",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

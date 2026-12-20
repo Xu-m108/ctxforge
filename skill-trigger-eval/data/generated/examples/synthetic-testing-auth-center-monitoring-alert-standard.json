@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-testing-auth-center-monitoring-alert-standard",
+  "bodyHash": "sha256:c2214a338b31ea51ae8f02f87ccb1e58e0561e26c4af01596b3170d48d4f2a54",
+  "examples": [
+    "给权限中心配看板和告警规则时，阈值、持续时间和分级怎么设才不噪声？",
+    "权限中心告警的接收人、值班群和升级路径应该怎么绑定？",
+    "权限中心告警抑制规则怎么配？误报漏报复盘后该怎么调整？",
+    "权限中心告警上线前发现没接收人、没说明、没排查手册链接，能直接上线吗？",
+    "帮我把权限中心监控告警配置的验收标准、目标环境和测试数据先梳理清楚，再列需要观测的成功率、延迟、饱和度、业务量指标。",
+    "权限中心要配告警阈值、持续时间和分级，阈值怎么基于基线设？抑制规则怎么避免噪声？",
+    "Set permission center alert recipients and on-call group.",
+    "权限中心告警上线前，没有接收人、告警说明或排查手册链接的规则是不是不能直接上？帮我检查一下。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f7c68d435a2bdf7d291a184d54d7495e46a00417b2434b8689d9b08b87bf5885",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:06.860Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:133"
+      ]
+    },
+    "warning": null
+  }
+}

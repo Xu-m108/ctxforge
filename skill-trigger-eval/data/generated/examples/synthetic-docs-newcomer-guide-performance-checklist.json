@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-newcomer-guide-performance-checklist",
+  "bodyHash": "sha256:6c0edd30577fceb4b75f590f211d82a3a5a41440a264d798ff969e72e214083d",
+  "examples": [
+    "帮我给新人指南定性能优化前的基准指标，覆盖延迟 P95/P99、吞吐、资源占用和错误率，并采好优化前基线与压测数据。",
+    "我拿到了火焰图和慢查询记录，怎么按收益和成本给新人指南的优化项排优先级？",
+    "新人指南优化改完后，回归压测要确认哪些指标，才能证明吞吐和延迟改善且正确性、稳定性没下降？",
+    "帮我写清楚这次新人指南性能优化的上线后观察安排，包括优化前后对比、容量结论和遗留风险。",
+    "Can you check whether my new-hire guide optimization has a pre-change baseline and load-test data before we ship it?",
+    "没有基线和压测数据就想直接上线优化，我该怎么先定位瓶颈，再决定改代码还是改配置？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d3e0bf0280998c2439c98e9438cbd2b730fe3a601fff39c6eb61abeaccf481ab",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:43.069Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

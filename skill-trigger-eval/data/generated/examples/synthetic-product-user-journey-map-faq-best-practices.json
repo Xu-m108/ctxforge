@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-user-journey-map-faq-best-practices",
+  "bodyHash": "sha256:cb73312fc626d292f1004d1fb29c2c6f2786d995129aac03fd3b244717f149ba",
+  "examples": [
+    "帮我整理用户旅程地图使用中最常被问到的报错和踩坑做法，按场景分类做成 FAQ。",
+    "写用户旅程地图的 FAQ 时，每个问题要怎么给原因说明、推荐做法、示例和可执行检查步骤？",
+    "用户旅程地图的问答里怎么标注适用与不适用场景，避免把特定场景的经验当成通用规则？",
+    "用户旅程地图的最佳实践清单里，权限、安全和性能注意事项要怎么补充并链接到排障手册？",
+    "用户旅程地图的过期问答和失效链接该怎么定期校对，更新时间和维护人标在哪里？",
+    "How should I update the journey map FAQ when feedback or a new version arrives, and when should outdated Q&A be retired?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:226753a169fa7be725dc1882189c245333dff812e98646aff39ee858d8521520",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.444Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

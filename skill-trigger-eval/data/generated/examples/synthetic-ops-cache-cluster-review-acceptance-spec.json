@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-cache-cluster-review-acceptance-spec",
+  "bodyHash": "sha256:20c24fc35601d1d2f7f50e51c74377f687dd81725911b0bd4f93944a80cf0f03",
+  "examples": [
+    "缓存集群方案要上评审会，目标、范围、检查项、测试证据和风险说明这些材料该怎么准备？",
+    "评审会上发现两个检查项没过，怎么记录结论、待办、负责人和截止时间，后面怎么跟踪复核？",
+    "Can I move the cache cluster to the next phase if the review failed and key action items are still open?",
+    "评审通过后验收单要谁签字，记录里必须写清哪些内容，怎么避免最后只剩一句口头确认？",
+    "缓存集群验收资料做完后，归档记录怎么留，上线后按什么周期复盘实际效果和遗留问题？",
+    "评审时相关方名单和负责人怎么邀请确认，逐项核对标准后待整改项要怎么闭环？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:63ffc03806cc9f08e5a68e08c0766b84ad915527e2b3df83373a00400e4b8cf7",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:24.635Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

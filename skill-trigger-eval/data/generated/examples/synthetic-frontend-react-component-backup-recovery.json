@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-react-component-backup-recovery",
+  "bodyHash": "sha256:73912a21cede1d9715841b63cf7401840b74831ed0255e3501986c48948be027",
+  "examples": [
+    "React 组件数据备份的范围、保留周期和 RPO/RTO 目标怎么定，存储位置还要确认哪些加密和访问权限？",
+    "全量和增量备份任务怎么配成功告警，备份文件完整性校验多久做一次比较合适？",
+    "帮我在隔离环境做一次 React 组件数据恢复演练，记录恢复耗时、一致性校验和失败处理方式。",
+    "备份恢复策略变更后，预案要更新哪些内容，怎么通知相关方并把演练问题归档跟踪？",
+    "恢复前怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据，并防止敏感信息进前端日志和埋点？",
+    "Can you check a11y, semantic tags, and keyboard focus in the React backup UI?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0629527456925cb04acea576bc78bfbd209947aec929869be3e465551e92e160",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:16.312Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

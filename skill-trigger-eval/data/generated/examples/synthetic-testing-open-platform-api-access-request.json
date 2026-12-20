@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-open-platform-api-access-request",
+  "bodyHash": "sha256:fae7ce118b4cae1c43fb402af2ca9a7db702125ad8783ef04bc86d6e5e168a04",
+  "examples": [
+    "我想申请开放平台 API 权限，申请人、使用人、权限范围、用途和有效期分别怎么填，才算符合最小权限原则？",
+    "在工单系统提交开放平台 API 权限申请时，系统/对象名称、权限级别、审批人和业务理由这几项分别怎么写？",
+    "开放平台 API 权限审批通过后，怎么按指引完成授权或账号配置？不共用账号还要启用哪些安全选项？",
+    "临时权限到期前怎么评估续期？权限回收后又该确认哪些令牌、密钥和访问入口同步失效？",
+    "写缺陷描述时除了“有问题”三个字，环境、前置条件、复现步骤、实际结果和预期结果要怎么写才规范？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7fca2ef593741be7131245dd9c5427e3d5424eb38572e647f7940a2b840f87b6",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:12.253Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:149"
+      ]
+    },
+    "warning": null
+  }
+}

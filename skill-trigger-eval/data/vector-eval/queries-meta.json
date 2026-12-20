@@ -1,0 +1,458 @@
+{
+  "generatedAt": "2026-12-20T11:59:06.732Z",
+  "corpus": "data/vector-corpus.json",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "baseUrl": "https://opencode.ai/inference/go/openai/v1",
+  "counts": {
+    "total": 145,
+    "matching": 120,
+    "ood": 25,
+    "dev": 48,
+    "test": 97,
+    "byType": {
+      "paraphrase": 60,
+      "english": 20,
+      "cross-lingual": 20,
+      "specific": 20,
+      "ood": 25
+    }
+  },
+  "selectedSkills": [
+    {
+      "id": "code-review-precommit",
+      "categoryName": "内部系统与流程",
+      "split": "dev",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "internal-error-codes",
+      "categoryName": "内部系统与流程",
+      "split": "test",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "crm-lifecycle-config",
+      "categoryName": "内部系统与流程",
+      "split": "test",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "synthetic-internal-ticket-system-standard-process",
+      "categoryName": "内部系统与流程",
+      "split": "test",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "synthetic-internal-ticket-system-launch-checklist",
+      "categoryName": "内部系统与流程",
+      "split": "dev",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "synthetic-internal-ticket-system-troubleshooting-guide",
+      "categoryName": "内部系统与流程",
+      "split": "dev",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "release-version-process",
+      "categoryName": "发布与部署",
+      "split": "test",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "release-internal-npm",
+      "categoryName": "发布与部署",
+      "split": "test",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "deploy-readiness-checklist",
+      "categoryName": "发布与部署",
+      "split": "test",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "synthetic-release-npm-package-standard-process",
+      "categoryName": "发布与部署",
+      "split": "dev",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "synthetic-release-npm-package-launch-checklist",
+      "categoryName": "发布与部署",
+      "split": "dev",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "synthetic-release-npm-package-troubleshooting-guide",
+      "categoryName": "发布与部署",
+      "split": "test",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "incident-postmortem",
+      "categoryName": "运维与故障",
+      "split": "test",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "production-rollback",
+      "categoryName": "运维与故障",
+      "split": "test",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "oncall-handbook",
+      "categoryName": "运维与故障",
+      "split": "dev",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "synthetic-ops-k8s-cluster-standard-process",
+      "categoryName": "运维与故障",
+      "split": "dev",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "synthetic-ops-k8s-cluster-launch-checklist",
+      "categoryName": "运维与故障",
+      "split": "test",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "synthetic-ops-k8s-cluster-troubleshooting-guide",
+      "categoryName": "运维与故障",
+      "split": "test",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "prod-data-cleanup",
+      "categoryName": "数据平台",
+      "split": "test",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "aurora-platform-credentials",
+      "categoryName": "数据平台",
+      "split": "dev",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "data-warehouse-sql-guide",
+      "categoryName": "数据平台",
+      "split": "dev",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "synthetic-data-warehouse-fact-table-standard-process",
+      "categoryName": "数据平台",
+      "split": "test",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "synthetic-data-warehouse-fact-table-launch-checklist",
+      "categoryName": "数据平台",
+      "split": "test",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "synthetic-data-warehouse-fact-table-troubleshooting-guide",
+      "categoryName": "数据平台",
+      "split": "test",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "vendor-compliance-review",
+      "categoryName": "合规与安全",
+      "split": "dev",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "pii-masking-compliance",
+      "categoryName": "合规与安全",
+      "split": "dev",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "security-compliance-audit",
+      "categoryName": "合规与安全",
+      "split": "test",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "synthetic-compliance-user-privacy-data-standard-process",
+      "categoryName": "合规与安全",
+      "split": "test",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "synthetic-compliance-user-privacy-data-launch-checklist",
+      "categoryName": "合规与安全",
+      "split": "test",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "synthetic-compliance-user-privacy-data-troubleshooting-guide",
+      "categoryName": "合规与安全",
+      "split": "dev",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "test-case-design-xmind",
+      "categoryName": "测试与质量",
+      "split": "dev",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "api-test-automation",
+      "categoryName": "测试与质量",
+      "split": "test",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "synthetic-testing-mobile-app-standard-process",
+      "categoryName": "测试与质量",
+      "split": "test",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "synthetic-testing-mobile-app-launch-checklist",
+      "categoryName": "测试与质量",
+      "split": "test",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "synthetic-testing-mobile-app-troubleshooting-guide",
+      "categoryName": "测试与质量",
+      "split": "dev",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "synthetic-testing-mobile-app-access-request",
+      "categoryName": "测试与质量",
+      "split": "dev",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "knowledge-archive",
+      "categoryName": "文档与知识",
+      "split": "test",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "performance-review-guide",
+      "categoryName": "文档与知识",
+      "split": "test",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "meeting-notes-template",
+      "categoryName": "文档与知识",
+      "split": "test",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "synthetic-docs-tech-design-doc-standard-process",
+      "categoryName": "文档与知识",
+      "split": "dev",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "synthetic-docs-tech-design-doc-launch-checklist",
+      "categoryName": "文档与知识",
+      "split": "dev",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "synthetic-docs-tech-design-doc-troubleshooting-guide",
+      "categoryName": "文档与知识",
+      "split": "test",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "design-system-tokens",
+      "categoryName": "前端与规范",
+      "split": "test",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "frontend-accessibility-checklist",
+      "categoryName": "前端与规范",
+      "split": "test",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "synthetic-frontend-react-component-standard-process",
+      "categoryName": "前端与规范",
+      "split": "dev",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "synthetic-frontend-react-component-launch-checklist",
+      "categoryName": "前端与规范",
+      "split": "dev",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "synthetic-frontend-react-component-troubleshooting-guide",
+      "categoryName": "前端与规范",
+      "split": "test",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "synthetic-frontend-react-component-access-request",
+      "categoryName": "前端与规范",
+      "split": "test",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "api-versioning-guide",
+      "categoryName": "后端与架构",
+      "split": "test",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "synthetic-backend-rest-api-standard-process",
+      "categoryName": "后端与架构",
+      "split": "dev",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "synthetic-backend-rest-api-launch-checklist",
+      "categoryName": "后端与架构",
+      "split": "dev",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "synthetic-backend-rest-api-troubleshooting-guide",
+      "categoryName": "后端与架构",
+      "split": "test",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "synthetic-backend-rest-api-access-request",
+      "categoryName": "后端与架构",
+      "split": "test",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "synthetic-backend-rest-api-config-change-spec",
+      "categoryName": "后端与架构",
+      "split": "test",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "synthetic-product-prd-standard-process",
+      "categoryName": "产品与需求",
+      "split": "dev",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "synthetic-product-prd-launch-checklist",
+      "categoryName": "产品与需求",
+      "split": "dev",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "synthetic-product-prd-troubleshooting-guide",
+      "categoryName": "产品与需求",
+      "split": "test",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    },
+    {
+      "id": "synthetic-product-prd-access-request",
+      "categoryName": "产品与需求",
+      "split": "test",
+      "slotBType": "english",
+      "slotBLang": "en"
+    },
+    {
+      "id": "synthetic-product-prd-config-change-spec",
+      "categoryName": "产品与需求",
+      "split": "test",
+      "slotBType": "cross-lingual",
+      "slotBLang": "mixed"
+    },
+    {
+      "id": "synthetic-product-prd-backup-recovery",
+      "categoryName": "产品与需求",
+      "split": "dev",
+      "slotBType": "specific",
+      "slotBLang": "zh"
+    }
+  ],
+  "stats": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "selectedSkills": 60,
+    "cachedSkills": 61,
+    "generatedSkills": 0,
+    "totalCalls": 0,
+    "totalPromptTokens": 0,
+    "totalCompletionTokens": 0,
+    "qcRejected": 0,
+    "totalAttempts": 61,
+    "models": {
+      "deepseek-v4.1-flash-fast": 24,
+      "deepseek/deepseek-v4.1-flash": 37
+    }
+  },
+  "failures": []
+}

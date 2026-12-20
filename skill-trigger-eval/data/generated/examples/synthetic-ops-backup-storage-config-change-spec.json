@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-backup-storage-config-change-spec",
+  "bodyHash": "sha256:29f803e26281794809b2b5df0390c5816f5afe69afe5c65590fe2dc94a99ae54",
+  "examples": [
+    "我要改备份存储的副本配置，提交变更评审前需要准备哪些基线、差异和回退步骤？",
+    "备份存储有个共享开关要调整，怎么确认下游依赖不会受影响？",
+    "备份存储配置先在预发环境验证，正常路径和异常分支分别要测什么？",
+    "生产备份存储配置变更窗口里，怎么小步生效并观察，出问题怎么回退？",
+    "配置变更完成后，配置台账和旧配置备份要怎么更新归档？",
+    "We need to change a backup storage retention setting; can you walk me through the review, rollout, and rollback steps?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e337f40f8f3ff0feb439809dc1c58bebd0e09b8a37682fb72fc86188aa31525a",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:33.784Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "test-case-design-xmind",
+  "bodyHash": "sha256:b1b36d6abcd9cf5ba07f50233885a91def0bb423ba79a66fe63bbff8a1b1630c",
+  "examples": [
+    "帮我把这份 PRD 提炼成测试点和测试用例，标好优先级，确认后输出 Xmind。",
+    "这条缺陷只写“有问题”行不行？帮我按环境、前置条件、复现步骤和预期结果补齐。",
+    "权限不足、超时和重复提交这些异常场景也要覆盖吗？帮我把对应用例补全。",
+    "回归跑完了，测试报告里的未覆盖范围和遗留风险怎么写得清楚些？",
+    "上线后新发现的问题怎么补进用例库和回归清单？帮我把线上反馈整理成新增测试点。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b63fce6ff70a0641e7bcc3a9ffcc27198f25945ae688895617e4deb57426e884",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:29.320Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:129"
+      ]
+    },
+    "warning": null
+  }
+}

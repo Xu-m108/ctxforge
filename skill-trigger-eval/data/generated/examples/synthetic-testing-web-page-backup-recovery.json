@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-web-page-backup-recovery",
+  "bodyHash": "sha256:4012f23143358fadb739dcf6c56f0ae53ed5c5b7dfb9d032f9d9e0290956d984",
+  "examples": [
+    "我们Web前端页面的数据备份与恢复策略里，RPO/RTO目标该怎么定，保留周期和备份存储位置要先确认哪些内容？",
+    "帮我梳理Web前端页面全量/增量备份任务的配置要点，成功告警和备份文件完整性校验分别怎么设置？",
+    "想在隔离环境做一次Web前端页面数据恢复演练，需要记录哪些恢复耗时和数据一致性校验项？",
+    "How to verify Web frontend page backup files and set alerts?",
+    "备份策略变更后，恢复预案怎么更新、要通知哪些相关方？演练发现的问题项怎么归档跟踪？",
+    "Web前端页面恢复操作前，怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7419d51b0509c41921bdfac535654268d47597ba91a80c55856e591fe6262590",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:15.413Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-helm-chart-standard-process",
+  "bodyHash": "sha256:48184446cd3b58266bff327cbc3ce84d68883f3bcdbb191097ef56e9f8031682",
+  "examples": [
+    "我这边要把 Helm Chart 发到生产环境，发布窗口外能做吗？变更审批和回滚点该先确认哪些内容？",
+    "制品推送到 stable 通道前，怎么核对制品签名和语义化版本里的 major.minor.patch 标签？",
+    "灰度批次放到 canary 通道时，如果遇到超时或者重复提交，应该按哪个兜底步骤处理，什么情况下升级给负责人？",
+    "这次 Helm Chart 标准操作流程涉及的业务对象、参与角色和上下游系统，我该怎么梳理和留痕？",
+    "操作做完后要通知哪些相关方，操作记录归档到工单里需要记下哪些关键编号和时间？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:cebc1a13d2ae4eda5f1c9d03ce3b0701246245144d05d8d75efd339e80bdf85b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:25.047Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:127"
+      ]
+    },
+    "warning": null
+  }
+}

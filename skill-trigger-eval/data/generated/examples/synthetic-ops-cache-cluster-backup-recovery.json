@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-ops-cache-cluster-backup-recovery",
+  "bodyHash": "sha256:d02ee7193612ce5f50499cf6a79d74600eba3a257ebde4849129c759ad58f6c6",
+  "examples": [
+    "我们缓存集群准备定备份策略，RPO 和 RTO 该按什么标准来定，保留周期和备份存放位置怎么一起考虑？",
+    "帮我给缓存集群配一套全量加增量的备份任务，备份成功要有告警，失败时能及时通知值班人。",
+    "缓存集群的备份文件放久了不放心，怎么定期做完整性校验，确认文件还能正常读取恢复？",
+    "备份策略改了之后，原来的应急预案要不要同步更新，需要通知哪些相关方并归档演练结果？",
+    "我想把旧备份恢复到生产缓存集群，怎么先确认目标环境和覆盖范围，避免把新数据盖掉？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d61910a6a1a681947a5bcedfc598cbb9c2b93ffed86bfa9f89f2d93689cc734d",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:24.621Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:127"
+      ]
+    },
+    "warning": null
+  }
+}

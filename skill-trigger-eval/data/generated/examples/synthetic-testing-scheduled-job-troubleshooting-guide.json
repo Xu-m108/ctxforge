@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-scheduled-job-troubleshooting-guide",
+  "bodyHash": "sha256:c25dfe1464d6012107305abf33d577246ee2d85943eedbbb666cfab8769ee0b8",
+  "examples": [
+    "定时任务出故障了，先帮我收集故障现象、报错信息和发生时间，确认下影响范围。",
+    "麻烦按“症状 → 可能原因”列出排查假设，再逐项验证日志、监控指标和配置差异。",
+    "这次定时任务问题定位到根因了，需要回滚的话按预案操作，并把时间线记录下来。",
+    "排查前先确认最近变更和影响范围，不要盲目重启或者清掉现场证据。",
+    "这次定时任务故障修复后，帮我写一份故障排查记录，包含根因和后续改进项。",
+    "How should I verify the core metrics recovered and observe one monitoring cycle after a scheduled task failure?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c235463d6938450c4434ff678c34c676d9d1867f748ea13ff5ed3b52294c6802",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:03.796Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-docs-api-handbook-backup-recovery",
+  "bodyHash": "sha256:9d1a7bcaffb0aa3b8520d7e0c24dfc1e3044b6ca14a7bd18635b4671377fb471",
+  "examples": [
+    "要给 API 使用手册相关数据定备份策略，怎么确定数据范围、保留周期和 RPO/RTO 目标？",
+    "全量和增量备份任务建好后，如何配置成功告警并定期校验备份文件完整性？",
+    "我想在隔离环境演练一次恢复流程，需要记录哪些恢复耗时、一致性校验和失败处理步骤？",
+    "恢复时担心旧备份覆盖生产新数据，操作前应确认哪些目标环境和覆盖范围？",
+    "我们要给 API 使用手册做备份，先怎么定数据范围、保留周期和 RPO/RTO？",
+    "全量和增量备份任务怎么配，成功告警和定期完整性校验要一起上吗？",
+    "恢复演练为什么必须在隔离环境做，需要记录哪些耗时和一致性结果？",
+    "旧备份能直接拿来恢复生产吗，覆盖前要确认哪些环境和范围？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:962ec18656b85eae7e2f823729f82312b6ca1f0a3f0b793c8037bf0f29003705",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:58.478Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "length:128",
+        "length:131"
+      ]
+    },
+    "warning": null
+  }
+}

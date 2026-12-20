@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-npm-package-config-change-spec",
+  "bodyHash": "sha256:750f7c23b684f91a42bbe611dfec10eb9a3fa6eb55e6c4283fe17606efc505e1",
+  "examples": [
+    "npm 组件包要变更配置了，先帮我导出当前配置基线并记录旧值，以备回退。",
+    "这次 npm 组件包配置变更，我会先在预发环境验证异常分支和权限边界，再提交变更评审，需要准备哪些材料？",
+    "npm 组件包配置改完后，怎样用 canary 发布通道做小范围灰度，并确认下游依赖没有受影响？",
+    "帮我核对这次变更单：语义化版本号、制品签名和回滚点是否都写清楚了？",
+    "For the npm component package config change, what should be included in the rollback plan before the release window?",
+    "生产环境的 npm 组件包共享配置项要改，审批和灰度批次的具体流程是什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5663a3a3af1d11675b0f7e9a5b10f6813a0a233f6fdce8d51a878d7889ff420e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:03.795Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-docs-api-handbook-monitoring-alert-standard",
+  "bodyHash": "sha256:805387cec5676bc48259dde88fdd4b270bf456b755d537867348e67eebbb2a65",
+  "examples": [
+    "给 API 使用手册配监控告警，成功率、延迟、饱和度和业务量这些指标该怎么梳理？",
+    "告警规则阈值和持续时间怎么设才合理，需要哪些分级和抑制规则避免刷屏？",
+    "告警配好后要绑定哪些接收人、值班群和升级路径，并补充哪些说明和排查入口？",
+    "怎么通过模拟触发验证告警可达、可读、可处理，并定期复盘误报和漏报来调整规则？",
+    "给 API 使用手册配监控时，成功率、延迟、饱和度和业务量这些核心指标怎么梳理？",
+    "告警阈值和持续时间怎么定，分级和抑制规则要注意什么？",
+    "告警只发到群里够吗，接收人、值班群和升级路径怎么绑定？",
+    "怎么通过模拟触发确认告警可达、可读、可处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c3db3c7f006517b185e4fea3834a6d2c8223840d696f3f14a91ea789ec5cd006",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:58.479Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "length:140",
+        "length:129"
+      ]
+    },
+    "warning": null
+  }
+}

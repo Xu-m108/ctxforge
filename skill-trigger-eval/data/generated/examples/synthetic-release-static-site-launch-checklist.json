@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-release-static-site-launch-checklist",
+  "bodyHash": "sha256:969a19c7f808b9dcd3156d88a9fe2de44fbbeaabac0faf708cad440bda43e8df",
+  "examples": [
+    "预发或灰度环境做冒烟验证时，核心指标、日志和监控告警要满足什么条件才算通过？",
+    "变更单里发布窗口、灰度批次和回滚点这些信息，上线前 checklist 要怎么复核？",
+    "有检查项没通过但负责人想申请临时豁免，需要补什么审批记录才能继续发布？",
+    "上线后检查清单作为变更证据怎么归档？如果核心链路异常，按回滚点恢复要怎么做？",
+    "发布前要核对的检查项该从哪儿开始？把版本差异、依赖、容量、权限都过一遍吧。",
+    "预发冒烟验证做完了，但监控告警那条没通过，还能按原计划上线吗？",
+    "canary 批次已经放出去一半，发现回滚点没确认，这种情况该怎么处理？",
+    "stable 通道的制品签名要怎么核对？发完之后还得留哪些检查记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f203cce7cae38b136c40df8316481898ba2edf5befd038f67d0d441918859c10",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:23.271Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:130"
+      ]
+    },
+    "warning": null
+  }
+}

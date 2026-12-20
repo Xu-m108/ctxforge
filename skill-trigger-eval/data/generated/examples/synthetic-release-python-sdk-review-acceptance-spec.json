@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-python-sdk-review-acceptance-spec",
+  "bodyHash": "sha256:033381337351e4a8d07e73bd61a69b1de48935fb49afbc8dd76b70666ec0c177",
+  "examples": [
+    "帮我把 Python SDK 评审与验收材料按目标、范围、检查项、测试证据和风险说明整理成一页清单。",
+    "评审会要逐项核对验收标准，并记录结论、待办、负责人和截止时间，有现成评审记录模板吗？",
+    "待整改项全部通过后怎么签字确认并归档评审记录？上线后按约定周期复盘要补充哪些遗留项？",
+    "Python SDK 发布到 stable 前，制品库里的 semantic version 标签和制品签名要怎么核对？",
+    "What should I confirm for a Python SDK canary release: gray batches and rollback points?",
+    "发布窗口外或涉及生产环境的变更，按发布变更管理规范是不是要先完成变更审批并确认回滚点才能进灰度批次？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:272019a8267b70dd18e1b46227ce20389e7d8d83926c4f1e27a76cb24e3ddced",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:33.648Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

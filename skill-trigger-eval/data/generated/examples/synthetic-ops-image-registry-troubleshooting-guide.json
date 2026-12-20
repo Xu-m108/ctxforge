@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-image-registry-troubleshooting-guide",
+  "bodyHash": "sha256:227156c8ceb815d2e9b8bbeebe0f5c1395854586fe0a192277eff875e98ae58a",
+  "examples": [
+    "容器镜像仓库拉取镜像一直报 500，最近刚改过存储配置，我该从哪儿开始排查？",
+    "镜像仓库推送超时已经卡了好几条流水线，先看哪些监控指标和日志检索入口？",
+    "排查镜像仓库故障时能直接重启节点吗？我怕把现场证据清掉。",
+    "帮我按症状到可能原因列一下镜像仓库的排查假设，然后逐项验证。",
+    "镜像仓库根因定位后该做隔离还是回滚，时间线里要记哪些时间点？",
+    "Our container registry keeps failing image pulls; how do I scope the impact and check recent changes first?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9c226641906eefcd9b93c39949383f455f2357138fdb953d9c67421d7dbacd76",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:11.144Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

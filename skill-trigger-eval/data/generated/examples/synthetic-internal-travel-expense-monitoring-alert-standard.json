@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-travel-expense-monitoring-alert-standard",
+  "bodyHash": "sha256:aba31d867c95399d324ada5b3fd32a638d5f6b37c880c5f8cc092108367a554a",
+  "examples": [
+    "差旅报销的监控要看哪些核心指标和日志字段，成功率和饱和度怎么采集到看板？",
+    "给报销系统配告警规则时，阈值、持续时间和分级怎么设，抑制规则怎么避免噪声？",
+    "How do I wire up alert receivers, an on-call group, and escalation paths for travel reimbursement alerts?",
+    "差旅报销告警上线前怎么用模拟触发验证可达可读可处理，还要补告警说明和排查手册链接吗？",
+    "最近报销告警误报太多，怎么基于基线复盘误报漏报并调整阈值？",
+    "关键告警的升级路径和值班群怎么绑定，哪些告警缺少接收人不能直接上线？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:56133f7973088563e8e87a6d154004fc2d08aae02791f13fb5f423777a87476f",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.459Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-warehouse-fact-table-monitoring-alert-standard",
+  "bodyHash": "sha256:44f984a5e9b2819a7c1f92566293a1bb6020fbcd89c7ef93cebb1b98f1e447af",
+  "examples": [
+    "帮我给订单数仓事实表配监控告警，成功率、延迟这些核心指标该选哪些，阈值怎么定？",
+    "How should I set alert thresholds and duration for a warehouse fact table so it doesn't flood the on-call group?",
+    "事实表告警配好后，怎么用模拟触发验证告警可达、可读、可处理？",
+    "告警没绑接收人也没值班群和升级路径，按规范能直接上线吗？",
+    "分区任务重跑后指标口径变了，指标字典和下游通知要怎么同步更新？",
+    "给数仓事实表搭监控看板时，成功率和延迟的日志字段该怎么梳理采集？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d6805a83922fcac67036be2f98b4b6b8edf55f934012aadeb4733eb681a8cdcc",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:18.415Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

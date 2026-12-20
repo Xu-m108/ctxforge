@@ -1,0 +1,37 @@
+{
+  "skillId": "production-rollback",
+  "categoryName": "运维与故障",
+  "split": "test",
+  "bodyHash": "sha256:9bd1732f5f7281dc3842fa06cde9f4b6601b91fdf7395edd30bb66d160d98d88",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "帮我把服务退回上个稳定版本前先核对下监控和备份",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "生产 rollback 前帮我看下 SLO 和告警阈值，确认 backup 和权限没问题",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文名词（cross-lingual，中英混合，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:39.794Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

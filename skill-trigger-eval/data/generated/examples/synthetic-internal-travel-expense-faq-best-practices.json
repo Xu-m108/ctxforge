@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-travel-expense-faq-best-practices",
+  "bodyHash": "sha256:9df74c77f48f202577399d4fa6c60c3e8d29e09e8ca1cd7df16658319c110bf8",
+  "examples": [
+    "帮我收集差旅报销使用中最常被问的问题和报错，按场景分类整理成 FAQ。",
+    "报销问答里每个问题除了原因，还要写推荐做法、示例和可执行检查步骤吗？",
+    "How can I document the travel reimbursement FAQ's best practices, common pitfalls, and when each tip does not apply?",
+    "差旅报销常见问答怎么定期更新，更新时间、维护人和过期条目的下线规则怎么定？",
+    "整理报销最佳实践清单时，权限、安全和性能方面的注意事项分别要写什么？",
+    "有同事把差旅报销某个特殊场景的做法当成通用经验，FAQ 里怎么补限制条件和替代方案？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:de1b1bf649b4a666a4dc2f2fa4aa3b4101e761ee49bbc329267d457940a9c238",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.459Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

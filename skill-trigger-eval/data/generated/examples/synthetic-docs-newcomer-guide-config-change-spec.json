@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-newcomer-guide-config-change-spec",
+  "bodyHash": "sha256:b3181dcdb2d1525b47b37028c94238e31ae74f9d3c9d205a0e80b3aa08e8edd4",
+  "examples": [
+    "改生产配置前，当前配置基线、字段含义、依赖方和变更原因要记录到什么程度？旧配置怎么备份？",
+    "测试环境改完配置后，正常路径、异常分支、权限边界和兼容性分别该怎么验证？",
+    "提交配置变更评审时，差异对比、影响范围、回退步骤和生效时间要怎么写清楚？",
+    "共享配置项下游依赖还没确认，能不能先改起来？批量推送前要核对哪些关键业务流？",
+    "配置在变更窗口里分步生效时出现异常，怎么按回退步骤恢复并更新配置台账？",
+    "After the new config takes effect, which key business flows should I verify, and what should I update in the ledger?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b8fab9b55bf346c0a9f17f6e4c7ae812b78d5a481428db6db3a16b437d21eef9",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:51.152Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

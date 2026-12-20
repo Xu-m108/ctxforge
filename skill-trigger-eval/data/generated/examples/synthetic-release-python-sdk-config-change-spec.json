@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-python-sdk-config-change-spec",
+  "bodyHash": "sha256:b18aa2e794e66c1c91bfbea74feb2ff333c81c6c2b951dafc3372d73e9bb0282",
+  "examples": [
+    "我要变更Python SDK的配置，能帮我先整理当前配置基线和依赖方，并导出旧配置快照吗？",
+    "发布前帮我在预发环境验证Python SDK配置的正常路径、异常分支和权限边界，并检查兼容性。",
+    "Draft Python SDK config review with diff and rollback steps?",
+    "帮我核对Python SDK配置变更的变更单、发布窗口、stable/canary通道和制品签名。",
+    "生产配置修改后怎么小步保存并观察灰度生效？异常时按回退步骤恢复并更新配置台账。",
+    "共享配置项变更前要确认哪些下游依赖？发布窗口外做生产变更需要提前审批并确认回滚点吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ebd621cc7aec14ba11e43f4e90cf918b11e17dcf7a6e96ced26de65ab8dc5aa5",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:32.211Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-membership-benefit-config-change-spec",
+  "bodyHash": "sha256:2f34f08bee267fa7be10ad899c2a65f43609ca3b3645bb6c5df648bfd2ba85cd",
+  "examples": [
+    "会员权益方案的开关要改，改之前怎么备份旧配置并记录当前基线？",
+    "我想先在预发环境验证会员权益方案的字段变更，正常路径和异常分支都要测哪些？",
+    "提交会员权益方案配置变更评审时，差异对比、影响范围和回退步骤怎么准备？",
+    "变更窗口里会员权益方案配置保存后要观察多久，出现异常怎么按回退步骤恢复？",
+    "共享配置项改动会影响下游依赖，会员权益方案这边要怎么确认兼容性？",
+    "What should a membership benefits config change review include before we flip the production switch?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5f3b3c82ece540f87f28731c3d8a37dcebf35f6f0bbcab17d6105da00cb678c4",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:48.421Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

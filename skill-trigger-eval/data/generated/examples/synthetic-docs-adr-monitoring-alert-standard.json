@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-adr-monitoring-alert-standard",
+  "bodyHash": "sha256:916bb4788799dd142d991b1b72fd4f97bbb5146842fd99a172c91533ffeee81d",
+  "examples": [
+    "帮我梳理需要观测的核心业务指标和日志字段，包括成功率、延迟、饱和度和业务量。",
+    "配置告警规则时把阈值、持续时间和分级设好，再加抑制规则避免噪声。",
+    "这几条告警还没绑定接收人和值班群，先把升级路径和排查手册链接补上。",
+    "做一次模拟触发，确认告警能送达、内容可读，而且值班同学知道怎么处理。",
+    "最近误报有点多，帮我复盘误报率和漏报情况，再调整阈值和抑制规则。",
+    "Verify alert delivery and runbook links with a simulated trigger before going live."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0e252851ca02b806fc880b0e74f1017be39e9e3974aaf76803cd05de0e9c6fc3",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:35.526Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

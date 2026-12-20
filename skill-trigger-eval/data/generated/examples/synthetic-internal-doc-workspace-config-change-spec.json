@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-doc-workspace-config-change-spec",
+  "bodyHash": "sha256:95dd886111a81c3e5d226603dd2a8bedac3219edb2d62a435dd1ba12dfea3186",
+  "examples": [
+    "我要改文档协作空间的生产开关配置，改之前要记录哪些当前配置基线和旧值备份？",
+    "这个配置项有下游依赖方，变更评审材料里差异对比和影响范围怎么准备？",
+    "测试环境验证配置时，正常路径、异常分支和权限边界都要覆盖吗？",
+    "配置在变更窗口小步保存后怎么观察灰度生效，出问题按回退步骤怎么恢复？",
+    "Review this production config change for the document collaboration space, with rollback steps and config ledger.",
+    "变更完成后配置台账要更新哪些内容，未验证前能不能批量推送？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:80e89c40e7bd4bb94b8eeccf165383213c035e93fa79ea8c9b5675936a01a791",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:23.581Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

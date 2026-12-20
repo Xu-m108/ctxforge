@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-push-service-review-acceptance-spec",
+  "bodyHash": "sha256:8a884a8ed67d4ff180724f6acc8fcf396b92a67efcd41dabc1ca7b36bf12e17c",
+  "examples": [
+    "消息推送服务上线前，请按验收标准逐项核对，并记录结论、待办、负责人和截止时间。",
+    "评审未通过或者关键待办还没关闭，能不能进入下一阶段？请按规范说明该怎么处理。",
+    "Draft message push service review checklist with evidence.",
+    "这个消息推送服务的缺陷要按缺陷分级与提交规范来写，帮我补上环境、前置条件、复现步骤、实际结果和预期结果。",
+    "消息推送服务评审记录归档后，按约定周期复盘实际效果并补充遗留项，帮我列个复盘检查项。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5a04cb37099f4dde273e715b0033f7f35121b20049dc4ca794fd7ff6bae50e65",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:44.844Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

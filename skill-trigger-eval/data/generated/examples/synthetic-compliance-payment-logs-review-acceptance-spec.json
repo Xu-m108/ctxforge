@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-payment-logs-review-acceptance-spec",
+  "bodyHash": "sha256:97e2e7cc0fc73b8a445c48f33265eb0f53e295610702f58c6d3c642c026b0e5f",
+  "examples": [
+    "支付交易日志评审前，评审材料里除了目标、范围、方案，还要放哪些检查项和测试证据？",
+    "支付交易日志验收会上，检查项没逐项核对完，结论和待办该怎么记？责任人和截止时间要写吗？",
+    "评审通过后签字确认和归档记录具体怎么做，后续复盘要补哪些遗留项？",
+    "把生产支付交易日志复制到测试环境做验收证据可以吗？需要先做脱敏和审批吗？",
+    "第三方供应商评估和等保测评材料在支付交易日志评审验收中要怎么准备？审计日志和权限留痕要查哪些？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:73524af886b7d588a6115d17414cf141c7a5077443e11de75535da7b4b56d624",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:42.922Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:137"
+      ]
+    },
+    "warning": null
+  }
+}

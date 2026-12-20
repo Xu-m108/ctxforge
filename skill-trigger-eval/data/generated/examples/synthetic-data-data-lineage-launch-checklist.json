@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-lineage-launch-checklist",
+  "bodyHash": "sha256:69982e12b9ba7eb49c17b1a6cb5d5cd85880563d32aba976d5232ef4afdc78eb",
+  "examples": [
+    "帮我列出数据血缘图谱上线前检查项，并逐项标注负责人和结论，未通过项建整改跟踪。",
+    "Run the final data lineage graph go-live checklist review and keep the record.",
+    "灰度环境做完冒烟验证后，帮我确认数据血缘图谱的核心指标、日志和告警都正常再发布。",
+    "这次数据血缘图谱上线检查项没通过，帮我建整改跟踪，并确认临时豁免要不要审批记录。",
+    "上线后帮我把数据血缘图谱的检查清单留存为变更证据，并标好异常时的回滚点。",
+    "指标口径变更后，帮我同步更新指标字典和下游通知，避免同名指标的计算方式不一致。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:15881f62ed874baca7e8bd8b6183f879f867e061faa42ef7100fc1bef18d49af",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:02.643Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

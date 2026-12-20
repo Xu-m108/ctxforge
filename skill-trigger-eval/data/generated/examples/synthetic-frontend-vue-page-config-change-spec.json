@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-vue-page-config-change-spec",
+  "bodyHash": "sha256:3b5392fa8696a7ec80a3ca79b797522b43231aaff9c87809f56e1fa02f805d0c",
+  "examples": [
+    "我准备改一个 Vue 页面的生产配置，先帮我把当前配置基线、字段含义和依赖方整理出来，并导出旧配置快照。",
+    "共享配置项要变更，帮我确认下游依赖方，并准备差异对比和回退步骤给变更评审用。",
+    "Vue 页面配置在预发环境验证时，除了正常路径还要覆盖哪些异常分支、权限边界和兼容性检查？",
+    "Help draft a Vue page config change review with impact scope, rollback steps, and rollout time.",
+    "变更窗口里怎么小步保存、观察灰度生效？完成后配置台账和关键业务流核对怎么做？",
+    "前端代码、日志和埋点里能写敏感信息吗？接口鉴权是不是必须在服务端完成？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:56ba1fc06798226f799d516863a6cdf5795aa94de478d8c69b61efa655dfc1e6",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:20.667Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

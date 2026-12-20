@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-cache-layer-troubleshooting-guide",
+  "bodyHash": "sha256:0a664886d361276faead95e8bfcbc3d21d4191f2fbc6450c7bc903abdba584f9",
+  "examples": [
+    "缓存层出故障了，帮我先梳理故障现象、错误码、发生时间和影响范围，再确认最近变更。",
+    "线上缓存层报错，帮我按症状到可能原因列排查假设，并逐项验证监控指标、日志和链路。",
+    "缓存层定位到根因后，最小化修复或隔离、回滚降级按预案操作，时间线怎么记录？",
+    "缓存层修复后怎么验证核心指标恢复、观察多久一个监控周期，并输出故障排查记录和根因改进项？",
+    "缓存层生产环境高风险操作要双人复核并记录每步时间点吗？新增字段或接口怎么保持向后兼容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7a66e2ccffa45a6d519cc064c236c8607c3c191b2f613dd2b2c95b52c0454c0c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:12.858Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:128"
+      ]
+    },
+    "warning": null
+  }
+}

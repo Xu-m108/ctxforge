@@ -1,0 +1,37 @@
+{
+  "skillId": "api-test-automation",
+  "categoryName": "测试与质量",
+  "split": "test",
+  "bodyHash": "sha256:34029f8b50edf08e5f565c7f8981661c463bb05b0206e0e8df23be216e17bbb5",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "帮我把后端接口的自动化测试流程理一遍，最后出一份测试报告？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "后端 API 自动化测试想按团队规范来，先 smoke test 再 regression，最后出 test report，怎么安排？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:54:49.061Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

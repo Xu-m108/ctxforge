@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-user-privacy-data-backup-recovery",
+  "bodyHash": "sha256:0f960ffad329e2f9b4816083af818d01b77f1204b422d86de8b024c38a65ec00",
+  "examples": [
+    "我们准备给用户隐私数据做备份，怎么确定数据范围、保留周期和 RPO/RTO 目标？",
+    "配置全量/增量备份任务和成功告警时，需要设置哪些检查项并定期校验备份文件完整性？",
+    "在隔离环境做一次用户隐私数据恢复演练，需要记录哪些恢复耗时、数据一致性校验和失败处理内容？",
+    "恢复备份前怎么确认目标环境和覆盖范围，避免用旧备份覆盖生产新数据？",
+    "生产数据要复制到测试环境排查问题，脱敏和审批流程怎么走才合规？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f665f42727c4d836ef856361bc2285f6d77d0df09c7ddd27bafa2f361fc4b518",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:37.586Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:125"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "skillId": "vendor-compliance-review",
+  "categoryName": "合规与安全",
+  "split": "dev",
+  "bodyHash": "sha256:fcbd89fce2482e72cfba552dda83450948ca4171c82e3deff62978a80443029c",
+  "slotBType": "english",
+  "slotBLang": "en",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "买云服务器前要怎么对供应商做合规审查，需要准备哪些材料和评估表？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "english",
+      "lang": "en",
+      "text": "What steps and materials are needed to review a cloud vendor's compliance before purchasing cloud servers?",
+      "spec": {
+        "type": "english",
+        "lang": "en",
+        "instruction": "B：一条自然的英文用户请求，用英文询问正文所描述的流程/做法（english，纯英文，8–30 个英文单词，不要出现中文）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:40.767Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

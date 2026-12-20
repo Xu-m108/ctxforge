@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-message-queue-config-change-spec",
+  "bodyHash": "sha256:12e3d4b2f0aa1f7d1eedc304a996abf06407daea8f4f3a2dc109b8f5ae8cbb7d",
+  "examples": [
+    "帮我在预发环境验证消息队列配置变更的异常分支和权限边界，并把差异对比和回退步骤附到评审里。",
+    "Check timeout, retry, and idempotency in the message queue config diff?",
+    "配置变更窗口里小步保存消息队列配置后，怎么核对关键业务流并更新配置台账？",
+    "消息队列新增字段要保持向后兼容，遇到破坏性变更时版本升级和迁移计划该怎么走？",
+    "改共享消息队列配置项前，怎么确认下游依赖并在生效后观察异常回退？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fcf16afe70a37ba51d951f0e42e9af36fe3c0b234a75493d717add90f912458f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:11.533Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

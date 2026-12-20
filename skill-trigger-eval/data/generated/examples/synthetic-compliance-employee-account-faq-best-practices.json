@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-employee-account-faq-best-practices",
+  "bodyHash": "sha256:a662f1261809ead12f02877f0b0b66d5b8caab500da6cdb3c43ea5f0a8a77ddd",
+  "examples": [
+    "员工账号常见问题里，最小权限和职责分离的推荐做法能按场景整理成检查清单吗？",
+    "新员工账号开通的审批留痕有哪些易错点？帮我补个反例和检查步骤。",
+    "员工账号FAQ里生产数据复制到测试环境的边界情况怎么写？要脱敏和审批。",
+    "帮我核对员工账号最佳实践清单中的过期问答和版本链接，并标注维护人。",
+    "Can you add masking and audit-log notes to the account FAQ?",
+    "员工账号FAQ的权限/安全注意事项里，怎么链接第三方供应商评估表和安全事件上报流程？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d33629fa41d9063df7005369b7a87e38b3a361522b012623fcbc68abe7922ff1",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:08.752Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

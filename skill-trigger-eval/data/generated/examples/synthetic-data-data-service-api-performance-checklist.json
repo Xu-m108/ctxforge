@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-data-service-api-performance-checklist",
+  "bodyHash": "sha256:1b18a06903c988b107261c99cd61e9449bc04a92e5ddb8b48d75f109989c4f1e",
+  "examples": [
+    "数据服务 API 做性能优化前，怎么按延迟P95/P99、吞吐、资源占用和错误率采集基线和压测数据？",
+    "数据服务 API 慢查询和链路追踪都显示有瓶颈，怎么用火焰图定位并按收益/成本排优化项？",
+    "数据服务 API 的优化还没基线和压测数据，能不能先改代码或配置再上线？",
+    "数据服务 API 口径变更后，怎么更新指标字典并通知下游，避免同名指标多种计算方式？",
+    "数据平台做数据服务 API 性能优化时，缓存命中率、容量评估、冷热分层和权限分级要怎么一起看？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a78779a32923ec17be690c4789baa5948e44118e5184ef04054f6d276c285462",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:04.339Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:146"
+      ]
+    },
+    "warning": null
+  }
+}

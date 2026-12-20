@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-user-research-report-monitoring-alert-standard",
+  "bodyHash": "sha256:a80e546fcf324bb57945432370a202d58f41c797eb59ebcb26aa9fe885bd4011",
+  "examples": [
+    "给用户调研报告配监控告警，成功率、延迟、饱和度和业务量这些核心指标怎么选？",
+    "告警阈值、持续时间和分级怎么设，才能避免夜间被噪声告警吵醒？",
+    "告警接收人、值班群和升级路径怎么绑，告警说明里要放排查入口吗？",
+    "怎么模拟触发验证告警可达、可读、可处理，误报和漏报多久复盘一次？",
+    "关键告警没有接收人或者排查链接，能不能先上线再补？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c2a78d5f05b710915634c467db794b41a6957a61af6898389321bf3ceddf8ebf",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:18.523Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:150"
+      ]
+    },
+    "warning": null
+  }
+}

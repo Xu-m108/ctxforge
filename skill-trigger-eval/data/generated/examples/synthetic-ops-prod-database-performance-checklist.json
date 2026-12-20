@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-prod-database-performance-checklist",
+  "bodyHash": "sha256:365379d3a7df08bb045a048599c9943da95c048c6930387e9dc4826ba6178f9e",
+  "examples": [
+    "做生产数据库性能优化时，慢查询和火焰图都看过了，接下来怎么按收益/成本给优化项排序？",
+    "Confirm P95/P99 and rollback plan before prod DB tuning?",
+    "生产数据库性能优化变更窗口前，值班交接和升级路径要找谁确认？",
+    "生产数据库容量评估和副本调整后，检查表要求怎么做备份恢复演练？",
+    "优化上线后核心链路回归要盯哪些 SLO 和告警阈值，日志检索怎么配合根因分析？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0da550947fd76412d15d634420bd4785d5dadbbb887857b4a425b3b5b002964d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:01.983Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

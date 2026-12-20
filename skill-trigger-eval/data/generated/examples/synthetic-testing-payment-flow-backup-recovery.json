@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-payment-flow-backup-recovery",
+  "bodyHash": "sha256:af1f87f5afe6ff42fefaa3fdc7cead816d2148077ff5af8890453bc6acf33cf7",
+  "examples": [
+    "帮我给支付核心链路配一下全量/增量备份任务和成功告警，还要定期做完整性校验。",
+    "支付核心链路做恢复演练时，隔离环境里要记录哪些东西，恢复耗时和一致性校验怎么留痕？",
+    "支付核心链路的备份保留周期、RPO/RTO目标、加密和访问权限，我该怎么梳理确认？",
+    "Check payment core link backup integrity & readability?",
+    "备份或恢复策略变更后，需要更新预案并通知相关方，演练结果和问题项怎么归档跟踪？",
+    "恢复支付核心链路数据前，怎么确认目标环境和覆盖范围，避免旧备份把生产新数据盖掉？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b73f726fd7b142b9e9d75f64592d7c9ef2864b6c7cbde1c19a45f1109146ecfd",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:32.803Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-ops-k8s-cluster-troubleshooting-guide",
+  "categoryName": "运维与故障",
+  "split": "test",
+  "bodyHash": "sha256:a6751007cbd7ae91d2b8ab731207bf22cd905958a2a083978f9b97203ad85db1",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "Kubernetes 集群出故障，想按故障排查的思路理清现象和根因。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "Kubernetes 集群告警后，帮我按症状列可能原因，做 RCA 并记录时间线。",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:43.739Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

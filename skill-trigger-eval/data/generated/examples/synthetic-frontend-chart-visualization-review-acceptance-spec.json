@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-frontend-chart-visualization-review-acceptance-spec",
+  "bodyHash": "sha256:62468ed0d39993c0694c5621761d6a8d0d64c1339ede1e6eaeb00a74f524be0e",
+  "examples": [
+    "评审会上要逐项核对哪些检查项和验收标准？结论、待办、负责人和截止时间怎么记录？",
+    "图表可视化上线前的评审记录需要签字确认吗？结论、责任人和时间点要怎么归档留存？",
+    "图表组件的Props/State副作用、i18n和埋点参数里有没有敏感信息？验收时按什么检查项去查？",
+    "图表可视化评审还有关键待办没关闭，能不能先进入下一阶段？复核和签字确认怎么走？",
+    "图表可视化评审前，我要准备哪些评审材料和检查项才能过验收？",
+    "图表可视化评审会上，怎么逐项核对验收标准并记录结论、待办和负责人？",
+    "评审没通过或者关键待办还没关闭，能不能直接进入下一阶段？",
+    "What checklist and test evidence do I need for 图表可视化验收?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6c3c76a51a3fdbae1f31c22c8385ebde037834527a806078834ac2c8fc1e1cf7",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:53.357Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:158",
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-image-registry-standard-process",
+  "bodyHash": "sha256:1519437ae40f7c17a76d48b5bb078b0ae9fa5e0e4af46c042945a4e5d1843246",
+  "examples": [
+    "镜像仓库变更窗口前帮我确认前置校验和权限检查项，别跳过校验就直接执行关键步骤。",
+    "镜像仓库操作遇到超时或数据不一致的异常分支时，兜底步骤怎么走、该升级给哪位负责人？",
+    "帮我核对镜像仓库的容量、副本和备份恢复演练记录，完成后通知相关方并归档到工单。",
+    "For the container image registry SOP, what pre-checks are needed before the change window, and how do I escalate?",
+    "值班交接时怎么确认镜像仓库的告警阈值、监控指标和日志检索范围，并做好操作留痕？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8c3527a63fe4153497393bf8cc9c33c52cb86203baf7bf9d0c3dd9cd5e9fdd7b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:08.948Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

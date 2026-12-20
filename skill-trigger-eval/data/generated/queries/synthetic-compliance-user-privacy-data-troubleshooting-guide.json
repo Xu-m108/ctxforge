@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-compliance-user-privacy-data-troubleshooting-guide",
+  "categoryName": "合规与安全",
+  "split": "dev",
+  "bodyHash": "sha256:09be2c0597f1294d7ed5d5b7f8b80e2d3b48052cbb52f381a319d8abb24d1dec",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "用户隐私数据出故障时该怎么排查，先看日志还是先确认影响范围？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "用户隐私数据故障排查手册里，遇到错误码和监控指标异常时，怎么按症状到根因做 RCA 并记录时间线？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:48.004Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

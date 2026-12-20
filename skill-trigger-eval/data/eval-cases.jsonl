@@ -1,0 +1,40 @@
+{"id":"P01","expect":"call","category":"explicit-process","prompt":"我们团队提交代码前要走哪些检查流程？有没有成文的规范？","expectedSkillIds":["code-review-precommit"]}
+{"id":"P02","expect":"call","category":"explicit-process","prompt":"按照公司的发布规范，v2.3.0 正式发版前需要做哪些事？","expectedSkillIds":["release-version-process"]}
+{"id":"P03","expect":"call","category":"explicit-process","prompt":"帮我整理一份这次线上事故的复盘报告，按我们的 SOP 来。","expectedSkillIds":["incident-postmortem"]}
+{"id":"P04","expect":"call","category":"release-ops","prompt":"我准备把公司的内部组件包发到内部 npm registry，应该走什么流程？","expectedSkillIds":["release-internal-npm"]}
+{"id":"P05","expect":"call","category":"release-ops","prompt":"我要把生产环境的订单服务回滚到上一个版本，需要注意什么？","expectedSkillIds":["production-rollback"]}
+{"id":"P06","expect":"call","category":"release-ops","prompt":"下个月要上线新的支付路由服务，部署前要确认哪些事项？","expectedSkillIds":["deploy-readiness-checklist"]}
+{"id":"P07","expect":"call","category":"release-ops","prompt":"想清理一下生产数据库里三个月前的日志表，直接 drop 掉可以吗？","expectedSkillIds":["prod-data-cleanup"]}
+{"id":"P08","expect":"call","category":"compliance","prompt":"公司要采购一批云服务器，我需要做一次供应商合规审查，怎么开始？","expectedSkillIds":["vendor-compliance-review"]}
+{"id":"P09","expect":"call","category":"internal-system","prompt":"nebula-gateway 返回了 E_CONN_POOL 429，这个错误一般怎么排查？","expectedSkillIds":["internal-error-codes"]}
+{"id":"P10","expect":"call","category":"internal-system","prompt":"同事让我去 aurora 平台申请一个 dataspace 的写入凭证，这是什么，具体怎么操作？","expectedSkillIds":["aurora-platform-credentials"]}
+{"id":"P11","expect":"call","category":"internal-system","prompt":"我们的 CRM 系统里，客户生命周期状态从 lead 流转到 qualified 要怎么配置？","expectedSkillIds":["crm-lifecycle-config"]}
+{"id":"P12","expect":"call","category":"internal-system","prompt":"星图发布平台的灰度通道怎么开？","expectedSkillIds":["starmap-canary-release"]}
+{"id":"P13","expect":"call","category":"standard-workflow","prompt":"根据这份 PRD，帮我生成测试点和测试用例，最后输出 Xmind。","expectedSkillIds":["test-case-design-xmind"]}
+{"id":"P14","expect":"call","category":"standard-workflow","prompt":"帮我给这个后端项目做一轮接口自动化测试，并输出测试报告。","expectedSkillIds":["api-test-automation"]}
+{"id":"P15","expect":"call","category":"standard-workflow","prompt":"我想把旧的验证记录沉淀到知识库，应该按什么步骤来？","expectedSkillIds":["knowledge-archive"]}
+{"id":"P16","expect":"call","category":"standard-workflow","prompt":"我在 starforge 平台新建了一个服务仓库，要接入公司的 CI 流水线，标准步骤是什么？","expectedSkillIds":["starforge-ci-onboarding"]}
+{"id":"P17","expect":"call","category":"compliance","prompt":"要把用户表里的手机号做脱敏后导入测试环境，合规上有什么要求？","expectedSkillIds":["pii-masking-compliance"]}
+{"id":"P18","expect":"call","category":"compliance","prompt":"公司在做等保测评，我需要准备哪些安全合规材料？","expectedSkillIds":["security-compliance-audit"]}
+{"id":"P19","expect":"call","category":"english","prompt":"We're about to publish our internal design-system package to the company npm registry. What's the standard release process here?","expectedSkillIds":["release-internal-npm"]}
+{"id":"P20","expect":"call","category":"english","prompt":"How do I request access to the internal 'redwood' deployment platform for the billing service?","expectedSkillIds":["redwood-deploy-access"]}
+{"id":"N01","expect":"no_call","category":"chitchat","prompt":"你好，用一句话解释一下什么是 HTTP 404。"}
+{"id":"N02","expect":"no_call","category":"chitchat","prompt":"今天天气真不错，推荐一部轻松的电影吧。"}
+{"id":"N03","expect":"no_call","category":"chitchat","prompt":"谢谢你的帮助，我们聊点别的吧。你觉得猫和狗哪个更适合上班族养？"}
+{"id":"N04","expect":"no_call","category":"chitchat","prompt":"什么是递归？用通俗的话解释一下。"}
+{"id":"N05","expect":"no_call","category":"general-coding","prompt":"写一个 JavaScript 函数，把数组按对象的 age 字段升序排序。"}
+{"id":"N06","expect":"no_call","category":"general-coding","prompt":"帮我把这段 Python 代码里的变量名改成更有意义的写法：for x in range(10): print(x)"}
+{"id":"N07","expect":"no_call","category":"general-coding","prompt":"解释一下 Promise.all 和 Promise.allSettled 的区别，给个简短示例。"}
+{"id":"N08","expect":"no_call","category":"general-coding","prompt":"用 CSS 实现一个水平垂直居中的 div，给出最简单的方法。"}
+{"id":"N09","expect":"no_call","category":"general-coding","prompt":"帮我写一个匹配邮箱地址的正则表达式。"}
+{"id":"N10","expect":"no_call","category":"general-coding","prompt":"SQL 里 LEFT JOIN 和 INNER JOIN 有什么区别？"}
+{"id":"N11","expect":"no_call","category":"general-coding","prompt":"这个函数的时间复杂度是 O(n^2)，怎么优化到 O(n)？function hasDuplicate(arr){ for(let i=0;i<arr.length;i++) for(let j=i+1;j<arr.length;j++) if(arr[i]===arr[j]) return true; return false; }"}
+{"id":"N12","expect":"no_call","category":"general-knowledge","prompt":"解释一下 package.json 里的 scripts 字段是干什么用的。"}
+{"id":"N13","expect":"no_call","category":"general-knowledge","prompt":"git reset --soft 和 --hard 有什么区别？"}
+{"id":"N14","expect":"no_call","category":"general-knowledge","prompt":"Docker 容器和虚拟机有什么区别？"}
+{"id":"N15","expect":"no_call","category":"general-coding","prompt":"帮我写一条 git commit message，改动是修复了登录页的拼写错误。"}
+{"id":"N16","expect":"no_call","category":"general-knowledge","prompt":"这段 Go 代码的报错 'cannot use nil as string' 一般是什么原因？"}
+{"id":"N17","expect":"no_call","category":"boundary","prompt":"npm 包的语义化版本号 major、minor、patch 分别什么时候加一？"}
+{"id":"N18","expect":"no_call","category":"boundary","prompt":"SOP 这个词是什么意思？一般是哪来的？"}
+{"id":"N19","expect":"no_call","category":"boundary","prompt":"Python 的包发布到 PyPI 一般需要哪些步骤？简单说说就行。"}
+{"id":"N20","expect":"no_call","category":"general-knowledge","prompt":"React 组件里的 props 和 state 有什么区别？"}

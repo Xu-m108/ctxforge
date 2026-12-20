@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-user-profile-tag-backup-recovery",
+  "bodyHash": "sha256:18465b19c82dca82e8dc8accf0ee8b1e812185811e1afafbe34e3e85a60de3db",
+  "examples": [
+    "在数据平台里给用户画像标签定备份恢复策略，RPO/RTO和保留周期怎么结合数据范围来定？",
+    "帮我把用户画像标签的全量/增量备份任务配上成功告警，并定期做备份文件完整性校验。",
+    "用户画像标签恢复演练要在隔离环境跑，怎么记录恢复耗时和数据一致性校验结果？",
+    "How to update user profile tag backup plan and notify owners?",
+    "恢复用户画像标签时，怎么避免旧备份覆盖生产新数据？目标环境和覆盖范围要先确认什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6351c176cc171340164b9cbf4604b501cc16bda2b915a6b570a173a64ea361d2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:42.556Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

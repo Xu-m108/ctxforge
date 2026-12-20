@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-growth-experiment-performance-checklist",
+  "bodyHash": "sha256:81d68f68b164cf20f1c1e57a3d8022cf94793c4ee8ae5c96a21d180da69db092",
+  "examples": [
+    "增长实验要做性能优化，延迟、吞吐和错误率的基线与压测数据该怎么采集？",
+    "怎么用火焰图、慢查询和链路追踪定位增长实验的性能瓶颈，并按收益成本排优化项？",
+    "增长实验优化前没有基线压测数据能直接上线吗，应该先补哪些性能评估？",
+    "性能优化改完后怎么确认功能正确性和可观测性没下降，并回归核心链路？",
+    "增长实验性能优化完成后，优化前后对比、容量结论和遗留风险要记录哪些内容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6da449dd34e68bc1eab53e7dd1fdbd33a544658dd9a80ab41c9dfb4c36f1b099",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:53.280Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:126"
+      ]
+    },
+    "warning": null
+  }
+}

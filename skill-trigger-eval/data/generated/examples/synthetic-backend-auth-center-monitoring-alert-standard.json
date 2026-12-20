@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-auth-center-monitoring-alert-standard",
+  "bodyHash": "sha256:abe32ed67a1bff831eabde3de25e957f600731bbc888806fbd408a5e36f2119b",
+  "examples": [
+    "鉴权中心的告警规则怎么设阈值、持续时间和分级，才能避免噪声并配置好抑制规则？",
+    "怎么给鉴权中心的告警绑定接收人、值班群和升级路径，再补上告警说明和排查手册链接？",
+    "How do I simulate Auth Center alerts and review false positives and misses afterward?",
+    "鉴权中心新增接口字段时怎么保证向后兼容，破坏性变更要走什么版本升级和迁移计划？",
+    "排查鉴权中心超时重试、限流降级和熔断相关的告警噪声时，该结合哪些日志字段和链路追踪信息？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ed888681ec111a2d0c2bb778d5767ebbfedcfd2fb18a264f76011b3dac33f2e3",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:26.119Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

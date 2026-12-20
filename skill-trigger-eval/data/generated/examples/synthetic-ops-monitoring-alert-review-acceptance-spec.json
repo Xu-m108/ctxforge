@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-monitoring-alert-review-acceptance-spec",
+  "bodyHash": "sha256:1d3b0c0707a993843e5de163527d6297df15aca77bbcd4676a54de7d9e9b412e",
+  "examples": [
+    "我们这周的监控告警评审还缺材料，能按评审与验收规范帮我列一下SLO、告警阈值、检查项和测试证据清单吗？",
+    "告警阈值整改待办还没关闭时，是不是不能进入下一阶段？按规范要怎么确认？",
+    "验收单签字确认前，帮我复核一下评审记录里的结论、负责人和截止时间有没有漏项？",
+    "我们要归档评审与验收记录并安排复盘，帮我整理需要包含的检查项、待办和遗留项？",
+    "生产环境调整告警阈值前，怎么确认权限、影响范围以及备份回滚方案？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fac86272569e9dfd0373115e48da2881e2d2a95abd2b6d6e1bdfc9bf8cbd2ce9",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:10.158Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:139"
+      ]
+    },
+    "warning": null
+  }
+}

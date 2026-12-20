@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-user-journey-map-standard-process",
+  "bodyHash": "sha256:67357af0aa6c86cd48d1658e31382079fc2dd0061e73cd0c9a6e678d36bb79d9",
+  "examples": [
+    "我要按标准操作流程梳理用户旅程地图的输入、输出和参与角色，应该先记录哪些对象或编号？",
+    "执行用户旅程地图关键步骤前需要做哪些前置校验和权限确认，每一步结果怎么保存？",
+    "用户旅程地图操作遇到重复提交或数据不一致，异常分支该怎么兜底、什么时候升级给负责人？",
+    "做完用户旅程地图流程后，怎么核对输出结果并把操作记录归档到工单里？",
+    "用户旅程地图操作超时这种异常分支，SOP 里规定的兜底和升级路径是什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:377876e6e1da557fcd03151d7e3a5a2e5b3b291814b64c2914db32d372668c71",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:31.353Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:129"
+      ]
+    },
+    "warning": null
+  }
+}

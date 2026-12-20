@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-image-registry-launch-checklist",
+  "bodyHash": "sha256:d473043bf5b4a13435850704d640a2319db1104be7783f3ecb722296d58f8eb7",
+  "examples": [
+    "我们容器镜像仓库这周要上线，帮我梳理一份上线检查清单，把版本差异、容量、权限、监控告警和回滚点都列出来，并标好负责人和通过标准。",
+    "上线前检查项里有没通过的，能不能先带风险发布？临时豁免需要谁审批，记录怎么留？",
+    "Can we review the container image registry launch checklist first—versions, capacity, permissions, and rollback points?",
+    "变更窗口内要先按 Checklist 复核再发布，发布完还要检查哪些核心链路并留存检查记录？",
+    "预发环境冒烟验证要确认哪些 SLO、告警阈值和日志检索？灰度发布前监控告警和回滚点怎么设？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ab004eda60d282d9b074a2dda8015a325f9e18986614ebc79525073796faaaf3",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:11.805Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-mobile-app-review-acceptance-spec",
+  "bodyHash": "sha256:be8ddb76700ed06c74403184f7866a30dd15bf92eef8ba97f3f237a36f357717",
+  "examples": [
+    "移动端 App 评审前要准备哪些评审材料和测试证据，能帮我列个检查清单吗？",
+    "评审会上逐项核对验收标准后，结论、待办、负责人和截止时间怎么记录才规范？",
+    "整改项跟踪复核完成后，验收单签字确认和评审记录归档具体怎么操作？",
+    "缺陷描述里环境、前置条件、复现步骤、实际结果和预期结果怎么写，能给我一个移动端 App 的示例吗？",
+    "移动端 App 的冒烟测试、回归测试和自动化测试报告要包含哪些质量度量？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d59e8b6e5a0ab31eb8f80ed7b2f7fa8433d98a0e27ec7d682eb66a8ed4e1d9b0",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:07.489Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:137"
+      ]
+    },
+    "warning": null
+  }
+}

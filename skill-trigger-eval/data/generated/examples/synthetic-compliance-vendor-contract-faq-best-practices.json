@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-vendor-contract-faq-best-practices",
+  "bodyHash": "sha256:db73c0fd1fce8e1892e3b250cde64db055482ed088e94abfb08c93d8928cdc57",
+  "examples": [
+    "帮我把供应商合同最常被问到的报错和踩坑做法按场景归类，并补上原因、推荐做法和检查步骤。",
+    "Draft a vendor contract FAQ checklist covering least privilege, separation of duties, and approval audit trails.",
+    "针对个人信息保护、等保测评相关的供应商合同问题，能列出适用场景、不适用场景和反例吗？",
+    "请给供应商合同 FAQ 补上权限、安全和性能注意事项，并链接到数据安全与隐私合规手册或安全事件上报流程。",
+    "帮我核对第三方供应商评估表里的条目，看看哪些供应商合同问答过期了，要标注更新时间并下线。",
+    "FAQ 维护更新时，怎么避免把生产数据明文复制到测试环境或个人设备？需要哪些脱敏和审批步骤？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:bf4869c044c53e6d897e7ea0988558762f72c65973e56af41bf2bfe55eac71d6",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:15.454Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

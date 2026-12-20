@@ -1,0 +1,24 @@
+{
+  "skillId": "meeting-notes-template",
+  "bodyHash": "sha256:7606bef2a47a5929d7ee9c11c0b0c3d131efa78c4504e9a3bdda49c63153e67f",
+  "examples": [
+    "帮我把这次项目会的纪要按模板整理一下，行动项要写清负责人和截止时间。",
+    "会议纪要里的行动项，负责人和截止时间按什么格式记才规范？",
+    "纪要发布前需要找相关方评审吗？归档时目录索引和版本记录怎么标？",
+    "How should I record owners and due dates for action items in meeting notes?",
+    "上周那份纪要里有个链接失效了、内容也过期了，该走什么流程更新？",
+    "纪要里能直接写客户手机号和内部密码吗？示例该怎么用占位符？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:876f6a44ce1d85b4991576a786aa7a6cae1bedf73d191a71a60070055cae3cff",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:34.607Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

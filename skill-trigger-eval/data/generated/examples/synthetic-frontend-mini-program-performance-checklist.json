@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-frontend-mini-program-performance-checklist",
+  "bodyHash": "sha256:e3ff42db3b9183b5cddb0a1aea5987dcf03179804d88331bf07cdf515fdfcec9",
+  "examples": [
+    "After lazy-loading fixes, which mini program checklist items should I re-test?",
+    "火焰图、慢查询定位到瓶颈后，怎么按收益/成本给小程序性能优化项排序？",
+    "优化后回归压测吞吐上去了但错误率升高，按检查表该怎么处理？",
+    "不把敏感信息写进前端代码、日志或埋点，接口鉴权放服务端，检查表要求怎么落地？",
+    "我们小程序首屏加载有点慢，先怎么采集优化前基线和 P95 延迟数据？",
+    "上线前想把懒加载和构建产物过一遍，应该按什么步骤做回归压测并确认吞吐和延迟改善？",
+    "小程序组件里的 Props/State 和副作用写得有点乱，性能优化时哪些点要重点检查？",
+    "无障碍这块的语义化标签、键盘焦点和对比度，应该按什么标准逐项检查？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d58ade8ac17c742faceef0c6f417d94df8515229baef4af1e66ba849a4aa2600",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:38.156Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:130"
+      ]
+    },
+    "warning": null
+  }
+}

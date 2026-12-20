@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-ops-backup-storage-standard-process",
+  "bodyHash": "sha256:5da24ff098c50dc1a411fe06e265d86c3cd494f19b9d43c1aacf1290d90aa0c5",
+  "examples": [
+    "备份存储这次操作前，输入输出、参与角色和当前状态怎么梳理，需要记录哪些对象或编号？",
+    "执行备份存储流程时，前置校验和权限确认该查什么，关键步骤的结果要怎么一步步留痕？",
+    "备份存储操作遇到超时、重复提交或者权限不足，兜底步骤是什么，什么情况下该暂停并升级给负责人？",
+    "如果备份存储流程走到一半遇到从没定义过的状态，能先跳过前置校验直接往下做吗？",
+    "备份存储操作记录要写清哪些关键编号、时间和操作人，后面怎么保证结果可追溯？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b10561a8c4e3d373a9f661c1952fd7a281157dcdf91119b60c0a38dbe0df1770",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:24.635Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:126"
+      ]
+    },
+    "warning": null
+  }
+}

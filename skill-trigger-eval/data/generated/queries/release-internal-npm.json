@@ -1,0 +1,37 @@
+{
+  "skillId": "release-internal-npm",
+  "categoryName": "发布与部署",
+  "split": "test",
+  "bodyHash": "sha256:a2924afc5a27fbd19df712b78cb15ce47012d40543d30264817aae2302307f04",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "要把 design-system 发到公司内网 npm 仓库，标准流程怎么走？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "design-system 包 publish 到 internal npm registry，token 申请和审批怎么弄？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:54:42.819Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

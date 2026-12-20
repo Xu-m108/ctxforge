@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-public-api-launch-checklist",
+  "bodyHash": "sha256:94d7231ba68fef67eb5d33e560143f784c4da56e23eece8849ad5f727744eae9",
+  "examples": [
+    "帮我列一下对外API上线检查清单里版本配置差异、依赖、容量、权限、监控告警和回滚点这些检查项。",
+    "上线前逐项核对检查项时，怎么标注负责人和结论？未通过项怎么建立整改跟踪？",
+    "上线窗口内按Checklist复核后发布，完成后还要再检查核心链路并留存检查记录吗？",
+    "临时豁免没有审批记录能上线吗？检查项没全部通过或负责人没确认时该怎么办？",
+    "生产数据能明文复制到测试环境吗？确需使用时必须完成脱敏和审批吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:624081219524e9be702450f70516d78862c959f140d4423bb384c8d375e6ec83",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:08.173Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:133"
+      ]
+    },
+    "warning": null
+  }
+}

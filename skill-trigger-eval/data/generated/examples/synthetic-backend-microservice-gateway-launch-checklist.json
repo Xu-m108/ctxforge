@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-backend-microservice-gateway-launch-checklist",
+  "bodyHash": "sha256:ca39b4b44ee3b774668972b4f331cce26617b5a081b0107d3589a325a63e49de",
+  "examples": [
+    "微服务网关新增字段或接口时，REST/gRPC 契约怎么保持向后兼容？破坏性变更要走什么版本升级和迁移计划？",
+    "预发或灰度环境做完冒烟验证后，微服务网关的核心指标、日志和告警要满足什么条件才能放行？",
+    "微服务网关上线前有检查项未通过，负责人该怎么建整改跟踪？如果想临时豁免需要审批记录吗？",
+    "上线窗口内按清单复核并发布后，微服务网关核心链路异常，怎么按回滚点恢复并留存检查记录？",
+    "微服务网关这周上线，帮我按上线检查清单核对版本配置差异、依赖、容量、权限、监控告警和回滚点。",
+    "网关的 REST/gRPC 接口契约和错误码有改动，怎么核对版本兼容性，哪些检查项要负责人确认通过？",
+    "Gateway launch: retry, idempotency, circuit break, rollback?",
+    "预发或灰度环境冒烟验证后，怎么确认核心指标、日志和监控告警正常，才进上线窗口？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1a12a55c616ad423b96fcf2ff5f7c331faedcac3a8b1d854e21e626595c0f4be",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:50.227Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:145"
+      ]
+    },
+    "warning": null
+  }
+}

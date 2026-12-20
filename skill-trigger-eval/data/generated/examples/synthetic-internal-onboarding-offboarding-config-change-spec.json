@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-onboarding-offboarding-config-change-spec",
+  "bodyHash": "sha256:3be3403f0d3026f80a56909517509043dc18764301001f9c3d29d7139f7b2ea1",
+  "examples": [
+    "修改入职离职手续的生产配置前，怎么记录当前配置基线并导出旧配置快照？",
+    "配置变更评审要附差异对比、影响范围和回退步骤，生效时间怎么定？",
+    "在测试环境改完配置后，要验证哪些正常路径、异常分支和权限边界？",
+    "What steps should I follow to change a shared feature flag safely in production, including rollback?",
+    "生产配置生效后发现异常，怎么按回退步骤恢复并更新配置台账？",
+    "共享配置项改动会不会影响下游依赖方，变更前需要确认什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8db3e59a5d942728860a9e53a988a68a8c9bb45937d5707bde5349afa7829e73",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:26.446Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

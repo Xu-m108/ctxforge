@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-prd-backup-recovery",
+  "bodyHash": "sha256:b6cad8711a0a5c03ae96f8ebf57d7f5bfcd54c24be75edb8401f8b324aa4272d",
+  "examples": [
+    "我们要给 PRD 相关数据定备份策略，数据范围、保留周期和 RPO/RTO 目标应该怎么确认？",
+    "全量和增量备份任务怎么配成功告警，备份文件完整性一般多久校验一次？",
+    "我想在隔离环境演练一次 PRD 数据恢复，需要记录恢复耗时和哪些一致性校验结果？",
+    "恢复时怎么避免拿旧备份把生产里的新数据覆盖掉？",
+    "How do I set up full and incremental backups for the PRD data with encryption and a retention period?",
+    "备份策略改了以后，预案更新和演练问题归档分别要通知谁、怎么跟踪？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:bab7d719331a978d60a143efdd3eab99adbac5a549ef07dfbe5b4cd7616c52d1",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:10.468Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

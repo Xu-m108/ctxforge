@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-help-center-faq-best-practices",
+  "bodyHash": "sha256:288c3179ecf7ce54a69d005007239306b3d70da9965e31ed9cdd12b3797c333a",
+  "examples": [
+    "帮我把用户帮助中心最近被问得最多的报错按场景归类，整理成常见问题。",
+    "这条“重启后再试”的 FAQ 建议在哪些场景不适用？帮我写清限制条件和替代方案。",
+    "每条 FAQ 除了推荐做法，还要配原因说明、示例和能照着做的检查步骤，帮我补全。",
+    "帮我给这篇帮助中心问答补上最佳实践清单，以及权限、安全和性能方面的注意事项。",
+    "这季度版本更新后，哪些旧问答该标注过期或下线？帮我核对更新时间、维护人和失效链接。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6e1500b14a3734753f84a91c7c1dcfb1bff78d19fa37af4be103f5072ca8e995",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:19.115Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:157"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-docs-api-handbook-faq-best-practices",
+  "bodyHash": "sha256:465078cd45f2c0737434a08225f17591a3373d8b95d3c1ab0ad13f89eb767ed4",
+  "examples": [
+    "API 使用手册里常见报错和踩坑问题很多，怎么按场景整理成 FAQ 并给出原因和推荐做法？",
+    "写最佳实践时，怎么说明适用场景和不适用场景，避免把某个特定经验当成通用规则？",
+    "FAQ 条目怎么标注维护人、更新时间和检查步骤，并定期淘汰已经过期的问答？",
+    "用户总问同一个接口权限报错，我该怎么整理成带示例、可执行检查步骤和替代方案的条目？",
+    "API 使用手册里被问最多的报错和踩坑，怎么按使用场景分类整理？",
+    "每条 API FAQ 除了原因，还要配推荐做法、示例和检查步骤吗？",
+    "怎么把 API 最佳实践里的权限、安全和性能注意事项补全？",
+    "哪些 API 经验只能算特定场景，怎么标注限制条件和替代方案？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:04e747f720d47e8bacb36441a46d08619ecf5bc04c349aadaca192ee0b1f5ce0",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:58.479Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "length:143",
+        "length:135"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-distributed-transaction-troubleshooting-guide",
+  "bodyHash": "sha256:adfff5e4c82513af4273df1e77a0558cb8b1a45126f89bd56d977eebc35c2362",
+  "examples": [
+    "分布式事务超时重试之后出现重复扣款，帮忙根据故障排查手册梳理一下排查步骤。",
+    "先确认影响范围还是先回滚？我这边分布式事务最近变更后报错，想按规范走最小化修复。",
+    "How should I verify a gRPC interface contract change won't break idempotency during a distributed transaction incident?",
+    "生产上要重启服务隔离故障，涉及高风险操作需要双人复核，按规范该记录哪些时间点？",
+    "消息队列里的分布式事务一直不提交，想按手册定位根因并产出 RCA 和后续改进项。",
+    "新增字段会破坏向后兼容吗？想确认破坏性变更是否要走版本升级与迁移计划。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:80fa5b5e13951b098ab5cb29a996c72c5940b654a52fa96b0644cec42659b7fa",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:12.988Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

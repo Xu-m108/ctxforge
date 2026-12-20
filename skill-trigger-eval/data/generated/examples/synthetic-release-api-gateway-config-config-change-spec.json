@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-api-gateway-config-config-change-spec",
+  "bodyHash": "sha256:9d76d77539a9551cd9ee5fdef1c16e7ef956259220e3040ba01bd5912a59f1d6",
+  "examples": [
+    "我们准备改生产 API 网关配置，发布前要备份旧配置并记录当前配置基线，按规范应该怎么做？",
+    "API 网关配置在测试环境验证完后，提交变更评审要准备哪些差异对比、影响范围和回退步骤？",
+    "我们要走 canary 发布通道小步推送 API 网关配置，灰度批次和变更窗口怎么安排？",
+    "API 网关配置灰度生效后，怎么核对关键业务流并更新配置台账，避免未验证就批量推送？",
+    "发布窗口外要改生产 API 网关配置，变更审批和回滚点是不是得提前确认好？",
+    "Which semantic version tags fit API gateway config releases?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ddc31d412bfdffa10cf0520bcc62ef2f01671fb4aa1527c237bf393dfa9be973",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:35.394Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

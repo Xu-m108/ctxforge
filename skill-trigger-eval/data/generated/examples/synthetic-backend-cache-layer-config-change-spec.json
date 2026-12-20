@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-cache-layer-config-change-spec",
+  "bodyHash": "sha256:cc86065d6893700f856cfa250cf27e592ff44e1210fd4052b566fc480c9733c4",
+  "examples": [
+    "缓存层配置变更前，怎么记录当前配置基线、字段含义和依赖方并备份旧配置？",
+    "帮我整理缓存层配置变更评审材料，要包含差异对比、影响范围、回退步骤和生效时间。",
+    "预发环境改缓存层开关时，正常路径、异常分支、权限边界和兼容性分别怎么验证？",
+    "生产缓存层配置灰度生效后，怎么核对关键业务流并更新配置台账？",
+    "修改共享配置项前要确认哪些下游依赖，缓存层变更窗口异常时怎么按回退步骤恢复？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f052cab455fa353bdf6f44a5deec88c8c8f18f9ec22e5fdaae9c8e3fe3cdb240",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:10.763Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:133"
+      ]
+    },
+    "warning": null
+  }
+}

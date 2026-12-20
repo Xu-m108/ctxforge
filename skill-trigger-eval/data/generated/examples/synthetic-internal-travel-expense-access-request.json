@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-internal-travel-expense-access-request",
+  "bodyHash": "sha256:8c44aa38b6ab8656439e2c5e26c4ec76b234e576af95084c3d57f7d401dec5f1",
+  "examples": [
+    "帮同事申请差旅报销权限前，要怎么界定谁申请、谁使用、能用哪些范围、做什么用以及用到什么时候？",
+    "差旅报销权限审批通过后怎么完成授权或账号配置，要不要启用安全选项？",
+    "差旅报销权限到期前怎么评估续期，不再需要时怎么回收权限、确认令牌密钥失效？",
+    "差旅报销临时权限能借用他人账号或绕过审批吗，到期时间怎么标？",
+    "What should I include in a travel reimbursement access request, and how do I handle expiry and revocation?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fef19444792b7165e49a9c28225dd8fabf408bf5999f49fa2eb746e3ee13627a",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.456Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-monitoring-alert-backup-recovery",
+  "bodyHash": "sha256:45fcd3ec3f7208b07486ccfca2ee589ce3fc9cedd90df93b1da27df0fe3de5b9",
+  "examples": [
+    "监控告警数据的保留周期和 RPO/RTO 目标该怎么定，备份存储位置和加密权限要确认哪些？",
+    "全量/增量备份任务怎么配成功告警，备份文件完整性校验多久做一次比较合适？",
+    "恢复演练要在隔离环境里怎么走，恢复耗时和数据一致性校验结果记哪些？",
+    "Restore monitoring alerts: avoid old backup overwriting prod",
+    "备份或恢复策略变更后，除了通知相关方，演练结果和问题项怎么归档跟踪？",
+    "变更窗口里做监控告警恢复操作前，权限、影响范围和回滚方案要怎么确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:604cee6637b0f0c59ffb9520d5b5cf0e3753d1db515a6bda54d8a07d9247c50b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:09.649Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

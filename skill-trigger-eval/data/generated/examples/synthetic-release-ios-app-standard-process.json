@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-release-ios-app-standard-process",
+  "bodyHash": "sha256:c2b099075b4553514f494bf2dad3d0a593bccc3825399f7de7503a5fe2e739b2",
+  "examples": [
+    "canary 发布通道灰度时，制品库里的制品签名和灰度批次怎么核对？",
+    "Before publishing the iOS app release, what pre-checks and change approval do I need inside the release window?",
+    "发布窗口外要动生产环境，变更单审批和回滚点确认该怎么走？",
+    "iOS 发布中途遇到重复提交或权限不足，异常分支的兜底步骤和升级路径是什么？",
+    "帮我按标准操作流程把这次 iOS 应用发布的前置校验、权限确认和评审结论核对一遍。",
+    "这次 iOS 应用要按 stable/canary 通道拆灰度批次，回滚点该在变更单里怎么记？",
+    "制品库里的 iOS 应用包签名和预发布标签不一致时，我该按什么步骤排查并暂停发布？",
+    "发布窗口外要动生产环境的 iOS 应用，变更单和升级路径提前怎么确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2de1cb62a268da4beeea646cfbde69f10887ad197da5c2de14d5f860d1c4cc75",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:12.975Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

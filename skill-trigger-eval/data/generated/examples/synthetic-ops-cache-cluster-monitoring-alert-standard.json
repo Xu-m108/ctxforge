@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-cache-cluster-monitoring-alert-standard",
+  "bodyHash": "sha256:c139749b3da547d94648b696acdf3531fa0a5cdc03237ce6feae9f5ffaecf6fe",
+  "examples": [
+    "缓存集群要接监控，成功率、延迟、饱和度和业务量这些核心指标该怎么梳理，日志字段取哪些？",
+    "帮我给缓存集群配告警规则，阈值、持续时间、分级和抑制规则怎么设才不会天天误报？",
+    "告警配好后发现通知只进了一个冷清邮箱，接收人、值班群和升级路径应该怎么绑定并补排查说明？",
+    "How can I simulate an alert to verify cache cluster alerting is reachable, readable, and actionable before go-live?",
+    "缓存集群的告警隔三差五就响，怎么复盘误报漏报，再看看阈值要不要按基线调整？",
+    "有条新告警没写接收人和排查入口，能直接上生产吗？关键告警的升级路径又该怎么配？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:af50b26bfb69cce26b6c4c307a73ed8eacbdb23262f5b9478bab8c943823845f",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:24.635Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

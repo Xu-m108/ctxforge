@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-architecture-diagram-config-change-spec",
+  "bodyHash": "sha256:870aab36fe6cd96af6e534c68ee95ff3e07ddc2e0fa302dfb41e64c1941275ee",
+  "examples": [
+    "要改架构图服务的开关配置，先帮我把当前配置基线备份并导出快照。",
+    "这个字段下游还有谁在用？变更前得确认依赖方和字段含义吧。",
+    "配置在预发环境改完了，正常路径、异常分支和权限边界都要验证哪些？",
+    "变更评审要附差异对比、影响范围、回退步骤和生效时间，帮我整理一下。",
+    "变更窗口里能不能一次性批量推送？还是小步保存观察生效情况？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d5598a4b3fe7152ab3f4df7bcbe0db92b78ad70332e4435738d5e7ba5db2c552",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:57.829Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:121"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-prd-config-change-spec",
+  "bodyHash": "sha256:d846d40118a39c7c7a787f2c353832f23d31b2009fa7fce03aac09299171225b",
+  "examples": [
+    "这次要改 PRD 里的优先级字段配置，变更前我得先导出旧配置快照并记录哪些依赖方？",
+    "PRD 配置在预发环境验证时，除了正常路径还要覆盖哪些异常分支和权限边界？",
+    "帮我把这次 PRD 配置变更评审材料补齐，差异对比、影响范围、回退步骤和生效时间都要写进去。",
+    "生产变更窗口里改共享配置项，怎么小步保存并确认下游依赖没有被打挂？",
+    "Before changing the PRD priority field in production, what baseline and rollback details should I capture?",
+    "配置生效后要核对哪些关键业务流，确认没问题前是不是不能批量推送？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:18a12672bad577512098bc78616c615323abd245beb72f94fa22d9de6869d1c3",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:10.468Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

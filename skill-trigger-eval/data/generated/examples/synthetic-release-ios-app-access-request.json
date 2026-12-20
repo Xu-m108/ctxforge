@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-ios-app-access-request",
+  "bodyHash": "sha256:7d97ed602e93d86dba9a8385d832a2590bdca58494ebfa9d241e65dc3ef487d7",
+  "examples": [
+    "给 iOS 应用申请新权限时，申请人、使用人、权限范围、用途和有效期分别怎么填才符合最小权限原则？",
+    "在权限平台提交 iOS 应用权限申请时，审批人和业务理由怎么写？审批通过后怎么完成授权配置、不共用账号并启用安全选项？",
+    "How do I track approval progress and record the ticket number after an iOS app permission request is approved?",
+    "iOS 应用权限到期前要怎么评估续期？不再需要时如何回收权限并确认令牌、密钥和访问入口同步失效？",
+    "发布窗口外或涉及生产环境的 iOS 应用变更，变更审批和回滚点要怎么提前确认，避免没确认回滚点就直接发布？",
+    "iOS 应用上 stable/canary 发布通道前，语义化版本标签和制品签名要怎么核对？灰度批次又该怎么安排？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e1023bae7cebcb4099835e2794937c308168343f41906e15e7b2b82effdaa616",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:11.917Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-design-system-backup-recovery",
+  "bodyHash": "sha256:a57ccab7f3533361218a82c91be1dacddd44e6ea46dfff52411e96e82e3d4402",
+  "examples": [
+    "我们设计系统的组件和设计稿要备份，RPO/RTO 和保留周期该怎么定？",
+    "帮我给设计系统数据配好全量备份和增量备份任务，并加上成功告警。",
+    "备份文件怎么定期做完整性校验，确认恢复时文件可读？",
+    "在隔离环境演练恢复流程时，怎么避免旧备份覆盖生产新数据，并记录恢复耗时和数据一致性？",
+    "备份策略变更后，预案要怎么更新并通知相关方？演练问题项怎么归档跟踪？",
+    "Keep secrets out of frontend code, logs, and tracking?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3a279d167c0c184bbc0522f15515acd841e155d979393fedbd219e15fde39dca",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:46.981Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

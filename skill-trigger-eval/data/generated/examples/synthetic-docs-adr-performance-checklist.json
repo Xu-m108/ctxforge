@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-adr-performance-checklist",
+  "bodyHash": "sha256:fad3a5fcd9257a5edcdbdabae3fcbae11ca00c80152d171fed32b6ccc09fa623",
+  "examples": [
+    "先别改代码，帮我采集性能优化前的延迟、吞吐、资源占用和错误率基线。",
+    "用火焰图和链路追踪定位瓶颈，再按收益和成本给优化项排个优先级。",
+    "这项缓存优化做完后，帮我跑回归压测，确认 P95/P99 延迟和吞吐都改善。",
+    "性能优化不能牺牲功能正确性，帮我补一轮核心链路回归和稳定性检查。",
+    "上线后持续观察核心指标，顺便把优化前后的容量结论和遗留风险记录清楚。",
+    "Use slow-query analysis to find bottlenecks before changing cache or configuration."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a058b60a1b1f4775b02e453124e9dde0096f1c92bf392916da4570aecbec961c",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:35.526Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-mq-cluster-performance-checklist",
+  "bodyHash": "sha256:e8eabf1c2784717bacb4a2f306d6e69e5931eddb5770978a8d2e6ef160bda348",
+  "examples": [
+    "消息队列集群延迟 P99 偏高，优化前的基线和压测数据该怎么采集？",
+    "想用火焰图和慢查询定位 MQ 瓶颈，优化项按收益和成本怎么排序？",
+    "消息队列吞吐优化做完还要做回归压测吗，功能正确性怎么确认？",
+    "How do I find the bottleneck in our message queue cluster before touching any config?",
+    "缓存命中率低导致消息队列资源占用高，容量评估结论该怎么写？",
+    "性能优化没有基线和压测数据能直接上线吗，遗留风险要记哪些？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9ee2bae84414c16729e6b1cafbe444f011d7190bbbed1d3d6e90eaa832faa891",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:11.160Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

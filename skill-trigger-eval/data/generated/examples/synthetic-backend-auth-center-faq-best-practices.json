@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-auth-center-faq-best-practices",
+  "bodyHash": "sha256:767194543ef5c7e65ad21ce2d00e80544157acfb5c10e6df3a35376b22bc3674",
+  "examples": [
+    "帮我把鉴权中心最常见的报错和踩坑场景按超时重试、幂等、限流降级分类整理成 FAQ，每个都写清原因和推荐做法。",
+    "Draft auth-center FAQ entries on timeout, retry and idempotency, each with cause, example and fix.",
+    "鉴权中心要新增一个返回字段，怎么保证 REST/gRPC 接口向后兼容？如果是破坏性变更，版本升级和迁移计划该怎么走？",
+    "鉴权中心 FAQ 里的过期条目怎么处理？帮我定一下维护人、更新时间和下线标注的规范。",
+    "给鉴权中心整理一份最佳实践清单，重点写权限、安全和性能注意事项，并链接到错误码与日志规范、容量评估与限流降级指引。",
+    "鉴权中心在事务一致性、缓存和消息队列上有哪些易错点？能给出反例和可执行的检查步骤吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c4edd1889de902717e77b007b96db97d78836ac54eae9f80a225eccd015692b4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:28.594Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

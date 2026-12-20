@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-competitive-analysis-review-acceptance-spec",
+  "bodyHash": "sha256:f1161a02be43a34a4ab8a6b81559500a979a626dc52d3b8d3960943b30379fb4",
+  "examples": [
+    "竞品分析评审前要准备哪些材料，目标、范围、方案和测试证据怎么整理？",
+    "评审会上怎么逐项核对验收标准，并把结论、待办和截止时间记清楚？",
+    "关键待办还没关闭，能不能先进入下一阶段，验收单该怎么处理？",
+    "待整改项复核通过后，验收记录由谁签字，后续怎么归档和复盘？",
+    "评审只做了口头确认，没写负责人和时间点，怎么补记录才不返工？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:78a763298360f9bd9df30956452b8f882cf7615a94c41f0a073659f85cb46209",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:31.021Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:128"
+      ]
+    },
+    "warning": null
+  }
+}

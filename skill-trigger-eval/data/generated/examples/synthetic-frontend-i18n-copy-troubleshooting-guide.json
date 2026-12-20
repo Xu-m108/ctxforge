@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+  "bodyHash": "sha256:ac5ab3b381e66b0b83d2f2116b6c1649e5aede79180a4349f243b3604d8713b4",
+  "examples": [
+    "国际化文案切换语言后组件状态管理错乱，Props/State 副作用该怎么排查？",
+    "Please check i18n copy error codes and logs for root cause.",
+    "生产环境要回滚国际化文案改动，需要双人复核并记录时间线，按预案走吗？",
+    "前端无障碍检查里，语义化标签、键盘焦点和对比度这三项该怎么逐条验收？",
+    "首屏性能有问题，懒加载和构建产物怎么排查，i18n 埋点有没有受影响？",
+    "接口鉴权必须在服务端，那前端日志和埋点里的敏感信息该怎么检查？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5bd503dbcf34aee705d5ace10dd99aa8450ae623788d3177cfe63e7ec829ce73",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:49.673Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-static-site-config-change-spec",
+  "bodyHash": "sha256:a6cf2c899e1478949ed3ca38c0f6e5c816eb2bc425e5df774aa940eb70735109",
+  "examples": [
+    "前端静态站点配置变更前，是不是得先备份当前配置基线、记录字段含义和依赖方？",
+    "生产环境改配置前必须备份旧值吗？共享配置项的下游依赖要怎么确认？",
+    "canary 发布通道下，前端静态站点配置变更怎么按小步保存并观察生效情况？",
+    "变更单里的回退步骤、回滚点和生效时间一般怎么写才符合发布变更管理规范？",
+    "在发布窗口外做生产环境的前端静态站点配置变更，需要提前完成哪些审批？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1269ef28675fd020cf5e64be421b20001d1c6315e9f892b01f36253490ae1d48",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:20.893Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:136"
+      ]
+    },
+    "warning": null
+  }
+}

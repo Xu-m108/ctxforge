@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-backend-file-storage-standard-process",
+  "bodyHash": "sha256:7aa88fffec271f3cbb28bb0aa1a4a5751328a4dbce70cc19e9967218dabdd235",
+  "examples": [
+    "文件存储服务接口做破坏性变更时，版本升级和迁移计划该怎么安排？",
+    "How to handle timeout retries and idempotency in file storage REST/gRPC?",
+    "文件存储服务容量评估和限流降级指引怎么落到标准操作流程里？",
+    "操作完成后文件存储服务的输出结果核对、通知相关方和操作留痕归档该怎么做？",
+    "给文件存储服务新增字段时，怎么保证 REST/gRPC 接口契约和错误码向后兼容、不破坏上下游调用方？",
+    "文件存储服务写入超时后调用方又重复提交，幂等和重试这块按什么兜底步骤处理？",
+    "帮我把这次文件存储服务的操作记录归档到工单，关键编号、时间和操作人该怎么留痕？",
+    "File storage service hit a permission-denied branch mid-SOP—when should I pause and escalate to the owner?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b7f286be2ba0a3b9073007c86904a0d5dade214e554ff76e4c6872cd9406cf54",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:40.413Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "api_error:无法从模型输出中解析 JSON（期望 array）: [\"帮我梳理这次文件存储服务标准操作流程的输入、输出、参与角色和当前状态，并记下要处理的对象编号。\",\"执行文件存储服务标准操作流程前，先做前置校验和权限确认，再操作关键步骤并保存每一步",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

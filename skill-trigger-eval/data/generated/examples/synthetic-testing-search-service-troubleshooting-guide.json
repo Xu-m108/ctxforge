@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-search-service-troubleshooting-guide",
+  "bodyHash": "sha256:6e432926e339bc0e73ab9713e96dd0213f0e3180b31109fec5157519d97d9e48",
+  "examples": [
+    "搜索推荐服务报错了，我要先查哪些监控指标和日志，怎么确认影响范围？",
+    "帮我按“症状 → 可能原因”列出搜索推荐服务的排查假设，并说明逐项验证顺序。",
+    "搜索推荐服务要回滚或降级时，预案操作和时间线记录有什么要求？",
+    "Draft RCA for search recommendation service outage?",
+    "搜索推荐服务的缺陷描述里，环境、前置条件、复现步骤、实际结果和预期结果怎么写？",
+    "生产环境处理搜索推荐服务故障时，哪些高风险操作需要双人复核并记录时间点？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b5d7dec19a0e9ee5589af655abe1a7bafd5773715b4002ed96ad018910d473f0",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:47.363Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

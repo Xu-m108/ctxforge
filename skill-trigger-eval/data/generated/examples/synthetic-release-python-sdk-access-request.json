@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-python-sdk-access-request",
+  "bodyHash": "sha256:04dd93e53086698c93e1706a575879aee8e728981b00ff89e727767cfb4a01f6",
+  "examples": [
+    "我要给团队申请 Python SDK 的访问权限，权限范围和有效期该怎么填才符合最小权限原则？",
+    "Python SDK 权限的临时申请到期了，续期和回收流程怎么走？回收后要确认哪些令牌和密钥失效？",
+    "How to submit a Python SDK permission ticket with approver?",
+    "发布 Python SDK 新版本前，stable 和 canary 发布通道怎么选？制品签名和回滚点要提前准备什么？",
+    "生产环境的 Python SDK 变更在发布窗口外，变更单和回滚点要怎么提前审批确认？",
+    "提交 Python SDK 权限工单后怎么跟踪审批链路，审批通过后账号配置和安全选项怎么处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d70f4000dbb99d101ff43e413a005512ec2db8bf88ac0129cc20b4e264027680",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:30.012Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

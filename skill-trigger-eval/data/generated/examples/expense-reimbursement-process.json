@@ -1,0 +1,26 @@
+{
+  "skillId": "expense-reimbursement-process",
+  "bodyHash": "sha256:57c3b5578882417a7bb66750b90168bd9b698111066c7935c530c06d5edf808e",
+  "examples": [
+    "我要出差回来报销，第一次走这个流程，入口在哪、要填哪些信息？",
+    "差旅报销的额度标准和发票要求是什么？住宿、餐饮发票怎么开才不会被退回？",
+    "How long does travel expense approval usually take, and what's the SLA if it gets stuck?",
+    "提交申请前材料要准备哪些？成本中心或资产编号填错了会不会被退回重来？",
+    "临时开的报销权限到期后怎么回收，不需要续期的话流程怎么关闭归档？",
+    "报销审批卡住还报错了，我先记哪些信息，再去找谁处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0ea8cb22ac3325a0536ac0c40e409bf45da635da602eb4e50683157d838e03ec",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:38.037Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

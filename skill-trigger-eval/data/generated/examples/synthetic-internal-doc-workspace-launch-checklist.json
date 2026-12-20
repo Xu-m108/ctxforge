@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-doc-workspace-launch-checklist",
+  "bodyHash": "sha256:dec11f4bf7b54a21f807c833a44f2a6e075093c1d0c0edcec46bc4d0736d6378",
+  "examples": [
+    "文档协作空间下周要上线，帮我把上线前检查项列成清单，核对版本配置差异和依赖。",
+    "检查项里有监控告警没通过、责任人还没确认，这种情况我们能直接发布吗？",
+    "帮我看看预发环境冒烟验证要确认哪些核心指标，日志和告警怎么算正常。",
+    "上线窗口内按清单复核后执行发布，完成后还要留存哪些检查记录？",
+    "Can you prepare a go-live checklist for the document collaboration space covering rollback points and owners?",
+    "有个检查项想临时豁免，需要补什么审批记录才不算带风险上线？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:43be8ade4a5d615ec5b7bc7658cd2f4d6dbcabe8e714663b91af62aaf8525034",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:23.579Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

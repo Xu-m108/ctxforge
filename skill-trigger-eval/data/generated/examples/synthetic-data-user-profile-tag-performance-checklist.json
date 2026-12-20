@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-data-user-profile-tag-performance-checklist",
+  "bodyHash": "sha256:e5d61b7bc0989c71693577379d8ea7db22acf98c5dd582b217bfa0e1d0cff5ea",
+  "examples": [
+    "Need the user profile tag performance checklist: baseline, P95/P99 latency, throughput, and load test.",
+    "数据平台优化用户画像标签时，能用火焰图和慢查询定位瓶颈，再按收益/成本排序优化项吗？",
+    "优化完要不要做回归压测，确认吞吐/延迟改善且功能正确性和稳定性不下降，再记录容量结论和遗留风险？",
+    "数据平台上用户画像标签的延迟 P99 和吞吐不达标，怎么用火焰图、慢查询和链路追踪定位瓶颈并做容量评估、排优化优先级？",
+    "Can we skip baseline load test for user profile tag tuning?",
+    "做用户画像标签性能优化时，事实表、维度表的分区血缘和冷热分层、权限分级要怎么一起检查？",
+    "用户画像标签优化上线后，任务调度重跑和数据质量校验怎么做回归，才能保证核心链路和可观测性不下降？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:301332f44edc4376e834a99f03c927c586718025c8373bcb3cce32ded33b7225",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:51.464Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 7,
+      "rejectedSample": [
+        "contains_skill_name",
+        "copied_from_body",
+        "contains_skill_name",
+        "contains_skill_name",
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

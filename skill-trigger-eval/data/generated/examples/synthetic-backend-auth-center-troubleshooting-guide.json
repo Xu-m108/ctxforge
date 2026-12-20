@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-backend-auth-center-troubleshooting-guide",
+  "bodyHash": "sha256:e58d24873fdcaf825f554ba8678c9ac67273126311f87e13e07d55802063dfd8",
+  "examples": [
+    "鉴权中心登录报错，帮我按故障排查手册先确认影响范围和最近变更，别直接重启。",
+    "鉴权中心接口超时、重试后错误码不一致，怎么结合监控、日志和链路追踪列出排查假设？",
+    "鉴权中心定位根因后要做限流降级或回滚，按预案操作并记录时间线时要注意什么？",
+    "帮我写一份鉴权中心故障排查记录，包含故障现象、影响范围、根因分析和后续改进项。",
+    "鉴权中心新增字段要向后兼容，遇到破坏性变更时版本升级和迁移计划怎么安排？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:76567290d14e2dcaddb38825d033e17a7e25b66b4d5029847a6a7a0ac5a3c99e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:38.430Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content",
+        "length:131"
+      ]
+    },
+    "warning": null
+  }
+}

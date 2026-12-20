@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-newcomer-guide-monitoring-alert-standard",
+  "bodyHash": "sha256:6c7a6e9ea364e17e00af14100458e02db65a38e0eba5788244a67143eab9dc87",
+  "examples": [
+    "帮新人指南梳理要观测的核心指标和日志字段，至少覆盖成功率、延迟、饱和度和业务量。",
+    "新人指南的指标采集和看板怎么搭，才能一眼看出成功率、延迟和饱和度异常？",
+    "告警阈值和持续时间怎么基于基线设定，再用分级和抑制规则避免新人指南的告警刷屏？",
+    "告警配好后，怎么绑定接收人、值班群和升级路径，还要补哪些告警说明和排查入口？",
+    "我想用模拟触发验证新人指南的告警是否可达、可读、可处理，具体怎么做并定期复盘误报漏报？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2769f0fde944b8882088a558b5f5330f39b8c8f9f39c8b4ef2e4c9eefe0b0b80",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:43.084Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:125"
+      ]
+    },
+    "warning": null
+  }
+}

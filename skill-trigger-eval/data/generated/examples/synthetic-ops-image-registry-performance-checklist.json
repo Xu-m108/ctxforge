@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-image-registry-performance-checklist",
+  "bodyHash": "sha256:4f3bdf8b060fa0e8643dad657dca575a32505ae32513b268c9c55ece15533adf",
+  "examples": [
+    "容器镜像仓库要优化性能，帮我按检查表整理压测前必须采集的基准指标，包括延迟P95/P99、吞吐和资源占用。",
+    "镜像仓库性能瓶颈还没定位，怎么用火焰图、慢查询和链路追踪找瓶颈，再按收益和成本排优化项？",
+    "我们准备调整容器镜像仓库的副本和缓存配置，上线前怎么回归压测确认吞吐和延迟改善且正确性不下降？",
+    "容器镜像仓库优化后要记录前后对比和遗留风险，帮我在变更窗口前列一份SLO与告警阈值的上线观察清单。",
+    "如果容器镜像仓库还没有基线和压测数据，能不能先改缓存命中率配置再上线？什么情况下要按回滚手册处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c7a2da93ed74187ce99bfb055651c0a42d79797b10bee6aace5ad8901ad324d9",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:13.403Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:129"
+      ]
+    },
+    "warning": null
+  }
+}

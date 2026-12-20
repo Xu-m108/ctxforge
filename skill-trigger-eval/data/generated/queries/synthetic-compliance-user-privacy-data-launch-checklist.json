@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-compliance-user-privacy-data-launch-checklist",
+  "categoryName": "合规与安全",
+  "split": "test",
+  "bodyHash": "sha256:03b7d2869e008e4cd766792e296e74f616f14cdf6d6f363b4f0709a2097d4bcf",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "用户隐私数据上线前要逐项核对哪些检查项，谁来确认通过结论？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "发布前帮我把用户隐私数据上线检查清单过一遍 checklist，确认 rollback point 和监控告警都 OK。",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:48.003Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

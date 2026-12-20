@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-data-sync-pipeline-performance-checklist",
+  "bodyHash": "sha256:4398ba8ae99d4d2b2d061c6751b8a050ab51f48f376e1a665556ea80914c323a",
+  "examples": [
+    "我们数据同步管道的延迟最近涨了不少，能先帮我敲定性能目标和 P95/P99 基线、补采优化前压测数据吗？",
+    "想梳理一轮数据同步管道的性能优化检查表，先用火焰图和慢查询定位瓶颈，再按收益和成本给优化项排序，具体按什么步骤走？",
+    "数据同步管道改完配置要回归压测，确认吞吐和延迟 P95/P99 改善、正确性不下降，这一步检查项有哪些？",
+    "指标口径变更后要同步更新指标字典并通知下游，避免同名指标出现多种算法，怎么和性能优化变更一起落实？",
+    "优化完成后，容量评估结论、数据生命周期冷热分层和遗留风险该怎么记录，上线后还要持续盯哪些核心指标？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4d09c718271f36432ea32729c5a3d1d21a3f5377d48f7b3980045e2cc9b48dd0",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:29.090Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:144"
+      ]
+    },
+    "warning": null
+  }
+}

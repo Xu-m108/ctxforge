@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-open-platform-api-troubleshooting-guide",
+  "bodyHash": "sha256:da3b026346d2231fdf03322d736243afbc1d6f95df8ca6acaf98372b22341366",
+  "examples": [
+    "开放平台 API 报错了，先帮我收集故障现象、报错信息、发生时间和影响范围，再按症状列排查假设。",
+    "生产环境要执行回滚，属于高风险操作，按规范做双人复核并记录每步时间点，帮我列个复核清单。",
+    "这个缺陷按缺陷分级该怎么定级？复现步骤、实际结果和预期结果我都补上了，帮我看下描述还缺什么。",
+    "Draft an RCA timeline for the Open Platform API outage.",
+    "帮我整理开放平台 API 故障排查的测试报告，包含冒烟测试、回归测试结果和质量度量。",
+    "修复后帮我确认核心指标恢复并观察一个监控周期，再输出故障排查记录、根因和后续改进项。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:aa85af1b977ffb0db94b39cf4f6b81ca3d7df2f332700d35ffa10e9da5d3c360",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:00.651Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-vue-page-launch-checklist",
+  "bodyHash": "sha256:d5ce7d623983a54537126a5bc92eee01740f3912acdbc4f3884de445d95b8b96",
+  "examples": [
+    "Smoke-check Vue staging: metrics, logs, alerts, rollback?",
+    "上线窗口内怎么按 Checklist 复核 Vue 页面再发布，完成后要留存哪些核心链路检查记录？",
+    "Vue 页面的无障碍检查怎么逐项确认语义化标签、键盘焦点和对比度？",
+    "首屏性能、懒加载、构建产物、i18n 和埋点在 Vue 页面上线前分别要检查什么？",
+    "如果上线检查有未通过项，负责人没确认能先上线吗？临时豁免要补什么审批记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:cb5f8e8b0140cc242b4f8e8dfe3599902cc10f20c59b266fa22facecb48364ed",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:23.224Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

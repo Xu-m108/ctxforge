@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-vue-page-faq-best-practices",
+  "bodyHash": "sha256:a50a421479dab11c04afa86ed5a5a7facc52ced0be1a58d712eb4163113177ab",
+  "examples": [
+    "帮我把 Vue 页面里最常被问到的报错和踩坑点按场景整理成 FAQ，并给每条补上原因和示例。",
+    "Vue 组件里 Props/State 和副作用总是理不清，能不能给个推荐做法和检查步骤？",
+    "How to audit Vue page a11y: semantic tags, focus, contrast?",
+    "Vue 页面首屏性能、懒加载和 i18n 构建产物该怎么检查，能列个清单吗？",
+    "埋点参数里能不能带用户手机号？接口鉴权是不是放前端做就行？",
+    "Vue 页面 FAQ 里的过期问答怎么标注维护人和更新时间，多久校对一次？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3e5ac9aba1a170a4f1aa06d8dc7ae841f8ad7706f61b404688373e77ef5927b2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:21.277Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

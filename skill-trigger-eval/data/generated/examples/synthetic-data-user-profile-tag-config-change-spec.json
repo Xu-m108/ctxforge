@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-data-user-profile-tag-config-change-spec",
+  "bodyHash": "sha256:25204e3f3898ac252fb662d2797e6e9e05a6870890d74560d86199dd7b73c779",
+  "examples": [
+    "我要改用户画像标签配置，怎么先备份旧配置基线、确认依赖方并更新配置台账？",
+    "用户画像标签配置提交变更评审时，需要附哪些差异对比和回退步骤？",
+    "在数据平台改用户画像标签的共享配置项前，怎么确认下游依赖不被影响？",
+    "Pre-change checks for a user profile tag config?",
+    "配置灰度生效后要核对哪些关键业务流，异常时怎么按回退步骤恢复？",
+    "用户画像标签口径变更后，指标字典和下游通知要怎么同步，避免同名指标多种算法？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f5679ecd09a4cadb7e00a9cc6f738052800a178fcbc46adfa0b2395286851c2f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:49.933Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:无法从模型输出中解析 JSON（期望 array）: [\"我要改数据平台上用户画像标签的配置，动生产前怎么备份旧配置、记录配置基线和依赖方？\",\"用户画像标签配置变更提交评审时，差异对比、影响范围"
+      ]
+    },
+    "warning": null
+  }
+}

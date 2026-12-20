@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-backend-api-backup-recovery",
+  "bodyHash": "sha256:3843eca75e2cd161c9bc16528adecba522afb698026ea665ec208776f00be476",
+  "examples": [
+    "后端接口做数据备份与恢复时，要先明确哪些数据范围、保留周期和 RPO/RTO 目标？",
+    "全量备份和增量备份任务怎么配置成功告警，备份文件完整性校验要做哪些检查？",
+    "在隔离环境做恢复演练时，恢复耗时、数据一致性校验和失败处理方式该怎么记录？",
+    "How should I verify backup readability and prevent old backups from overwriting production data?",
+    "备份或恢复策略变更后，预案更新、通知相关方和演练结果归档跟踪分别怎么做？",
+    "写缺陷时怎么把环境、前置条件、复现步骤、实际结果和预期结果写清楚，避免只写“有问题”？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:30bb3b97ed8aebca365eae46988bc47fd9b4ccec7b28dadc4875f45da1b53e46",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:25.283Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

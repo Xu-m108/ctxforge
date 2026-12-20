@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-frontend-i18n-copy-access-request",
+  "bodyHash": "sha256:962e8ce4acf624ed820e865fabbaba7507b0bbfea2b08a3bd8ba1f0fbee0c592",
+  "examples": [
+    "我要给新来的国际化文案同学申请权限，在工单系统里系统名称和权限级别该怎么填？",
+    "国际化文案权限申请提交后怎么跟进审批链路？申请人和审批人、权限范围、有效期需要先确认哪些？",
+    "After my i18n copy permission is approved, how do I verify it works and record the ticket number before the expiry date?",
+    "临时开一个国际化文案的权限，工单里必须写明到期时间吗？回收后怎么确认令牌和访问入口同步失效？",
+    "国际化文案相关的密钥和埋点参数能写在前端代码里吗？接口鉴权是不是必须放在服务端？",
+    "i18n 文案权限到期前怎么评估续期？不续了的话回收和归档要做什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4bb7eb3e38fdf63320610f155f677a792573b8760ac29317457be7b011cd056d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:53.523Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

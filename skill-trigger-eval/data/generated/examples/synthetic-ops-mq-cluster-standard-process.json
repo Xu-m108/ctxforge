@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-ops-mq-cluster-standard-process",
+  "bodyHash": "sha256:7a98979f8653543b855b6cd9039a4a21b1593001bc53b80075d36cc5e7422be5",
+  "examples": [
+    "帮我梳理这次消息队列集群操作的输入、输出、参与角色和当前状态，并记录要处理的对象或编号。",
+    "执行消息队列集群关键步骤前先做前置校验和权限确认，并把每一步的结果保存下来。",
+    "消息队列集群操作遇到超时、重复提交、权限不足或数据不一致时，该怎么走兜底步骤，什么情况下要暂停并升级给负责人？",
+    "消息队列集群操作完成后，怎么核对输出符合预期、通知上下游，并把操作记录归档到工单？",
+    "遇到未定义的状态要不要先停下来确认，操作记录里又该保留哪些关键编号、时间和操作人？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:43008c87c196795be932790c9aae983d10e9530466d79bcc5b21e65c1551cc73",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:25:34.985Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:131"
+      ]
+    },
+    "warning": null
+  }
+}

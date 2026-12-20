@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-static-assets-access-request",
+  "bodyHash": "sha256:789ec2d41b6dc4ba4cce4653b83f513204f981f0818130e99388fea5f9b5515e",
+  "examples": [
+    "我要给新同学申请静态资源权限，工单里申请人、审批人、权限范围和有效期怎么填？",
+    "临时申请一个静态资源权限，业务理由怎么写，到期时间要填在哪里？",
+    "How do I request least-privilege static resource access?",
+    "审批通过后配静态资源账号时，能用同事账号先顶上吗，还要开哪些安全选项？",
+    "权限到期回收后，怎么确认静态资源相关的令牌、密钥和访问入口都同步失效？",
+    "给静态资源开权限时，敏感信息能不能写进前端代码、日志或埋点参数，接口鉴权放服务端吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6c307e2f37bdcab9f4737624ce3289a5ccecb53a3aa541076743894d784df8ef",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:54.147Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

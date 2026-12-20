@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-bi-report-config-change-spec",
+  "bodyHash": "sha256:e109faabe2efb5145de0a06983b7ee84a5fc77b47b603f648190fbaca77233ae",
+  "examples": [
+    "我要改 BI 报表的字段开关，改前怎么备份当前配置基线并确认依赖方？",
+    "BI 报表配置先在预发环境验证权限边界、异常分支和兼容性，要检查哪些点？",
+    "提交 BI 报表配置变更评审时，差异对比、影响范围和回退步骤要写到什么程度？",
+    "生产变更窗口里配置生效后，怎么小步保存、核对关键业务流并更新配置台账？",
+    "BI report config change: which downstream deps to confirm?",
+    "BI 报表指标口径变更后，指标字典和下游通知怎么同步，配置台账要补什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9d2787ad401b8946152f78dce61193c937ba9651e90850849179a3eae80df213",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:37.387Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

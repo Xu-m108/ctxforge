@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-help-center-monitoring-alert-standard",
+  "bodyHash": "sha256:5544273914883a4d00d106e4606f3df370274c0a0fb69ca5b838797de1263ead",
+  "examples": [
+    "用户帮助中心要配监控，先帮我梳理成功率、延迟、饱和度和业务量这些核心指标。",
+    "告警阈值、持续时间和分级怎么定，抑制规则怎么配才能少一些噪声？",
+    "告警接收人、值班群和升级路径怎么绑，告警说明里要放哪些排查入口？",
+    "怎么模拟触发验证告警可达、可读、可处理，误报漏报多久复盘一次？",
+    "关键告警没有接收人或者排查链接，能不能先上线，还是必须补齐？",
+    "Can you define alert thresholds and an escalation path for the help center’s core success rate and latency metrics?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:658e2764f0c9118010f1fe4bf215082742bd711eaafd34d2b6c6d144cb45403b",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:53.602Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

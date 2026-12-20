@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-audit-logs-launch-checklist",
+  "bodyHash": "sha256:1c303e54911bb43dece75541e93b74cc2758c0d7ca9a6f86a78be03b7a44201b",
+  "examples": [
+    "上线安全审计日志前，版本/配置差异、依赖和容量这些检查项怎么逐项核对并标注负责人结论？",
+    "For audit log go-live, what permissions and rollback points?",
+    "帮我确认下安全审计日志上线前在预发环境做冒烟验证，核心指标、日志和告警要检查哪些点？",
+    "上线检查项有未通过项时，临时豁免需要什么审批记录，整改跟踪怎么建立？",
+    "生产数据明文复制到测试环境或个人设备前，安全审计日志相关的脱敏和审批要求是什么？",
+    "上线后检查清单要留存哪些变更证据？出现异常时怎么按回滚点快速恢复？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a9bf7ace29ffebd9b625df073a1bedcd1b8fa42009934b7c31cfd8279e17f788",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:16.854Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

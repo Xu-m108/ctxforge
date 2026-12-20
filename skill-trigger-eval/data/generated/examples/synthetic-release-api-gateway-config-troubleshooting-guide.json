@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-api-gateway-config-troubleshooting-guide",
+  "bodyHash": "sha256:2e90de0042c7e8f2b10faf5daebb21c3606ad63310264f5afd285671c5f685cb",
+  "examples": [
+    "API网关配置发布后出现502，怎么快速收集故障现象和影响范围并定位根因？",
+    "排查API网关配置故障前，怎么确认目标版本号、负责人和代码评审结论这些前置条件？",
+    "Which metrics and logs should I check before rolling back an API gateway config?",
+    "生产环境API网关配置需要灰度发布，stable/canary通道和制品签名要怎么核对才不踩坑？",
+    "API网关配置故障定位后要做最小化修复或隔离，回滚降级时时间线怎么记录才符合复盘要求？",
+    "发布窗口外修改API网关配置，变更审批和回滚点确认该怎么提前准备？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e5b4dd450b58f35ec99e24089e1beacc370957535e448c8e4343b9559b037372",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:33.015Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

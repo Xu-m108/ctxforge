@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-k8s-cluster-launch-checklist",
+  "bodyHash": "sha256:a77580bf0f2ca1f728c212b85a476c85aed1ddb4c7b994100f54c3d524979f87",
+  "examples": [
+    "预发和灰度环境的冒烟验证要看哪些核心指标、日志检索和告警阈值，才能确认 SLO 正常？",
+    "Kubernetes 集群上线窗口里某个检查项没通过，能临时豁免吗？需要补什么审批记录？",
+    "Kubernetes go-live: capacity, replicas, backup/recovery, rollback?",
+    "上线后检查记录怎么留存？出现异常时按回滚点恢复，值班交接和升级路径怎么安排？",
+    "生产环境做破坏性操作前，怎么按 On-call 值班手册和故障应急预案确认备份与回滚方案？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:67006162256ba59922321399a10760e754086aec5ee097bc4feaa1024ad4e834",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:50.540Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-ops-prod-database-faq-best-practices",
+  "bodyHash": "sha256:40d30b885786a7489059c943cd8b7cd69af2dbe9f235bb030a8a90363b01c0c8",
+  "examples": [
+    "生产数据库FAQ里关于副本和备份恢复的推荐做法，适用场景和不适用场景应该怎么标注？",
+    "Can you update the production database FAQ with SLO, alert thresholds, log search checks, and flag expired entries?",
+    "帮我把最佳实践清单补上权限、安全和性能注意事项，再链接到故障应急预案与回滚手册，可以吗？",
+    "生产数据库变更窗口里要做破坏性操作，按变更操作规范得先确认哪些权限和影响范围，备份回滚方案怎么补？",
+    "值班交接时生产数据库的升级路径和通知对象对不上，我该按On-call值班手册还是故障应急预案处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0d90902446b4035ff1a13b8ab4d4e2aaad0cd437a85737b1022214994aa1180a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:05.708Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

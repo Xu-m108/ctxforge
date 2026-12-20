@@ -1,0 +1,24 @@
+{
+  "skillId": "frontend-accessibility-checklist",
+  "bodyHash": "sha256:280a77c687299c8183843983f54d8cc538e109715419ff5d342d0b6c101b92f7",
+  "examples": [
+    "帮我按团队规范过一遍这个表单组件的无障碍检查，重点看键盘操作和焦点顺序。",
+    "弹窗关闭后焦点该回到哪里？读屏用户能不能正常操作，帮我核对一下。",
+    "Audit our new button for semantic tags, focus, and contrast.",
+    "公共组件改了样式，怎么确认不会破坏下游使用方的无障碍行为？",
+    "前端埋点参数里能放用户手机号吗？接口鉴权是不是服务端必须做？",
+    "上线前怎么核对静态资源版本和缓存策略，避免用户长期命中旧资源？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7131ff5241dbbba10be4d7302bc5eec37a3d3c7ffda654bd26a6f3c3936bf288",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:35.603Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

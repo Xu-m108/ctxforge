@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-asset-requisition-performance-checklist",
+  "bodyHash": "sha256:46b6f7450607eb48ec8af83f953899784918b187bf07fa4e4e7ee88ec5b80d04",
+  "examples": [
+    "优化资产领用性能前，先帮我采集延迟、吞吐、资源占用和错误率的基准数据。",
+    "用监控、火焰图、慢查询和链路追踪定位瓶颈，怎么按收益和成本排优化项？",
+    "优化后怎么做回归压测，确认吞吐和延迟改善且功能稳定性没下降？",
+    "性能优化记录里要写清优化前后对比、容量结论和遗留风险，能帮我整理吗？",
+    "Can you help cut P95 latency for the asset checkout API using flame graphs and slow query analysis?",
+    "上线后核心指标要持续观察哪些，缓存命中率下降时怎么评估容量？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3d7fdf2f682c7e189a59201741baf7f993765e5b39bd9955795b4947f20661a6",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:34.682Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

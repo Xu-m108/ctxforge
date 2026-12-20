@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-k8s-cluster-config-change-spec",
+  "bodyHash": "sha256:2bb72a32f95c588d4fb7a09f827b0f0ff16b49fa156bc69c73e2094fb5fd2ef1",
+  "examples": [
+    "我要改 Kubernetes 集群的生产配置，先帮我列一份配置基线备份和旧值记录清单，别漏了共享配置项的下游依赖。",
+    "这次 Kubernetes 集群配置变更评审要交哪些材料？差异对比、影响范围、回退步骤和生效时间都要写吗？",
+    "在预发环境验证 Kubernetes 集群配置变更时，正常路径、异常分支、权限边界和兼容性分别怎么测？",
+    "变更窗口里 Kubernetes 配置小步保存后，我该盯哪些监控指标和告警阈值？异常时怎么按回退步骤恢复？",
+    "生产环境改配置前，怎么确认影响范围、值班负责人和升级路径？破坏性操作需要准备什么备份和回滚方案？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:53ed9c0b8d115f8a1298093b5d873e2c2fd13d1d29c4733deb2078db0ab5334b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:49.769Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:135"
+      ]
+    },
+    "warning": null
+  }
+}

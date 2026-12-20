@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-warehouse-fact-table-access-request",
+  "bodyHash": "sha256:cfa7f7e788ed934daa2c46520e2e28b743b25d195c03ed995212daccfa381dc1",
+  "examples": [
+    "我要申请数仓事实表的查询权限，工单里权限范围、用途和有效期该怎么填才符合最小权限要求？",
+    "审批通过后完成账号授权，怎么验证事实表分区权限可用并记录工单号？",
+    "临时要看一张数仓事实表，申请里到期时间怎么写，到期后令牌和密钥怎么确认同步失效？",
+    "Fact table 权限快到期了，续期前要评估哪些内容，不再需要时怎么回收并归档？",
+    "申请事实表权限时，事实表、维度表、分区和数据血缘这些对象名称怎么区分，审批链路该找谁？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2f0bc3179f8ceb50e02175fab68d7362b2524a34d9cf370e76111b056ca4d2e7",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:16.790Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:137"
+      ]
+    },
+    "warning": null
+  }
+}

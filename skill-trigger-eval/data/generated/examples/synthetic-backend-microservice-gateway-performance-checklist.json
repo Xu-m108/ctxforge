@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-microservice-gateway-performance-checklist",
+  "bodyHash": "sha256:243d75aed1749101273ce13c43f09aea31f1f0d3c04e46074b96911915ff9c06",
+  "examples": [
+    "帮我把微服务网关的性能优化核对清单按延迟、吞吐和资源占用这几类基准指标整理出来。",
+    "我们准备优化微服务网关，先帮我确认压测环境和优化前基线要采集哪些指标，P95/P99也算上。",
+    "网关优化时怎么用火焰图和链路追踪定位瓶颈，再按收益/成本排序优化项？给我一个操作顺序。",
+    "Microservice gateway optimization: check timeout, retry, idempotency, and circuit breaking before release?",
+    "新增 REST 接口字段时，微服务网关怎么确保向后兼容和版本升级迁移计划不遗漏？",
+    "优化完微服务网关后，回归压测要确认吞吐和延迟改善、功能正确性和稳定性不下降，具体查哪些项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d1260a28f13588d7503dee736f725f020785215ebf9476deb42f996a8ffc01e0",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:51.325Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

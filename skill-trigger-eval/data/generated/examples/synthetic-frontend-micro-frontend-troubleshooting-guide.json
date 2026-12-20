@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-micro-frontend-troubleshooting-guide",
+  "bodyHash": "sha256:db9a2d45110a8ae29171246e5cc0be9deebf5dc21140ef5480ca0dee706f9d09",
+  "examples": [
+    "微前端子应用线上报错时，先收集哪些故障现象、报错信息、发生时间和影响范围，还要看最近变更吗？",
+    "排查微前端子应用时，怎么按症状到可能原因列假设，并对照监控指标、日志、链路和配置差异逐项验证？",
+    "微前端子应用生产环境做高风险操作，是不是要双人复核并记录每步时间点和结果？",
+    "定位根因后做最小化修复或隔离，修复后怎么确认核心指标恢复、观察一个监控周期，并输出排查记录、根因和改进项？",
+    "微前端子应用排查时，前端代码、日志或埋点参数里能写敏感信息吗？接口鉴权应该放在服务端吗？",
+    "Check a11y and first-screen perf in micro-frontend sub-app?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:849174b9199a13b6ad428bf499ff287f775b34a5355e837fedacf1d334442d26",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:58.957Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

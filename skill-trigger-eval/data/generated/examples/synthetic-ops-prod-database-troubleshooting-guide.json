@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-prod-database-troubleshooting-guide",
+  "bodyHash": "sha256:2843b43b78985e292deaebbeadb338754a1a1dc29b01639e381407b64f886b2b",
+  "examples": [
+    "生产数据库凌晨出现大量连接超时，我想按故障排查手册来收集现象、报错信息和影响范围，第一步该怎么做？",
+    "排查生产数据库故障时，监控指标、日志和链路要从哪些维度看，才能把症状对应到可能原因？",
+    "生产数据库已经定位到根因了，最小化修复和回滚、降级操作按什么顺序执行比较稳妥？",
+    "生产数据库刚报错，同事想直接重启实例，按规范我应该先确认哪些现场证据和最近变更？",
+    "值班交接时发现生产数据库告警没人跟进，升级路径和通知对象该怎么确认和记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c7f469e9d0e940c87c276dc79ee307be698f649237f5e2468b9ea3e8580ae8a0",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:53.321Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:130"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-realtime-job-performance-checklist",
+  "bodyHash": "sha256:83a1b0ff8fe2f04eaa5fa4e68b2f8d943a3888b832d17daf9b1b599520cf1533",
+  "examples": [
+    "实时计算任务延迟 P99 偏高，帮我把优化前基线、压测数据和瓶颈定位按检查项过一遍。",
+    "数据平台里这个实时任务吞吐低，帮我看火焰图、慢查询和缓存命中率，按收益成本排优化项。",
+    "优化后资源占用降了，但错误率和缓存命中率要回归，帮我补一份回归压测对比和遗留风险记录。",
+    "指标口径变更后任务重跑，下游同名指标对不上，帮我更新指标字典并做数据质量校验。",
+    "我们在做容量评估，实时计算任务的分区、冷热分层和权限分级怎么纳入性能优化检查表？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a1e54d04e753fa6ce57ec75ebdf68574539c89fb1f4a636c11b71fe036c1e2a6",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:25.864Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:131"
+      ]
+    },
+    "warning": null
+  }
+}

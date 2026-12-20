@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-testing-mobile-app-access-request",
+  "categoryName": "测试与质量",
+  "split": "dev",
+  "bodyHash": "sha256:9356e62b23b33d0b395d3faca5a490bc3e032f4a587cefbf4fd5f874a79a071d",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "帮我把需求里的测试点梳理出来，再按轻重缓急排个优先级。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "测移动端App权限申请时，权限不足、超时和重复提交这些异常场景也要覆盖到吗？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:42.801Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

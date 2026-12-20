@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-i18n-copy-config-change-spec",
+  "bodyHash": "sha256:6f6e32d763ad3c37cd144d7934746fa01005740e45dbad33fe3bd8c2891c2f44",
+  "examples": [
+    "我要改国际化文案配置，第一步怎么记录配置基线、字段含义和依赖方，并导出旧配置快照？",
+    "在预发环境改完i18n文案配置后，要验证哪些正常路径、异常分支和权限边界才算兼容？",
+    "提交国际化文案配置变更评审时，差异对比、影响范围、回退步骤和生效时间该怎么准备？",
+    "共享配置项改了会影响下游依赖，变更生效后要怎么核对关键业务流，避免批量推送？",
+    "国际化文案配置里涉及埋点参数和敏感信息，前端代码、日志和埋点里该怎么避免写入？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:50f99c099fc30fde8e3cf2ebd2c16e7fa5d1748c4f6f4d9b458513823a4104c7",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:46.403Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:126"
+      ]
+    },
+    "warning": null
+  }
+}

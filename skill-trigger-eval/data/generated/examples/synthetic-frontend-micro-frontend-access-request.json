@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-micro-frontend-access-request",
+  "bodyHash": "sha256:5e2629d0a1e03f73af24e567132e663486aaa3a0d68ebe6ad1345411830845c5",
+  "examples": [
+    "我们新上线的微前端子应用要申请权限，申请人、权限范围和有效期该怎么填才符合最小权限原则？",
+    "微前端子应用权限申请的工单在权限平台提交时，系统对象名称、权限级别、审批人和业务理由怎么填才不会被退回？",
+    "How do I track the approval progress of a micro-frontend sub-app permission request and revoke access before it expires?",
+    "临时权限的到期时间在微前端子应用权限申请工单里怎么标注？到期回收后怎么确认令牌和密钥同步失效？",
+    "微前端子应用的权限审批通过后，授权或账号配置要注意什么，账号能不能共用、需要开启哪些安全选项？",
+    "同事让我先借用他的账号，把微前端子应用的高权限用起来，能这样绕过审批直接申请吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:90dabde3e865383a483f27d2b10e266647ca1864e213d4dd120bd3c5680b6db7",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:55.841Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

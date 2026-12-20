@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-testing-payment-flow-standard-process",
+  "bodyHash": "sha256:63d94ee35386dc5c36a6da420adaf436e76704439664f7228ddbf2b0870d93c7",
+  "examples": [
+    "这次支付核心链路冒烟测试的验收标准、目标环境和测试数据先核对哪些前置项？",
+    "麻烦检查支付核心链路操作留痕，关键编号、时间和操作人是否都记录完整？",
+    "Payment core link SOP timeout/permission handling?",
+    "提支付核心链路缺陷时，环境、前置条件、复现步骤、实际结果和预期结果要写全吗？",
+    "支付核心链路的冒烟测试、回归测试和自动化测试怎么安排，断言和预期结果怎么写？",
+    "支付核心链路遇到超时、重复提交、权限不足或数据不一致时，异常分支的兜底步骤和升级路径是什么？",
+    "提交支付核心链路缺陷时，按缺陷分级与提交规范要写清环境、前置条件、复现步骤、实际结果和预期结果吧？",
+    "支付核心链路操作完成后，怎么按测试报告模板核对输出结果、通知上下游并归档操作记录到工单？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0a82a7218e8020ee7e540fbd91a7bdc08b805480dbe081eb97f66222d0a73bba",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:36.631Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:127"
+      ]
+    },
+    "warning": null
+  }
+}

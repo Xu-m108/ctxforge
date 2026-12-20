@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-mq-cluster-launch-checklist",
+  "bodyHash": "sha256:431e0c5f27c379cdd80da994cac14a39e52932be26dd304ccacd109e4b0dbe7b",
+  "examples": [
+    "消息队列集群这周要上线，检查清单里版本和配置差异具体怎么核对？",
+    "MQ 集群上线前容量和副本数没达标，能不能先带着风险上线？",
+    "消息队列集群上预发做冒烟，要确认哪些核心指标、日志和告警正常？",
+    "What should I verify in the pre-prod smoke test before the message queue cluster goes live?",
+    "上线窗口内发布完成后还要再复核一遍核心链路吗，检查记录留在哪？",
+    "消息队列集群有检查项负责人没确认，临时豁免要走什么审批记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4fafa6d38999f683330fd45c76fdbd022c5edc79bcfd0d1c3ed777e55f9e720b",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:11.159Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

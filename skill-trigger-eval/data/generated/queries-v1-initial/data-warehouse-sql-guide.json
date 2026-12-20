@@ -1,0 +1,37 @@
+{
+  "skillId": "data-warehouse-sql-guide",
+  "categoryName": "数据平台",
+  "split": "dev",
+  "bodyHash": "sha256:dbe740608b5fc9807f97eff8527633d2758ffd2ea904c3cf822af24ac34b0fb7",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "上线前帮我把数仓SQL的评审和测试验证流程理一遍",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "数仓SQL评审时，分区字段和数据血缘要重点核对哪些项？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:40.488Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

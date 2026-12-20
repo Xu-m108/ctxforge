@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-third-party-sdk-performance-checklist",
+  "bodyHash": "sha256:e8a702b2f18fdbcc0acb5dc5818c40162dcad60020f563ab6ad7d41107623bcd",
+  "examples": [
+    "我们准备给第三方 SDK 做性能优化，帮我先定延迟 P95/P99、吞吐和资源占用的目标与基线压测方案。",
+    "第三方 SDK 优化前只有监控数据，没有火焰图和链路追踪，怎么定位瓶颈并按收益/成本排序？",
+    "做完第三方 SDK 缓存命中率优化后，回归压测还要确认哪些吞吐、延迟和错误率指标不下降？",
+    "第三方 SDK 优化上线后核心指标怎么持续观察？如果性能改动影响了正确性或可观测性，回归要查哪些核心链路？",
+    "第三方 SDK 压测要借生产数据时，明文复制到测试环境前怎么脱敏、审批留痕，并做供应商评估？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:937ec2064688c4057ab00d5bce970cc39cbb33214303964ce27746bfbcdad199",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:57.476Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:159"
+      ]
+    },
+    "warning": null
+  }
+}

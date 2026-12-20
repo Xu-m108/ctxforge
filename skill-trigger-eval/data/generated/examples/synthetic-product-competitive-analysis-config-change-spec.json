@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-competitive-analysis-config-change-spec",
+  "bodyHash": "sha256:7e4e4f1423625624f4fdd8790b0d5de9d66232251fd4999e17d2a4699ec1bd57",
+  "examples": [
+    "改竞品分析配置前，怎么记录当前基线、字段含义、依赖方和变更原因，并备份旧配置？",
+    "竞品分析配置变更在测试环境要验证哪些正常路径、异常分支、权限边界和兼容性？",
+    "竞品分析配置变更评审需要附上哪些差异对比、影响范围、回退步骤和生效时间？",
+    "竞品分析配置在变更窗口怎么小步保存并观察生效，出异常时按什么步骤回退？",
+    "改共享的竞品分析配置项前，怎么确认下游依赖，生效后要核对哪些关键业务流？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a02c46bbb2488464b998f2374c5c83c86e87b081d9c8e4bad37cd4019b36a910",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:41.129Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:142"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "skillId": "knowledge-archive",
+  "categoryName": "文档与知识",
+  "split": "test",
+  "bodyHash": "sha256:17d36f54c823bfec60f62d125f5ca129cd69ff508f4f86b99e7cd40a2d8e9717",
+  "slotBType": "english",
+  "slotBLang": "en",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "把之前的验证记录和测试结论按规范整理进知识库并更新索引，具体怎么做？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "english",
+      "lang": "en",
+      "text": "How should I archive old validation records and test conclusions in the knowledge base and update the index?",
+      "spec": {
+        "type": "english",
+        "lang": "en",
+        "instruction": "B：一条自然的英文用户请求，用英文询问正文所描述的流程/做法（english，纯英文，8–30 个英文单词，不要出现中文）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:42.758Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

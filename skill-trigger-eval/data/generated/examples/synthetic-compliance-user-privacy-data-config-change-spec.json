@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-user-privacy-data-config-change-spec",
+  "bodyHash": "sha256:f570e049492678e232fb54b6e75b7b3afbd77401397a6a062a064f104633acda",
+  "examples": [
+    "我要改用户隐私数据相关的生产配置，变更前怎么备份旧配置并导出快照？",
+    "How should I prepare the config baseline and rollback steps before changing user privacy data configuration?",
+    "在预发环境验证用户隐私数据配置变更时，要检查哪些权限边界和兼容性？",
+    "提交用户隐私数据配置变更评审时，差异对比、影响范围和生效时间该怎么写才留痕？",
+    "生产配置生效后怎么小步保存并观察关键业务流，异常时按回退步骤恢复并更新配置台账？",
+    "共享配置项变更前要确认哪些下游依赖？能把生产数据明文复制到测试环境吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c8c3d4656eef5adce1e19d2c4b680dc5dac5f7112a7890f742092bddc87ffdcb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:36.926Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

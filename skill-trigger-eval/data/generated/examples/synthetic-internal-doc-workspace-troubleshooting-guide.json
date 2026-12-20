@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-doc-workspace-troubleshooting-guide",
+  "bodyHash": "sha256:0280cc59bd667ae3a21e6c0543ffaa83d00851e26c64248d05fb9b045e793b31",
+  "examples": [
+    "文档协作空间刚才报错，用户说打不开，帮我按故障排查思路收集现象和影响范围。",
+    "最近做过一次变更，现在错误码一直刷，能从监控指标和日志里怎么定位根因？",
+    "排查发现疑似某个配置差异导致，需要隔离还是降级，按预案怎么记录时间线？",
+    "生产环境要做高风险修复操作，双人复核和时间点记录具体怎么执行？",
+    "Can you walk me through an RCA for the document collaboration space outage without restarting blindly?",
+    "故障恢复了，观察一个监控周期后，排查记录和后续改进项要写哪些内容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1eebf5dcb5dee2278ecca20fbf736df5485f6382908ac1f756ae2e49cf7155ba",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:23.580Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

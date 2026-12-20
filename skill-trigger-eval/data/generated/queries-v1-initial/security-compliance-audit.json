@@ -1,0 +1,37 @@
+{
+  "skillId": "security-compliance-audit",
+  "categoryName": "合规与安全",
+  "split": "test",
+  "bodyHash": "sha256:6d772686964306993dd520b305417b086b57b752a12aed73e785cd6b92600adb",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "参加等保测评前，怎么把要交的合规材料和分工整理清楚？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "等保测评安全合规材料准备清单里，责任分工和提交清单具体怎么列？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:41.447Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

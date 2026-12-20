@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-ops-k8s-cluster-launch-checklist",
+  "categoryName": "运维与故障",
+  "split": "test",
+  "bodyHash": "sha256:d7ed424f0d577cbbc202851a65cd41e405013da61e8917fd3d324b998e39462e",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "上线K8s集群前，检查流程和关键项该怎么走？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "K8s cluster上线前，checklist里的容量和备份检查怎么做？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文名词（cross-lingual，中英混合，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:38.851Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

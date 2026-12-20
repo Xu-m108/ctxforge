@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-log-collector-faq-best-practices",
+  "bodyHash": "sha256:92a82aee79dec9f796c2c0834aabaeb4cb7c112b582e7f4dbb483dcb7d1361b3",
+  "examples": [
+    "帮我按场景整理一份日志采集服务的FAQ，每个问题都要写清原因说明和推荐做法。",
+    "新增采集接口字段时怎么保证REST/gRPC接口契约向后兼容？破坏性变更要走什么版本升级和迁移计划？",
+    "Please draft a log collection service best-practice checklist covering permissions, security, and performance caveats.",
+    "日志采集服务的FAQ多久更新一次比较合适，过期问答和失效链接该怎么标注或下线？",
+    "给日志采集服务的排障手册补上错误码、限流降级和链路追踪的关联链接，并标注适用和不适用场景。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5c69f15056344008f5d287b878dac942126f4e3083b2e5fbdf5b8420d3f2cbeb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:42.369Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

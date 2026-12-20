@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-internal-meeting-room-booking-faq-best-practices",
+  "bodyHash": "sha256:25b73d5652f164f263f58f9479efa93317eb3a7bb6d97d8de013de7ba081c380",
+  "examples": [
+    "会议室预定最常被问到的报错和踩坑，按使用场景分类时该怎么归并？",
+    "写会议室预定 FAQ 时，每个问题除了原因，还要配哪些推荐做法和检查步骤？",
+    "这条会议室预定的经验只适用于大会议室，FAQ 里怎么标限制条件和替代方案？",
+    "How often should we review the meeting-room booking FAQ links and retire outdated answers, and who owns the updates?",
+    "会议室预定最佳实践清单里，权限、安全和性能注意事项该怎么链到排障手册？",
+    "版本更新后，怎么根据使用反馈判断哪些会议室预定问答已经过期该下线？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:86a57f20013b4617c59329176c9741c68e857e593ebfd5f894e5751bfbbee80f",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:35:30.669Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: "
+      ]
+    },
+    "warning": null
+  }
+}

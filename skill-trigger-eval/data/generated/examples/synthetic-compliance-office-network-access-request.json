@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-office-network-access-request",
+  "bodyHash": "sha256:8a73566a178ce7a7e1534c526d18183182715baf008d071ee42811558309c560",
+  "examples": [
+    "我想给外包同事申请办公网络权限，权限范围、用途和有效期该怎么填才符合最小权限原则？",
+    "办公网络权限申请提交后怎么在工单系统跟踪审批，通过后完成授权配置并记录工单号？",
+    "临时办公网络权限到期前要怎么评估续期，不再需要时如何回收并确认令牌和密钥失效？",
+    "Draft office network access request with scope and approver.",
+    "申请高权限时审批人强调职责分离和审批留痕，我在权限平台该怎么写业务理由？",
+    "要把生产数据复制到测试环境前，需要做哪些脱敏和审批，能不能直接放个人设备？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9befb77e54aa49a971986777c9040ba591ae3fb6966f3cb18a2b1ea3608b6cb4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:46.966Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

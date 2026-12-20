@@ -1,0 +1,24 @@
+{
+  "skillId": "data-warehouse-sql-guide",
+  "bodyHash": "sha256:dbe740608b5fc9807f97eff8527633d2758ffd2ea904c3cf822af24ac34b0fb7",
+  "examples": [
+    "帮我按团队规范给这张数仓事实表起名，并说明分区字段怎么定。",
+    "提交评审前，SQL 里要补哪些空值、唯一性和波动范围的数据质量校验？",
+    "给这个调度任务配置依赖、失败告警和重跑策略，需要注意什么？",
+    "Can you review this SQL for naming and partitioning?",
+    "我要在生产环境清理大表数据，按规范应该先做哪些备份和变更评审？",
+    "指标口径改了，更新指标字典和通知下游具体怎么走？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1c59c2e36a3639eb1b06cce4a2ebe51310fd2755b0b11d864831173cef00f47d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:33.664Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

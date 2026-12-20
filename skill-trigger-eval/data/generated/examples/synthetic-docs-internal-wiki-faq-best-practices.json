@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-internal-wiki-faq-best-practices",
+  "bodyHash": "sha256:797148e2bd556bbecdb2bfe562a7441b3d464ac43e410b9303bc4b51f70e314b",
+  "examples": [
+    "整理内部知识库常见问题时，怎么把高频报错和容易踩坑的做法按场景分类？",
+    "写一条常见问题解答时，原因、推荐做法、示例和检查步骤要怎么组织？",
+    "想在最佳实践里补充权限、安全和性能注意事项，应该链接到哪些标准流程？",
+    "FAQ内容要多久根据反馈和版本变化更新一次，更新时间和维护人怎么标？",
+    "FAQ里的失效链接和过期条目要怎么校对处理，才能避免读者被旧内容误导？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4b59ab7a2d3b10d24d9c000bba619d2a866d274fbfa1dfbe158b208c4c70cad4",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:11.094Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:127"
+      ]
+    },
+    "warning": null
+  }
+}

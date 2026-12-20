@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-office-network-config-change-spec",
+  "bodyHash": "sha256:852f4995e4644707f7d7f6094c4bca234f899f62c9744e0dd6823a67ef1a843d",
+  "examples": [
+    "我要变更办公网络配置，先怎么导出当前配置基线和旧值备份？",
+    "办公网络配置变更评审要附哪些差异对比、影响范围和回退步骤材料？",
+    "在预发环境验证办公网络配置时，异常分支和权限边界怎么测才符合规范？",
+    "Office network change: least-privilege & audit-log?",
+    "配置灰度生效后，我该核对哪些关键业务流，才能更新配置台账？",
+    "生产数据要复制到测试环境时，脱敏和审批留痕怎么做才合规？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:06397487ac7125b69ee02911c6819e572299c5b73e47067c6909f2b68de16364",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:47.671Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

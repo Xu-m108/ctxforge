@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-data-report-monitoring-alert-standard",
+  "bodyHash": "sha256:1ea5744911e66328fc23963b7b153906f52e881dbff63746d4314abddf97556a",
+  "examples": [
+    "数据报表监控的看板和告警规则，阈值、持续时间、分级和抑制规则怎么配置比较合理？",
+    "数据报表告警要绑定哪些接收人和值班群，升级路径和排查手册链接怎么补？",
+    "Can you help me run a simulated trigger for a data report alert and confirm it is reachable, readable, and actionable?",
+    "数据报表告警上线前，如果没配接收人、告警说明或排查入口，是不是应该先拦住？",
+    "请按测试与质量要求，帮我复盘数据报表监控告警的误报漏报，并记录阈值调整。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5b6b5c2e180b63490a226c38b83a47b63da1a276db113246c55fe5c9c941097a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:36.825Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-compliance-prod-database-troubleshooting-guide",
+  "bodyHash": "sha256:8cce092102eee2d3b1704208e9093193c4fcbdb3bf734184965a74a7046b8f1e",
+  "examples": [
+    "生产数据库定位到根因后，需要回滚或降级时，怎么按预案操作并记录时间线？",
+    "排查生产数据库故障时，如果要做高风险操作，双人复核和每步时间点、结果记录应该怎么做？",
+    "我要把生产数据复制到测试环境复现问题，怎么完成脱敏与审批，避免明文复制到个人设备？",
+    "生产数据库突然报错，影响范围还不清楚，我该怎么按团队规范先收集故障现象和最近变更？",
+    "数据库监控指标和日志对不上，怎么列出排查假设并逐项验证根因？",
+    "定位到生产数据库根因后，做最小化修复或隔离措施时，回滚降级预案和时间线要怎么记录？",
+    "Can I confirm prod DB incident impact and recent changes?",
+    "生产数据库的高风险操作要双人复核，生产数据复制到测试环境时脱敏和审批留痕具体怎么做？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c86c23609276653b0ff290988a0396cfc2aac383d26acd74cf2b5e647b0d3867",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:58.175Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "copied_from_body",
+        "length:176"
+      ]
+    },
+    "warning": null
+  }
+}

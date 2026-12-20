@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-user-profile-tag-review-acceptance-spec",
+  "bodyHash": "sha256:9ad6c4271aee6ee372a7f9d420b45a0f59906f06e172eca1bc3f67e379095392",
+  "examples": [
+    "用户画像标签评审前，评审材料和验收检查项要准备哪些？",
+    "评审未通过或关键待办没关闭，是不是不能进入下一阶段？",
+    "口径变更后怎么同步更新指标字典并通知下游？",
+    "验收通过后，测试证据和风险说明要跟评审记录一起归档吗？",
+    "Which user profile label review checks must pass before sign-off?",
+    "数据平台里用户画像标签上线后怎么按周期复盘并补充遗留项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a12a14196762b2fd2d6e40b796b35c530f296bb7ed103bc817aa6f20d85d0f76",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:41.435Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

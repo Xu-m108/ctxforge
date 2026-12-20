@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-ticket-system-standard-process",
+  "bodyHash": "sha256:15006a82db24bc4c5f9862ade6aae69496c45e59785cbec35b846a1c0850d3ef",
+  "examples": [
+    "帮我按SOP梳理这张工单的输入输出、参与角色、当前状态和要处理的编号，先做前置校验。",
+    "工单审批流卡住了，超过SLA时限这种异常分支该走什么升级路径，要不要暂停找负责人？",
+    "提交工单申请时重复提交、权限不足或数据不一致，兜底步骤分别怎么处理？",
+    "What applicant and approver details should I verify before processing a ticket through the standard approval flow?",
+    "在服务目录选资产时申请材料、资产编号和成本中心怎么填，审批人怎么确认？",
+    "工单完成后怎么核对输出并通知相关方，操作记录和临时权限到期回收怎么留痕归档？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6a83bdf7afc95af891f3de2e85a40626806ba8bf1db171188ed31d228aa4ce5b",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:42.188Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-docker-image-performance-checklist",
+  "bodyHash": "sha256:89c70c54972adc162f2853730a7407b07948a2ab72e9de549eb07a423f8223cc",
+  "examples": [
+    "优化 Docker 镜像前，延迟、吞吐、资源占用和错误率的基线要怎么采？",
+    "Docker 镜像压测发现 P95/P99 延迟偏高，怎么用火焰图和慢查询定位瓶颈？",
+    "Docker 镜像优化后做回归压测，吞吐、延迟和稳定性要确认哪些不能退化？",
+    "Canary 批次发布 Docker 镜像前，制品库版本标签、制品签名和回滚点怎么核对？",
+    "How should I record before/after comparison, capacity conclusion, and remaining risks after Docker image optimization?",
+    "优化涉及生产环境又不在发布窗口内时，变更审批和回滚预案应该怎么提前处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2656701779cd5b838aeed53387fc1dce72d2a9118f244a748d0a6a556fca7144",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:08.124Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

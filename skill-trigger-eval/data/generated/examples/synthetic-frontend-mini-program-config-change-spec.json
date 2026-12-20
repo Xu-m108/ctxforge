@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-mini-program-config-change-spec",
+  "bodyHash": "sha256:a7df1576f0d64f22ae19e9f7ddca329fa91910addf25c35b66cbb5870c28a7c0",
+  "examples": [
+    "小程序改配置前，我要先把当前配置基线、字段含义、依赖方和变更原因记下来，旧配置是不是还得备份或导出快照？",
+    "提交配置变更评审的时候，除了差异对比和影响范围，回退步骤和生效时间要不要一起写清楚？",
+    "在预发环境把配置改完之后，正常路径、异常分支、权限边界和兼容性一般怎么验证比较稳妥？",
+    "变更完成后配置台账要补哪些内容？如果动的是共享配置项，还得先确认下游依赖吧？",
+    "前端代码、日志和埋点参数里能不能写敏感的 key？接口鉴权是不是必须放在服务端做？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:37394ab09d177e050e03d5a0a2172322d0e0b1f9148e9e051227b069915fe90f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:30.830Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:126"
+      ]
+    },
+    "warning": null
+  }
+}

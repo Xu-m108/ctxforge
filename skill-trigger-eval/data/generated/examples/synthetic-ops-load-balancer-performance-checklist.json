@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-ops-load-balancer-performance-checklist",
+  "bodyHash": "sha256:6baf067e71a2a0798767603f6dd5918286cc51430143195bcc77011ec4445848",
+  "examples": [
+    "优化负载均衡器前，帮我定好延迟、吞吐、资源占用和错误率目标，并采集优化前基线和压测数据。",
+    "用监控、火焰图、慢查询和链路追踪定位负载均衡器瓶颈，再按收益和成本给优化项排序。",
+    "负载均衡器每项优化后都做回归压测，确认 P95/P99 延迟和吞吐改善，功能正确性和稳定性不下降。",
+    "帮我整理负载均衡器优化前后对比、容量结论和遗留风险，并安排上线后持续观察核心指标。",
+    "这次负载均衡器优化没有基线和压测数据，能不能先别上线，先定位瓶颈再改配置？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:bba4ad6c76afe10966df8444782b4c57b9740c5d8cd8aa60fd1b74804c754cef",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:25:34.984Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:140"
+      ]
+    },
+    "warning": null
+  }
+}

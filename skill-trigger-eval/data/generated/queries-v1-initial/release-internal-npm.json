@@ -1,0 +1,37 @@
+{
+  "skillId": "release-internal-npm",
+  "categoryName": "发布与部署",
+  "split": "test",
+  "bodyHash": "sha256:a2924afc5a27fbd19df712b78cb15ce47012d40543d30264817aae2302307f04",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "上线前麻烦把依赖版本、环境配置差异和回滚点都核对一遍。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "发 internal component 到公司 npm registry 前，能先跑一轮 canary 验证并确认回滚点吗？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文名词（cross-lingual，中英混合，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:37.617Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

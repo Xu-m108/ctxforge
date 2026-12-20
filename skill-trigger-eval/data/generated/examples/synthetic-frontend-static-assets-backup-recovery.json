@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-static-assets-backup-recovery",
+  "bodyHash": "sha256:4dcd439debff031b1e9e10da279632e14a2566201c7231a112e5e0508aba4a9c",
+  "examples": [
+    "静态资源备份的保留周期和 RPO/RTO 目标怎么定，备份存储位置和加密权限要确认哪些？",
+    "帮我把静态资源的全量/增量备份任务配好，并设置备份成功告警。",
+    "静态资源的恢复演练在隔离环境怎么安排，恢复耗时和数据一致性校验要记录什么？",
+    "Verify backup file readability and integrity regularly?",
+    "静态资源备份恢复策略变更后，预案更新和通知相关方要怎么做，演练问题项怎么归档跟踪？",
+    "静态资源恢复前怎么确认目标环境与覆盖范围，避免旧备份覆盖生产新数据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d26756a626e864f73094960fef49f4ccfd7397cdc2674765b64a1100c54a3df4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:55.710Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

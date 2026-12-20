@@ -1,0 +1,1062 @@
+{
+  "generatedAt": "2026-12-20T10:57:12.300Z",
+  "embedding": {
+    "model": "qwen3-embedding-8b",
+    "dimensions": 1024,
+    "baseUrl": "https://opencode.ai/inference/go/openai/v1",
+    "normalized": true
+  },
+  "index": {
+    "dir": "data/index",
+    "entries": 11909,
+    "counts": {
+      "skills": 1000,
+      "examples": 5909,
+      "bodyChunks": 6000,
+      "vectors": 11909,
+      "bytes": 48779264,
+      "uniqueTexts": 8905
+    },
+    "bytes": 48779264,
+    "alphaDefault": 0.6,
+    "topKDefault": 5,
+    "floorDefault": null,
+    "buildStats": {
+      "cacheHits": 1024,
+      "embeddedUniqueTexts": 7881,
+      "embeddedRequests": 62,
+      "requestRetries": 0,
+      "buildMs": 47351
+    },
+    "sourceStats": {
+      "skillCount": 1000,
+      "examplesPreservedFromCache": 0,
+      "averageBodyTokens": 357,
+      "minBodyTokens": 333,
+      "maxBodyTokens": 437,
+      "averageChunksPerSkill": 6,
+      "minChunks": 6,
+      "maxChunks": 6,
+      "skillsWithoutChunks": 0
+    }
+  },
+  "queries": {
+    "total": 145,
+    "matching": 120,
+    "ood": 25,
+    "dev": 48,
+    "test": 72,
+    "byType": {
+      "paraphrase": 60,
+      "english": 20,
+      "cross-lingual": 20,
+      "specific": 20,
+      "ood": 25
+    },
+    "bySplitAndType": {
+      "dev": {
+        "paraphrase": 24,
+        "english": 8,
+        "cross-lingual": 8,
+        "specific": 8
+      },
+      "test": {
+        "paraphrase": 36,
+        "english": 12,
+        "cross-lingual": 12,
+        "specific": 12
+      }
+    }
+  },
+  "tuning": {
+    "alphaGrid": [
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "devRows": [
+      {
+        "alpha": 0.4,
+        "total": 48,
+        "recallAt1": 0.75,
+        "recallAt3": 0.8542,
+        "recallAt5": 0.9167,
+        "mrr": 0.8128
+      },
+      {
+        "alpha": 0.5,
+        "total": 48,
+        "recallAt1": 0.7292,
+        "recallAt3": 0.7917,
+        "recallAt5": 0.875,
+        "mrr": 0.7896
+      },
+      {
+        "alpha": 0.6,
+        "total": 48,
+        "recallAt1": 0.7083,
+        "recallAt3": 0.8125,
+        "recallAt5": 0.8333,
+        "mrr": 0.7715
+      },
+      {
+        "alpha": 0.7,
+        "total": 48,
+        "recallAt1": 0.625,
+        "recallAt3": 0.7708,
+        "recallAt5": 0.8125,
+        "mrr": 0.7125
+      },
+      {
+        "alpha": 0.8,
+        "total": 48,
+        "recallAt1": 0.5417,
+        "recallAt3": 0.7292,
+        "recallAt5": 0.7917,
+        "mrr": 0.6515
+      }
+    ],
+    "chosenAlpha": 0.4,
+    "rule": "maximize dev recall@5 → recall@1 → MRR → tie-break closer to 0.6"
+  },
+  "variants": {
+    "desc-control": {
+      "all": {
+        "total": 120,
+        "recallAt1": 0.7917,
+        "recallAt3": 0.925,
+        "recallAt5": 0.9417,
+        "mrr": 0.8608
+      },
+      "dev": {
+        "total": 48,
+        "recallAt1": 0.6875,
+        "recallAt3": 0.875,
+        "recallAt5": 0.9167,
+        "mrr": 0.7922
+      },
+      "test": {
+        "total": 72,
+        "recallAt1": 0.8611,
+        "recallAt3": 0.9583,
+        "recallAt5": 0.9583,
+        "mrr": 0.9065
+      },
+      "testByType": {
+        "paraphrase": {
+          "total": 36,
+          "recallAt1": 0.8333,
+          "recallAt3": 0.9444,
+          "recallAt5": 0.9444,
+          "mrr": 0.8869
+        },
+        "cross-lingual": {
+          "total": 12,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "specific": {
+          "total": 12,
+          "recallAt1": 0.6667,
+          "recallAt3": 0.9167,
+          "recallAt5": 0.9167,
+          "mrr": 0.7781
+        },
+        "english": {
+          "total": 12,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        }
+      },
+      "testByLang": {
+        "zh": {
+          "total": 48,
+          "recallAt1": 0.7917,
+          "recallAt3": 0.9375,
+          "recallAt5": 0.9375,
+          "mrr": 0.8597
+        },
+        "mixed": {
+          "total": 12,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "en": {
+          "total": 12,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        }
+      },
+      "testByCategory": {
+        "内部系统与流程": {
+          "total": 6,
+          "recallAt1": 0.8333,
+          "recallAt3": 0.8333,
+          "recallAt5": 0.8333,
+          "mrr": 0.84
+        },
+        "发布与部署": {
+          "total": 8,
+          "recallAt1": 0.75,
+          "recallAt3": 0.75,
+          "recallAt5": 0.75,
+          "mrr": 0.7575
+        },
+        "运维与故障": {
+          "total": 8,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "数据平台": {
+          "total": 8,
+          "recallAt1": 0.75,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.875
+        },
+        "合规与安全": {
+          "total": 6,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "测试与质量": {
+          "total": 6,
+          "recallAt1": 0.8333,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.8889
+        },
+        "文档与知识": {
+          "total": 8,
+          "recallAt1": 0.75,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.875
+        },
+        "前端与规范": {
+          "total": 8,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "后端与架构": {
+          "total": 8,
+          "recallAt1": 0.875,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.9375
+        },
+        "产品与需求": {
+          "total": 6,
+          "recallAt1": 0.8333,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.8889
+        }
+      },
+      "ood": {
+        "count": 25,
+        "top1Min": 0.2687,
+        "top1Median": 0.3983,
+        "top1P95": 0.4907,
+        "top1Max": 0.559,
+        "floor": null,
+        "falseMatchRate": null
+      }
+    },
+    "body-whole": {
+      "all": {
+        "total": 120,
+        "recallAt1": 0.8833,
+        "recallAt3": 0.975,
+        "recallAt5": 0.975,
+        "mrr": 0.9294
+      },
+      "dev": {
+        "total": 48,
+        "recallAt1": 0.875,
+        "recallAt3": 0.9792,
+        "recallAt5": 0.9792,
+        "mrr": 0.9266
+      },
+      "test": {
+        "total": 72,
+        "recallAt1": 0.8889,
+        "recallAt3": 0.9722,
+        "recallAt5": 0.9722,
+        "mrr": 0.9312
+      },
+      "testByType": {
+        "paraphrase": {
+          "total": 36,
+          "recallAt1": 0.9444,
+          "recallAt3": 0.9722,
+          "recallAt5": 0.9722,
+          "mrr": 0.9618
+        },
+        "cross-lingual": {
+          "total": 12,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "specific": {
+          "total": 12,
+          "recallAt1": 0.5833,
+          "recallAt3": 0.9167,
+          "recallAt5": 0.9167,
+          "mrr": 0.7437
+        },
+        "english": {
+          "total": 12,
+          "recallAt1": 0.9167,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.9583
+        }
+      },
+      "testByLang": {
+        "zh": {
+          "total": 48,
+          "recallAt1": 0.8542,
+          "recallAt3": 0.9583,
+          "recallAt5": 0.9583,
+          "mrr": 0.9073
+        },
+        "mixed": {
+          "total": 12,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "en": {
+          "total": 12,
+          "recallAt1": 0.9167,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.9583
+        }
+      },
+      "testByCategory": {
+        "内部系统与流程": {
+          "total": 6,
+          "recallAt1": 0.8333,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.9167
+        },
+        "发布与部署": {
+          "total": 8,
+          "recallAt1": 0.625,
+          "recallAt3": 0.75,
+          "recallAt5": 0.75,
+          "mrr": 0.6937
+        },
+        "运维与故障": {
+          "total": 8,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "数据平台": {
+          "total": 8,
+          "recallAt1": 0.875,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.9375
+        },
+        "合规与安全": {
+          "total": 6,
+          "recallAt1": 0.8333,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.9167
+        },
+        "测试与质量": {
+          "total": 6,
+          "recallAt1": 0.8333,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.9167
+        },
+        "文档与知识": {
+          "total": 8,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "前端与规范": {
+          "total": 8,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "后端与架构": {
+          "total": 8,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "产品与需求": {
+          "total": 6,
+          "recallAt1": 0.8333,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.9167
+        }
+      },
+      "ood": {
+        "count": 25,
+        "top1Min": 0.1723,
+        "top1Median": 0.2962,
+        "top1P95": 0.3796,
+        "top1Max": 0.5141,
+        "floor": null,
+        "falseMatchRate": null
+      }
+    },
+    "body-chunks": {
+      "all": {
+        "total": 120,
+        "recallAt1": 0.85,
+        "recallAt3": 0.9,
+        "recallAt5": 0.9333,
+        "mrr": 0.8863
+      },
+      "dev": {
+        "total": 48,
+        "recallAt1": 0.8958,
+        "recallAt3": 0.9167,
+        "recallAt5": 0.9375,
+        "mrr": 0.9149
+      },
+      "test": {
+        "total": 72,
+        "recallAt1": 0.8194,
+        "recallAt3": 0.8889,
+        "recallAt5": 0.9306,
+        "mrr": 0.8672
+      },
+      "testByType": {
+        "paraphrase": {
+          "total": 36,
+          "recallAt1": 0.8611,
+          "recallAt3": 0.9167,
+          "recallAt5": 0.9444,
+          "mrr": 0.9012
+        },
+        "cross-lingual": {
+          "total": 12,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "specific": {
+          "total": 12,
+          "recallAt1": 0.5,
+          "recallAt3": 0.6667,
+          "recallAt5": 0.75,
+          "mrr": 0.6079
+        },
+        "english": {
+          "total": 12,
+          "recallAt1": 0.8333,
+          "recallAt3": 0.9167,
+          "recallAt5": 1,
+          "mrr": 0.8917
+        }
+      },
+      "testByLang": {
+        "zh": {
+          "total": 48,
+          "recallAt1": 0.7708,
+          "recallAt3": 0.8542,
+          "recallAt5": 0.8958,
+          "mrr": 0.8279
+        },
+        "mixed": {
+          "total": 12,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "en": {
+          "total": 12,
+          "recallAt1": 0.8333,
+          "recallAt3": 0.9167,
+          "recallAt5": 1,
+          "mrr": 0.8917
+        }
+      },
+      "testByCategory": {
+        "内部系统与流程": {
+          "total": 6,
+          "recallAt1": 0.6667,
+          "recallAt3": 0.6667,
+          "recallAt5": 0.8333,
+          "mrr": 0.7167
+        },
+        "发布与部署": {
+          "total": 8,
+          "recallAt1": 0.5,
+          "recallAt3": 0.75,
+          "recallAt5": 0.75,
+          "mrr": 0.6444
+        },
+        "运维与故障": {
+          "total": 8,
+          "recallAt1": 0.875,
+          "recallAt3": 0.875,
+          "recallAt5": 1,
+          "mrr": 0.9063
+        },
+        "数据平台": {
+          "total": 8,
+          "recallAt1": 0.875,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.9375
+        },
+        "合规与安全": {
+          "total": 6,
+          "recallAt1": 0.8333,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.9167
+        },
+        "测试与质量": {
+          "total": 6,
+          "recallAt1": 0.6667,
+          "recallAt3": 0.8333,
+          "recallAt5": 1,
+          "mrr": 0.7833
+        },
+        "文档与知识": {
+          "total": 8,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "前端与规范": {
+          "total": 8,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "后端与架构": {
+          "total": 8,
+          "recallAt1": 0.875,
+          "recallAt3": 0.875,
+          "recallAt5": 0.875,
+          "mrr": 0.8765
+        },
+        "产品与需求": {
+          "total": 6,
+          "recallAt1": 0.8333,
+          "recallAt3": 0.8333,
+          "recallAt5": 0.8333,
+          "mrr": 0.8368
+        }
+      },
+      "ood": {
+        "count": 25,
+        "top1Min": 0.2655,
+        "top1Median": 0.3625,
+        "top1P95": 0.4332,
+        "top1Max": 0.5918,
+        "floor": null,
+        "falseMatchRate": null
+      }
+    },
+    "examples-ai": {
+      "all": {
+        "total": 120,
+        "recallAt1": 0.45,
+        "recallAt3": 0.5333,
+        "recallAt5": 0.6667,
+        "mrr": 0.5431
+      },
+      "dev": {
+        "total": 48,
+        "recallAt1": 0.4375,
+        "recallAt3": 0.5417,
+        "recallAt5": 0.7083,
+        "mrr": 0.5433
+      },
+      "test": {
+        "total": 72,
+        "recallAt1": 0.4583,
+        "recallAt3": 0.5278,
+        "recallAt5": 0.6389,
+        "mrr": 0.543
+      },
+      "testByType": {
+        "paraphrase": {
+          "total": 36,
+          "recallAt1": 0.5,
+          "recallAt3": 0.5556,
+          "recallAt5": 0.6667,
+          "mrr": 0.5744
+        },
+        "cross-lingual": {
+          "total": 12,
+          "recallAt1": 0.5833,
+          "recallAt3": 0.6667,
+          "recallAt5": 0.8333,
+          "mrr": 0.6766
+        },
+        "specific": {
+          "total": 12,
+          "recallAt1": 0.25,
+          "recallAt3": 0.25,
+          "recallAt5": 0.25,
+          "mrr": 0.2994
+        },
+        "english": {
+          "total": 12,
+          "recallAt1": 0.4167,
+          "recallAt3": 0.5833,
+          "recallAt5": 0.75,
+          "mrr": 0.5587
+        }
+      },
+      "testByLang": {
+        "zh": {
+          "total": 48,
+          "recallAt1": 0.4375,
+          "recallAt3": 0.4792,
+          "recallAt5": 0.5625,
+          "mrr": 0.5057
+        },
+        "mixed": {
+          "total": 12,
+          "recallAt1": 0.5833,
+          "recallAt3": 0.6667,
+          "recallAt5": 0.8333,
+          "mrr": 0.6766
+        },
+        "en": {
+          "total": 12,
+          "recallAt1": 0.4167,
+          "recallAt3": 0.5833,
+          "recallAt5": 0.75,
+          "mrr": 0.5587
+        }
+      },
+      "testByCategory": {
+        "内部系统与流程": {
+          "total": 6,
+          "recallAt1": 0.6667,
+          "recallAt3": 0.6667,
+          "recallAt5": 1,
+          "mrr": 0.75
+        },
+        "发布与部署": {
+          "total": 8,
+          "recallAt1": 0.5,
+          "recallAt3": 0.5,
+          "recallAt5": 0.5,
+          "mrr": 0.5293
+        },
+        "运维与故障": {
+          "total": 8,
+          "recallAt1": 0.75,
+          "recallAt3": 0.75,
+          "recallAt5": 0.75,
+          "mrr": 0.7667
+        },
+        "数据平台": {
+          "total": 8,
+          "recallAt1": 0.25,
+          "recallAt3": 0.375,
+          "recallAt5": 0.5,
+          "mrr": 0.3453
+        },
+        "合规与安全": {
+          "total": 6,
+          "recallAt1": 0.1667,
+          "recallAt3": 0.1667,
+          "recallAt5": 0.5,
+          "mrr": 0.2726
+        },
+        "测试与质量": {
+          "total": 6,
+          "recallAt1": 0.5,
+          "recallAt3": 0.6667,
+          "recallAt5": 0.8333,
+          "mrr": 0.6276
+        },
+        "文档与知识": {
+          "total": 8,
+          "recallAt1": 0.75,
+          "recallAt3": 0.875,
+          "recallAt5": 0.875,
+          "mrr": 0.8142
+        },
+        "前端与规范": {
+          "total": 8,
+          "recallAt1": 0.5,
+          "recallAt3": 0.625,
+          "recallAt5": 0.75,
+          "mrr": 0.6212
+        },
+        "后端与架构": {
+          "total": 8,
+          "recallAt1": 0.125,
+          "recallAt3": 0.25,
+          "recallAt5": 0.375,
+          "mrr": 0.2766
+        },
+        "产品与需求": {
+          "total": 6,
+          "recallAt1": 0.3333,
+          "recallAt3": 0.3333,
+          "recallAt5": 0.3333,
+          "mrr": 0.3945
+        }
+      },
+      "ood": {
+        "count": 25,
+        "top1Min": 0.3551,
+        "top1Median": 0.4955,
+        "top1P95": 0.6699,
+        "top1Max": 0.6748,
+        "floor": null,
+        "falseMatchRate": null
+      }
+    },
+    "dual-ai": {
+      "all": {
+        "total": 120,
+        "recallAt1": 0.725,
+        "recallAt3": 0.8417,
+        "recallAt5": 0.9,
+        "mrr": 0.7961
+      },
+      "dev": {
+        "total": 48,
+        "recallAt1": 0.75,
+        "recallAt3": 0.8542,
+        "recallAt5": 0.9167,
+        "mrr": 0.8128
+      },
+      "test": {
+        "total": 72,
+        "recallAt1": 0.7083,
+        "recallAt3": 0.8333,
+        "recallAt5": 0.8889,
+        "mrr": 0.785
+      },
+      "testByType": {
+        "paraphrase": {
+          "total": 36,
+          "recallAt1": 0.7222,
+          "recallAt3": 0.8333,
+          "recallAt5": 0.9167,
+          "mrr": 0.7945
+        },
+        "cross-lingual": {
+          "total": 12,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "specific": {
+          "total": 12,
+          "recallAt1": 0.4167,
+          "recallAt3": 0.5833,
+          "recallAt5": 0.6667,
+          "mrr": 0.533
+        },
+        "english": {
+          "total": 12,
+          "recallAt1": 0.6667,
+          "recallAt3": 0.9167,
+          "recallAt5": 0.9167,
+          "mrr": 0.7937
+        }
+      },
+      "testByLang": {
+        "zh": {
+          "total": 48,
+          "recallAt1": 0.6458,
+          "recallAt3": 0.7708,
+          "recallAt5": 0.8542,
+          "mrr": 0.7291
+        },
+        "mixed": {
+          "total": 12,
+          "recallAt1": 1,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 1
+        },
+        "en": {
+          "total": 12,
+          "recallAt1": 0.6667,
+          "recallAt3": 0.9167,
+          "recallAt5": 0.9167,
+          "mrr": 0.7937
+        }
+      },
+      "testByCategory": {
+        "内部系统与流程": {
+          "total": 6,
+          "recallAt1": 0.6667,
+          "recallAt3": 0.8333,
+          "recallAt5": 1,
+          "mrr": 0.7917
+        },
+        "发布与部署": {
+          "total": 8,
+          "recallAt1": 0.5,
+          "recallAt3": 0.5,
+          "recallAt5": 0.5,
+          "mrr": 0.5353
+        },
+        "运维与故障": {
+          "total": 8,
+          "recallAt1": 0.75,
+          "recallAt3": 0.75,
+          "recallAt5": 0.875,
+          "mrr": 0.7882
+        },
+        "数据平台": {
+          "total": 8,
+          "recallAt1": 0.75,
+          "recallAt3": 0.875,
+          "recallAt5": 1,
+          "mrr": 0.8375
+        },
+        "合规与安全": {
+          "total": 6,
+          "recallAt1": 0.5,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.6944
+        },
+        "测试与质量": {
+          "total": 6,
+          "recallAt1": 0.5,
+          "recallAt3": 0.6667,
+          "recallAt5": 0.8333,
+          "mrr": 0.6306
+        },
+        "文档与知识": {
+          "total": 8,
+          "recallAt1": 0.875,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.9375
+        },
+        "前端与规范": {
+          "total": 8,
+          "recallAt1": 0.875,
+          "recallAt3": 1,
+          "recallAt5": 1,
+          "mrr": 0.9167
+        },
+        "后端与架构": {
+          "total": 8,
+          "recallAt1": 0.75,
+          "recallAt3": 0.875,
+          "recallAt5": 0.875,
+          "mrr": 0.825
+        },
+        "产品与需求": {
+          "total": 6,
+          "recallAt1": 0.8333,
+          "recallAt3": 0.8333,
+          "recallAt5": 0.8333,
+          "mrr": 0.85
+        }
+      },
+      "ood": {
+        "count": 25,
+        "top1Min": 0.2834,
+        "top1Median": 0.399,
+        "top1P95": 0.4867,
+        "top1Max": 0.623,
+        "floor": 0.4917,
+        "falseMatchRate": 0.04
+      }
+    }
+  },
+  "floor": {
+    "calibratedOn": "dual-ai ood queries top1 scores",
+    "oodCount": 25,
+    "allowedFalseMatches": 1,
+    "floor": 0.4917,
+    "oodFalseMatches": 1,
+    "oodFalseMatchRate": 0.04,
+    "matchedBelowFloorCount": 0,
+    "matchedBelowFloorRate": 0,
+    "oodTop1ScoresDesc": [
+      0.623,
+      0.4867,
+      0.474,
+      0.4561,
+      0.454,
+      0.4462,
+      0.44,
+      0.4353,
+      0.4263,
+      0.4258,
+      0.4219,
+      0.4129,
+      0.399,
+      0.3946,
+      0.391,
+      0.3816,
+      0.3758,
+      0.3717,
+      0.357,
+      0.3453,
+      0.3436,
+      0.3417,
+      0.3098,
+      0.303,
+      0.2834
+    ]
+  },
+  "recommended": {
+    "variant": "dual-ai",
+    "backend": "vector",
+    "alpha": 0.4,
+    "topK": 5,
+    "minScore": 0.4917,
+    "aggregation": "max",
+    "embedding": {
+      "model": "qwen3-embedding-8b",
+      "dimensions": 1024,
+      "baseUrl": "https://opencode.ai/inference/go/openai/v1"
+    }
+  },
+  "performance": {
+    "totalElapsedMs": 126372,
+    "similarityMs": {
+      "median": 10.52,
+      "p95": 10.92,
+      "max": 53.6
+    },
+    "queryEmbeddingMs": {
+      "samples": 20,
+      "median": 916.8,
+      "p95": 1595,
+      "max": 1911
+    },
+    "embeddingStats": {
+      "requests": 38,
+      "retries": 0,
+      "texts": 2165
+    },
+    "sampleEmbeddingLatency": [
+      {
+        "queryId": "Q003",
+        "ms": 403.4
+      },
+      {
+        "queryId": "Q006",
+        "ms": 445.2
+      },
+      {
+        "queryId": "Q014",
+        "ms": 402.6
+      },
+      {
+        "queryId": "Q017",
+        "ms": 995.1
+      },
+      {
+        "queryId": "Q025",
+        "ms": 511.6
+      },
+      {
+        "queryId": "Q033",
+        "ms": 816.7
+      },
+      {
+        "queryId": "Q036",
+        "ms": 1911
+      },
+      {
+        "queryId": "Q044",
+        "ms": 1407
+      },
+      {
+        "queryId": "Q047",
+        "ms": 1379
+      },
+      {
+        "queryId": "Q055",
+        "ms": 982.8
+      },
+      {
+        "queryId": "Q063",
+        "ms": 1595
+      },
+      {
+        "queryId": "Q066",
+        "ms": 844.7
+      },
+      {
+        "queryId": "Q074",
+        "ms": 861.2
+      },
+      {
+        "queryId": "Q077",
+        "ms": 1068.3
+      },
+      {
+        "queryId": "Q085",
+        "ms": 709.7
+      },
+      {
+        "queryId": "Q093",
+        "ms": 826.5
+      },
+      {
+        "queryId": "Q096",
+        "ms": 1333.2
+      },
+      {
+        "queryId": "Q104",
+        "ms": 1262.7
+      },
+      {
+        "queryId": "Q107",
+        "ms": 775.8
+      },
+      {
+        "queryId": "Q115",
+        "ms": 972.4
+      }
+    ]
+  }
+}

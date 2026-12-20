@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-vendor-contract-troubleshooting-guide",
+  "bodyHash": "sha256:20202007523622a438ea5737595eefe6e2f71283f64654e006bafd6ff2d90b2b",
+  "examples": [
+    "供应商合同报错后，怎么收集故障现象、错误码、发生时间和受影响系统，并确认最近变更？",
+    "Supplier contract fault: which logs and metrics test symptom-to-cause?",
+    "供应商合同故障定位后要回滚或降级，预案时间线和RCA复盘记录怎么写？",
+    "排查供应商合同生产环境故障时，哪些高风险操作必须双人复核并记录每步时间点？",
+    "供应商合同排查中要把生产数据带到测试环境，脱敏和审批具体怎么完成？",
+    "供应商合同故障涉及个人信息保护或等保测评时，安全事件上报和第三方供应商评估表怎么用？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4c895a11acd470c62a23396c86acd619a0b0afe496b5831f115c9f0774bbdd93",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:11.662Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

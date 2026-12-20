@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-api-gateway-config-backup-recovery",
+  "bodyHash": "sha256:7f804fe391b7ec607925eba2146d3221571805c74ac2f25f8ee1b7ea87b08b07",
+  "examples": [
+    "我们要给API网关配置做备份，怎么定数据范围、保留周期和RPO/RTO目标？",
+    "帮我配置API网关配置的全量和增量备份任务，并加上成功告警和定期完整性校验，需要怎么做？",
+    "API网关配置的备份文件怎么在隔离环境做恢复演练，要记录恢复耗时和一致性校验吗？",
+    "恢复API网关配置备份前，怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？",
+    "Who should I notify after an API Gateway backup strategy change?",
+    "API网关配置发布时，变更单、发布窗口和回滚点应该怎么提前确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:38d26213f7860cb691c1a7d901d14c489981d23a59d2972c79e962bfdb49769c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:35.990Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

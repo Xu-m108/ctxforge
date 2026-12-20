@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-static-assets-launch-checklist",
+  "bodyHash": "sha256:1e758b51e7c714ba4e7c042fe74361be6a8c28f6d230aff96bb126ce97da0a64",
+  "examples": [
+    "预发环境冒烟验证要怎么看核心指标、日志和告警，才算可以进上线窗口？",
+    "无障碍检查里键盘焦点和对比度没过，能临时豁免吗？审批记录怎么留？",
+    "请检查前端构建产物的首屏性能、懒加载、i18n和埋点，别把敏感信息写进代码或埋点参数。",
+    "Can you confirm release window, owner, and scope before running the static asset checklist?",
+    "灰度发布后核心链路异常，怎么按回滚点快速恢复，并把检查清单留作变更证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d92f8ba65c73d7c539b78fdb10e563bf16789e340ac628b65ee4a46cf4f84cb9",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:52.190Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

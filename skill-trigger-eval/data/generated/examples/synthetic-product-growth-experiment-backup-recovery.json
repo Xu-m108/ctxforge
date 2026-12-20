@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-growth-experiment-backup-recovery",
+  "bodyHash": "sha256:11faba6531ffa3d61d51c8fc6fd64412918dff6dc996cbf8a0baa422e10c5915",
+  "examples": [
+    "我们准备给增长实验做数据备份，该先确定哪些数据范围、保留周期和RPO/RTO目标？",
+    "增长实验的全量与增量备份任务怎么配，成功告警和备份文件完整性校验要怎么做？",
+    "How should we rehearse restoring growth experiment backups in an isolated environment and record recovery time?",
+    "恢复增长实验数据前，怎么确认目标环境和覆盖范围，避免旧备份把生产新数据盖掉？",
+    "备份或恢复策略调整后，增长实验的预案更新、相关方通知和演练问题归档该怎么走？",
+    "增长实验的备份文件总是没校验，怎么定期验证可读性并发现不可恢复的备份？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:bfa4361278c66c057ef5ff3c722d12a142df4d7b423735c0ffc8a6834848699e",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:53.280Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

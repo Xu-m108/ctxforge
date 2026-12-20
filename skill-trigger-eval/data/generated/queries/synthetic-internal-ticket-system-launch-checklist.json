@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-internal-ticket-system-launch-checklist",
+  "categoryName": "内部系统与流程",
+  "split": "dev",
+  "bodyHash": "sha256:75dfb1b6dd3654cf02d7746552f04614dbcf39a7015ff57651b0ae1922991617",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "工单系统要上线了，发布前该逐项核对哪些检查项？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "工单系统上线前帮我把 launch checklist 过一遍，重点看回滚点。",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:53.877Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

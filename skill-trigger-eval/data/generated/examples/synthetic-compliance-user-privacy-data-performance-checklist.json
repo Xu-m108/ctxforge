@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-user-privacy-data-performance-checklist",
+  "bodyHash": "sha256:cb510dd4eb7f178ba27cbef30743611eacdd0464157697d221ffccecc687082f",
+  "examples": [
+    "用户隐私数据性能优化前，先帮我明确数据范围、系统边界、责任人和合规负责人，并定好延迟、吞吐、资源占用和错误率基线。",
+    "隐私数据接口 P95/P99 延迟偏高，能用火焰图、慢查询和链路追踪定位瓶颈，再按收益/成本给优化项排序吗？",
+    "优化改完后请做回归压测，确认吞吐和延迟改善，同时核心链路的功能正确性、稳定性和可观测性不下降。",
+    "上线前请把最小权限、职责分离、审批留痕、数据分级、脱敏加密和审计日志检查一遍，并记录优化前后对比、容量结论和遗留风险。",
+    "第三方供应商评估和等保测评相关，用户隐私数据性能优化需要哪些合规检查项和审计留痕？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3fe7ca86dbaeb6b9d007136411eb487c57b00a1c116a66f4c37b51588b40965a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:40.167Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:183"
+      ]
+    },
+    "warning": null
+  }
+}

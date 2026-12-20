@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-docker-image-launch-checklist",
+  "bodyHash": "sha256:00ccfe83f08bd3ee3e7ab1911d1bb755085a45bc892cbd913d5abb75987bb7f1",
+  "examples": [
+    "预发环境做 Docker 镜像冒烟验证时，怎么确认核心指标、日志和告警都正常？",
+    "Docker 镜像上线检查项没全通过但想临时豁免，需要补哪些审批记录？",
+    "发布窗口内按清单复核后执行发布，完成后要留存哪些检查记录作为变更证据？",
+    "Docker release outside window: change approval & rollback?",
+    "stable/canary 发布前怎么核对 Docker 镜像语义化版本标签和制品签名？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6fc2cb89546de7de844badeca01364f77b77d052b824bce260d50eb6efaab50a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:05.820Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

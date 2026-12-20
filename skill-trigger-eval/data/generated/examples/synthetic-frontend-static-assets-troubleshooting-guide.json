@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-static-assets-troubleshooting-guide",
+  "bodyHash": "sha256:c0598b4cf96ed821a06bd5ae15e5711e6d1038e80a04f129c966eaabc28d4d55",
+  "examples": [
+    "线上静态资源突然大面积 404，构建产物 hash 好像也变了，能按故障排查手册带我从收集现象、查监控日志到定根因走一遍吗？",
+    "无障碍检查里键盘焦点和对比度都不达标，语义化标签也没写对，按前端与规范该怎么整改再验收？",
+    "生产环境要回滚这次静态资源配置变更，双人复核和时间线记录具体怎么做才合规？",
+    "埋点参数里被写进了用户手机号，怎么排查前端代码和日志中的敏感信息，接口鉴权是不是该放到服务端？",
+    "i18n 文案缺失导致首屏报错，状态管理里的 Props/State 副作用也理不清，帮我列一份排查假设逐项验证的清单。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:208fcc035d9f4302c5106379d9a443b9ed7d083b6b979d480a17710fc692bc59",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:49.116Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:157"
+      ]
+    },
+    "warning": null
+  }
+}

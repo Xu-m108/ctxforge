@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-user-privacy-data-review-acceptance-spec",
+  "bodyHash": "sha256:d33244bdac55d57ac24a3809d0926c85b030221f1ae51caa676dcc0b95a96052",
+  "examples": [
+    "帮我准备用户隐私数据评审的评审材料，要包含目标、范围、检查项、测试证据和风险说明。",
+    "评审用户隐私数据时，请逐项核对验收标准，并把结论、待办、负责人和截止时间记清楚。",
+    "待整改项跟踪复核全部通过后，帮我在验收单里做签字确认并归档评审记录。",
+    "生产数据要明文复制到测试环境或个人设备前，必须先完成脱敏和审批，这条边界怎么把控？",
+    "供应商评估和等保测评这块，帮我核对个人信息保护检查项，并确认审计日志和脱敏加密要求都有证据。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fb100a1e3b2ae0d76825e07d11c8c7303cfa6537bbf1382d75e468ab7f81841c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:38.654Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:126"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-payment-flow-config-change-spec",
+  "bodyHash": "sha256:b3947f9b061c726163c5043f365a2bf762d47c5243584b04c67ecce5f96a8a4f",
+  "examples": [
+    "支付核心链路配置要变更，帮我先整理当前配置基线、字段含义和依赖方，并备份旧配置导出快照。",
+    "预发环境改完支付核心链路的开关后，怎么验证正常路径、异常分支、权限边界和兼容性？",
+    "提交支付核心链路配置变更评审时，差异对比、影响范围、回退步骤和生效时间要怎么准备？",
+    "生产配置变更后关键业务流异常，怎么按回退步骤恢复，配置台账还要更新什么？",
+    "Payment core link config defect: need repro steps and expected result?",
+    "共享配置项改之前怎么确认下游依赖？支付核心链路灰度生效后要核对哪些关键业务流？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:df890563e6b91896f3f1729a153c1344f9c4652e35fc2c8ed42c2ad43850a745",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:31.445Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-meeting-notes-config-change-spec",
+  "bodyHash": "sha256:9c8e4b6433745b666cc534f98d484a7d863ef141e4d947a97bc2881b7ea1b50d",
+  "examples": [
+    "改会议纪要的配置前，怎么记录当前基线、字段含义和依赖方并备份旧配置？",
+    "会议纪要配置在预发环境验证时，正常路径、异常分支、权限边界和兼容性都要测吗？",
+    "提交会议纪要配置变更评审时，差异对比、影响范围和回退步骤该怎么写？",
+    "共享配置项要调整，怎么确认下游依赖不会受影响，再小步生效？",
+    "会议纪要配置在变更窗口生效异常，怎么按回退步骤恢复并更新配置台账？",
+    "Before changing a production meeting minutes setting, what snapshot and rollback details should I prepare for review?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ecf5b2042325f33d9640c419034f457513418b46c82d947f4dc1d635359156d3",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:54.050Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

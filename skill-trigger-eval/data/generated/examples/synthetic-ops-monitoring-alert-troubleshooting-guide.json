@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-monitoring-alert-troubleshooting-guide",
+  "bodyHash": "sha256:d027496df48063b254b2d1bac50e1262bf183445dc804feb87d3de83f519e2b3",
+  "examples": [
+    "收到监控告警后，先怎么收集故障现象、错误码和影响范围，再确认最近变更？",
+    "SLO 快超告警阈值了，能按“症状 → 可能原因”帮我列排查假设并查日志和链路吗？",
+    "定位到根因后需要回滚或降级，生产环境高风险操作要不要双人复核并记录时间线？",
+    "How do I triage a monitoring alert and write an RCA timeline?",
+    "排查生产告警时能不能直接重启实例或清理现场证据？值班交接要注意什么？",
+    "故障恢复后怎么验证监控指标并观察一个监控周期，输出故障排查记录和后续改进项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:73398bce7bb7f1df2271d7a6832f7f0436e5149b1f256dd236e162a17cb0ab8e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:07.151Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

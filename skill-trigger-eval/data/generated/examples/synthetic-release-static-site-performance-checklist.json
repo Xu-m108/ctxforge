@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-static-site-performance-checklist",
+  "bodyHash": "sha256:34a44793734b5b34e51df911f0716a88fa2674253c4cde0c53da0dbf1b268069",
+  "examples": [
+    "准备发前端静态站点，帮我按性能优化检查表确认目标版本号、负责人和评审结论，并先采集优化前基线和压测数据。",
+    "用火焰图和慢查询定位前端静态站点的瓶颈后，帮我按收益/成本排序优化项，并评估缓存命中率和容量结论。",
+    "前端静态站点逐项优化后，帮我做回归压测，确认吞吐和延迟改善，同时检查功能正确性和稳定性没下降。",
+    "制品库里前端静态站点的语义化版本预发布标签和制品签名对不上，能帮我核对一下 stable 发布通道该用哪个版本吗？",
+    "这次前端静态站点变更在发布窗口外，还要动生产环境，帮我先走变更审批并确认回滚点，别直接发布。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3d7d2eba822ea4343f7215bc6a9dd8621d548269a4d62425c077256bd6b0faae",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:23.880Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:125"
+      ]
+    },
+    "warning": null
+  }
+}

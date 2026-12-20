@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-product-roadmap-troubleshooting-guide",
+  "bodyHash": "sha256:4e6fde0c33a5ebeb28bc8f64b0ae1a05fec3cd8b0e92a8bc2cc0787207d8704c",
+  "examples": [
+    "线上版本路线图功能报错了，先帮我收集故障现象、报错信息和影响范围。",
+    "帮我对照监控指标、日志和链路，把症状到可能原因的排查假设列出来逐项验证。",
+    "定位到根因后该怎么执行最小化修复或隔离，需要回滚降级时预案怎么走？",
+    "生产环境高风险操作怎么做双人复核并记录每一步时间点和结果？",
+    "故障恢复后要观察多久，排查记录、根因和后续改进项怎么写？",
+    "Before restarting anything, how do I confirm the blast radius and recent changes so I don't destroy evidence?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:55ec2d3a44335d81ab79a17c955178e338860c2830c543123402cc1d12b285d0",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.446Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

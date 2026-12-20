@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-testing-web-page-monitoring-alert-standard",
+  "bodyHash": "sha256:c639fcfc20e73728c0a07c61f76833b102821562c72753f229e50ddcd3cc2487",
+  "examples": [
+    "给 Web 前端页面配告警规则时，阈值、持续时间、分级和抑制规则怎么设才不容易误报？",
+    "告警接收人、值班群和升级路径怎么绑定？告警说明里还要不要放排查手册链接？",
+    "写完告警规则后怎么通过模拟触发验证告警可达、可读、可处理，并复盘误报漏报？",
+    "How should I set alert thresholds, duration, and severity for Web frontend page monitoring to avoid noise?",
+    "要设计 Web 前端页面的冒烟和回归测试用例，测试点、用例优先级、断言和预期结果该怎么安排？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e8c14f425146d33f0a9c253d04b76d617f81ea877b4f2d451eb6fcf4e27034b5",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:21.160Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-product-product-roadmap-launch-checklist",
+  "bodyHash": "sha256:235ff1aaa31738735862a7f28299fa4818ec61e1b45718bf1684769d7ca95d49",
+  "examples": [
+    "上线前先列出这次版本路线图的版本和配置差异、依赖、容量、权限、监控告警以及回滚点。",
+    "逐项核对检查清单，给每项标上负责人和结论，没通过的建整改跟踪，别带风险上线。",
+    "发布前在预发或灰度环境做冒烟验证，确认核心指标、日志和告警都正常。",
+    "到了发布窗口再按清单复核一遍后执行发布，完成后重新检查核心链路是否正常。",
+    "有人口头要求跳过某项检查时，先记下变更原因、影响范围和决策人，临时豁免也要有审批记录。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:495b71fed812570b6a6ee10c31a076076c2ab32c6752331f75f4808293a4b820",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:36:13.775Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "length:134"
+      ]
+    },
+    "warning": null
+  }
+}

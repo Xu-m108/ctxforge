@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-code-repo-management-monitoring-alert-standard",
+  "bodyHash": "sha256:d2c0918b7587ee80bcc9996caa77cfab10c48169e1f9a27de1314c66d81e7871",
+  "examples": [
+    "代码仓库管理监控告警要观测哪些核心指标和日志字段？",
+    "告警阈值和持续时间怎么基于基线设置，分级和抑制规则怎么配？",
+    "告警接收人、值班群和升级路径怎么绑定，排查手册链接放哪？",
+    "怎么模拟触发告警验证可达可读可处理，误报漏报多久复盘一次？",
+    "How do I add alert suppression and escalation paths for code repository monitoring?",
+    "关键告警没配接收人和排查入口能直接上线吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6d04bee0989d4105492187703cd61bf50ef6113e093ba12d17f7ffe78b7fadd3",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:20.053Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

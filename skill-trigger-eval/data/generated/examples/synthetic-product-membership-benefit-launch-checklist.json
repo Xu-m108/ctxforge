@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-membership-benefit-launch-checklist",
+  "bodyHash": "sha256:cdbd9a69a134248e1d793b7a1327de996454206f5a6b3974686f26c3c33ac587",
+  "examples": [
+    "会员权益方案上线前要核对哪些版本配置差异、依赖、容量、权限和回滚点？",
+    "会员权益方案上线清单里未通过项怎么建整改跟踪，负责人和结论怎么标注？",
+    "What smoke tests should we run in staging or canary for membership benefits before release?",
+    "会员权益方案上线窗口内复核清单后怎么发布，发布完成后还要检查哪些核心链路？",
+    "会员权益方案有检查项没通过或者负责人没确认，能带风险上线吗，临时豁免怎么审批？",
+    "会员权益方案上线后检查清单要怎么保留作变更证据，出现异常时又该怎么按回滚点快速恢复？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b819d047bd9fabfbd9ead2b0cfa6e35d8d71f94c0e96feb8aea4b5e78c4afe49",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:53.281Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

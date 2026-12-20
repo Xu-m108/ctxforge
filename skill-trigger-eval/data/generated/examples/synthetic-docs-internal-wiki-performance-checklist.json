@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-internal-wiki-performance-checklist",
+  "bodyHash": "sha256:afd3763d530783a2028decf72e9ced09a571d23f95a8a43e433dd43a98475943",
+  "examples": [
+    "我们准备优化内部知识库，应该先定哪些延迟、吞吐和错误率指标来采集基线？",
+    "线上监控看到内部知识库响应变慢，怎么用火焰图和慢查询定位瓶颈并排优先级？",
+    "改完缓存配置后，怎么做回归压测确认吞吐提升且功能正确性没下降？",
+    "内部知识库优化完后要写清哪些前后对比、容量结论和遗留风险才算完整？",
+    "还没做基线压测就想直接上线一个配置优化，这种情况应该先补什么？",
+    "Which core metrics should we keep watching after the internal knowledge base optimization goes live?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7bd156b7a9a9fe19172d4d25e32452f10b026f9f02d5a1e618721134da5c0a85",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:11.079Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

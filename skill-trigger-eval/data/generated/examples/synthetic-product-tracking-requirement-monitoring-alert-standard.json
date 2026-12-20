@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-product-tracking-requirement-monitoring-alert-standard",
+  "bodyHash": "sha256:dc2b0a4cd4f34f6196fc545cd1135b3b6fa2ff8d66d3ac9601242c33c3dbf091",
+  "examples": [
+    "先帮我把埋点需求要观测的成功率、延迟、饱和度和业务量这些核心指标及日志字段梳理出来。",
+    "配置指标采集、看板和告警规则时，把阈值、持续时间和分级定合理，再加抑制规则避免噪声。",
+    "告警配置里补上值班群和升级路径，关键告警别只丢给一个人，并把排查手册链接挂到告警说明里。",
+    "用模拟触发验证告警是否能送达、看得懂、有人处理，之后定期复盘误报和漏报来调整规则。",
+    "没有接收人、告警说明或排查入口的告警别直接上线，阈值也要先按基线定好。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2714274efed1b2a340f75267b378a07bb9f4a03acdad1c972c0918f2ea910c8a",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:36:13.774Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "length:136"
+      ]
+    },
+    "warning": null
+  }
+}

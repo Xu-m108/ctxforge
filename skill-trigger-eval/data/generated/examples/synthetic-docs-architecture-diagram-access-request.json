@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-architecture-diagram-access-request",
+  "bodyHash": "sha256:e51d7bad196427138f8e20cab15ca26db34c0ae9d6f2a2e596f28adc5428c24d",
+  "examples": [
+    "我要看架构图的编辑权限，申请时权限范围、用途和有效期该怎么填才符合最小权限？",
+    "帮我在权限平台提个工单，写清系统对象名称、权限级别、审批人和业务理由。",
+    "审批过了，授权后怎么验证权限可用并记录工单号？",
+    "临时权限快到期了，是续期还是直接回收？回收后令牌和密钥入口怎么确认失效？",
+    "同事想共用我的账号看架构图，这样不行吧？该走什么申请流程？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:343285fd174565d171d9888ddd8ca1690788d2072b15ed87aee98c7e9057f2ae",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:57.829Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:122"
+      ]
+    },
+    "warning": null
+  }
+}

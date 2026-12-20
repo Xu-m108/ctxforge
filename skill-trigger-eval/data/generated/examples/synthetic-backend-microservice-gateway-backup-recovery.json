@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-microservice-gateway-backup-recovery",
+  "bodyHash": "sha256:4a2b1f065c5579899df63567608e7e2c4178477d386b943d5fdea297dc1d61ae",
+  "examples": [
+    "微服务网关要配置全量备份和增量备份任务，怎么设置成功告警并定期校验备份文件完整性？",
+    "在隔离环境演练微服务网关恢复流程时，需要记录哪些恢复耗时和数据一致性校验项，失败怎么处理？",
+    "恢复微服务网关数据前，怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？",
+    "How should we set RPO/RTO and retention for microservice gateway backups?",
+    "微服务网关新增字段或做破坏性变更时，备份恢复预案怎么保持版本兼容并安排迁移计划？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e82721c6cdec7aa465a01ab996691662c947229500eff5f03d55cc5392a8dff7",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:45.280Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

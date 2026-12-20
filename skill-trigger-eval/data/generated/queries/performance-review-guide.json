@@ -1,0 +1,37 @@
+{
+  "skillId": "performance-review-guide",
+  "categoryName": "文档与知识",
+  "split": "test",
+  "bodyHash": "sha256:e91d4e8f743b4723bc3b778800286576d5249d65d5897f80f538e610c59614cc",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "公司绩效评估周期到了，自评模板和面谈流程该怎么准备？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "准备 performance review 时，自评模板和评级标准有什么要注意的？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:54:50.103Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

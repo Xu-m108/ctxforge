@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-web-page-config-change-spec",
+  "bodyHash": "sha256:494a27957591e1c352746e60329d90301cecd58cd9c196883c19ab4396ea117e",
+  "examples": [
+    "改 Web 前端页面的生产配置前，怎么先记录配置基线并备份旧配置？",
+    "准备提交变更评审时，要附哪些差异对比、影响范围和回退步骤？",
+    "How do I verify a frontend config change in staging?",
+    "灰度生效后怎么核对关键业务流，异常时按回退步骤恢复？",
+    "缺陷描述里除了复现步骤，还要写清环境、前置条件和实际/预期结果吗？",
+    "共享配置项变更前怎么确认下游依赖方，并更新配置台账？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3e2f58f23e7ee0a76775008d01cba0935ddcc814ef4a0900ae1a8826237cc3a0",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:10.924Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

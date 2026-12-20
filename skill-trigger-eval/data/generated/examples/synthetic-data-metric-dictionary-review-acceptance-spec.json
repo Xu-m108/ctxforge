@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-metric-dictionary-review-acceptance-spec",
+  "bodyHash": "sha256:57945b08f7958d45c175e7b991cbd197bc2bde5e3b697ca1fba55fdc5f2938fa",
+  "examples": [
+    "准备指标口径字典评审材料时，目标、范围、方案、测试证据和风险说明怎么和检查项一起列？",
+    "Run the metric definition dictionary review with stakeholders and log conclusions, action items, owners, and due dates.",
+    "评审发现的待整改项怎么跟踪复核，全部通过后验收单上的签字确认找谁做？",
+    "评审和验收记录归档后，按约定周期复盘实际效果并补充遗留项，这个复盘流程怎么安排？",
+    "帮我确认评审未通过或关键待办未关闭前不能进入下一阶段，并说明评审记录里结论、责任人和时间点怎么写。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dda19118385cad5237f41912ec99c2a425003ed7cc8f49a1991d8ac4a81545df",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:57.577Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

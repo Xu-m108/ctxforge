@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-docs-tech-design-doc-launch-checklist",
+  "categoryName": "文档与知识",
+  "split": "dev",
+  "bodyHash": "sha256:b9978c7f33781da51578497546a78599e25444b916ed9b8c45a3323f62fdab18",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "技术设计文档上线前要核对哪些检查项才不算带风险发布？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "上线前帮我过一遍技术设计文档的 Checklist，重点核对冒烟验证和 rollback 点。",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:43.741Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

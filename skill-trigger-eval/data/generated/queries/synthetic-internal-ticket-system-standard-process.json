@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-internal-ticket-system-standard-process",
+  "categoryName": "内部系统与流程",
+  "split": "test",
+  "bodyHash": "sha256:15006a82db24bc4c5f9862ade6aae69496c45e59785cbec35b846a1c0850d3ef",
+  "slotBType": "english",
+  "slotBLang": "en",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "工单系统按标准流程处理时，前置校验和权限确认该怎么做？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "english",
+      "lang": "en",
+      "text": "Walk me through the standard operating procedure for handling a request in our ticket system, step by step.",
+      "spec": {
+        "type": "english",
+        "lang": "en",
+        "instruction": "B：一条自然的英文用户请求，用英文询问正文所描述的具体对象或任务（english，纯英文，8–30 个英文单词，不要出现中文，必须带上正文里的具体对象/系统/任务词）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:53.875Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

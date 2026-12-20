@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-sync-pipeline-backup-recovery",
+  "bodyHash": "sha256:4bc2df8adc8ff87d38e7e6da6dc21e88e3e9952ca59cc87d8f7ce4243cf3b3e3",
+  "examples": [
+    "数据同步管道的 RPO/RTO、保留周期和备份存储位置该怎么定？加密和访问权限要确认哪些？",
+    "帮我配置全量/增量备份任务并加成功告警，还要定期校验备份文件完整性，具体步骤是什么？",
+    "我想在隔离环境演练数据同步管道的恢复流程，记录恢复耗时、数据一致性校验和失败处理方式，能给个检查清单吗？",
+    "备份或恢复策略变更后，预案更新、相关方通知以及演练问题项归档跟踪分别怎么做？",
+    "Before restoring a data sync pipeline backup, how do I confirm target environment and overwrite scope?",
+    "指标口径变更时，数据同步管道的指标字典和下游通知要怎么同步更新，避免同名指标多种计算方式？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4177c479a4474c50993467c683fa761a74b1f132efa5cdf74ca966bf1763b67e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:31.189Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

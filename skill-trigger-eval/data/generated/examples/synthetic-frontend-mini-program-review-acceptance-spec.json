@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-mini-program-review-acceptance-spec",
+  "bodyHash": "sha256:c447ea52542e256eebd7c8f6ef712e2ca8d9a690fd61ee4185365d57530e8d2e",
+  "examples": [
+    "小程序评审前，评审材料里的检查项和测试证据一般怎么准备？",
+    "评审会上的待整改项，负责人和截止时间怎么记录，复核通过后才能签字确认吗？",
+    "What accessibility and first-screen performance checks go in the mini-program review checklist?",
+    "前端代码里怎么避免把敏感信息写进日志或埋点参数，接口鉴权是不是必须放服务端？",
+    "小程序验收单签字归档后，遗留项要按什么周期复盘并补充记录？",
+    "i18n 和懒加载相关的构建产物，怎么整理进评审材料作为测试证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:23dbe319779018e158c4804fe7eae044562dedb2c0b32abdb581d24743418b14",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:31.491Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

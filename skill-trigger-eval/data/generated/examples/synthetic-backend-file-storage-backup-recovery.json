@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-file-storage-backup-recovery",
+  "bodyHash": "sha256:e25e012de9f23320ea76c86fa02b3e688a33d16e772581f3f2e64476f6a25903",
+  "examples": [
+    "文件存储服务的数据备份，RPO/RTO 目标和保留周期怎么定？",
+    "全量备份和增量备份任务怎么配成功告警，备份文件完整性怎么定期校验？",
+    "在隔离环境做恢复演练时，恢复耗时和数据一致性校验要记录哪些内容？",
+    "恢复操作前怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？",
+    "备份或恢复策略变更后，预案更新、通知相关方和问题项归档怎么走？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e0721552bf9814bfe24a9d2b27c9e6dffa5768213890a1de36f8fb180a231ce6",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:29.598Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:121"
+      ]
+    },
+    "warning": null
+  }
+}

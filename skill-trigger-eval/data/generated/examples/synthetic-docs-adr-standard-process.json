@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-adr-standard-process",
+  "bodyHash": "sha256:cdccfcf813c820125eddc5c142a4125f51bda4a58010e1c0d4561cc616d0d767",
+  "examples": [
+    "执行架构决策记录 ADR 流程前，怎么梳理输入、输出、参与角色和当前状态，并记下要处理的对象或编号？",
+    "ADR 标准操作的第一步前置校验和权限确认该查什么，关键步骤的结果要怎么逐步保存？",
+    "ADR 流程遇到超时、权限不足或数据不一致时，兜底步骤是什么，什么时候该暂停升级？",
+    "ADR 操作完成后怎么核对输出符合预期、通知相关方，并把关键编号、时间和操作人留存到工单？",
+    "遇到 ADR 流程里没定义的状态，为什么不能跳过前置校验硬往下走，应该先找谁确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9245f68b1231d7228adb0aea979234bb9af1ca416c4fb1cabcd08f2456a457e4",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:43.084Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:124"
+      ]
+    },
+    "warning": null
+  }
+}

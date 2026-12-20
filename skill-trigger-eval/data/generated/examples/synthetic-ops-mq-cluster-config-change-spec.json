@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-mq-cluster-config-change-spec",
+  "bodyHash": "sha256:2c8f7b96178c24819c9bfc7887b0f96ddccb0385b7d4c2c2f63edb9b37d9b440",
+  "examples": [
+    "要改消息队列集群的消费超时配置，改之前怎么备份当前配置基线和旧值？",
+    "MQ 某个配置开关有下游依赖，共享配置项改动前要跟谁确认？",
+    "消息队列配置变更评审要附哪些材料，差异对比和回退步骤够不够？",
+    "I need to change a message queue cluster config; how should I validate it in staging before the change window?",
+    "消息队列配置在变更窗口里要不要小步保存观察，生效异常时怎么回退？",
+    "配置改完生效了，配置台账和关键业务流核对要怎么更新？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:330c0aa337880d8dfab72a0f6c8eb2b526ab99d92ecd2bfefeba17f1bc50a976",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:11.160Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-npm-package-monitoring-alert-standard",
+  "bodyHash": "sha256:7250742a1fc3d4d219987011c66f76358b021d8cb9d5c4a508ff7cae549f5531",
+  "examples": [
+    "我们准备给新 npm 组件包接入监控，成功率、延迟、饱和度和日志字段该怎么梳理？",
+    "给 npm 组件包配告警规则时，阈值、持续时间、分级和抑制规则怎么设才不吵？",
+    "How should I set npm alert receivers, on-call group and escalation?",
+    "告警上线前用模拟触发验证可达、可读、可处理，误报漏报复盘后怎么调规则？",
+    "npm 组件包发 canary/stable 前，语义化版本、预发布标签和制品签名怎么核对？",
+    "发布窗口外处理生产 npm 组件包，变更审批和回滚点怎么提前确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b2857d670bbb005a532ca1d788af3c7438db9fc3d7ceb1aaf11b6712efb0d239",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:04.747Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

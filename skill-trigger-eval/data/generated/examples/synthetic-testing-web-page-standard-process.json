@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-web-page-standard-process",
+  "bodyHash": "sha256:78970261d5510433291c1e2825b4726430ac68c302df25b9a6cf0fbbd64f7e45",
+  "examples": [
+    "帮我按Web前端页面标准操作流程梳理这次回归测试的输入、输出、参与角色和当前状态，并记录要处理的对象编号。",
+    "这次冒烟测试遇到权限不足的异常分支，该怎么按兜底步骤处理，什么情况下要暂停并升级给负责人？",
+    "提交前端页面缺陷时，请按缺陷分级与提交规范写清环境、前置条件、复现步骤、实际结果和预期结果，别只写‘有问题’。",
+    "请帮我检查Web前端页面标准操作流程的前置校验和权限确认有没有漏，关键步骤结果是否都保存并留痕了。",
+    "Please draft a Web frontend SOP test report with regression results and defect severity.",
+    "自动化测试跑完后怎么核对输出结果和预期一致，并把操作记录归档到工单、通知相关方？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5700938f45912b3b45019012ed681fcbfda6825a9ed5b3ff2fc3958c4d7c2b22",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:13.529Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

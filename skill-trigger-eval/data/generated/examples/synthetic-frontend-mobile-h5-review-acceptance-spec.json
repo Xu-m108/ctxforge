@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-mobile-h5-review-acceptance-spec",
+  "bodyHash": "sha256:f44af0cbb476f486a242757af47171758dac5a5f1c7cba77ee3dd14b5de8b1c1",
+  "examples": [
+    "我们移动端 H5 要评审验收，帮我列一份评审材料清单，包含目标、范围、方案、检查项、测试证据和风险说明。",
+    "H5验收时无障碍怎么检查？语义化标签、键盘焦点和对比度这几项要逐条核对并记录结论吗？",
+    "组件评审时 Props/State 和副作用这块，验收标准怎么写才不遗漏？需要准备哪些测试证据？",
+    "评审未通过或关键待办没关闭，能不能先进入下一阶段？记录里要写清负责人和截止时间吗？",
+    "移动端 H5 交付后怎么归档评审记录并复盘遗留项？敏感信息写进埋点参数和接口鉴权这块要注意什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d58e71728129ba47e5891f442ffb44e806da647ce347820d364ca455acaf2db0",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:26.738Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:134"
+      ]
+    },
+    "warning": null
+  }
+}

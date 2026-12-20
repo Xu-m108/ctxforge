@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-lake-table-backup-recovery",
+  "bodyHash": "sha256:e042d3a0cc1424896ff49604f9d03487b2d5d444702291d83146304fc70b89e1",
+  "examples": [
+    "我们要给数据湖表定备份策略，数据范围、保留周期和RPO/RTO目标该怎么一起明确？",
+    "全量/增量备份任务怎么配置成功告警，备份文件完整性校验要多久做一次？",
+    "恢复演练在隔离环境跑完后，要记录哪些恢复耗时和数据一致性校验项？",
+    "How to check data lake table partition backup and lineage?",
+    "备份或恢复策略变更后，更新预案、通知相关方并归档演练问题项，这流程怎么走？",
+    "用旧备份恢复数据湖表前，怎么确认目标环境和覆盖范围，避免覆盖生产新数据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ccdfd88cf64261be24ac824bf0046b9acaf7eb2b238c178939e275f40fa10ca2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:55.679Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

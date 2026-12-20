@@ -1,0 +1,37 @@
+{
+  "skillId": "meeting-notes-template",
+  "categoryName": "文档与知识",
+  "split": "test",
+  "bodyHash": "sha256:7606bef2a47a5929d7ee9c11c0b0c3d131efa78c4504e9a3bdda49c63153e67f",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "开完会要写会议纪要，行动项该由谁负责、什么时候截止怎么标？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "整理会议纪要模板时，行动项负责人和截止时间按什么格式记录，后续怎么跟进？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:54:49.706Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-product-roadmap-review-acceptance-spec",
+  "bodyHash": "sha256:1c72e0b4551db6bc2f56ccd39f01f9aa336a9c1bd0d940867d062c90d4c4d720",
+  "examples": [
+    "版本路线图评审前要准备哪些目标、范围、方案、检查项、测试证据和风险说明材料？",
+    "邀请负责人和相关方评审时，怎么逐项核对标准并记录结论待办负责人和截止时间？",
+    "待整改项怎么跟踪复核，全部通过后验收单或评审记录怎么签字确认？",
+    "评审没通过或关键待办没关闭，为什么不能进入下一阶段？",
+    "评审与验收记录怎么归档，上线后按什么周期复盘实际效果并补充遗留项？",
+    "What should the review record contain so verbal confirmations don't replace conclusions, owners, and deadlines?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7970d43c44a1820308e70a57fb453322cdc3fe949e00a681fd6cad741f9b28b8",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.450Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

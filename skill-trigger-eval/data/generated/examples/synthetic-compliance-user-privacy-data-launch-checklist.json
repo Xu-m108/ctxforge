@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-compliance-user-privacy-data-launch-checklist",
+  "bodyHash": "sha256:03b7d2869e008e4cd766792e296e74f616f14cdf6d6f363b4f0709a2097d4bcf",
+  "examples": [
+    "预发环境冒烟验证时，核心指标、日志和监控告警都正常才能发布吗？未通过项怎么建立整改跟踪？",
+    "这次上线涉及个人信息保护，临时豁免能不能先放行？需要补哪些审批留痕和检查清单记录？",
+    "上线完成后检查清单要留存为变更证据吗？如果核心链路异常，按哪个回滚点快速恢复？",
+    "上线窗口前我想先在预发环境做冒烟验证，确认核心指标、日志和告警都正常，清单怎么安排？",
+    "Review user privacy checklist: permissions, alerts, rollback",
+    "生产数据要复制到测试环境做验证，按上线检查清单该先完成脱敏和审批吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:622abc4f7e93f5ac6aeda509796e8d5f26aa38aafe4c2cff79c3ec0a41a9ee23",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:40.701Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:130",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

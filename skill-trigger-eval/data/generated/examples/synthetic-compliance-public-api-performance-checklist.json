@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-public-api-performance-checklist",
+  "bodyHash": "sha256:7a902c4f2f2b44290d124dec1e76bb7554bd612ec0ed385f254c902e5c8749b2",
+  "examples": [
+    "帮我按对外API性能优化检查表，先把延迟P95/P99、吞吐、资源占用和错误率的基线与压测数据采出来。",
+    "对外API压测后吞吐上不去，能用火焰图和慢查询定位瓶颈，再按收益/成本排优化项吗？",
+    "这次对外API优化要逐项实施，能安排回归压测确认吞吐延迟改善且功能正确性和稳定性不下降吗？",
+    "优化上线后要记录前后对比、容量结论和遗留风险，并持续观察核心指标，帮我列个核对清单。",
+    "对外API性能优化里的合规与安全，能按最小权限、职责分离、审批留痕和脱敏加密审计日志帮我核对吗？",
+    "External API tests: production data masked and approved, not plaintext?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:04aabb5a45da2b0a81bb253eda165f8e3032ae72e48b2924d82bac6328776fb2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:11.558Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-product-product-roadmap-standard-process",
+  "bodyHash": "sha256:cdbec6a3df742447189e620327f61fdd99582153d02cdcacc6093886697032fd",
+  "examples": [
+    "按版本路线图的流程先梳理清输入、输出、参与角色和当前状态，并把要处理的对象或编号记下来。",
+    "正式操作前给我完成前置校验和权限确认，关键步骤每做完一步都要保存结果。",
+    "遇到超时、重复提交、权限不足或数据不一致这些异常分支，帮我按兜底步骤处理，必要时暂停升级给负责人。",
+    "流程跑完后核对输出结果是否符合预期，通知相关方，并把记录归档到对应工单里。",
+    "有人口头改版本路线图的需求时，先记下变更原因、影响范围和决策人，并保留关键编号和时间。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3a73d47dcfa0df6c3f3b2d1572afdb2bfda9b8f08e46a49e6a0b5bf601d2e51c",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:36:13.775Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "length:132"
+      ]
+    },
+    "warning": null
+  }
+}

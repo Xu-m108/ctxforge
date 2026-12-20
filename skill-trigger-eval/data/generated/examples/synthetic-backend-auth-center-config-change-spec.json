@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-auth-center-config-change-spec",
+  "bodyHash": "sha256:dcab67f53304ba29f11de14d2d8efe0388d823d29cbb159f948e0de810ce6593",
+  "examples": [
+    "我准备改鉴权中心配置，怎么先记录当前配置基线和字段含义，并备份旧配置快照？",
+    "鉴权中心配置变更评审要附哪些差异对比、影响范围和回退步骤？帮我列一下。",
+    "在预发环境验证鉴权中心配置时，怎么覆盖正常路径、异常分支和权限边界？",
+    "How do I back up auth center config and update the ledger?",
+    "鉴权中心新增字段或接口时，怎么保持向后兼容，破坏性变更要走版本升级和迁移计划吗？",
+    "改完鉴权中心共享配置项后，怎么确认下游依赖并核对关键业务流再批量推送？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e74d4950444c6cef609f4a5cb4ad754b1c482380a288d77b8e13e59757103b34",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:27.657Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-scheduled-job-review-acceptance-spec",
+  "bodyHash": "sha256:c07be533a6040bbd7dee910328ea4309cd5c7a1f34b77ef63086ca9b7d9feb3d",
+  "examples": [
+    "帮我把定时任务评审要用的材料整理一下，目标、范围、方案、检查项、测试证据和风险说明都列齐。",
+    "Check transaction consistency, caching, message queue, and tracing in the scheduled job review?",
+    "定时任务上线前，帮我把超时、重试、幂等、限流降级和熔断这些检查项过一遍，并记录结论和待办。",
+    "评审还有关键待办没关闭的话，是不是不能进入下一阶段？请按规范确认并记下责任人和截止时间。",
+    "新增字段或接口改动怎么保证向后兼容？有破坏性变更的话，帮我补版本升级和迁移计划。",
+    "定时任务验收签字后，帮我把评审记录归档，并按约定周期复盘效果、补充遗留项。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e8c7fc60b60216e4f8cb5473626fdf2cd6f4b2cbe253bf2d03c27d5b67474266",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:24.379Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

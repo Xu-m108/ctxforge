@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-search-service-standard-process",
+  "bodyHash": "sha256:4a2206cfc3946a10c728e0cd06ccbeba5b19bb34073d69723cd158e398364c3c",
+  "examples": [
+    "搜索推荐服务上线前，按标准操作流程帮我确认验收标准、目标环境和测试数据范围。",
+    "搜索推荐服务的冒烟测试和回归测试，用例优先级怎么排？断言与预期结果要写到什么程度？",
+    "请按缺陷分级与复现步骤规范，帮我写清搜索推荐服务这个缺陷的环境、前置条件、实际结果和预期结果。",
+    "Can you outline the search recommendation service SOP, covering input/output, role handoff, and operation traceability?",
+    "搜索推荐服务的自动化测试跑完后，测试报告里的质量度量指标应该怎么汇总和归档？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dbe9e3723a807f25dc681b48004d5edd9b16520e60179a6b95edd28e94ebc74e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:44.856Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

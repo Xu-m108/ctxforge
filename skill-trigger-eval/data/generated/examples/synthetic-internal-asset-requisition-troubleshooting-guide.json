@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-asset-requisition-troubleshooting-guide",
+  "bodyHash": "sha256:f3d62508d1146c3565be1a42a6698a5d3dcb8c90386a055c680bf11b99a56989",
+  "examples": [
+    "资产领用系统报错了，先帮我收集故障现象、错误码、发生时间和影响范围。",
+    "排查前怎么确认最近变更和受影响用户，避免盲目重启丢掉现场证据？",
+    "帮我把监控指标、日志、链路和配置差异拉出来，列一份症状到可能原因的假设清单。",
+    "生产环境要做回滚或降级时，双人复核和时间线记录该怎么落实？",
+    "Our asset checkout service is failing; help me build an RCA timeline from logs and monitoring metrics.",
+    "故障恢复后要观察多久，复盘记录和后续改进项该写哪些内容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e25820c004d1cbb5fb5d70f11441d7ebafc9a5386fbf608ef998c60953c8f0ab",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:34.682Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

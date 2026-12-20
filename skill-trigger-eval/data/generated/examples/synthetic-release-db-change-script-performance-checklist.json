@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-db-change-script-performance-checklist",
+  "bodyHash": "sha256:565c20bb70e4b1099c5060388b6a8a27b01bd74a6a678ac95219686f772bfc33",
+  "examples": [
+    "我们准备上线数据库变更脚本，能按性能优化检查表帮我列一下要采集哪些基准指标吗？",
+    "发布窗口外要改生产数据库变更脚本，变更审批和回滚点该怎么提前确认？",
+    "数据库变更脚本优化后用 stable 和 canary 灰度批次发布，回归要盯哪些核心指标？",
+    "用火焰图和慢查询定位数据库变更脚本瓶颈后，怎么按收益成本排序优化并做回归压测？",
+    "发布数据库变更脚本前既没有基线和压测数据，也没确认制品库版本标签，能直接走灰度批次吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a114c10a1b329e01ac01d62f4934ac12d651cea4cbd9b482c06464579362ef59",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:25.435Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:132"
+      ]
+    },
+    "warning": null
+  }
+}

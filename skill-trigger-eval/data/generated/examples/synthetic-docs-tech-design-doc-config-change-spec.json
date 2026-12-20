@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-tech-design-doc-config-change-spec",
+  "bodyHash": "sha256:3d8de67304eec23045fc45d95b1c2c9f859e4d58b70c366b28df48c6e10cea94",
+  "examples": [
+    "生产环境要改配置了，先帮我导出旧配置快照，记下字段含义和依赖方。",
+    "这次配置变更要提评审，帮我整理差异对比、影响范围、回退步骤和生效时间。",
+    "共享配置项改完会不会影响下游？帮我确认一下依赖方再动。",
+    "We need to roll out this config change gradually in production; what's the rollback step if it goes wrong?",
+    "变更窗口里配置保存后怎么核对关键业务流，避免一次性批量推送？",
+    "帮我建一份配置台账，把这次变更的配置基线和灰度生效情况记进去。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ec1012afa7604f034cde325dcffbb61b9ec3f6af56cac23cd7a4909d465a4860",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:47.664Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

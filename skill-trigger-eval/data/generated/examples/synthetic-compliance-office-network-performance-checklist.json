@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-compliance-office-network-performance-checklist",
+  "bodyHash": "sha256:273410ebdc23202453d50c69212e2aab980e9bc0e2297cf4a79adf547e7198ad",
+  "examples": [
+    "定位办公网络瓶颈时，火焰图、慢查询和链路追踪该看哪些指标？给我一套按收益/成本排序优化项的做法。",
+    "把生产数据复制到测试环境前，帮我确认脱敏、审批留痕和数据分级要求，别明文落到个人设备。",
+    "帮我核对最小权限、职责分离和审批留痕，再确认第三方供应商评估和等保测评材料是否齐全。",
+    "我们准备做办公网络性能优化，先帮我把延迟P95/P99、吞吐和错误率的优化前基线列成检查项，并说明怎么采集。",
+    "办公网络优化上线的回归压测要查哪些点？吞吐和延迟改善了，功能正确性怎么确认不下降？",
+    "用火焰图和慢查询定位到瓶颈后，帮我按收益/成本给办公网络性能优化项排个优先级。",
+    "Log P95/throughput before/after office network optimization?",
+    "办公网络性能优化涉及生产数据时，测试环境能直接复制吗？脱敏、审批和审计日志要怎么做？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6a9b42fffe1404861dfdbe4addc6156fdc2b346e394e01e9c3093daa4e2d611c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:51.827Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "copied_from_body",
+        "length:125"
+      ]
+    },
+    "warning": null
+  }
+}

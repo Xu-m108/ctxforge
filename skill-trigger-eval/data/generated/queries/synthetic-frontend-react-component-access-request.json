@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-frontend-react-component-access-request",
+  "categoryName": "前端与规范",
+  "split": "test",
+  "bodyHash": "sha256:ca4c04fd87dbff8b4ac65be5a0b22447e54a31df09fff77f8ee6f8ec1de44459",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "想给 React 组件申请权限，具体该走什么流程？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "React 组件权限申请要提交哪些信息，临时权限的有效期怎么写？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:58:58.803Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

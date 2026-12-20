@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-membership-benefit-faq-best-practices",
+  "bodyHash": "sha256:4709810b828bb20dc9702c5248d21900b939ecab0a7068d0adfcfacf22ab0e64",
+  "examples": [
+    "会员权益方案里最常被问到的报错和踩坑做法，怎么按场景整理成问答？",
+    "每个会员权益方案问题都要写原因、推荐做法和检查步骤吗，适用场景怎么标？",
+    "会员权益方案的最佳实践清单里，权限、安全和性能注意事项怎么补充？",
+    "怎么避免把某个场景的会员权益方案经验当成通用规则，还要给出替代方案？",
+    "会员权益方案的问答过期了，更新时间、维护人和下线标记怎么处理？",
+    "How do we keep the membership benefits FAQ current and retire answers that no longer match the latest release?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4444ce8f4a0917c1733efd8f21db045a213c0672eccb75cfba3a947e1a5caf3b",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:48.422Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

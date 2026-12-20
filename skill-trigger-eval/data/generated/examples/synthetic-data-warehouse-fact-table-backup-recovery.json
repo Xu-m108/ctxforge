@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-warehouse-fact-table-backup-recovery",
+  "bodyHash": "sha256:140f7c2fbafeb066db2095aa27e93c2bace00dbc88b827c204c403ce3f3fc65f",
+  "examples": [
+    "我们数仓事实表要定保留周期和RPO/RTO，备份存储位置、加密和访问权限该怎么确认？",
+    "帮我把数仓事实表的全量/增量备份任务配好，并设置成功告警和定期完整性校验。",
+    "数仓事实表恢复前怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？",
+    "How do I run an isolated restore drill for the fact table and log recovery time?",
+    "备份或恢复策略变更后，怎么更新数仓事实表预案、通知相关方并归档演练问题项？",
+    "事实表分区和指标口径变更后，指标字典和下游通知要怎么同步，避免同名指标计算方式不一致？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f023c481e36cba4736d87cc779b90acfb868940537b40d3d09971c7a652397c7",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:17.889Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

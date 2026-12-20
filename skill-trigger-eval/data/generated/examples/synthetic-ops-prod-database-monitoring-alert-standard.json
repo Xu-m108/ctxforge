@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-ops-prod-database-monitoring-alert-standard",
+  "bodyHash": "sha256:81ebae11d8df195cc35a75845a61a68190950b463f8c05364279d6f30c4279d9",
+  "examples": [
+    "帮我配置生产数据库的指标采集、看板和告警规则，阈值和持续时间按基线定，怎么设置分级和抑制规则避免噪声？",
+    "告警没有接收人、说明和排查入口时能不能直接上线？值班群和升级路径怎么绑定？",
+    "怎么用模拟触发验证生产数据库告警可达、可读、可处理，之后定期复盘误报漏报并调整规则？",
+    "生产数据库做容量、副本和备份恢复演练时，监控告警配置怎么跟变更窗口、值班交接结合？",
+    "生产数据库的监控告警配置标准里，核心指标该盯哪些？成功率、延迟、饱和度和业务量都要配吗？",
+    "生产数据库告警上线前，怎么绑定值班群、升级路径和排查手册链接？没有接收人的告警能上吗？",
+    "How to simulate a trigger to verify production database alerts are reachable and actionable?",
+    "生产数据库的 SLO 和告警阈值要基于基线设，误报率多久复盘一次比较合适？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:bb0bad2dec1321e62cddda38b4e943b792d63dda6be508a63157c3910cfac2d2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:59.693Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:121",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-release-npm-package-troubleshooting-guide",
+  "categoryName": "发布与部署",
+  "split": "test",
+  "bodyHash": "sha256:90cb2681057897a2a5145e3962892688a815d8d622f968b9cf3cf1276a2aac87",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "npm 组件包出问题了，怎么排查影响范围并回滚？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "npm 组件包发版后报错，怎么结合制品库版本和监控日志定位根因？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:53.879Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

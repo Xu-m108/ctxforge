@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-backend-rest-api-backup-recovery",
+  "bodyHash": "sha256:5f4c1ab04f5c5e83046957db7833d23be1c69168926de2435f691ba1dd406e7a",
+  "examples": [
+    "我们准备做 REST API 数据备份，RPO/RTO、保留周期、加密和备份存储位置要先确认哪些？",
+    "全量/增量备份任务怎么配成功告警，并定期校验备份文件完整性？",
+    "恢复演练在隔离环境怎么做，恢复耗时和数据一致性校验要记录哪些？",
+    "备份策略变更后，预案更新、通知相关方和演练问题归档跟踪怎么走？",
+    "How should REST API changes stay backward compatible and version breaking changes?",
+    "恢复前怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a37133a9154c52e67476e29328f5fe86ce3eec6fa78f1f597a4e79f850ff3f7c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:07.664Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

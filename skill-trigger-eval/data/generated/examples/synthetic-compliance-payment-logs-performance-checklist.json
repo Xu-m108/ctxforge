@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-payment-logs-performance-checklist",
+  "bodyHash": "sha256:870b9da481866ca3e8ea2ecbf0b29b21cc228fe528f07faea1aebd675b861d2a",
+  "examples": [
+    "支付交易日志优化时，怎么结合火焰图、慢查询和缓存命中率定位瓶颈，并按收益成本排序？",
+    "优化后做回归压测，怎么确认支付交易日志的 P95/P99 延迟和吞吐改善，而且功能稳定性没下降？",
+    "生产支付交易日志要拿到测试环境复现问题，脱敏、审批和审计日志该怎么留痕才合规？",
+    "Review payment log least privilege and approval audit trail?",
+    "支付交易日志优化上线后，容量结论和遗留风险记录里要写哪些持续观察指标？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a01127d51c1197990f765b4a28a23c92cd42ae2fc4c17f3f84de2421c4ecb0cc",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:43.954Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

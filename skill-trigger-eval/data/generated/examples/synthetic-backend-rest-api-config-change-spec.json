@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-rest-api-config-change-spec",
+  "bodyHash": "sha256:a933e4df4340e3c721bc6e7ff44416547cb9c3d66dcf98272731e963e543bd87",
+  "examples": [
+    "我准备改生产环境 REST API 的超时和重试配置，先帮我列一下要备份哪些旧配置、记录哪些字段含义和依赖方？",
+    "REST API 新增一个返回字段，怎么在预发环境验证正常路径、异常分支和权限边界，确保向后兼容？",
+    "Can you draft REST API config diff, impact scope, rollback steps, and effective time for the change review?",
+    "灰度生效时 API 开关要小步保存并观察关键业务流，异常回退步骤该怎么写进变更评审？",
+    "共享配置项改动前怎么确认下游依赖，配置台账里要更新哪些差异对比和审批信息？",
+    "这次 REST/gRPC 接口要做破坏性变更，版本升级和迁移计划需要注意什么，错误码兼容性怎么检查？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9781af185431b3565b98a4a6a0175634e92e4f6f6d167784aae7a868e64124e8",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:03.109Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

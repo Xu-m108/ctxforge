@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-frontend-design-system-faq-best-practices",
+  "bodyHash": "sha256:f339c8615517db8b0fd6811fc5bcd71aa01ba5093835d87a355d2ba64dad56ef",
+  "examples": [
+    "前端组件的状态管理和 Props/State 副作用老踩坑，能列些易错点和反例，并标注适用与不适用场景吗？",
+    "帮忙检查组件的无障碍（a11y）：语义化标签、键盘焦点和对比度是否达标，并给出检查步骤和整改建议。",
+    "埋点参数和日志里能不能写用户敏感信息？接口鉴权应该放前端还是服务端？请写清权限/安全注意事项和正确做法。",
+    "我们的FAQ有些过期了，帮我按版本变化更新内容，标注更新时间和维护人，并把过期问答下线或标注。",
+    "我们设计系统里组件 Props/State 和副作用这块最常见的问题有哪些，能按场景整理一份 FAQ 吗？",
+    "无障碍 a11y 检查里语义化标签、键盘焦点和对比度容易踩坑，能给出推荐做法和检查步骤吗？",
+    "首屏性能和懒加载这块，构建产物、i18n 和埋点有哪些最佳实践和反例？",
+    "设计系统 FAQ 更新时，怎么标注维护人和更新时间，并下线过期问答？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:13d9174c1e90d2d370757c320f52a191413db698bc71866b0cecdbfde2105a06",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:49.431Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:132",
+        "length:123"
+      ]
+    },
+    "warning": null
+  }
+}

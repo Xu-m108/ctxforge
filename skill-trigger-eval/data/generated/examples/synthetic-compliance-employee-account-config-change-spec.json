@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-employee-account-config-change-spec",
+  "bodyHash": "sha256:c381383f05bfd057aa698511f8553b9bbae3656dbbc65c10d2b20e7077d01a94",
+  "examples": [
+    "帮我把员工账号当前配置基线、字段含义、依赖方和本次变更原因整理好，再导出旧配置快照备份。",
+    "员工账号的配置变更要在预发环境验证正常路径、异常分支、权限边界和兼容性，能给我一份验证清单吗？",
+    "提交员工账号配置变更评审前，帮我核对差异对比、影响范围、回退步骤和生效时间是否都附上了。",
+    "变更窗口里对员工账号配置小步保存并观察生效，异常就按回退步骤恢复，完成后更新配置台账，帮我列个操作顺序。",
+    "共享配置项改动前先确认下游依赖，生产配置备份旧值；生效后核对关键业务流，未验证前别批量推送，这几点帮我写成检查项。",
+    "Employee account config change: can production data be copied to test devices without masking or approval?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9a48c19b194d5fcf60618916db5ded840fb3cee3d9cc896cbb30b7784a779d41",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:05.474Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

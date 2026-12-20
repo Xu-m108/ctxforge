@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-prod-database-backup-recovery",
+  "bodyHash": "sha256:bfc1df5b56ac0cb1fc3d52174318f26858bcb6a6a6850f7aa406202eb9552ce4",
+  "examples": [
+    "生产数据库备份策略里 RPO/RTO、保留周期和加密权限要怎么定？",
+    "How do I set up full and incremental backup jobs for the production database with success alerts and integrity checks?",
+    "备份文件要定期校验可读性，具体检查哪些项才算完整性校验通过？",
+    "恢复演练在隔离环境做，恢复耗时和数据一致性校验结果要怎么记录？",
+    "恢复操作前怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？",
+    "备份任务失败告警后，值班负责人和升级路径该怎么走，变更后预案通知谁？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d39384d3e48518e598fc5b0917eb66dea03bf0b6d40cf93dfa077c6341854698",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:54.244Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

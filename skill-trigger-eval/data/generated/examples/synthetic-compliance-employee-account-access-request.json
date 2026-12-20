@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-employee-account-access-request",
+  "bodyHash": "sha256:6bbf6a5378aa2cd9b7561adb3d2d54de4d2fee74d4f827383787343264af5227",
+  "examples": [
+    "员工账号权限申请前，怎么确认申请人、使用人、权限范围、用途和有效期？",
+    "How to submit an employee account permission request with approver?",
+    "临时权限申请必须写明到期时间吗，回收后还要确认哪些 token 和密钥失效？",
+    "最小权限原则和职责分离在员工账号权限申请里具体要怎么落实？",
+    "生产数据要复制到测试环境，按规范是不是必须先脱敏并走审批，还要留存审计日志？",
+    "权限审批通过后怎么完成账号配置和权限可用验证，工单号记录及到期回收归档怎么做？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ad63b3bb381ac2c7be0781241167e8ac5d37c6a4c03e53180df0d7856cd93c39",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:04.131Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

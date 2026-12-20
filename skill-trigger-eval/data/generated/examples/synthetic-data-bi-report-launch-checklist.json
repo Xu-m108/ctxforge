@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-bi-report-launch-checklist",
+  "bodyHash": "sha256:c89f995fa4b7db5f720f1b8d1e9901237b5c77fd6d6a5937e852aebbedc2db12",
+  "examples": [
+    "预发环境冒烟验证还没做，BI 报表上线前核心指标、日志和告警怎么确认通过？",
+    "权限检查项没通过，这次 BI 报表上线能先发布后补吗？临时豁免需要什么审批记录？",
+    "BI 报表上线时事实表和维度表的指标口径变更，指标字典和下游通知怎么同步更新？",
+    "BI report go-live: check dependencies and capacity?",
+    "上线后检查清单要留存作变更证据，如果核心链路异常，按回滚点怎么快速恢复？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ba4949106fb804ac917e8e9667b9975919671e9f98b0f917f4eac22a9e119f75",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:35.678Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

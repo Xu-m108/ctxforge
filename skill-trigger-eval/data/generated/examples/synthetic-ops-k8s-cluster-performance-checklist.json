@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-k8s-cluster-performance-checklist",
+  "bodyHash": "sha256:d467918e79732b1891206a35b0e6032e031c8b5b719c666c8fb3fb1308819025",
+  "examples": [
+    "Kubernetes集群性能优化检查表里，优化前要采集哪些基准指标和压测数据？",
+    "Kubernetes 集群调优时，怎么用火焰图和慢查询定位瓶颈并按收益/成本排序？",
+    "优化后做回归压测，怎么确认 P95 延迟、吞吐和错误率都没变差？",
+    "变更窗口里做 Kubernetes 性能优化，值班交接、升级路径和根因分析要怎么安排？",
+    "Kubernetes tuning: do I need a backup and rollback plan?",
+    "没基线和压测数据，Kubernetes 性能优化能直接上线吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7961c643704d9bb8b08518239481d4ed21eca1bd1f1709939bbd1e8cec64fab9",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:52.997Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

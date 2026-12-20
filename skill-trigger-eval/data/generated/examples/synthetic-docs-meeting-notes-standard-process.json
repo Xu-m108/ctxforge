@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-meeting-notes-standard-process",
+  "bodyHash": "sha256:16e5237fccd8c3e952a1eb857f5c74229854f00a0d298ba3ede9bd1ffdd9dac5",
+  "examples": [
+    "会议纪要处理时遇到重复提交和数据不一致，应该怎么走异常分支并升级给负责人？",
+    "我想给团队出一份会议纪要SOP，需要包含哪些前置校验、角色分工和操作留痕要求？",
+    "这份会议纪要模板要怎么补齐提纲、术语表和示例，才能符合团队规范？",
+    "会议纪要归档后发现失效链接和过期内容，按流程应该怎么清理并保留版本记录？",
+    "What should I check before starting the meeting minutes SOP, and how do I archive the operation record?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:47934c9e93542a080632c5124e9bb0d4b989aa0b4501a27b284e8a7b1b22fa3d",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:54.049Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

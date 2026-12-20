@@ -1,0 +1,24 @@
+{
+  "skillId": "code-review-precommit",
+  "bodyHash": "sha256:b3b0cd2b8febbc038d3a1ebc6f6c60a199d081a32081262aa995a241d1cafd9a",
+  "examples": [
+    "提交前帮我把这次变更过一遍，看看有没有无关修改、调试代码或密钥？",
+    "评审人提了修改意见，我该怎么回复讨论，并把有争议的设计点记录下来？",
+    "紧急修复也要评审吗？合入前最少要保留哪些测试和审批记录？",
+    "这次改动太大，帮我拆成几个能独立评审的小提交，需要注意什么？",
+    "What should I put in a PR description before requesting review?",
+    "合入前 CI 和必需审批都过了吗？合并策略怎么选，合入后还要看哪些构建结果？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dba454821fccfe55b2577827b741e0958a5c366d0106013d9586557ab7a6682d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:19.369Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

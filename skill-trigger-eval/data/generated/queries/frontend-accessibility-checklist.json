@@ -1,0 +1,37 @@
+{
+  "skillId": "frontend-accessibility-checklist",
+  "categoryName": "前端与规范",
+  "split": "test",
+  "bodyHash": "sha256:280a77c687299c8183843983f54d8cc538e109715419ff5d342d0b6c101b92f7",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "帮我核对一下前端页面的无障碍，键盘焦点顺序、对比度这些有没有漏",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "前端这边要做 accessibility 自查，帮我按 a11y checklist 过一遍语义化标签和 keyboard 操作",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:54:51.473Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

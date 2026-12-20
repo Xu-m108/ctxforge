@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-cache-layer-monitoring-alert-standard",
+  "bodyHash": "sha256:2c20710c5381b0f1bdf661cde80a6d7338d8a9faf92bb9b6d7ce390b4063e97b",
+  "examples": [
+    "帮我把缓存层要观测的核心指标和日志字段梳理出来，成功率、延迟、饱和度、业务量都得覆盖。",
+    "缓存层告警规则里阈值、持续时间和分级怎么设？抑制规则也一起配，别让告警太吵。",
+    "缓存层告警上线前，接收人、值班群、升级路径、告警说明和排查手册链接要检查哪些？",
+    "缓存层告警配完后怎么模拟触发，验证可达、可读、可处理，并定期复盘误报漏报？",
+    "缓存层接口做超时、重试、幂等和限流降级时，监控告警要重点关注哪些指标和链路追踪信息？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:986ad7d7e346f098aedcbef2464332634fb7ab4d7cbfde14357d255fe7c4a88e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:12.874Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:135"
+      ]
+    },
+    "warning": null
+  }
+}

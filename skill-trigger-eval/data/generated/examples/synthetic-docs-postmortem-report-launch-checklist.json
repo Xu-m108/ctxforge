@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-postmortem-report-launch-checklist",
+  "bodyHash": "sha256:9b609ba51f4f7a622c2d2a482f79e9d0a33eaa46ad1ad23eb9fe5c5bbe4129aa",
+  "examples": [
+    "上线前帮我把检查项列出来：版本和配置差异、依赖、容量、权限、监控告警还有回滚点。",
+    "逐项核对完帮我标上负责人和结论，没通过的建立整改跟踪，不能带着风险上线。",
+    "先别急着发，帮我在预发环境做一轮冒烟验证，确认核心指标、日志和告警都正常。",
+    "这个检查项负责人还没确认，能不能临时豁免，需要补什么审批记录？",
+    "上线窗口内按清单复核完再发布，发完再查一遍核心链路，检查清单要留存作为变更证据。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e0bb7ced6ef99d8dd7ca9d88caa3dca169f2bd44ec0e83351e0f54ea5165ac1a",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:22.553Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:132"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-message-queue-troubleshooting-guide",
+  "bodyHash": "sha256:008b9d8027ec7c3257d1dc40a96a43e5f8afe1df6defbeddb52c5996073ca915",
+  "examples": [
+    "消息队列消费积压，报错 timeout，最近刚动过接口契约，我该按什么顺序排查？",
+    "昨晚消息队列故障，值班记录还没整理，帮我按 RCA、时间线和改进项补一份排查记录。",
+    "生产上要打开消息队列的限流降级开关，需要双人复核吗？回滚和降级要不要记时间点？",
+    "消息队列里新增字段会不会让消费者报错？REST/gRPC 接口契约的向后兼容要怎么确认？",
+    "链路追踪显示超时但日志里查不到错误码，帮我列一下排查假设和逐项验证的步骤。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8c909408737076f18cdea51735f7ac0a271d1bb8a49cff120aa5e41dcf06c378",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:05.258Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:135"
+      ]
+    },
+    "warning": null
+  }
+}

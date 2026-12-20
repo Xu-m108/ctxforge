@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-ops-cache-cluster-performance-checklist",
+  "bodyHash": "sha256:d8a084fb5ded574ec048799225fd95a34c68bdd2cc5ac1a1210d48efc6ed9671",
+  "examples": [
+    "缓存集群优化前该定哪些性能目标？延迟 P95/P99、吞吐、资源占用和错误率这些基准怎么采集？",
+    "我们缓存集群最近变慢，能用火焰图、慢查询和链路追踪帮我定位瓶颈并按收益成本排个优化顺序吗？",
+    "优化前后的对比数据和容量结论要记录哪些内容，上线后核心指标该持续盯多久？",
+    "领导想直接上线一个没做过基线和压测的缓存参数优化，我该怎么判断能不能上？",
+    "缓存集群性能优化做完回归时，怎么确认缓存命中率和可观测性没被牺牲，出问题还能回滚？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:984577ebd12d791b010907be8777b2132e1750b3dc6c0d2b1daccce82cab5412",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:24.635Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:144"
+      ]
+    },
+    "warning": null
+  }
+}

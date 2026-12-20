@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-compliance-audit-logs-standard-process",
+  "bodyHash": "sha256:08b7e022784dc9efcde63afb24a91e67fb79805202769bc681df37c9c0f56920",
+  "examples": [
+    "处理安全审计日志时，标准操作流程第一步要先梳理输入输出、参与角色和当前状态，我该记录哪些具体对象或编号？",
+    "帮我把这次安全审计日志操作按最小权限、职责分离和审批留痕的要求检查一遍，看看还缺哪些操作记录？",
+    "生产数据要复制到测试环境排查安全审计日志，脱敏和审批按什么规范做，能直接明文复制吗？",
+    "安全审计日志操作完成后要归档到工单并通知相关方，涉及供应商评估和等保测评时该查哪份内部手册和评估表？",
+    "安全审计日志操作遇到超时、重复提交或权限不足，异常分支的兜底步骤和升级路径怎么走？",
+    "审计日志操作完成后，怎么核对输出结果、通知相关方，并把关键编号、时间和操作人归档到工单？",
+    "Audit log SOP: what approval and masking checks apply before copying prod data to test?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7599c34646832ed9c1b5177ab90f1dde216185a024f086b19fa9b1c57ae732ed",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:15.503Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 7,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:134",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

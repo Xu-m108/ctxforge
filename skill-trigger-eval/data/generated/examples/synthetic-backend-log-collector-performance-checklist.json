@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-log-collector-performance-checklist",
+  "bodyHash": "sha256:5604955b04ae53a05ebeef1fef9e60a52a974275d3720003c8a0957e7a010d93",
+  "examples": [
+    "日志采集服务性能优化前，怎么确定延迟、吞吐、资源占用和错误率的基准指标？",
+    "能用监控、火焰图和链路追踪帮我定位日志采集服务的瓶颈，并按收益成本排优化项吗？",
+    "日志采集服务逐项优化后，回归压测要怎么确认吞吐和延迟改善、功能正确性和稳定性不下降？",
+    "Can you review timeout, retry, idempotency, and circuit breaking checks for a log collection service before release?",
+    "日志采集服务新增字段或接口时，怎么保持向后兼容？遇到破坏性变更要走什么版本升级和迁移计划？",
+    "日志采集服务上线后，要记录哪些优化前后对比、容量结论和遗留风险？核心指标该怎么持续观察？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0fed3e5ceb6f4bcd755d6364dbe47a13d3e482fa20b7df795e5f9be391d5a404",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:42.942Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

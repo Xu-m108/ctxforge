@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-backend-file-storage-config-change-spec",
+  "bodyHash": "sha256:731a18e52998dd254e8020b67d0b4bcc93336e9968d58a216807b4b3c81a31c3",
+  "examples": [
+    "给文件存储服务的配置改开关前，先帮我导出当前配置基线快照并记录每个字段和下游依赖方，可以吗？",
+    "这次改文件存储服务的配置，评审材料里除了差异对比，还要附哪些影响范围和回退步骤，才能确认审批通过？",
+    "生产环境文件存储服务的共享配置项变更后，怎么核对关键业务流，避免还没验证就批量推送生效？",
+    "如果这次文件存储服务配置变更新增了字段，怎样保证 REST/gRPC 接口向后兼容，破坏性变更要不要走版本升级与迁移计划？",
+    "变更窗口里保存文件存储服务配置后观察到异常，按回退步骤恢复完要怎么更新配置台账？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:459b44175858ea636de6dc606cc21ad1d7df40ff0c7638a511e28228dfae159d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:38.579Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content",
+        "length:178"
+      ]
+    },
+    "warning": null
+  }
+}

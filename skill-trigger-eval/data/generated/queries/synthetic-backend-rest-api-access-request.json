@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-backend-rest-api-access-request",
+  "categoryName": "后端与架构",
+  "split": "test",
+  "bodyHash": "sha256:5a3ef5a5c24f071c9c24decb8c1c6cc457a7ee7b8c48e297664108d0daf838cc",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "REST API 权限申请怎么提交并跟踪审批进度？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "REST API 权限申请要在工单里填哪些 scope 和有效期？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:58:58.807Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

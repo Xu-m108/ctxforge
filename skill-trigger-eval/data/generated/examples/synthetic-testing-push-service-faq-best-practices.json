@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-push-service-faq-best-practices",
+  "bodyHash": "sha256:42929e4b9241ae133c5f5ff96dd3996ae893bbca74b5881b73f7d6e23aba7295",
+  "examples": [
+    "消息推送服务最近总被问同一批报错，帮我按场景分类，给每个问题写原因、推荐做法和检查步骤。",
+    "消息推送服务的验收标准、目标环境、测试数据和测试范围，帮我把前置条件列清楚。",
+    "Create a message push FAQ with examples and check steps?",
+    "给消息推送服务的FAQ补一份best practices清单，带上权限、安全、性能注意事项，并链接排障手册。",
+    "我们做消息推送服务回归测试，帮我把常见报错整理成测试点、用例优先级、断言和预期结果，缺陷描述带复现步骤。",
+    "消息推送服务FAQ里过期条目要按版本变化和反馈更新，标注更新时间与维护人并下线过期问答。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f8dd74984acbca725750ea149fad4c4be311079e5b9eba734e23098735a0da13",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:52.318Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

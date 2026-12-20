@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-ops-monitoring-alert-faq-best-practices",
+  "bodyHash": "sha256:8647e128e57b9828f06118f34f0310f0aeae71ae2340dce9402a0fc2503d1e0d",
+  "examples": [
+    "FAQ 里有些监控指标和日志检索的条目已经过期，帮我按维护更新要求标注更新时间、维护人并下线过期问答。",
+    "帮我整理一份监控告警FAQ，按场景归类常见报错，并补上原因、推荐做法和检查步骤，可以吗？",
+    "我们准备调整告警阈值和SLO，能出一份最佳实践清单并标清哪些场景不适用吗？",
+    "值班交接时升级路径总对不上，帮我按On-call值班手册梳理一下交接和升级的注意事项吧。",
+    "生产环境做备份恢复演练前，需要确认哪些权限、影响范围和回滚方案？",
+    "监控指标与日志检索的容量、副本配置有哪些易错点和反例？想整理成常见问题给团队看。",
+    "Could you make a checklist for change windows and root cause analysis, with common mistakes and examples?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4bd2c7df3a0f254183f91df2db193738f15049863962ce17e36f0099725ddd6c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:15.734Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 7,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:154",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

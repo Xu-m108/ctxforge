@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-release-notes-performance-checklist",
+  "bodyHash": "sha256:6e82731028651244f0d32691eddb739716486f8a6aa3fd2844f148f788a78392",
+  "examples": [
+    "优化前先帮我把基准指标采一遍，延迟 P95/P99、吞吐、资源占用和错误率都要有压测数据。",
+    "接口变慢了，帮我用火焰图和链路追踪定位瓶颈，再按收益和成本给优化项排个序。",
+    "这个慢查询改完，帮我做一轮回归压测，确认吞吐和延迟改善，而且功能正确性和稳定性没有下降。",
+    "缓存命中率一直上不去，帮我评估下缓存优化收益，顺便看看容量评估要不要调整。",
+    "优化做完了，帮我把优化前后对比、容量结论和遗留风险整理好，上线后还要持续观察核心指标。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e787e6b7b29bddde9e6dc331e0789369ae2a5a374b80bdd5d5e7345a29d656c1",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:22.553Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:131"
+      ]
+    },
+    "warning": null
+  }
+}

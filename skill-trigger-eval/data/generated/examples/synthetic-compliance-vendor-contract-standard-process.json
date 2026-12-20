@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-vendor-contract-standard-process",
+  "bodyHash": "sha256:f71eb37c769d79f9845d441a5a62ac3d51b4359e530c7fc3572245d393ce93be",
+  "examples": [
+    "供应商合同的标准操作流程里，前置校验要核对哪些输入、角色和权限？",
+    "How to handle supplier contract duplicate submission/timeout?",
+    "供应商评估和等保测评前，要准备第三方供应商评估表里的哪些信息？",
+    "合同流程操作完发现数据不一致，该暂停并升级给谁，工单里要留哪些编号？",
+    "把生产数据拿去测试时，个人信息保护和脱敏审批的步骤怎么留痕？",
+    "职责分离和审批留痕在供应商合同流程里怎么落地，权限不足时怎么办？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a7246ffabe1c7ff522a94fc8a04f6e0fc7f5aad85e78222fb13e1421e6b2d5cc",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:14.916Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

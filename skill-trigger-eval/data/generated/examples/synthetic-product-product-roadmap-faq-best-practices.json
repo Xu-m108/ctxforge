@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-product-roadmap-faq-best-practices",
+  "bodyHash": "sha256:3cfbc697f2c0781a6a398c6213c9fa709fa450665e237dba7f4089b40706b349",
+  "examples": [
+    "版本路线图常见问题怎么按场景分类整理，收集最常被问的问题、报错和踩坑做法？",
+    "每个 FAQ 的原因说明、推荐做法、示例和检查步骤怎么写，还要标注适用和不适用场景？",
+    "最佳实践清单里要补充哪些权限、安全和性能注意事项，怎么链接到排障手册？",
+    "怎么定期根据反馈和版本变化更新问答，标注更新时间和维护人并淘汰过期条目？",
+    "为什么不能把特定场景的经验当通用规则，怎么给出限制条件和替代方案？",
+    "How do I keep the roadmap FAQ current and mark outdated entries that reference old versions or broken links?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:37ef97716a669d66ba261b6a6bc2ed3654b9e6c82eee86ca2ef766852038100a",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.450Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

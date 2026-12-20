@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-data-quality-rule-access-request",
+  "bodyHash": "sha256:4e04bef2113b50272a6d9adfdc3de2ad62c82011d60c4719349584f2a2f096c1",
+  "examples": [
+    "我要在权限平台提交数据质量规则权限申请，系统或对象名称、权限级别、审批人和业务理由该怎么填？",
+    "申请数据质量规则权限时，申请人、使用人、权限范围和有效期怎么确定才符合最小权限原则？",
+    "审批通过后怎么配置授权账号，哪些安全选项必须启用，能不能共用账号？",
+    "临时权限到期前怎么评估续期，回收后要确认哪些令牌、密钥和访问入口同步失效？",
+    "How do I request data quality rule access with scope and expiry?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0fc4d5eb2563e39f8e9ec1875f1de765be2892d960cd2ef8cf6f58944698fc49",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:54.811Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

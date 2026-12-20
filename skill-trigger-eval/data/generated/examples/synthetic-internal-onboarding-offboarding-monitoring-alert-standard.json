@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-onboarding-offboarding-monitoring-alert-standard",
+  "bodyHash": "sha256:d64905446ae08d1db11e4d9bd50bd053739d7b054515e335b6c430a8241dcc03",
+  "examples": [
+    "入职离职手续上线前要配哪些核心指标看板，成功率、延迟、饱和度和业务量怎么采集？",
+    "告警规则的阈值、持续时间和分级怎么设，抑制规则怎么避免噪声？",
+    "告警接收人、值班群和升级路径怎么绑定，排查手册链接放哪？",
+    "How do I test that alerts are reachable and actionable using a simulated trigger?",
+    "没有接收人和排查入口的告警能不能直接上线？误报率怎么定期评估？",
+    "关键告警需要配置升级路径，值班群收到后怎么处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:38c609392fe6aae0589c1b17db43238c34393e299e97d7b577dd4c1e2cfb27d3",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:26.447Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

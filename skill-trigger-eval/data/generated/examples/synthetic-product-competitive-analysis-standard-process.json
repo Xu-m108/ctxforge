@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-competitive-analysis-standard-process",
+  "bodyHash": "sha256:a449b928052a3f8b72c5572fb2a547921c64efd192030c8acb253f631b0de25b",
+  "examples": [
+    "帮我梳理这次竞品分析的输入、输出、参与角色和当前状态，把要处理的对象和编号先记下来。",
+    "竞品分析开始前要先做哪些前置校验和权限确认？每一步结果该怎么留痕？",
+    "竞品分析遇到重复提交或者超时，按标准流程应该走哪个异常分支，什么时候升级给负责人？",
+    "竞品分析数据不一致、权限又不足的时候，是先暂停还是继续处理？兜底步骤是什么？",
+    "竞品分析做完后怎么核对输出和预期一致，通知相关方并把操作记录归档到工单？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:bb62ab9fc8ddeabc03098daaa91a863356a88ddf3f6b2e448c45cbb1ba7e3623",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:41.128Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:135"
+      ]
+    },
+    "warning": null
+  }
+}

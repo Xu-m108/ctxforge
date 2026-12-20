@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-realtime-job-review-acceptance-spec",
+  "bodyHash": "sha256:e96ff36d5fe8db5c8c0e87a26a50386a1c1482637b368eb0ebb14c21e4363999",
+  "examples": [
+    "准备实时计算任务评审材料时，目标、范围、方案、检查项、测试证据和风险说明要怎么整理？",
+    "评审会上有整改项，结论、负责人和截止时间怎么记？全部复核通过后验收单怎么签字确认？",
+    "数据平台的事实表、维度表指标口径变更，指标字典和下游通知怎么同步才不会出现同名指标多种算法？",
+    "实时计算任务验收时，任务调度重跑、数据质量校验和冷热分层权限分级分别要核对哪些检查项？",
+    "Can a real-time task move on with key action items open?",
+    "上线后按约定周期复盘实时计算任务的实际效果，遗留项怎么补进验收记录并归档？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:85c197121bc5bd562145d2957598b102e08a8d95101468ebdff15bac34501d5b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:37.341Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

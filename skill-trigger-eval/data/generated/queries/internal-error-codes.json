@@ -1,0 +1,37 @@
+{
+  "skillId": "internal-error-codes",
+  "categoryName": "内部系统与流程",
+  "split": "test",
+  "bodyHash": "sha256:ceb7c0dd35307bce593d69d1307ee167144c5d1dcb081595ee83e624d8379e4a",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "我们 nebula-gateway 一直在报 E_CONN_POOL，429 也冒出来了，该按什么步骤查？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "nebula-gateway 出现 E_CONN_POOL error，能给我一份 429 troubleshooting checklist 吗？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:54:43.128Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

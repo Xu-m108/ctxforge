@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-monitoring-alert-monitoring-alert-standard",
+  "bodyHash": "sha256:37924ff5d645ef1e37ac00024eed35cf61a15f2838c987ede8a5b5b0af5285b8",
+  "examples": [
+    "帮我按监控告警配置标准梳理这套服务的核心指标和日志字段，成功率、延迟、饱和度、业务量都要覆盖。",
+    "告警阈值、持续时间和分级怎么设才合理？关键告警还要配抑制规则和升级路径吧？",
+    "新告警上线前，接收人、值班群、告警说明和排查手册链接是不是都要先补齐？",
+    "怎么通过模拟触发验证告警可达、可读、可处理，并定期复盘误报和漏报？",
+    "Check alert suppression rules and critical escalation path?",
+    "变更窗口内调整告警配置前，要不要先确认权限、影响范围和备份回滚方案，并做好值班交接？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:86b80441dc629d1eeb21d2ed52a75cc92bbf7c9ef4581973603a689bb49dbcac",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:08.345Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

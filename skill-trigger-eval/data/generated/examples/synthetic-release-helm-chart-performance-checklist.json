@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-release-helm-chart-performance-checklist",
+  "bodyHash": "sha256:7408a03c8c394058688b90375b0e0f214f63766ceab5f8b79d477264869dfd96",
+  "examples": [
+    "这次Helm Chart要发stable通道，优化项还没做回归压测，帮我核对变更单和回滚点。",
+    "Locate Helm Chart bottlenecks via flame graphs and slow queries, then rank optimization items.",
+    "做Helm Chart容量评估时，帮我看看缓存命中率、资源占用和延迟P99，再判断要不要优化。",
+    "生产环境Helm Chart变更在发布窗口外，帮我确认变更审批、灰度批次和回滚点。",
+    "Can you confirm the canary Helm Chart release has a rollback point and pre-optimization baseline?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0c037028382e85614eaf3ddf5ac9d6bd864bb587ffc41c51bb8745323790f3da",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:36.026Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

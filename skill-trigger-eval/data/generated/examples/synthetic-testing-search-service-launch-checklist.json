@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-search-service-launch-checklist",
+  "bodyHash": "sha256:19d1a9f03f6a2b9fc517ab179eae6cee6cc19537ac50f5fb2b7f810f9c030701",
+  "examples": [
+    "预发环境冒烟验证发现监控告警没触发，这种情况能上线吗，还是得先整改并记录负责人结论？",
+    "Who should sign off each search recommendation service launch checklist item, and what is the pass criteria?",
+    "灰度环境冒烟检查时核心指标和日志都正常，但回滚点还没确认，能按Checklist放行吗？",
+    "上线窗口内复核完成后，检查记录要留存哪些内容作为变更证据？异常时怎么按回滚点恢复？",
+    "缺陷描述里只写“有问题”不行吧，帮我按环境、前置条件、复现步骤、实际结果和预期结果整理模板。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:22208a91a62708b190802c88db6d537f4a78698f7755446473ea4b6fabc355ef",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:53.125Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

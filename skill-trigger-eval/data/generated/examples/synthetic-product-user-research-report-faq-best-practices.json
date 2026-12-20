@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-user-research-report-faq-best-practices",
+  "bodyHash": "sha256:cad16516050bbdb41fc7d6091d87a50aa8fff08e125f17316382feac47ff6c09",
+  "examples": [
+    "帮我把用户调研报告里最常被问到的问题和报错按场景归类，整理成一份能直接查的 FAQ。",
+    "每个用户调研报告问题都给我补上原因、推荐做法、示例和可执行的检查步骤，并注明适用和不适用场景。",
+    "帮我整理用户调研报告的最佳实践清单，把权限、安全和性能方面的注意事项也一起加上。",
+    "把这份用户调研报告 FAQ 里过期的问答挑出来，标上更新时间和维护人，该下线的下线。",
+    "帮我把用户调研报告里的特定场景经验标出限制条件和替代方案，避免被当成通用规则。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b5eb77a1e72cce1a184e016e4492eccb63fdfb2923d2ce7547efec4a8d3cd532",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:41.113Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:144"
+      ]
+    },
+    "warning": null
+  }
+}

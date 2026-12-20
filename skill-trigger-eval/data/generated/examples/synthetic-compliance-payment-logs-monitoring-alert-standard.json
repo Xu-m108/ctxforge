@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-compliance-payment-logs-monitoring-alert-standard",
+  "bodyHash": "sha256:b719996144d8138ac5aa0e4ed8dddda62aa5851058c2346d5d7a7861baae9343",
+  "examples": [
+    "帮我把支付交易日志的告警阈值、持续时间和分级按基线设一版，并加上告警抑制规则。",
+    "告警上线前怎么绑定接收人、值班群和升级路径，还要补上排查手册链接？",
+    "用模拟触发验证支付交易日志告警可达、可读、可处理，之后怎么复盘误报和漏报？",
+    "支付交易日志做告警验证时，生产数据能明文复制到测试环境或个人设备吗？脱敏和审批怎么走？",
+    "我们要给支付交易日志配监控告警，成功率、延迟、饱和度和业务量这几个核心指标该怎么设阈值和持续时间？",
+    "支付交易日志告警的分级、抑制规则和持续时间怎么设置，才能少一些误报噪声？",
+    "支付交易日志告警的接收人、值班群、升级路径和排查手册链接该怎么绑定？",
+    "How to simulate-trigger payment transaction log alerts?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6a77dbd44ea960a7e11dff0c1487f296e5dee0b01e208d80cecd87c5c7648b04",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:47.736Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:123"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-onboarding-offboarding-launch-checklist",
+  "bodyHash": "sha256:7cf9daab81921695e4555a2cea91d5b559bb9d6ca80a8c5d0bcdc7ca3948418f",
+  "examples": [
+    "帮我列一下入职离职手续上线前的版本、配置差异和依赖检查项，标注负责人和结论。",
+    "预发环境的冒烟验证还没做，上线前需要确认核心指标、日志和监控告警正常吗？",
+    "上线窗口内复核完 Checklist 后怎么执行发布，发布后要留存哪些检查记录？",
+    "What should I check before the onboarding release goes live, including rollback points and capacity?",
+    "有检查项没通过但负责人想临时豁免上线，需要走什么审批记录？",
+    "上线后核心链路出现异常，应该怎么按回滚点快速恢复？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3ec7d4c2652dd516b33aaf00aceebc9113940f467ba060b3209fec22e9fcb43f",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:26.445Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

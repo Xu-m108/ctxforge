@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-ios-app-troubleshooting-guide",
+  "bodyHash": "sha256:9c3bd352cb1e633b0ad0e2ad463cee204b6fbd7bde611e1aaf1d8d7dee48b59b",
+  "examples": [
+    "iOS 应用线上报错影响面还在扩大，先帮我确认最近变更和影响范围，别急着重启服务。",
+    "发布 iOS 应用到 stable 通道前，怎么核对制品签名和回滚点？",
+    "生产环境做隔离操作前，双人复核和每步时间点记录怎么留下合规记录？",
+    "发布窗口外要改生产配置，变更单审批和灰度批次应该怎么走？",
+    "iOS app outage: help me trace root cause and RCA timeline.",
+    "回滚或降级后，怎么验证核心指标恢复、观察一个监控周期并输出复盘改进项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:55a7b1b52df2d80383f49da0560a0e3e040f2a105ea18be576c8c850813dd001",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:13.580Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

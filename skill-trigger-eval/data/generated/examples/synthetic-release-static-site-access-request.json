@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-static-site-access-request",
+  "bodyHash": "sha256:cf3d05b9c99f874fd015872c9853136bfc6934b69df12f6fc48462f902c77a05",
+  "examples": [
+    "前端静态站点要发布新版本了，帮我列一下申请人、使用人、权限范围、用途和有效期该怎么填？",
+    "我准备在权限平台提交前端静态站点的工单，权限级别、审批人和业务理由怎么写才符合最小权限原则？",
+    "前端静态站点权限审批通过后，账号配置和安全选项有哪些检查点，工单号要怎么记录？",
+    "临时权限快到期了，前端静态站点的续期和回收流程怎么走，回收后令牌和访问入口要确认哪些同步失效？",
+    "前端静态站点生产环境灰度批次要在发布窗口外执行，变更审批和回滚点没确认前能直接发布吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d941bc7772afe900bb8c9f33a57eab30414d1dc6f9d62c561f6fb68ec7ab4635",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:24.453Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:190"
+      ]
+    },
+    "warning": null
+  }
+}

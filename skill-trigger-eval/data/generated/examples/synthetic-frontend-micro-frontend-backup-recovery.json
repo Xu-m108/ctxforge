@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-micro-frontend-backup-recovery",
+  "bodyHash": "sha256:47c44a51d55d8550e6bc279b4e5486c59989b88b029c8a77f89f8184b7d3ca9c",
+  "examples": [
+    "微前端子应用的数据备份范围、保留周期和 RPO/RTO 目标该怎么定，还要确认哪些备份存储位置和加密权限？",
+    "怎么给微前端子应用配置全量/增量备份任务，并加上成功告警和定期备份文件完整性校验？",
+    "在隔离环境演练微前端子应用恢复流程时，恢复耗时、数据一致性校验和失败处理方式要怎么记录？",
+    "微前端子应用备份或恢复策略变更后，预案更新、通知相关方和演练问题归档跟踪该怎么做？",
+    "微前端子应用备份和恢复时，怎么确保敏感信息不写进前端代码、日志或埋点参数，并把接口鉴权放在服务端？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:35d835da378be4014f07df20d03f099f13d26cce06f2df331309b86c88640960",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:57.790Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:128"
+      ]
+    },
+    "warning": null
+  }
+}

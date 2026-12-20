@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-metric-dictionary-faq-best-practices",
+  "bodyHash": "sha256:0ab0eb5e8c389646aa660e64f001198130db2bd89a26d93ff180571d22d0720f",
+  "examples": [
+    "我们在数据平台维护指标口径字典，想把常见报错和踩坑按场景整理成FAQ，应该怎么分类并配检查步骤？",
+    "指标口径字典里同名指标出现多种计算方式，口径变更后要怎么同步更新字典并通知下游？",
+    "帮我把FAQ里每条问题补上原因说明、推荐做法、示例和适用不适用场景，并标注维护人和更新时间。",
+    "指标口径字典的问答内容过期了，怎么定期校对版本和链接，并标注或下线过期条目？",
+    "事实表、维度表、分区和数据血缘这块的常见问题，怎么在指标口径字典FAQ里区分适用场景、反例和限制条件？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7e046a5d3ba2669b60b5968dfbb12d0031c82191f1262d388651e1803e6038b8",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:52.127Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:121"
+      ]
+    },
+    "warning": null
+  }
+}

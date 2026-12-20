@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-vue-page-troubleshooting-guide",
+  "bodyHash": "sha256:2094ed0f0721d698526568696cc3eb61b5354ce0dff36b9fff594dd369a768c2",
+  "examples": [
+    "线上 Vue 页面出故障了，我先该收集哪些故障现象、报错信息、发生时间和影响范围，怎么确认最近变更？",
+    "Vue 页面组件状态管理出问题，Props/State 和副作用该怎么逐项排查？",
+    "Vue 页面无障碍 a11y 检查要关注语义化标签、键盘焦点和对比度吗，具体怎么查？",
+    "Vue 页面首屏性能慢，懒加载、构建产物、i18n 和埋点这些点要怎么排查？",
+    "生产环境 Vue 页面要回滚或降级时，高风险操作怎么双人复核并记录时间线？",
+    "Can you help troubleshoot a Vue page with error codes, logs, monitoring metrics, and RCA?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:282bb762130220f49f2f658e04631d5990af58f9f250fe3c312b0f3eb5564802",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:18.444Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

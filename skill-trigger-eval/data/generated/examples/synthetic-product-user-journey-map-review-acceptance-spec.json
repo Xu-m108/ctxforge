@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-user-journey-map-review-acceptance-spec",
+  "bodyHash": "sha256:4397f1ab8cac1f183ba62a62405c5d93cb7f82b36d830bcd7721b868669b11a8",
+  "examples": [
+    "准备用户旅程地图的评审材料时，目标、范围、方案、检查项、测试证据和风险说明各要写到什么程度？",
+    "用户旅程地图评审会相关方没到齐或评审没通过、关键待办还没关闭，能进入下一阶段吗？",
+    "用户旅程地图的待整改项怎么跟踪复核，通过后验收单和评审记录怎么签字确认？",
+    "用户旅程地图交付后按约定周期复盘实际效果，遗留项怎么补充进归档记录？",
+    "Please archive the journey map review records and list open follow-up items with owners and deadlines.",
+    "用户旅程地图的需求变更只口头说了，怎么补记变更原因、影响范围和决策人，防止验收口径不一致？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:95627df232dbe848276a2830e13ac88775ad8b1e748a23e8f0df40afafe1ae6d",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.444Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

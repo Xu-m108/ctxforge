@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-chart-visualization-faq-best-practices",
+  "bodyHash": "sha256:461781f418109d69842b7551906c1cb7c0df15877dea26e4d59bdbcedd4e2114",
+  "examples": [
+    "帮我把图表可视化里最常被问到的踩坑问题按场景分类整理成 FAQ，每个问题都附上原因、推荐做法和检查步骤。",
+    "图表组件在暗色主题下对比度不够，无障碍检查清单里这块的推荐做法和反例应该怎么写？",
+    "图表页首屏性能偏慢，懒加载和构建产物这两块有没有最佳实践清单和易错点可以对照排查？",
+    "埋点参数里能不能直接塞用户手机号？图表相关的权限、安全和埋点注意事项是怎么要求的？",
+    "图表组件的 Props/State、副作用和 i18n 老出问题，能不能补一条带示例、适用边界和不适用场景的说明？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:85a5020d4793e3efc82e36bc8770f6f0de1c12442899b49066c10504968ace40",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:40.932Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:143"
+      ]
+    },
+    "warning": null
+  }
+}

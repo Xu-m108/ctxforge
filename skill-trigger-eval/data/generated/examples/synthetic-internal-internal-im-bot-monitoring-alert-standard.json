@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-internal-im-bot-monitoring-alert-standard",
+  "bodyHash": "sha256:ae89ee70b3630e7e2c16f2f42d83676fb8a8e8151ff3f2861963f0c889d3bb1e",
+  "examples": [
+    "内部 IM 机器人告警要观测哪些核心指标？成功率和饱和度怎么配到看板上？",
+    "告警阈值和持续时间怎么设才合理？抑制规则和分级要怎么配置？",
+    "帮内部 IM 机器人关键告警绑定值班群、接收人和升级路径，并附上排查手册链接",
+    "How do we simulate an alert to verify the internal IM bot alert is reachable and actionable?",
+    "内部 IM 机器人告警老是误报，怎么基于基线复盘漏报误报并调整规则？",
+    "没有接收人和排查入口的告警能直接上线吗？日志字段要先梳理哪些？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:19746689fefa1ec042e69e111413e50271ee63c0f657f77dda159e65fccf32d2",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:20.050Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

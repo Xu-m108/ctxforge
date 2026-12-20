@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-public-api-access-request",
+  "bodyHash": "sha256:a2585e371c567116f4325814af92f324e7808603013088c8020f27a639259dc1",
+  "examples": [
+    "我要申请对外 API 的权限，申请人、使用人、权限范围、用途和有效期怎么写才符合最小权限原则？",
+    "在权限平台提交对外 API 权限工单时，系统/对象名称、权限级别、审批人和业务理由应该怎么填？",
+    "对外 API 权限审批通过后，授权或账号配置怎么做，才能不共用账号并启用必要的安全选项？",
+    "对外 API 临时权限申请时怎么写到期时间？到期前评估续期、不再需要时回收并确认令牌密钥失效的步骤是什么？",
+    "生产数据要复制到测试环境做对外 API 联调，是否必须脱敏和审批？具体流程怎么走？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5baf279fd9ea3e63e04aecb00740e55522e1eec83b11004c0165fbcbbf3d2cf9",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:08.064Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:126"
+      ]
+    },
+    "warning": null
+  }
+}

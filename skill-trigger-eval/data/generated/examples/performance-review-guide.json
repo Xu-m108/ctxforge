@@ -1,0 +1,26 @@
+{
+  "skillId": "performance-review-guide",
+  "bodyHash": "sha256:e91d4e8f743b4723bc3b778800286576d5249d65d5897f80f538e610c59614cc",
+  "examples": [
+    "我们下周要做绩效评估，能帮我列一份自评提纲和面谈流程吗？",
+    "公司绩效评估的评级标准一般怎么写，哪些情况需要补充说明？",
+    "我要发布一份自评模板，归档前需要检查哪些负责人、更新时间和适用范围？",
+    "自评材料里如果有客户名单和内部链接，怎么处理才能避免敏感信息和失效链接？",
+    "Check our review template for stale links and wrong versions.",
+    "绩效面谈流程里要不要写前置条件和风险提示？评审后怎么更新版本记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:589ce55d1f5810bb415089acffe0710014e0386a94ee99b1b9412ee8a3a0162f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:39.256Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-warehouse-fact-table-review-acceptance-spec",
+  "bodyHash": "sha256:20da440396f4e8c5b2bed570d53e4523308779d483ce1763015ade84dc62dcb2",
+  "examples": [
+    "数仓事实表评审会要准备哪些材料，目标、范围、检查项和测试证据分别怎么列？",
+    "评审结束后还有待整改项没关闭，能不能先进入下一阶段，还是必须跟踪复核完再签字确认？",
+    "口径变更后指标字典和下游通知没同步，数仓事实表评审验收时这个风险要怎么处理？",
+    "验收单签字确认后，评审记录和数据血缘、分区信息应该怎么归档，上线后按什么周期复盘？",
+    "这次数仓事实表上线前，数据质量校验和任务调度重跑的证据要准备到什么程度才够评审通过？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b4784348c635986cfa6cf7d4eaa0c28395ef775817b40251b8c42cf7c9369aea",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:18.696Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:125"
+      ]
+    },
+    "warning": null
+  }
+}

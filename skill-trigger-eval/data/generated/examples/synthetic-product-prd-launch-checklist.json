@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-prd-launch-checklist",
+  "bodyHash": "sha256:2df97d21933c4c859303710bb5df2b0362ae1af809ae4ef350876609a1408ad2",
+  "examples": [
+    "这个 PRD 要上线了，发布窗口、负责人和上线范围先确认一下。",
+    "上线检查清单里版本配置差异、依赖、容量、权限、监控告警和回滚点逐项过一遍。",
+    "有检查项没通过，能不能先带风险上线？临时豁免需要谁审批？",
+    "预发环境冒烟验证要确认核心指标、日志和告警都正常吧？",
+    "上线窗口内按清单复核后再发布，完成后核心链路还要再查一遍吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f89d5b3f1a4829c23c8035d8e30e86a004192e778536918e67eb689de612da06",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:57.830Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:139"
+      ]
+    },
+    "warning": null
+  }
+}

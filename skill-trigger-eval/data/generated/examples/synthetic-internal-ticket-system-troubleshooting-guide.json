@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-ticket-system-troubleshooting-guide",
+  "bodyHash": "sha256:1760e45e39004ada5cb933c03501af5a7b2397c5f3650acb72eddf29e2ea33ae",
+  "examples": [
+    "工单系统出故障了，怎么先收集故障现象、报错信息、发生时间和影响范围？",
+    "排查时要看监控指标、日志、链路和配置差异，帮我按症状列可能原因并逐项验证。",
+    "生产环境的工单系统需要隔离或降级，高风险操作要不要双人复核、怎么记时间线？",
+    "找到根因后做最小化修复，恢复后要观察多久才输出 RCA 和改进项？",
+    "工单系统故障排查时为什么不能直接重启或清理现场证据？",
+    "An incident happened in the ticket system; how do I confirm impact scope and recent changes before troubleshooting?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7188280e46953dc6680363ece68725f7e851215528db021be29cbffee6c5d535",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.451Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

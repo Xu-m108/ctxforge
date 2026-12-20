@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-data-lake-table-review-acceptance-spec",
+  "bodyHash": "sha256:53731781f87eb87b0046cf0491f95bdd0e6ba8217ab58fa72b4149b7e2578ddd",
+  "examples": [
+    "我们准备上线一张事实表，帮我按数据湖表评审验收要求整理评审材料，把测试证据和风险说明也补齐。",
+    "这张维度表的分区口径变了，评审前要不要同步更新指标字典并通知下游？",
+    "数据湖表评审时关键待办还没关闭，现在能进入下一阶段吗？帮我确认下这个边界。",
+    "帮我整理评审记录模板和待整改项复核清单，结论、负责人、截止时间和签字确认都要有。",
+    "数据湖表交付后按约定周期复盘，帮我把遗留项补到归档记录里。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:052c9f9ddb037e7b91eb29c5a0f4d36de81eb5ca29118deaad23870985a7e607",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:57.174Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:124"
+      ]
+    },
+    "warning": null
+  }
+}

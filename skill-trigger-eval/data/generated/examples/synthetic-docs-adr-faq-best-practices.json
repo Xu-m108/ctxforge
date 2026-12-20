@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-adr-faq-best-practices",
+  "bodyHash": "sha256:9a3c3eff43033d184a198d03d7c7bfdadc6499142a225b71e132170b9b7c7c79",
+  "examples": [
+    "帮我把大家最近问得最多的 ADR 报错和踩坑做法收集起来，按场景分类整理成 FAQ。",
+    "每个常见问题都补上原因说明、推荐做法和可执行检查步骤，并标清适用场景。",
+    "整理一份最佳实践清单，把权限、安全和性能方面的注意事项也加进去。",
+    "这条经验别写成通用规则，帮我补上限制条件和替代方案。",
+    "定期根据使用反馈更新这些问答，标注维护人和更新时间，过期条目要下线。",
+    "Link each ADR FAQ answer to the relevant standard process or troubleshooting guide."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7a974e89161ea3b97332308583165463f3a15b4cbac99fe078335f807cde6fb0",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:35.527Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

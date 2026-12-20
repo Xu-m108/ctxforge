@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-npm-package-standard-process",
+  "bodyHash": "sha256:cab694ccb85ff235ecb70a56376d0831c7cc3b82252923552efd3c6599a77a98",
+  "examples": [
+    "我们要发新的 npm 组件包，先帮我按语义化版本确认 major.minor.patch 和预发布标签，再核对发布窗口和回滚点。",
+    "发 canary 通道前先做前置校验，确认制品库里的制品签名、变更单编号和操作权限，缺哪项直接列出来。",
+    "发布 npm 组件包时遇到重复提交、超时或权限不足这类异常分支，兜底步骤和升级给负责人的路径怎么走？",
+    "灰度批次发布后核对输出结果与预期不一致，是否要暂停并通知相关方？归档到工单需要记录哪些编号、时间和操作人？",
+    "生产环境的 npm 组件包要在发布窗口外变更，提前做变更审批和线上回滚预案模板需要准备哪些内容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:32ef93409cf08a0bb80e016cdeaf8fc010b9760ee6ab2111d7ec6309e9f29a83",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:04.044Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:152"
+      ]
+    },
+    "warning": null
+  }
+}

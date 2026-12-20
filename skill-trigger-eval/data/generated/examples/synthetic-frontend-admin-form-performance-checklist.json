@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-admin-form-performance-checklist",
+  "bodyHash": "sha256:4d5f73badb5d309b0ea56a584d09fa7359d13cdbcea138a90c6ff12742daec5b",
+  "examples": [
+    "帮我给管理后台表单出一份性能优化检查表，要覆盖基准指标、压测和上线后观察。",
+    "管理后台表单优化前没有基线数据，我是不是应该先采集延迟P95和吞吐再改代码？",
+    "用火焰图定位管理后台表单的瓶颈后，怎么按收益/成本排序优化项？",
+    "Admin form: check lazy loading and first-screen performance?",
+    "管理后台表单的无障碍检查要关注语义化标签、键盘焦点和对比度吗？",
+    "表单埋点里能写用户手机号吗？接口鉴权是不是必须放服务端？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dc68f95474f43851d4c7d7ae16a536b7ed918bf2d43cb62c2e5a67c23f99af7e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:37.381Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

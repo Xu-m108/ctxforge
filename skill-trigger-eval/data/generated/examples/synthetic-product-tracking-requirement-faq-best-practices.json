@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-product-tracking-requirement-faq-best-practices",
+  "bodyHash": "sha256:a5e2a653d10f738ebd771f4f24ffdcd8ab4d501c19304412aa7bb31ea81b9c7f",
+  "examples": [
+    "帮我把埋点需求里最常被问到的报错和踩坑做法收集起来，按使用场景分类整理。",
+    "每个常见问题都补上原因说明、推荐做法、示例和可执行检查步骤，方便大家照着排查。",
+    "整理最佳实践清单时，把权限、安全和性能的注意事项列全，并链接到标准流程或排障手册。",
+    "问答内容要根据使用反馈定期更新，标清更新时间和维护人，方便大家判断是否还适用。",
+    "定期校对问答里的版本和链接，过期内容要标注或下线，别让旧结论继续误导人。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:791fae60467a9f35608fc3c071fb4c262071fc08ce2cc745f407d72404d62d26",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:36:13.774Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "length:123"
+      ]
+    },
+    "warning": null
+  }
+}

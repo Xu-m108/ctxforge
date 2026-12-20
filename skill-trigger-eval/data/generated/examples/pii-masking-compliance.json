@@ -1,0 +1,24 @@
+{
+  "skillId": "pii-masking-compliance",
+  "bodyHash": "sha256:3524a157b6ed36160e94efbe1e5a241959854ca07655f037f9c80b7f1d152bee",
+  "examples": [
+    "要把生产库里的手机号脱敏后导入测试环境，需要走哪些审批、留存哪些记录？",
+    "测试数据里含有手机号这类 PII，导入前要不要先做数据分级和风险初评？",
+    "Do I need approval before copying production phone numbers into the test environment?",
+    "接入第三方 SDK 或云服务前，要先做安全合规评估吗？评估表去哪里找？",
+    "脱敏数据导入测试环境上线后，权限和审计日志该怎么定期复核，发现异常按什么流程上报？",
+    "审计日志和审批记录要保留多久，按什么周期归档备查？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:606a38ac694ea9c57ad592f299156a006cddcfe4fd56ce3fb862ec27008d8f07",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:31.274Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

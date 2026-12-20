@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-sync-pipeline-monitoring-alert-standard",
+  "bodyHash": "sha256:b7b6d46847643c634802283e890f59dc632843093bb439e4e8916a280dec5261",
+  "examples": [
+    "帮我梳理数据同步管道要观测的核心指标和日志字段，成功率、延迟、饱和度和业务量都要覆盖。",
+    "数据同步管道的告警阈值、持续时间、分级和抑制规则怎么按基线定，才能少误报？",
+    "告警接收人、值班群和升级路径都没配，这种监控告警配置能直接上线吗？",
+    "帮我设计一次模拟触发验证，确认数据同步管道的告警可达、可读、可处理。",
+    "指标口径变了，数据同步管道的指标字典和下游通知怎么同步，才不出现同名指标多种算法？",
+    "Draft alert description/runbook link for data sync pipeline"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fe23737ceb4a738a4abbe583b4a9170af9343862daa367c6d8b5a5c48d60a288",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:38.141Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-auth-center-access-request",
+  "bodyHash": "sha256:8081fd060712d3dde5d49e463ccc4c15bb2d32b62b22ad28a003a9eb0048b215",
+  "examples": [
+    "我要在权限平台给鉴权中心提交权限申请，申请人和使用人不一样，权限范围、用途和有效期该怎么填才符合最小权限原则？",
+    "鉴权中心权限申请的审批链路卡住了，工单号已经记下，接下来怎么跟踪审批并完成授权配置？",
+    "权限到期前我想续期，如果不再需要该怎么回收鉴权中心权限，并确认令牌、密钥和访问入口同步失效？",
+    "给鉴权中心新增接口字段时，怎么保证 REST/gRPC 接口契约和错误码向后兼容？破坏性变更要不要走版本升级和迁移计划？",
+    "鉴权中心权限申请的账号配置有什么安全要求？能不能借用同事账号，或者不启用必要的安全选项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b37c739ecacca8b7dd75e45a7e4038e20981ea5f4fc97f208b45f71638a4fbc5",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:25.401Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:132"
+      ]
+    },
+    "warning": null
+  }
+}

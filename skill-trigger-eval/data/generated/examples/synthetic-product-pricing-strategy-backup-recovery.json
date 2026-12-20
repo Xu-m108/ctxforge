@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-pricing-strategy-backup-recovery",
+  "bodyHash": "sha256:0b50c471d85288caa50e70c231479e4554dfce55410e4188f87ed8910275f923",
+  "examples": [
+    "定价策略数据备份前，怎么确定数据范围、保留周期、RPO/RTO 目标和备份存储位置？",
+    "全量备份和增量备份任务怎么配置，成功告警和备份文件完整性校验怎么设置？",
+    "恢复演练要在什么隔离环境做，恢复耗时和数据一致性校验怎么记录？",
+    "演练发现恢复失败时怎么记录问题、更新预案并通知相关方？",
+    "能不能直接用旧备份覆盖生产环境的新数据，恢复操作前要确认哪些目标环境信息？",
+    "How do I set up encrypted full and incremental backups for pricing data with RPO and RTO targets?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:67eb8ef62be804d906e65d0ebf59fa41ea0438a728b5f1d1c22bde944fc1ae7a",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:04.895Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

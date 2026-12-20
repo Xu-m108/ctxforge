@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-internal-ticket-system-launch-checklist",
+  "categoryName": "内部系统与流程",
+  "split": "dev",
+  "bodyHash": "sha256:06256f438f423e668baebc10508a6be0bb195fa7899aa9bca69eaeda17f25349",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "帮我理一下内部系统上线前要核对哪些事项和审批步骤",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "我要发起 internal system access request，审批通过后怎么验证权限并设置到期回收？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文名词（cross-lingual，中英混合，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:36.728Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

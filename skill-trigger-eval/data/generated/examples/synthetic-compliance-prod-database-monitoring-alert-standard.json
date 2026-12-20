@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-prod-database-monitoring-alert-standard",
+  "bodyHash": "sha256:abfbdf162478778e662bad5526508ca2b1797f700b03f7d98506d9c4fb0687a5",
+  "examples": [
+    "帮我把生产数据库监控告警的阈值和持续时间按基线定一下，顺便配置分级和抑制规则。",
+    "给这批告警绑定值班群和升级路径，并补上告警说明和排查手册链接。",
+    "怎么通过模拟触发验证告警可达、可读、可处理，之后又该怎么复盘误报和漏报？",
+    "告警抑制规则和分级怎么配才能减少噪声，避免没接收人、没说明的告警直接上线？",
+    "生产数据不能明文复制到测试环境，确需使用时要脱敏和审批，这部分按数据分级、审计日志和等保测评要求怎么留痕？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:976d43b9f05f3dcb70c0807ea908909fba2373282e833ad48627c170c6f43342",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:51.436Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:163"
+      ]
+    },
+    "warning": null
+  }
+}

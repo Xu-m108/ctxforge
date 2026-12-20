@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-data-quality-rule-backup-recovery",
+  "bodyHash": "sha256:05367bb9e5779e2d4b7a7c20e775743bd28eb3031fbcae8bcc715e7ddd5eba58",
+  "examples": [
+    "备份任务只配了定时全量，还没做过恢复演练，这样可靠吗？我们想在隔离环境按步骤演练，并记录恢复耗时和数据一致性校验结果，具体怎么做？",
+    "刚调整了数据质量规则的保留周期和备份存储位置，恢复预案要更新哪些内容，怎么通知相关方？",
+    "事实表和维度表按分区做增量备份后，怎么定期校验备份文件的可读性和完整性？",
+    "数据质量校验任务的备份成功告警要发到哪个渠道？冷热分层、权限分级会不会影响备份存储位置？",
+    "做恢复操作前，怎么确认目标环境和覆盖范围，避免用旧备份把生产的新数据覆盖了？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b0f7f43d63b5a108719d9d814aec28abd87922c204a617581ff82ad3c11409ef",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:47.841Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:180"
+      ]
+    },
+    "warning": null
+  }
+}

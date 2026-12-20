@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-auth-center-review-acceptance-spec",
+  "bodyHash": "sha256:f7c2fb3d88f56cc2829ab0aeeda342146770ee79c3ead0f1e247ae802a655e2e",
+  "examples": [
+    "鉴权中心这版评审前，帮我把目标、范围、方案和检查项整理成评审材料。",
+    "鉴权中心评审时，超时重试、幂等、限流降级和链路追踪这些检查项要逐项核对，结论、待办、负责人和截止时间都要记下来。",
+    "鉴权中心验收时，待整改项要跟踪复核到全部通过再签字确认，具体怎么留记录？",
+    "鉴权中心评审记录归档后，上线按约定周期复盘实际效果，遗留项怎么补充？",
+    "鉴权中心评审还没通过，关键待办也没关闭，现在能不能进入下一阶段？",
+    "鉴权中心这次新增字段和接口能保持向后兼容吗？要做破坏性变更的话，版本升级和迁移计划怎么准备？",
+    "Prepare auth center sign-off: test evidence, risk notes."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:213ebc30f62232efa14c877090f8ad334098603095a19cce0efa7978201a6fd2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:32.414Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 7,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

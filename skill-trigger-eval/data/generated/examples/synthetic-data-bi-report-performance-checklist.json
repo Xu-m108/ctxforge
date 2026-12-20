@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-bi-report-performance-checklist",
+  "bodyHash": "sha256:3d27fa3248e3908d3ad19749ee1c8d346803d05d98c946ffba6d6ab1151ce84b",
+  "examples": [
+    "我们准备做 BI 报表性能优化，上线前要先采集延迟 P95/P99、吞吐、资源占用和错误率的基线与压测数据，具体怎么落地？",
+    "BI 报表现在慢查询多，怎么用火焰图和链路追踪定位瓶颈，并按收益/成本给优化项排序？",
+    "优化完 BI 报表准备回归压测，怎么确认吞吐和延迟改善，同时功能正确性和稳定性没有下降？",
+    "如果优化时改了指标口径，怎么同步更新指标字典并通知下游，避免同名指标出现多种计算方式？",
+    "BI 报表优化上线后，缓存命中率、容量评估结论和优化前后对比记录分别要怎么留档和观察？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8fcbcdd3f5d73dfbeed8815ce3560d373fa690e771864d96eb76592e17709298",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:37.261Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:128"
+      ]
+    },
+    "warning": null
+  }
+}

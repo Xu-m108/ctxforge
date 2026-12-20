@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-product-tracking-requirement-config-change-spec",
+  "bodyHash": "sha256:dbf59e442fa3554367e21ac5697799a30febdf386488e9af881da2c15d98ee69",
+  "examples": [
+    "我要改埋点需求的配置，先帮我把当前配置基线、字段含义和依赖方整理出来，再备份旧配置。",
+    "上线前在预发环境验证正常路径、异常分支和权限边界，顺便检查兼容性，结果给我留档。",
+    "提交埋点配置变更评审时，请附上差异对比、影响范围、回退步骤和预计生效时间。",
+    "变更窗口里先小步保存并观察生效，异常就按回退步骤恢复，完成后记得更新配置台账。",
+    "有人口头说要把埋点字段开关改掉，麻烦先记录变更原因、影响范围和决策人，别让验收口径对不上。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5774d2e88e750426525303a9612a9bb31715db964c0b5dc4d28f230cd66d36a7",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:36:13.758Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "length:151"
+      ]
+    },
+    "warning": null
+  }
+}

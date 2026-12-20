@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-tech-design-doc-backup-recovery",
+  "bodyHash": "sha256:cb781d55e0058c86969c2da460d639cc05f15514360fae1de6e12291429d59ef",
+  "examples": [
+    "新业务要定备份策略，帮我梳理数据范围、保留周期和 RPO/RTO 目标。",
+    "全量和增量备份任务怎么配？记得加上备份成功告警和定期完整性校验。",
+    "Schedule a restore drill in an isolated environment and record recovery time and data consistency checks.",
+    "恢复前帮我确认目标环境和覆盖范围，别拿旧备份把生产新数据盖了。",
+    "备份文件怎么定期校验可读性？只建备份不做恢复演练是不是不行？",
+    "备份策略调整后要更新预案并通知相关方，演练问题项帮我归档跟踪。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:06c92ced8562e3abfd89b73c45135b1b5928df1bffcc404223a5776b32db171d",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:47.679Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

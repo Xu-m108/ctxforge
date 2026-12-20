@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-public-api-monitoring-alert-standard",
+  "bodyHash": "sha256:f83ca24fc7dd4ceb2749aa317e93994a08a7f480a0deca5a98d66cdce47aa8c7",
+  "examples": [
+    "对外 API 监控告警配置里，核心指标和日志字段要梳理哪些？",
+    "对外 API 的告警阈值和持续时间怎么设，才能少误报又不漏关键告警？",
+    "告警接收人、值班群和升级路径怎么绑定，告警说明和排查手册链接放哪？",
+    "怎么用模拟触发验证对外 API 告警可达、可读、可处理，并复盘误报漏报？",
+    "把生产数据复制到测试环境或个人设备前，数据分级、脱敏和审批要留哪些记录？",
+    "How should I configure external API alert suppression rules?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4973106fa65a5a387d4f724657f3260bca2ebe0c12d3b73eff25aa62cb116372",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:10.211Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

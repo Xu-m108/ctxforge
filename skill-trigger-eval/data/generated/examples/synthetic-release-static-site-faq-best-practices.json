@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-static-site-faq-best-practices",
+  "bodyHash": "sha256:10198e805cac5706e97e9668546a862f2955315cede2bdb3398c8db22fd979a4",
+  "examples": [
+    "帮我把前端静态站点常见问题按场景分类整理，每个问题写清原因、推荐做法和检查步骤，行吗？",
+    "发布前端静态站点前，怎么确认语义化版本号、负责人和代码评审结论都齐了？",
+    "Can you give me a best-practice checklist for frontend static sites covering permissions, security, and performance?",
+    "stable/canary 发布通道和制品签名，在前端静态站点发布里怎么对应到具体步骤？",
+    "发布窗口外要改生产环境的前端静态站点，变更单和回滚点得提前怎么确认？",
+    "前端静态站点 FAQ 过期了，怎么标注更新时间和维护人，并淘汰旧问答？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ddb2a55a4254961056d7a2eb4ae260128582e4523facbe708d165a12a91ae9ad",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:24.346Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

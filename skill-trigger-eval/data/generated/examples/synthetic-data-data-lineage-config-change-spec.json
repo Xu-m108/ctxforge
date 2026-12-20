@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-lineage-config-change-spec",
+  "bodyHash": "sha256:609eaa0233985391af5ed4399f84402c1ffbe377c7cfd7591320198b3999a2ea",
+  "examples": [
+    "我要改数据血缘图谱的生产配置，旧配置要先备份哪些字段和依赖方？",
+    "数据血缘图谱配置变更走评审时，差异对比、影响范围和回退步骤怎么准备？",
+    "共享的数据血缘图谱配置项改了会影响哪些下游？怎么确认后再灰度生效？",
+    "想在预发环境验证数据血缘图谱配置的异常分支和权限边界，具体按什么步骤做？",
+    "数据血缘图谱配置生效后，怎么小步观察并更新配置台账？",
+    "For the data lineage graph config change, what baseline and rollback steps should I prepare before touching production?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b006d348bbaa5dc0ca17ab01f9df3688eff2ebccd9e06360ae99e075910206c2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:02.595Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-backend-log-collector-launch-checklist",
+  "bodyHash": "sha256:1a5eabac4a2237348ce20e0bfa4aee84f507ffdd07358201006638df520da86e",
+  "examples": [
+    "帮我列一份日志采集服务上线前的检查清单，版本配置差异、依赖、容量、权限、监控告警和回滚点都要覆盖。",
+    "预发或灰度环境做冒烟验证时，日志采集服务要确认哪些核心指标、日志和告警才算通过？",
+    "日志采集服务新增字段或接口时怎么保持向后兼容？如果是破坏性变更，版本升级和迁移计划怎么安排？",
+    "上线窗口内按清单复核后执行发布，完成后还要再检查哪些核心链路并留存检查记录？",
+    "日志采集服务上线前，检查项还没全部通过、负责人也没确认，这种情况能不能走临时豁免？需要什么审批记录？",
+    "预发环境做完日志采集服务冒烟验证后，核心指标、日志和告警还要重点确认哪些点？",
+    "上线窗口内发布日志采集服务时，怎么按清单复核并留存检查记录，异常时怎么按回滚点恢复？",
+    "日志采集服务的接口契约里错误码和版本兼容性怎么核对，超时、重试、幂等、限流降级这些项上线前要确认到什么程度？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:901fa25129a204fa1e933e74faf9fade5c3dba4024bb163da52ca65ff6672f4f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:44.754Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "length:132",
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:144"
+      ]
+    },
+    "warning": null
+  }
+}

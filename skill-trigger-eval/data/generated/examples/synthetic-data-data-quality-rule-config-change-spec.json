@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-data-data-quality-rule-config-change-spec",
+  "bodyHash": "sha256:650f0d7d61024c501663457df7a59ad588be5c83eece56b76fd9993d8fcbf7b9",
+  "examples": [
+    "我要改生产环境的数据质量规则配置，变更前该怎么备份旧配置并记录配置基线？",
+    "What should the review cover for a data quality rule change?",
+    "在测试环境改完数据质量规则后，怎么验证正常路径、异常分支和权限边界？",
+    "数据质量规则灰度生效时，怎么小步保存并观察，异常时按回退步骤恢复？",
+    "修改事实表和维度表分区相关的数据质量校验配置，要先确认哪些下游依赖方？",
+    "指标口径变更后，数据质量规则配置台账和指标字典要怎么同步更新？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4c3f3e53424c524429f7ec841c7483e40a902a24cfcad1df2374ac1dc25e493f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:54.890Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

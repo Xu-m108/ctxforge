@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-procurement-approval-standard-process",
+  "bodyHash": "sha256:ff2cd10524ae8e3f2380c8708cedd08d1f9f68049ec88434447b9e63fe4d2001",
+  "examples": [
+    "采购审批流程开始前要确认哪些输入输出和参与角色，具体申请编号怎么记录？",
+    "走采购审批 SOP 时前置校验和权限确认没过，能直接操作关键步骤吗？",
+    "How should I handle timeout, duplicate submission, and permission errors in the procurement approval workflow?",
+    "采购审批遇到数据不一致的异常分支，什么时候暂停并升级给负责人？",
+    "采购审批完成后要核对哪些输出结果，操作记录怎么归档到工单并留痕关键编号和操作人？",
+    "能给采购审批列一份每步保存结果和通知相关方的操作清单吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:cbb1ecaa54bfb52ce2ecc472ca40a1736b7cbc0b64340c71b538b97e0e939dd8",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.459Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

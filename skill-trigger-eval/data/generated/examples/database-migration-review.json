@@ -1,0 +1,24 @@
+{
+  "skillId": "database-migration-review",
+  "bodyHash": "sha256:94cbf73375f32166b37cd0c5d5b8b65376d418446494c6ca5c26074e37efcdd3",
+  "examples": [
+    "我们要给订单表加个字段，生产环境大表变更前评审材料要准备哪些？",
+    "开发环境里写的迁移SQL，空值、唯一性和波动范围这些校验规则怎么补完再自测？",
+    "Help me draft a migration review checklist for a production DDL change on a large fact table.",
+    "迁移在测试环境跑完后，怎么确认全链路验证和性能检查都通过了？",
+    "上线后 scheduler 任务的失败告警和重跑策略该怎么配，异常时按什么判断回滚还是补数？",
+    "提交迁移评审前，输入输出表、分区字段和血缘关系要登记哪些内容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e1c609f3923775c18a348edb7d2ff7585e3fd8fc3d7d27334cd8651bebb413f1",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:35.296Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

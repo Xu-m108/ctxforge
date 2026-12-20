@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-quality-rule-monitoring-alert-standard",
+  "bodyHash": "sha256:f557f06a9306fcfdf50a82a38af0a3fd47ec06433e160469899e4ff830841db6",
+  "examples": [
+    "我们数据平台要给数据质量规则配监控告警，阈值和持续时间怎么设才不吵？",
+    "数据质量规则告警要绑定值班群和升级路径，排查手册链接放哪、还要检查什么？",
+    "数据质量规则告警没有接收人也没有排查入口，能直接上线吗？要补哪些东西？",
+    "How should I set alert thresholds and suppression rules for data quality rule monitoring in our data platform?",
+    "数据质量校验口径变了，指标字典和 downstream 通知怎么同步更新？",
+    "数据质量规则监控配好后，怎么做模拟触发来验证告警可达可处理，并复盘误报漏报？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e9c5225de16a528e574caa67b7b4cf39efaa3144f55d99ea45d1ea68917b7eb5",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:45.997Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

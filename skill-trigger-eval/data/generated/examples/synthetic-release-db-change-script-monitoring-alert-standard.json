@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-db-change-script-monitoring-alert-standard",
+  "bodyHash": "sha256:e97cb294d14fe48db641f423ffdf93fc4129833e310fde2bc7e61ee9659d2e17",
+  "examples": [
+    "帮我把数据库变更脚本的核心指标、日志字段和看板梳理一下，然后配上指标采集和告警规则，可以吗？",
+    "数据库变更脚本的告警阈值、持续时间和分级该怎么设置？还得加上抑制规则，避免告警噪声太多。",
+    "告警规则配好后，接收人、值班群和升级路径怎么绑定？告警说明和排查手册链接也要一起补上吧。",
+    "怎么用模拟触发验证数据库变更脚本的告警可达、可读、可处理？误报漏报的复盘周期又该怎么定？",
+    "发布窗口外要改生产环境的数据库变更脚本，是不是得先走变更审批并确认回滚点？没有接收人和排查入口的告警能直接上线吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ccf03cc994612780a91c20559c82b36da27f20e5843ee3a88789d4b840e76171",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:26.697Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:161"
+      ]
+    },
+    "warning": null
+  }
+}

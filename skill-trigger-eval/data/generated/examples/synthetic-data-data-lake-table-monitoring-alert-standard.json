@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-lake-table-monitoring-alert-standard",
+  "bodyHash": "sha256:85131667982c064394f20c83f3d468794fe7d831ac32c2f5e455f0ef30a9b6d4",
+  "examples": [
+    "给数据湖表配监控告警时，成功率、延迟这些核心指标的阈值和持续时间该怎么定？",
+    "告警上线前没有绑定接收人、值班群和排查手册链接，这样能直接上吗？",
+    "数据湖表的告警老是误报，抑制规则和升级路径要怎么调整才不吵人？",
+    "How should I set alert thresholds and duration for data lake table metrics like success rate and latency?",
+    "我们的数据湖表指标口径变了，需要同步更新指标字典并通知下游吗？",
+    "想模拟触发一次数据湖表告警，验证接收人能收到并且能按看板排查，怎么操作？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b4e0bf2cf1b47f8ae0e8f2b135f368baed8e937bb0e386417e96b1c9279418cb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:55.932Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

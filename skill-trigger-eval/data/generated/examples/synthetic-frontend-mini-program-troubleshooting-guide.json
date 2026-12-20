@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-mini-program-troubleshooting-guide",
+  "bodyHash": "sha256:7c668418a579432077e06315b2ac38e23458470a962305e5bec5a6a34f8dfef7",
+  "examples": [
+    "小程序线上报错突然变多，我该怎么先圈定故障现象和影响范围，再列排查假设？",
+    "Mini program checkout is throwing an error code after release — how do I scope the impact and run an RCA?",
+    "无障碍检查里键盘焦点和对比度没过，要不要按故障排查的步骤逐项验证？",
+    "小程序首屏性能指标掉了，是先按预案降级回滚，还是先隔离并记录时间线？",
+    "生产环境要做高风险降级操作，双人复核和每步时间点记录该怎么落实？",
+    "埋点参数和日志里写了用户手机号、接口鉴权又放在前端，这种要怎么排查整改？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e475f4c5354c10cf4e0b0e1baa6a2c4f2c35856b8b5b4764baa7cdfec4f8157b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:30.288Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

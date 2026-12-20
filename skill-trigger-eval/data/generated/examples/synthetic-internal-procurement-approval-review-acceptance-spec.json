@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-procurement-approval-review-acceptance-spec",
+  "bodyHash": "sha256:f355032d690dab306e8c99ba4e4a1a1c779a3172ffacdc19ad11e731440d6d86",
+  "examples": [
+    "采购审批评审前要准备哪些材料？检查项、测试证据和风险说明都要吗？",
+    "评审会上记录的待办和负责人怎么跟踪复核，什么条件才能签字确认？",
+    "采购审批评审还有一条关键待办没关闭，能先进入下一阶段吗？",
+    "采购审批验收单签字后，评审记录怎么归档，交付后还要复盘什么？",
+    "What should be included in the sign-off record for a procurement approval review?",
+    "评审结论只做口头确认可以吗？验收记录里要写清哪些内容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:95ed8bb2d831b2eac824e1dbf60f7f4ac8f785adf6d544da10b0ae2396b936d2",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:23.583Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

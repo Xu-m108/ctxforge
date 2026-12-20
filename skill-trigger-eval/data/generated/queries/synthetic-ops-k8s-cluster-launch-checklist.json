@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-ops-k8s-cluster-launch-checklist",
+  "categoryName": "运维与故障",
+  "split": "test",
+  "bodyHash": "sha256:a77580bf0f2ca1f728c212b85a476c85aed1ddb4c7b994100f54c3d524979f87",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "Kubernetes 集群要上线了，帮我把发布前的检查项和负责人过一遍。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "上线前帮我按 Kubernetes 集群的 checklist 逐项核对，rollback point 也要确认。",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:43.738Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-membership-benefit-backup-recovery",
+  "bodyHash": "sha256:fdbc3830e35941d92b6848eea639b707cf754138c162f4dc359edaed292eb60f",
+  "examples": [
+    "会员权益方案的数据备份范围、保留周期和 RPO/RTO 目标该怎么定？",
+    "全量和增量备份任务配好后，怎么设置成功告警并定期校验备份文件完整性？",
+    "我想在隔离环境演练会员权益方案的恢复流程，需要记录恢复耗时和哪些一致性校验？",
+    "恢复旧备份前怎么确认目标环境和覆盖范围，避免把生产新数据盖掉？",
+    "备份策略调整后，预案更新和演练问题项要怎么通知相关方并归档跟踪？",
+    "How often should we restore membership benefits backups in an isolated environment to validate RPO and RTO?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0459a6b3d7902a7a7fe4dbb769d6faea311e3209b8a7ba946e7c9a99ae75de7a",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:48.422Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-cloud-bucket-review-acceptance-spec",
+  "bodyHash": "sha256:bdd6017d79e1ec09ec888a4fdf9d1e4aefef5fb941b464d53f43b697b7483e85",
+  "examples": [
+    "云存储桶上线前评审要准备哪些材料，目标、范围、方案和风险说明怎么整理？",
+    "云存储桶验收时检查项和测试证据怎么逐项核对，结论和待办记在哪？",
+    "评审发现待整改项后怎么跟踪复核，全部通过后验收单上怎么签字确认？",
+    "云存储桶评审留痕要体现最小权限、职责分离吗，结论和责任人怎么记？",
+    "生产数据要复制到测试环境做云存储桶评审，脱敏和审批边界怎么把控？",
+    "How do I archive cloud storage bucket acceptance records?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:971b32d78681593b8ffa42c486914a24cd46b3a4f2214a4f467345b953959bd5",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:02.710Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

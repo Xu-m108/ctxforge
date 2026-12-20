@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-react-component-config-change-spec",
+  "bodyHash": "sha256:f3e881d977e40db299a596b74df3e9bcad8bbbe1891fbcd58d0fd7a07c67b492",
+  "examples": [
+    "我要改一个 React 组件的配置项，先帮我记录当前配置基线、字段含义和依赖方，并导出快照备份，可以吗？",
+    "在预发环境改完 React 组件配置后，帮我验证正常路径、异常分支、权限边界和兼容性，再决定是否提交评审。",
+    "提交配置变更评审时，差异对比、影响范围、回退步骤和生效时间这几项怎么写才符合要求？",
+    "Review React component config dependencies and rollback steps?",
+    "配置在变更窗口小步保存后，怎么观察生效情况，异常时按回退步骤恢复并更新配置台账？",
+    "改 React 组件配置时，埋点参数和日志里能写敏感信息吗？接口鉴权是不是必须在服务端做？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:161f20ede395373315b2fb63ab99a218ebbbdb5063e7566cda0680fc4b7c56d4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:15.974Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

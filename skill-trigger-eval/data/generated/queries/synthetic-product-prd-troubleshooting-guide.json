@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-product-prd-troubleshooting-guide",
+  "categoryName": "产品与需求",
+  "split": "test",
+  "bodyHash": "sha256:0a9324b50deaf3aa39c18822fbac57822480b2fe6a50fa6921cf5b4372950953",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "PRD 相关功能出故障了，排查思路和过程记录该怎么走？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "线上报错后先确认影响范围和最近变更，再按症状列假设查日志链路，最后做根因分析和时间线记录",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:59:06.647Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

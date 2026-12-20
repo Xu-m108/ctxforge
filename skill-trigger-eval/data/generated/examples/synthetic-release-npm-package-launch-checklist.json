@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-npm-package-launch-checklist",
+  "bodyHash": "sha256:7241ae05a10257d5da2bdc1025cb6c1369f4e802e7c7096f3f5e0e52fac3e966",
+  "examples": [
+    "npm 组件包发版前，上线检查清单里的版本/配置差异、依赖和容量这几项该怎么逐项核对？",
+    "要把 npm 组件包发到生产，得在预发或灰度环境做完哪些冒烟验证才不算带风险上线？",
+    "检查项有几条没通过、负责人也还没确认，这种情况能先临时豁免直接发布吗？",
+    "想把 npm 组件包先推到 canary 发布通道，语义化版本和预发布标签该怎么标才算符合规范？",
+    "上线完成后，检查清单要留存哪些记录作为变更证据；真出异常时怎么按回滚点快速恢复？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ca3b85ed151182cfe63ecd4814ebe0eec4bd019f212fb3dc7b69ef1eed548b7a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:03.012Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:146"
+      ]
+    },
+    "warning": null
+  }
+}

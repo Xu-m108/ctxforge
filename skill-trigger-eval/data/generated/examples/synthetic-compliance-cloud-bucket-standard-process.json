@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-compliance-cloud-bucket-standard-process",
+  "bodyHash": "sha256:aa2829cc73ee1a186dc37c64afb4efb4a480e6b8b7e175be33e5ff9ff537404c",
+  "examples": [
+    "云存储桶操作的前置校验和权限确认具体要检查哪些项，怎么判断才算没有跳过前置校验？",
+    "生产数据要复制到测试环境做云存储桶验证，明文复制合不合规，需要先完成脱敏和审批吗？",
+    "云存储桶操作完成后怎么核对输出结果与预期一致，归档到工单时关键编号、时间和操作人怎么留才可追溯？",
+    "云存储桶操作前请先做前置校验和权限确认，确认最小权限与职责分离，并保留审批留痕。",
+    "遇到云存储桶操作超时、重复提交或权限不足时，按异常分支兜底处理，必要时暂停并升级给合规负责人。",
+    "操作完成后请核对云存储桶的输出结果是否与预期一致，通知相关方并把关键编号、时间和操作人归档到工单。",
+    "把生产数据复制到测试环境前，必须先完成数据分级、脱敏和审批，不能明文复制到个人设备。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:29aa54a3f1e4023a8fe5530e6a1ffd1b810236c44725e2de04b495a199700aa5",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:01.604Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 7,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:161",
+        "contains_skill_name",
+        "length:133"
+      ]
+    },
+    "warning": null
+  }
+}

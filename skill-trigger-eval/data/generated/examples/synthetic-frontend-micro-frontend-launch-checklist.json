@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-micro-frontend-launch-checklist",
+  "bodyHash": "sha256:ee1b5e3f86c870aa4d8138570109db781e53104347ab4f0887657b6350ec70f3",
+  "examples": [
+    "帮我给微前端子应用的上线整理一份检查清单，把版本和配置差异、依赖、容量、权限、监控告警和回滚点都列清楚。",
+    "预发或灰度环境做冒烟验证时，核心指标、日志和告警要确认到什么程度才算通过？",
+    "检查项没全过但想临时豁免，审批记录怎么留？需要谁确认后才能发布？",
+    "上线后检查记录怎么留存，核心链路复检和按回滚点恢复分别要怎么做？",
+    "What a11y, lazy-loading, and i18n checks are needed for a micro-frontend sub-app?",
+    "前端代码、日志和埋点参数里怎么避免写入敏感信息？接口鉴权必须放在服务端吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:343579d2df272f8e5a6af0d4d69fe58f49739267f898983a2c1e42478fab1a0b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:58.712Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

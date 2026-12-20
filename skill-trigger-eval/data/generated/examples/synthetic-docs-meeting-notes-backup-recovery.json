@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-meeting-notes-backup-recovery",
+  "bodyHash": "sha256:2255f4d5cf04654ca12d6c77ac4580799c63e419a17475fd24337c7de2ee66c1",
+  "examples": [
+    "会议纪要数据要做备份，怎么确定数据范围、保留周期和RPO/RTO目标？",
+    "会议纪要的全量和增量备份任务该怎么配成功告警，并定期校验文件完整性？",
+    "恢复演练要在隔离环境做，会议纪要数据要记录哪些恢复耗时和一致性结果？",
+    "旧备份恢复前怎么确认目标环境和覆盖范围，避免覆盖会议纪要的生产新数据？",
+    "会议纪要备份策略调整后，预案更新、相关方通知和问题项归档要走什么流程？",
+    "Can we skip a recovery drill if the meeting minutes backup job reports success?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6f3a0e33eb6762ef73fe7e29639a572668bb80767e7754ea03f07481794f85d7",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:54.050Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

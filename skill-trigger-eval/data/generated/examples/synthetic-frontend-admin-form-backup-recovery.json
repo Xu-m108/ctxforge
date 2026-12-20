@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-frontend-admin-form-backup-recovery",
+  "bodyHash": "sha256:25d3a067e79237dda404a2ca4e217d460e1600f571dea02853516fc1b1490146",
+  "examples": [
+    "管理后台表单的全量备份和增量备份任务怎么配，成功告警和备份文件完整性校验要怎么做？",
+    "在隔离环境做管理后台表单恢复演练时，恢复耗时、数据一致性校验和失败处理怎么记录？",
+    "管理后台表单的备份或恢复策略变更后，预案更新和通知相关方有哪些检查项？",
+    "恢复管理后台表单数据前怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？",
+    "帮我给管理后台表单定一套数据备份与恢复策略，明确保留周期、RPO/RTO和加密权限。",
+    "管理后台表单的全量备份和增量备份任务怎么配，成功告警和备份文件完整性校验怎么做？",
+    "我想在隔离环境演练一次管理后台表单恢复流程，需要记录哪些恢复耗时和数据一致性检查项？",
+    "恢复管理后台表单数据前，怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9afe9dfeed763aebed27ed27a7c011460d0408a7711cb030bf940467f70881a2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:38.662Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:126"
+      ]
+    },
+    "warning": null
+  }
+}

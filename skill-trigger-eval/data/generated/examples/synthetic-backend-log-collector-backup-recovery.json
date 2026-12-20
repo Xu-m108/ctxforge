@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-log-collector-backup-recovery",
+  "bodyHash": "sha256:a8ede805bfee8c3f08fc3298f75ea0cd9f210c7d5b4668a0e70c50311e794496",
+  "examples": [
+    "我们打算给日志采集服务做数据备份，RPO/RTO、保留周期和备份存储位置该怎么定，加密和访问权限要确认什么？",
+    "日志采集服务的全量备份和增量备份任务怎么配置，成功告警要绑到哪里？",
+    "备份文件定期校验可读性具体怎么验？校验失败的话恢复流程该怎么处理？",
+    "备份或恢复策略变更后，预案更新、通知相关方和演练问题归档跟踪具体怎么落地？",
+    "日志采集服务接口新增字段或做破坏性变更时，怎么保持向后兼容并安排版本升级和迁移计划？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0fbc8892e171ba0cb2bb3ea0be946bfb188d667941e1aa4dad6e88658e53884f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:40.322Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:121"
+      ]
+    },
+    "warning": null
+  }
+}

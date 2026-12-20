@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-android-app-performance-checklist",
+  "bodyHash": "sha256:25ac33a0c122ea7afaa08f5ad83c3f982f302aa0a3557cb2c537b1579ff5f88e",
+  "examples": [
+    "发布前帮我确认 Android 应用的版本号、负责人和代码/配置评审结论都齐了没？",
+    "Android 应用性能优化前，先帮我定延迟 P95/P99、吞吐和资源占用这些基准指标，并采集优化前压测数据，行吗？",
+    "Use flame graphs, slow queries, and tracing to find the Android app bottleneck and rank fixes by benefit/cost.",
+    "优化做完后，请帮我做回归压测，确认吞吐和延迟改善，同时核心链路的功能正确性和稳定性没下降。",
+    "发布到 stable 或 canary 前，帮我核对制品库里的制品签名、变更单、灰度批次和回滚点是否都准备好了。",
+    "这次发布窗口外还要动生产环境，变更审批和线上回滚预案模板能帮我提前确认一下吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6037dc401cd5ec8800864c82744191dc9b669079f864192820914afa95b068f8",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:16.923Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

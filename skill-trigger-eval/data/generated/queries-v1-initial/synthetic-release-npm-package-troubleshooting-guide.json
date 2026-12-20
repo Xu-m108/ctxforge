@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-release-npm-package-troubleshooting-guide",
+  "categoryName": "发布与部署",
+  "split": "test",
+  "bodyHash": "sha256:92a5cf9a76540f91463f12f14b69d53b4709d0eb90e962fff2bfd428025b95ce",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "发npm包前先把依赖版本、回滚点和值班安排都过一遍",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "灰度发布npm组件包时至少观察一个完整监控周期，怎么判断能放全量？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:38.090Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

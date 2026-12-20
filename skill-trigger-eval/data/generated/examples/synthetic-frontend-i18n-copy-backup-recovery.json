@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-i18n-copy-backup-recovery",
+  "bodyHash": "sha256:ea0b0adaf1c8ab53538eed1bd9d479cdec292ac46361290709bb0e142b67502a",
+  "examples": [
+    "国际化文案的备份保留周期和 RPO/RTO 目标该怎么定？需要确认哪些加密和访问权限？",
+    "How do I configure full and incremental backups for i18n copy with success alerts and integrity checks?",
+    "在隔离环境做恢复演练时要记录哪些指标？恢复耗时和数据一致性校验结果怎么归档？",
+    "备份策略变更后，预案更新和通知相关方要怎么做？演练结果和问题项怎么跟踪？",
+    "恢复操作前怎么确认目标环境和覆盖范围，避免用旧备份覆盖生产新数据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:351a00c7133447b04d07b6a945cbbbcb90b9cb05060a3bc530add7a24b47be39",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:47.143Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:134"
+      ]
+    },
+    "warning": null
+  }
+}

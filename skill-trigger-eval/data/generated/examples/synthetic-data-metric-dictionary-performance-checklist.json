@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-data-metric-dictionary-performance-checklist",
+  "bodyHash": "sha256:90caa965e4f1d066c793d471e31ce332b2718e58ded46aab7a7914460344ebb5",
+  "examples": [
+    "我要优化指标口径字典的查询性能，能帮我按规范先定好基准指标、压测环境和延迟P95/P99的基线吗？",
+    "我们数据平台准备给指标口径字典做性能优化检查，帮我列一下从定位瓶颈到回归压测的执行步骤和常见坑吧。",
+    "帮我看下事实表、维度表的分区设计和数据血缘，结合火焰图、慢查询和缓存命中率，给指标口径字典性能优化排个优先级。",
+    "指标口径字典优化后怎么做容量评估和遗留风险记录？上线后还要持续观察哪些核心指标？",
+    "我们准备优化指标口径字典的查询延迟，能先帮我梳理需要采哪些优化前基线和压测数据吗？",
+    "指标口径字典最近慢查询多，怎么用火焰图和链路追踪定位瓶颈，再按收益成本排优化项？",
+    "改完指标口径字典的缓存配置后，回归压测要盯缓存命中率、P95/P99延迟和吞吐哪些指标才算达标？",
+    "How do I baseline and stress-test metric dictionary latency?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7b45f8ebf2664b63677611cbdf5427281a446259c6b67a300ff3cbc1ddbf4e20",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:54.929Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "length:171",
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

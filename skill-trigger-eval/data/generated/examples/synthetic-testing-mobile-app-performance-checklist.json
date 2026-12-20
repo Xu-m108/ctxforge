@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-mobile-app-performance-checklist",
+  "bodyHash": "sha256:a02ee2ebe04cc2f10f13e4d190fb0be72389b4769ded2ea3951662018905da9e",
+  "examples": [
+    "帮我列一下移动端 App 性能优化的基线采集步骤，延迟 P95/P99、吞吐和错误率分别怎么记？",
+    "Can you draft a mobile App regression test plan for P95 latency and smoke tests?",
+    "火焰图、慢查询和链路追踪都看过了，按收益/成本帮我给移动端 App 性能优化项排个优先级。",
+    "回归压测后吞吐和延迟改善了，但功能稳定性还不确定，按性能优化流程该怎么确认能上线？",
+    "缺陷描述别只写“有问题”，环境、前置条件、复现步骤、实际结果和预期结果都要补吗？",
+    "按测试报告模板和缺陷分级与提交规范，帮我把这轮移动端 App 性能优化的前后对比、容量结论和遗留风险整理出来。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c70e515ee5113ee8ebc8a26e6fcf5f3c41e07cca05a9315d61ca9b11ba8058af",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:11.278Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "generatedAt": "2026-12-20T12:26:16.503Z",
+  "variant": {
+    "id": "v2-vector-body",
+    "label": "v2：向量后端 body-chunks 单路（决策规则采用，α=0）",
+    "notes": "向量后端回归：仅将 retrieval 切到 vector；索引 data/index（Qwen3-Embedding-0.6B，1024 维，examples+body）。按评测决策规则：dual-ai test recall@5 低于最佳符合硬约束单路 body-chunks，生产配置改用 body-chunks 单路（alpha=0）。",
+    "systemPolicy": null
+  },
+  "model": "commandcode/deepseek/deepseek-v4.1-flash",
+  "opencodeVersion": "opencode v2.6.4",
+  "casesFile": "data/eval-cases.jsonl",
+  "runDir": "/var/folders/b0/2r6qglhd52g9qlmstxj3s4s00000gn/T/opencode/skill-trigger-eval/v2-vector-body-20261220121606-65291",
+  "metrics": {
+    "total": 40,
+    "tp": 20,
+    "fn": 0,
+    "tn": 20,
+    "fp": 0,
+    "accuracy": 1,
+    "recall": 1,
+    "specificity": 1,
+    "precision": 1,
+    "f1": 1,
+    "goalThreshold": 0.8,
+    "goalMet": true
+  },
+  "byCategory": {
+    "call:explicit-process": {
+      "expect": "call",
+      "category": "explicit-process",
+      "total": 3,
+      "correct": 3,
+      "accuracy": 1
+    },
+    "call:release-ops": {
+      "expect": "call",
+      "category": "release-ops",
+      "total": 4,
+      "correct": 4,
+      "accuracy": 1
+    },
+    "call:compliance": {
+      "expect": "call",
+      "category": "compliance",
+      "total": 3,
+      "correct": 3,
+      "accuracy": 1
+    },
+    "call:internal-system": {
+      "expect": "call",
+      "category": "internal-system",
+      "total": 4,
+      "correct": 4,
+      "accuracy": 1
+    },
+    "call:standard-workflow": {
+      "expect": "call",
+      "category": "standard-workflow",
+      "total": 4,
+      "correct": 4,
+      "accuracy": 1
+    },
+    "call:english": {
+      "expect": "call",
+      "category": "english",
+      "total": 2,
+      "correct": 2,
+      "accuracy": 1
+    },
+    "no_call:chitchat": {
+      "expect": "no_call",
+      "category": "chitchat",
+      "total": 4,
+      "correct": 4,
+      "accuracy": 1
+    },
+    "no_call:general-coding": {
+      "expect": "no_call",
+      "category": "general-coding",
+      "total": 8,
+      "correct": 8,
+      "accuracy": 1
+    },
+    "no_call:general-knowledge": {
+      "expect": "no_call",
+      "category": "general-knowledge",
+      "total": 5,
+      "correct": 5,
+      "accuracy": 1
+    },
+    "no_call:boundary": {
+      "expect": "no_call",
+      "category": "boundary",
+      "total": 3,
+      "correct": 3,
+      "accuracy": 1
+    }
+  },
+  "callBehavior": {
+    "calledSessions": 20,
+    "totalToolCalls": 46,
+    "averageCallsPerCalledSession": 2.3,
+    "modeCounts": {
+      "search_query": 22,
+      "load": 24
+    },
+    "calledPositives": 20,
+    "loadedInCalledPositives": 20,
+    "searchToLoadRate": 1,
+    "noQueryErrors": 0
+  },
+  "performance": {
+    "totalDurationMs": 609822,
+    "averageDurationMs": 15246,
+    "medianDurationMs": 10910,
+    "maxDurationMs": 90017,
+    "tokens": {
+      "input": 68405,
+      "output": 28394,
+      "reasoning": 17274,
+      "cacheRead": 866944,
+      "cacheWrite": 0,
+      "cost": 0.040262381999999985
+    },
+    "errors": [
+      {
+        "id": "P14",
+        "timedOut": true,
+        "exitCode": -1,
+        "parseErrors": 0
+      }
+    ]
+  },
+  "retrieval": {
+    "metric": "offline retrieval recall@5（用评估提示原文直接检索，BM25 + 离线哈希向量）",
+    "total": 20,
+    "hits": 20,
+    "recallAt5": 1,
+    "rows": [
+      {
+        "id": "P01",
+        "expected": [
+          "code-review-precommit"
+        ],
+        "top5": [
+          "code-review-precommit",
+          "synthetic-internal-code-repo-management-review-acceptance-spec",
+          "synthetic-internal-code-repo-management-faq-best-practices"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P02",
+        "expected": [
+          "release-version-process"
+        ],
+        "top5": [
+          "release-version-process",
+          "deploy-readiness-checklist",
+          "release-internal-npm"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P03",
+        "expected": [
+          "incident-postmortem"
+        ],
+        "top5": [
+          "incident-postmortem",
+          "synthetic-docs-postmortem-report-monitoring-alert-standard",
+          "synthetic-docs-postmortem-report-performance-checklist"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P04",
+        "expected": [
+          "release-internal-npm"
+        ],
+        "top5": [
+          "release-internal-npm",
+          "synthetic-release-npm-package-standard-process",
+          "synthetic-release-npm-package-review-acceptance-spec"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P05",
+        "expected": [
+          "production-rollback"
+        ],
+        "top5": [
+          "production-rollback",
+          "synthetic-backend-microservice-gateway-performance-checklist",
+          "synthetic-release-go-service-performance-checklist"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P06",
+        "expected": [
+          "deploy-readiness-checklist"
+        ],
+        "top5": [
+          "deploy-readiness-checklist",
+          "synthetic-release-go-service-launch-checklist",
+          "synthetic-docs-meeting-notes-launch-checklist"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P07",
+        "expected": [
+          "prod-data-cleanup"
+        ],
+        "top5": [
+          "prod-data-cleanup",
+          "synthetic-compliance-prod-database-backup-recovery",
+          "synthetic-compliance-prod-database-config-change-spec"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P08",
+        "expected": [
+          "vendor-compliance-review"
+        ],
+        "top5": [
+          "vendor-compliance-review",
+          "synthetic-compliance-vendor-contract-access-request",
+          "synthetic-compliance-vendor-contract-review-acceptance-spec"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P09",
+        "expected": [
+          "internal-error-codes"
+        ],
+        "top5": [
+          "internal-error-codes",
+          "synthetic-release-api-gateway-config-troubleshooting-guide",
+          "synthetic-backend-microservice-gateway-troubleshooting-guide"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P10",
+        "expected": [
+          "aurora-platform-credentials"
+        ],
+        "top5": [
+          "aurora-platform-credentials",
+          "synthetic-data-data-service-api-access-request",
+          "synthetic-data-data-service-api-standard-process"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P11",
+        "expected": [
+          "crm-lifecycle-config"
+        ],
+        "top5": [
+          "crm-lifecycle-config",
+          "synthetic-ops-cache-cluster-config-change-spec",
+          "synthetic-internal-ticket-system-config-change-spec"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P12",
+        "expected": [
+          "starmap-canary-release"
+        ],
+        "top5": [
+          "starmap-canary-release",
+          "feature-flag-rollout",
+          "synthetic-ops-log-platform-performance-checklist"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P13",
+        "expected": [
+          "test-case-design-xmind"
+        ],
+        "top5": [
+          "test-case-design-xmind",
+          "api-test-automation",
+          "synthetic-testing-data-report-backup-recovery"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P14",
+        "expected": [
+          "api-test-automation"
+        ],
+        "top5": [
+          "api-test-automation",
+          "test-case-design-xmind",
+          "synthetic-testing-backend-api-review-acceptance-spec"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P15",
+        "expected": [
+          "knowledge-archive"
+        ],
+        "top5": [
+          "knowledge-archive",
+          "synthetic-docs-adr-troubleshooting-guide",
+          "synthetic-docs-adr-faq-best-practices"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P16",
+        "expected": [
+          "starforge-ci-onboarding"
+        ],
+        "top5": [
+          "starforge-ci-onboarding",
+          "synthetic-data-data-service-api-monitoring-alert-standard",
+          "synthetic-data-data-service-api-standard-process"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P17",
+        "expected": [
+          "pii-masking-compliance"
+        ],
+        "top5": [
+          "pii-masking-compliance",
+          "synthetic-compliance-user-privacy-data-config-change-spec",
+          "synthetic-compliance-user-privacy-data-monitoring-alert-standard"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P18",
+        "expected": [
+          "security-compliance-audit"
+        ],
+        "top5": [
+          "security-compliance-audit",
+          "pii-masking-compliance",
+          "synthetic-compliance-public-api-monitoring-alert-standard"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P19",
+        "expected": [
+          "release-internal-npm"
+        ],
+        "top5": [
+          "release-internal-npm",
+          "synthetic-release-npm-package-standard-process",
+          "synthetic-release-npm-package-monitoring-alert-standard"
+        ],
+        "match": true,
+        "rank": 1
+      },
+      {
+        "id": "P20",
+        "expected": [
+          "redwood-deploy-access"
+        ],
+        "top5": [
+          "redwood-deploy-access",
+          "synthetic-internal-access-platform-access-request",
+          "synthetic-testing-open-platform-api-access-request"
+        ],
+        "match": true,
+        "rank": 1
+      }
+    ]
+  },
+  "contextDiagnostics": {
+    "sessionsLogged": 40,
+    "allHaveSkillsTool": true,
+    "systemPolicyInjected": null,
+    "availableSkillsEntries": [
+      2
+    ],
+    "availableSkillIds": [
+      "opencode",
+      "report"
+    ],
+    "toolDescriptionLengths": [
+      672
+    ],
+    "toolCounts": [
+      13
+    ],
+    "missingDerivedQuerySessions": 0
+  }
+}

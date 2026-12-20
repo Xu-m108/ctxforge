@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-compliance-payment-logs-standard-process",
+  "bodyHash": "sha256:f367df1fffec6f85901bf7a75feb465c931996604306c21a1f605bc0e1691073",
+  "examples": [
+    "支付交易日志里碰到超时、重复提交或数据不一致的异常分支，兜底步骤怎么走，什么情况下该暂停并升级给负责人？",
+    "生产环境的支付交易日志样本要先脱敏再放到测试环境，这个审批、数据分级和加密要求具体怎么操作？",
+    "支付交易日志操作完成后，核对输出结果和归档到工单时需要记录哪些关键编号、时间和操作人？",
+    "做支付交易日志相关处理时，第三方供应商评估表和安全事件上报流程分别该在哪个环节用上？",
+    "支付交易日志的标准操作流程里，前置校验和权限确认具体要检查哪些项？",
+    "List payment transaction log SOP steps and exceptions.",
+    "支付交易日志出现超时、重复提交或权限不足时，异常分支和升级路径怎么处理？",
+    "支付交易日志处理完后，怎么核对输出结果并把操作记录归档到工单？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d9932e2d6054f6ff661ab1fe7096eb75fd6bbce967a675bb331f267fd5793399",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:46.215Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:150"
+      ]
+    },
+    "warning": null
+  }
+}

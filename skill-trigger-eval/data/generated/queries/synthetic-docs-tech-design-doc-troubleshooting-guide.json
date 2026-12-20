@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-docs-tech-design-doc-troubleshooting-guide",
+  "categoryName": "文档与知识",
+  "split": "test",
+  "bodyHash": "sha256:cbf77421b3cdc06c0eb3aa9ed9bcd14dae7ca393c20e3fb55c6d0f733aebec83",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "技术设计文档出故障了，排查手册里要求先收集哪些信息？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "按故障排查手册处理时，要先确认最近变更，RCA 时间线该怎么记录？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:43.742Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

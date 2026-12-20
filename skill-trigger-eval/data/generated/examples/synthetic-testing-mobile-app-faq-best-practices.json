@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-testing-mobile-app-faq-best-practices",
+  "bodyHash": "sha256:e944f372364cd9017c90b9496436743f9de93313bea2edab662fe77930854534",
+  "examples": [
+    "帮我把移动端 App 常见问题按场景整理成 FAQ，每个问题补上原因、推荐做法、示例和检查步骤，并标注不适用场景。",
+    "Please give a short mobile app permission/security/performance best-practice checklist with troubleshooting guide links.",
+    "我想更新移动端 App 的 FAQ，请根据使用反馈和版本变化标注更新时间与维护人，并提醒我淘汰过期问答。",
+    "帮我写一条移动端 App 缺陷描述，包含目标环境、前置条件、复现步骤、实际结果和预期结果，并按缺陷分级给优先级。",
+    "请为移动端 App 常见问题整理冒烟测试和回归测试的测试点、用例优先级、断言与预期结果，别把特定场景经验当通用规则。",
+    "给我一份移动端 App 常见问题与最佳实践的检查项，重点列易错点、反例，并说明每条的限制条件和替代方案。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0d45e87797e9921d66215cc241f419a359329dadf1382345b1cd2322d63bb4cd",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:22.557Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

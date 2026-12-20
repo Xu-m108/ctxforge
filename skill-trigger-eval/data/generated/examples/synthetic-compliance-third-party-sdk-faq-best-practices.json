@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-third-party-sdk-faq-best-practices",
+  "bodyHash": "sha256:9cd7b0af9b1a5646abfa49963b1727ba826d327b454898d87bf2667b1ed589a4",
+  "examples": [
+    "帮我把第三方 SDK 的常见问题按接入、权限、数据处理场景整理成 FAQ，并标出适用和不适用场景。",
+    "第三方 SDK 接入时，最小权限、职责分离和审批留痕要怎么落地？请给检查清单和常见反例。",
+    "我们准备做第三方 SDK 的合规与安全评审，数据分级、脱敏、加密和审计日志分别要检查哪些项？",
+    "Draft a third-party SDK checklist for personal information protection and supplier evaluation.",
+    "更新第三方 SDK 的 FAQ 时，怎么标注维护人、更新时间，并把过期的排障手册链接下线？",
+    "排查第三方 SDK 问题时，能把生产数据明文复制到测试环境或个人设备吗？要怎么做脱敏和审批？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:bfec30e44defb0f8b1fa3888971b720131257c975b3351eaf02ced4611a197ba",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:00.443Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

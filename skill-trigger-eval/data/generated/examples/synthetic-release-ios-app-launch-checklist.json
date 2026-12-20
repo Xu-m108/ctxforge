@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-ios-app-launch-checklist",
+  "bodyHash": "sha256:efa177d32c362d7958bb41df73cf6286724b3f31e96e3c4475c751ec6d95ae76",
+  "examples": [
+    "发 iOS 应用新版本前，帮我按上线检查清单过一遍版本/配置差异、依赖、容量、权限、监控告警和回滚点，并标注负责人和结论。",
+    "发布 iOS 应用前，怎么在预发或灰度环境做冒烟验证，确认核心指标、日志和监控告警都正常？",
+    "iOS 应用上线检查项还有一项没通过、负责人也没确认，能不能先上线？临时豁免需要什么审批记录？",
+    "Can you recheck iOS app release checklist in release window?",
+    "发布 iOS 应用时，stable/canary 发布通道怎么选？制品库里的语义化版本和制品签名要按什么标准核对？",
+    "发布窗口外要动生产环境，iOS 应用的变更审批和回滚点要怎么提前确认？上线后的检查清单怎么留作变更证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2d56977e2a34d825b469220d9caf375a3a1b091b416466f9a0da1246a942cf75",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:15.488Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

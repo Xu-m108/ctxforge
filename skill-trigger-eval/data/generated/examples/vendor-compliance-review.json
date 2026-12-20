@@ -1,0 +1,24 @@
+{
+  "skillId": "vendor-compliance-review",
+  "bodyHash": "sha256:fcbd89fce2482e72cfba552dda83450948ca4171c82e3deff62978a80443029c",
+  "examples": [
+    "采购云服务器前要对供应商做合规审查，具体步骤和材料清单是什么？",
+    "我们准备接入第三方云服务，安全合规评估要先做哪些检查？",
+    "生产数据想复制到测试环境做验证，需要走什么脱敏和审批流程？",
+    "What vendor compliance checks and audit-log retention rules apply to cloud server purchases?",
+    "最小权限和职责分离在采购审批链里怎么落地，要留哪些证据？",
+    "供应商上线后权限和审计日志多久复核一次，发现异常怎么上报？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9ca1c9ebca5f5dc0b4178ebb9784f624946cf8ebdc977a7d4877c4ef33c73266",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:29.757Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-mobile-h5-performance-checklist",
+  "bodyHash": "sha256:54d6529e2eba46bbd32be7d468cffc057a1a6312a9dd5eb4033d66f459f4ed55",
+  "examples": [
+    "帮我按移动端 H5 性能优化的检查表，先定首屏性能的基线和 P95 延迟，再列要排查的点。",
+    "我们这个移动端 H5 页面首屏加载慢，能先用火焰图、慢查询和缓存命中率定位瓶颈，再按收益成本排序优化项吗？",
+    "做移动端 H5 性能优化时，构建产物、i18n 和懒加载改完后怎么安排回归压测，并记录容量结论？",
+    "Check mobile H5 first-screen baseline and lazy loading.",
+    "移动端 H5 做无障碍检查时，语义化标签、键盘焦点和对比度这些项怎么和性能优化一起验收？",
+    "埋点参数里带了用户敏感信息，移动端 H5 性能优化检查时日志和接口鉴权该怎么处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:91d136da0619f0815a32038f6a213f506e686927794ce7a732488dd320e67345",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:30.636Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

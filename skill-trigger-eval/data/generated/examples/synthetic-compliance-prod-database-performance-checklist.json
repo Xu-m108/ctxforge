@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-prod-database-performance-checklist",
+  "bodyHash": "sha256:9c44b8e1e9bf9f9e885fcbd65edd8ae3190565b49d34a680f891016ef4647a40",
+  "examples": [
+    "我们准备做生产数据库性能优化，先定延迟P95/P99、吞吐和资源占用的基准指标，怎么采集优化前基线？",
+    "慢查询和火焰图都看了还是定位不到瓶颈，按收益/成本排序优化项时有什么要注意的？",
+    "优化后回归压测要确认哪些核心链路指标，怎么证明吞吐和延迟改善但功能正确性没下降？",
+    "Before optimizing our production database, which baseline metrics and load-test data should we capture first?",
+    "生产数据要复制到测试环境做优化验证，脱敏、加密和审批留痕按什么流程走？",
+    "优化上线后要持续观察哪些核心指标，优化前后对比、容量结论和遗留风险记录该怎么写？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:129394b4f13dd0e4317f6b6dbe5eaaf21b388e6d99d35d906470599334bc227b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:53.382Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

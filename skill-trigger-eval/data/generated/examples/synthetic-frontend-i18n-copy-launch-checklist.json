@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-frontend-i18n-copy-launch-checklist",
+  "bodyHash": "sha256:398b11d9abfe1428ebec50acb813329dc9244b2e50401128173c06c02fe4083c",
+  "examples": [
+    "预发环境做国际化文案上线前的冒烟验证时，核心指标、日志和监控告警分别要确认哪些点？",
+    "国际化文案上线前发现无障碍对比度或键盘焦点不达标，能临时豁免吗？需要什么审批记录？",
+    "上线窗口内按 Checklist 复核后发布，完成后怎么检查核心链路并留存检查记录？异常时回滚点怎么用？",
+    "前端埋点和日志里能不能写用户手机号这类敏感信息？接口鉴权是不是放服务端做？",
+    "预发或灰度环境跑一次冒烟验证吧，确认核心指标、日志和监控告警都正常。",
+    "发布窗口内按 Checklist 复核首屏性能、构建产物和 i18n 埋点，再发布并检查核心链路可以吗？",
+    "如果有检查项没过但想临时豁免，审批记录该怎么留？",
+    "Can you check the accessibility checklist for semantic tags, keyboard focus, and contrast before the i18n launch?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d5377eb44f3a8cb00e61af103230fe57e398bb4d1f751f79d7780317e39edb72",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:51.526Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:129",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

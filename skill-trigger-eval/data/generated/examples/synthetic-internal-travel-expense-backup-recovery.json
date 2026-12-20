@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-travel-expense-backup-recovery",
+  "bodyHash": "sha256:6a77573d81b59184b7b2fc0d6348837c8fe39683a410f0cebf856fc7765d07fa",
+  "examples": [
+    "帮我给差旅报销数据定一套备份方案，要明确保留周期和 RPO/RTO 目标。",
+    "差旅报销库的全量备份和增量备份任务怎么配成功告警，备份文件完整性多久校验一次？",
+    "我们想验证差旅报销数据的恢复流程，在隔离环境演练时要记录哪些耗时和一致性检查？",
+    "How should I plan a restore drill for travel reimbursement backups without overwriting newer production data?",
+    "报销数据备份策略改了之后，需要通知哪些相关方、预案怎么更新，演练问题项怎么归档跟踪？",
+    "给差旅报销备份加个临时访问权限，期限到了怎么回收才符合最小权限和审批要求？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f40d1dfec3ffd990f3da8ab837d82c57cd4e57c6455ec1e49f3f142660fa1b1d",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.458Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

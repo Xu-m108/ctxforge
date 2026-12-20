@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-docker-image-review-acceptance-spec",
+  "bodyHash": "sha256:d58589703c5236126a8e5fda3839d7f240d7e70d3fb41002b7871b6e3d4d31f8",
+  "examples": [
+    "我们要发 Docker 镜像新版本了，评审前需要准备哪些材料，检查项、测试证据和风险说明该怎么列？",
+    "Docker 镜像评审会上要把验收标准逐项核对完，结论、待办、负责人和截止时间记在哪里比较稳妥？",
+    "哪些待整改项复核通过后才能在验收单上签字确认，评审记录归档和上线后的复盘又该怎么安排？",
+    "这次发布涉及生产环境，变更单、发布窗口、灰度批次和回滚点上线前分别要确认到什么程度？",
+    "评审还没通过、关键待办也没关闭，能不能先进入下一阶段？发布窗口外临时推 Docker 镜像要不要补变更审批？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0f2ed326655e4d4a9ca07a55d0cf84ef4280400ecbd1f994b715020a967871ed",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:11.551Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:139"
+      ]
+    },
+    "warning": null
+  }
+}

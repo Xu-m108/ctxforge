@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-internal-travel-expense-config-change-spec",
+  "bodyHash": "sha256:02ad99badb8b12325e11feb1720f4fa2cf84a2c9e3590119ecd0ed67c708dee5",
+  "examples": [
+    "差旅报销配置改动前，怎么把现有配置、字段含义、依赖方和改动原因记清楚，并导出快照备份？",
+    "差旅报销配置在测试或预发环境要验证正常路径、异常分支、权限边界和兼容性吗？",
+    "差旅报销配置在变更窗口小步保存并观察生效，异常时怎么按回退步骤恢复并更新台账？",
+    "修改差旅报销生产配置前要备份旧值吗，共享配置项的下游依赖怎么确认？",
+    "How should I prepare, review, and roll back a travel reimbursement configuration change with a baseline snapshot?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:eaad79860d973f145ee2143061b97a2849e18c495ea09e73bcfb587667241d98",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.457Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

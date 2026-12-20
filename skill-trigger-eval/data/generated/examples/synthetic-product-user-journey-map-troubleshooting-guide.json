@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-user-journey-map-troubleshooting-guide",
+  "bodyHash": "sha256:cc3aa23d3d97263b76a5dec1dded3c67e424fe6fb08d1ef55376cfec9794e37f",
+  "examples": [
+    "用户旅程地图出故障了，我先要收集哪些现象、报错、发生时间和影响范围？",
+    "排查用户旅程地图故障时，怎么结合监控指标、日志、链路和配置差异列出可能原因并逐项验证？",
+    "用户旅程地图故障定位到根因后，什么时候该做最小化修复，什么时候按预案回滚或降级？",
+    "生产环境排查用户旅程地图故障时，哪些高风险操作需要双人复核，时间线怎么记录？",
+    "用户旅程地图故障恢复后要观察多久，排查记录、RCA 和后续改进项该怎么输出？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:14e57fb729496f12d7bb58dc54fde67eb896a094e1286f8d9c98b71d140820cf",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:31.353Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:128"
+      ]
+    },
+    "warning": null
+  }
+}

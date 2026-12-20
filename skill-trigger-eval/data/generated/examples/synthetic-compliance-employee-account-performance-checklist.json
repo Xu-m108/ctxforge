@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-employee-account-performance-checklist",
+  "bodyHash": "sha256:b6ce59c08ca888c6ec00adc14bf479058e90deeb400637fb14e391621eb9f706",
+  "examples": [
+    "员工账号性能优化前，基线数据和压测环境要怎么准备？",
+    "用火焰图和慢查询定位员工账号性能瓶颈，步骤怎么排？",
+    "优化完员工账号后回归压测，延迟P95/P99和错误率看哪些指标？",
+    "Employee account capacity: cache hit rate and load tests?",
+    "拿生产数据压测员工账号前，脱敏审批和审计日志怎么留痕？",
+    "员工账号相关的第三方供应商评估和等保测评，该按哪些合规材料准备？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a64771cc6c218353822bc0cd25525615b2ac43ff3a9b5ed15a8e30889da75aeb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:07.420Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

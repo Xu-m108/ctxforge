@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-meeting-room-booking-launch-checklist",
+  "bodyHash": "sha256:e1704094621f6fa789314c1484a777c38fc32676845c25e0901b21d44917905c",
+  "examples": [
+    "会议室预定上线前要检查版本配置差异、依赖、容量和监控告警，帮我列个Checklist。",
+    "预发环境冒烟验证还没做，上线检查清单能算通过吗？",
+    "上线时有个检查项没过但负责人没确认，能先发布吗？临时豁免怎么留审批记录？",
+    "上线完成后要不要保留检查清单作为变更证据？异常时怎么按回滚点恢复？",
+    "Can I go live with the meeting room booking release if one checklist item is still pending approval?",
+    "会议室预定这次上线窗口内，按清单复核后发布，完成后还要再查哪些核心链路？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:024dfa8af6a26ce884530a0839012100602f5425062bbb546be715913feb0b7f",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:29.830Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

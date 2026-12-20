@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-helm-chart-launch-checklist",
+  "bodyHash": "sha256:14374bdaf03ab665402951d271dd9f81cc3908a5ae628ef74f33e2fb21132c22",
+  "examples": [
+    "我们这次 Helm Chart 上线检查清单里，版本差异和依赖项该找哪位负责人确认结论？",
+    "Can you walk me through the pre-release checklist for this Helm chart, including rollback point and alerting checks?",
+    "在预发环境做完冒烟验证后，stable 和 canary 发布通道的灰度批次怎么逐个核对？",
+    "有个检查项没过但今天必须上线，临时豁免要补哪些审批记录才合规？",
+    "Helm Chart 发布后检查清单要留作变更证据，异常时按回滚点具体怎么恢复？",
+    "发布窗口外要变更生产环境，变更单和回滚点得提前准备到什么程度？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:949fd4025a8390c4dc42b6ce6d9613895cb58ddf11ab3aa97a3989d05df735dc",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:25.838Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

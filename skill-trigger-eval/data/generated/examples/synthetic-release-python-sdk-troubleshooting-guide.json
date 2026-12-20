@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-python-sdk-troubleshooting-guide",
+  "bodyHash": "sha256:1dbbeb51b10154d26c9d51a8fab2faf56dc15617d60645989a8a9439593e6d9a",
+  "examples": [
+    "Python SDK 刚发完 canary 就报错，帮我按故障排查手册走一遍，先确认影响范围和最近变更。",
+    "线上 Python SDK 版本回滚后监控指标没恢复，我需要带时间线的根因分析记录，该怎么整理？",
+    "帮我核对 Python SDK 的制品库版本标签和预发布标签，stable 和 canary 发布通道各对应哪个制品。",
+    "We need to roll back the Python SDK release; can you walk me through the rollback point check and the canary batch plan?",
+    "发布窗口外要紧急上线 Python SDK 修复，变更单和双人复核按规范该提前怎么准备？",
+    "Python SDK 定位根因后该做最小化修复还是隔离降级，回滚预案模板怎么用，复盘要写哪些改进项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:10871f230e09f2f32bef8d26aa7c8595afff29452b9c83fd36f7aae5944b4989",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:28.870Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

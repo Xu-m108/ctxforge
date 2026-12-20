@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-internal-access-platform-standard-process",
+  "bodyHash": "sha256:cea92f14b78300bbcd507d0e1739dea40b44823a0d04baa45330cac863ff3ad9",
+  "examples": [
+    "我要在权限申请平台走一遍标准操作流程，帮我先梳理输入、输出、参与角色和需要记录的编号。",
+    "权限申请平台提交时重复提交了两次，按标准操作流程的异常分支应该怎么处理？",
+    "权限申请平台操作到一半提示权限不足，是不是要先暂停并升级给负责人？",
+    "帮我按SOP核对权限申请平台这次的输出结果，并把关键编号、时间和操作人留痕归档。",
+    "遇到权限申请平台里未定义的状态，能不能跳过前置校验直接继续操作？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:10f17513545162f9b05b3c71fcc306a65743f55fba716ba63d1b3ed710b9397b",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.453Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:130"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-docker-image-monitoring-alert-standard",
+  "bodyHash": "sha256:79f8ab691bc0bbf56adb9ccac8cf2388724e4fbed863baef639e83c6e61ed9b4",
+  "examples": [
+    "我要给 Docker 镜像监控搭看板，成功率、延迟、饱和度和业务量这些核心指标及日志字段该怎么梳理，告警阈值和持续时间怎么定？",
+    "告警规则配好了但还没绑接收人、值班群和升级路径，排查手册链接也缺，这样能直接上线吗？",
+    "Can you set up alert severity levels and suppression rules for our canary Docker image release?",
+    "我们准备发 stable 通道的 Docker 镜像，变更单还没审批、发布窗口外，回滚点也没确认，能直接推吗？",
+    "最近告警误报有点多，帮我复盘一下误报漏报，看看哪些阈值、持续时间和抑制规则需要调整。",
+    "怎么通过模拟触发验证告警能正常到达值班群，而且内容可读、能直接处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:59692c8a10aabaeec254babf7ddb8e81716c64ec87a7f922ef1a978a6aa94799",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:08.781Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

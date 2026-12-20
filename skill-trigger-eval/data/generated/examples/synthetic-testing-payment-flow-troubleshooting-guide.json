@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-payment-flow-troubleshooting-guide",
+  "bodyHash": "sha256:d9de9f0d07c41f83b3f7fae864167807f0354f330c092f7815231e2cca3a17f4",
+  "examples": [
+    "支付核心链路出现故障时，我该怎么先收集故障现象、报错信息和影响范围，再确认最近变更？",
+    "生产环境要做隔离或回滚时，双人复核和每步时间点记录具体怎么落实？",
+    "故障排查记录里的根因分析和后续改进项要写到什么程度才算完整？",
+    "How to verify core metrics recover in one monitoring cycle?",
+    "测试报告和质量度量要覆盖哪些点，缺陷分级和复现步骤按什么规范写？",
+    "同事想直接重启服务，我该怎么提醒他先保留现场证据并确认影响范围？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d1faabd1721e5c961470f351090a740c1ac93484ce0f8108f16f74c68f8ff87a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:24.492Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-meeting-room-booking-troubleshooting-guide",
+  "bodyHash": "sha256:4316625d713bdc313eb0a067769c47997fff483f249eb1f2b2b23a1753054105",
+  "examples": [
+    "会议室预定故障发生时，先怎么收集现象、报错信息、发生时间和影响范围？",
+    "排查前发现最近有变更，能直接重启服务吗？现场证据要不要先保留？",
+    "帮我看监控指标、日志、链路和配置差异，按症状列出可能原因逐一验证。",
+    "会议室预定故障定位到根因后，生产环境做最小化修复需要双人复核吗？",
+    "Can you help with an RCA for the meeting room booking outage, including a timeline and rollback plan?",
+    "故障恢复后要观察多久？排查记录、根因和后续改进项怎么输出？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:57bef0bdc64236985ac54e09bf44420c15f90a8dbc6321c6949ab20a0ec80e6f",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:29.831Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

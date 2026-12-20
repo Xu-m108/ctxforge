@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-react-component-performance-checklist",
+  "bodyHash": "sha256:815ec59494c9e90a6656d5dc4278df8ab5a0baf7d9a4c68d1b8f88d969f85fac",
+  "examples": [
+    "我们准备做 React 组件性能优化，先帮我定一下性能目标、基准指标和压测环境需要准备什么？",
+    "React 组件首屏慢，想通过火焰图定位瓶颈，按收益和成本排序优化项时该怎么排？",
+    "组件的 Props/State 和副作用导致重复渲染，优化后回归压测时要盯哪些指标来确认吞吐和延迟没变差？",
+    "React 组件性能优化改完准备上线，优化前后对比和遗留风险记录要写哪些内容，上线后继续观察哪些核心指标？",
+    "前端埋点和日志里能写用户敏感信息吗，接口鉴权应该放在前端还是服务端做？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9424fa5c3e661006f66817eeb84168bdee404b3030b94123e0a0b9f7cb8f5dce",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:12.375Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:130"
+      ]
+    },
+    "warning": null
+  }
+}

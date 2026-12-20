@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-log-collector-monitoring-alert-standard",
+  "bodyHash": "sha256:fea2afc712ee069472264153781f1ab5e2179df13d6b17b42d69899185222d30",
+  "examples": [
+    "我们日志采集服务要按监控告警配置标准上线，帮我梳理核心指标和日志字段，按成功率、延迟、饱和度和业务量列一下。",
+    "日志采集服务的告警阈值和持续时间怎么设置更合理？要能避免噪声，关键告警还得配置升级路径。",
+    "帮我检查日志采集服务监控告警的接收人、值班群和排查手册链接是否都绑好了，没有接收人说明的别上线。",
+    "Can you simulate a trigger to verify log collection service alerts are reachable and actionable?",
+    "日志采集服务新增字段时，怎么保证监控告警配置标准向后兼容？破坏性变更要走版本升级和迁移计划吗？",
+    "帮我复盘日志采集服务最近的误报漏报，基于基线调整监控告警阈值，并把告警说明和排查手册链接补全。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:13c5d31a24cc1b4982b734811dbbf977a55d0454923e4ddc8cbaf58e4ae9874a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:58.252Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

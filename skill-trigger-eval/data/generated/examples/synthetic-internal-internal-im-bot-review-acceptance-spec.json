@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-internal-im-bot-review-acceptance-spec",
+  "bodyHash": "sha256:4061cf04de9a0b5b3c48e9424b833f3a4631a3c13ae9c876963c3a857fcb2f90",
+  "examples": [
+    "内部 IM 机器人评审要准备哪些材料？目标范围、测试证据和风险说明怎么整理？",
+    "评审会上逐项核对检查项后，结论、待办、负责人和截止时间怎么记录？",
+    "待整改项怎么跟踪复核？全部通过后在验收单上怎么签字确认？",
+    "How should we archive the review and acceptance records for the internal IM bot and follow up on remaining items?",
+    "评审还没通过、关键待办也没关闭，能直接进入下一阶段吗？",
+    "内部 IM 机器人交付后按什么周期复盘实际效果并补充遗留项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7cb693e3b8c9137796807d77671d245f41e0dcc05b59795c1bcc16fbd9732537",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:20.051Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

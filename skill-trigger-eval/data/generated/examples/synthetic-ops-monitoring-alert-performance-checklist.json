@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-monitoring-alert-performance-checklist",
+  "bodyHash": "sha256:dbc8ca4597577dc70522c3c642caed8c77a61349a068d0a2a4f74476e0ce2f49",
+  "examples": [
+    "我们准备做监控告警性能优化，帮我把优化前的延迟P95/P99、吞吐和资源占用基线采集清单列一下，并说明压测怎么做。",
+    "监控告警性能优化上线前，怎么用火焰图、慢查询和链路追踪定位瓶颈，并按收益/成本给优化项排序？",
+    "生产环境做监控告警性能优化前，变更窗口、值班交接和升级路径要怎么确认？破坏性操作需要哪些备份与回滚方案？",
+    "优化告警系统性能时，怎么评估容量、副本和缓存命中率，还要安排备份恢复演练？",
+    "监控告警优化做完后，我该怎么记录优化前后对比、容量结论和遗留风险，并持续观察核心指标？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8cdd0c7cae4236692fd3d5caec12f978613686544d679fac26625509f74a940c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:09.004Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:139"
+      ]
+    },
+    "warning": null
+  }
+}

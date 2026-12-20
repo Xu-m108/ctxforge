@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-push-service-troubleshooting-guide",
+  "bodyHash": "sha256:a1283b612dae7970cf0dab5cda2b5670f21aa40da6bc2f7f83754a5fd071f141",
+  "examples": [
+    "消息推送服务突然大量失败，帮我按故障现象、错误码和影响范围先整理排查记录，别急着重启。",
+    "请根据监控指标、日志和链路数据，把消息推送服务这次超时的可能原因列成假设并逐项验证。",
+    "消息推送服务定位到根因后，怎么做最小化修复或隔离，需要回滚降级时时间线怎么记？",
+    "生产环境要重启消息推送服务前，帮我确认双人复核和每一步时间点记录的要求。",
+    "帮我写一份消息推送服务故障复盘，包含根因分析、时间线和后续改进项，核心指标恢复要观察多久？",
+    "Write a defect report for the message push service: environment, repro steps, actual vs expected results."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:881ddbba925a7165ac8ec4db376a5411e7e0c2a59c827707e0a1800c07594ddb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:40.900Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

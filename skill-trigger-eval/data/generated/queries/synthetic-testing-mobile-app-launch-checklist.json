@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-testing-mobile-app-launch-checklist",
+  "categoryName": "测试与质量",
+  "split": "test",
+  "bodyHash": "sha256:722d3738117b47c55eb89584576b83f9e43e37684a295bf0109b6639fb2b4d59",
+  "slotBType": "english",
+  "slotBLang": "en",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "移动端 App 上线前，版本差异、权限和回滚点这些检查项要怎么逐项确认？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "english",
+      "lang": "en",
+      "text": "What should I verify in the mobile app release checklist before launch, including version differences, permissions, and rollback points?",
+      "spec": {
+        "type": "english",
+        "lang": "en",
+        "instruction": "B：一条自然的英文用户请求，用英文询问正文所描述的具体对象或任务（english，纯英文，8–30 个英文单词，不要出现中文，必须带上正文里的具体对象/系统/任务词）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:48.005Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

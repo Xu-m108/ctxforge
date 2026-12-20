@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-load-balancer-standard-process",
+  "bodyHash": "sha256:727d92d054345608dcb7a3e71c30df7b8bd1c7f7715a73004aa5a4720291894b",
+  "examples": [
+    "负载均衡器要加一组后端节点，前置校验和权限确认具体先做哪些？",
+    "改负载均衡器转发规则时提交超时了，兜底步骤应该怎么走？",
+    "负载均衡器这轮操作完成后，要把哪些编号和时间点归档到工单里？",
+    "Walk me through the standard steps for changing a load balancer listener and saving each result.",
+    "负载均衡器配置碰到没定义过的状态，是不是该先停下来升级给负责人？",
+    "负载均衡器变更前要怎么梳理输入输出和上下游系统，再通知相关方？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f17d1f4aae9013d5c30e79883400c1f8048fc34fb78e18158d915a8498059532",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:11.159Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

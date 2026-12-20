@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-web-page-faq-best-practices",
+  "bodyHash": "sha256:520d703fa03d0ca8e4bbf661bdf8f9b52c8dfd4c24aeecc3a84fa436bd5c0f25",
+  "examples": [
+    "帮我梳理 Web 前端页面常见问题的适用场景、推荐做法和反例，做成 FAQ。",
+    "我们准备做 Web 前端页面的冒烟测试和回归测试，帮我列测试点、用例优先级和断言预期结果。",
+    "提交缺陷时，怎么把环境、前置条件、复现步骤、实际结果和预期结果描述清楚？",
+    "Web 前端页面的权限、安全和性能注意事项有哪些？帮我补充进最佳实践清单。",
+    "Can I get a Web front-end test report with quality metrics?",
+    "怎么根据反馈和版本变化定期更新 FAQ，标注更新时间和维护人，并淘汰过期问答？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:81cb4131fb723224779eb230403ffca4324febcda7862e3c8f797f063435894b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:24.672Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-react-component-standard-process",
+  "bodyHash": "sha256:1c34268c23f57f2a9f1618a4f6abeec9a42b565bb63a47d06ba4d3237de91286",
+  "examples": [
+    "新组件上线前，请把 Props/State、副作用和语义化标签的检查项过一遍，并列出需要补的无障碍问题。",
+    "首屏性能这块，哪些组件适合做懒加载？顺便确认构建产物和 i18n 埋点有没有遗漏。",
+    "遇到重复提交或权限不足这种异常分支，按兜底步骤应该怎么处理，什么时候升级给负责人？",
+    "Please run React component SOP a11y and contrast checks.",
+    "前端代码和埋点参数里别放敏感信息，接口鉴权放服务端，帮我核对这次组件改动有没有踩到这些点。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:eb3c46affc13d95e9886f8fd59795cef263a8ab7f2a460d676e55f14589c5857",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:13.679Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

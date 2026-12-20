@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-procurement-approval-monitoring-alert-standard",
+  "bodyHash": "sha256:238f80ed753299c92d9eae9ca490fdba5784704b00edc8bc33250e5243293c89",
+  "examples": [
+    "采购审批要配监控告警，成功率、延迟、饱和度这些核心指标怎么选？",
+    "告警阈值和持续时间怎么设才能避免采购审批的告警噪声？",
+    "采购审批的关键告警要绑定值班群和升级路径，接收人和排查手册怎么补？",
+    "怎么模拟触发来验证采购审批告警可达、可读、可处理？",
+    "How do I configure alert suppression and severity levels for procurement approval alerts?",
+    "采购审批告警老是误报，复盘后要怎么调整规则，漏报又该怎么查？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f3a4cde87200dbd5de67d0f0fdcd3fc946f7b3257ba44066ec8208c109e3c1fe",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:23.583Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

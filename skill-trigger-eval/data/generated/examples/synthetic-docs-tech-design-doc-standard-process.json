@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-tech-design-doc-standard-process",
+  "bodyHash": "sha256:757f601b4f1aa56f5200b5f4ab83a7a7c9383433807950048439c71f4664ee23",
+  "examples": [
+    "我要新写一份技术设计说明，动笔前怎么梳理输入、输出、参与角色和上下游系统？",
+    "技术设计说明里的标准操作步骤，前置校验和权限确认应该怎么留痕？",
+    "执行技术设计说明里的流程时遇到超时或权限不足，兜底和升级负责人怎么处理？",
+    "技术设计说明发布前，目录索引、版本记录、失效链接和过期内容怎么清理？",
+    "技术设计说明的评审和校对要确认哪些内容，操作记录归档到工单还是知识库？",
+    "I'm drafting a technical design write-up; what inputs, roles, and pre-checks should I capture before publishing it?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5b5a20151a8a99c209105a2ce1a36e8ee365c8948907c5361e34f4d5aa5f6963",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:33.785Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

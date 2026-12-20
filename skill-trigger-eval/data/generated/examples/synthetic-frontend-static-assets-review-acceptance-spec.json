@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-static-assets-review-acceptance-spec",
+  "bodyHash": "sha256:1c3e4f5c8d9c4a0ba95a6c5e27f961737e338230992a342637a91fa99bb3fd8c",
+  "examples": [
+    "帮我准备这次静态资源评审的验收材料，把首屏性能、懒加载和构建产物的测试证据整理齐。",
+    "明天约负责人和相关方过一遍静态资源评审，逐项核对无障碍检查项并记录结论和待办。",
+    "评审记录里必须写清结论、责任人和时间点，整改复核通过后再签字确认。",
+    "Please check i18n, tracking, and component state issues in the static asset review.",
+    "上线前帮我确认敏感信息有没有写进前端代码、日志或埋点参数，接口鉴权是否都在服务端做。",
+    "如果这次静态资源评审还有关键待办没关闭，是不是不能进入下一阶段？帮我确认下这个边界。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c469b8ab6263e7917d93f7d83f950d1ed2e1d4bba0e26bee43bbad9fe1a8bbfb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:55.255Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

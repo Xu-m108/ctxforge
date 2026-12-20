@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-backup-storage-troubleshooting-guide",
+  "bodyHash": "sha256:f9b3b8c8a4a36b5a6940d57c2dc4a9cf57dfa8d64d2178d8795a217de949a1d1",
+  "examples": [
+    "备份存储出故障了，故障现象、报错信息、发生时间和影响范围该怎么快速收集，还要查最近变更吗？",
+    "备份存储报错后怎么结合监控指标、日志、链路和配置差异列排查假设并逐项验证？",
+    "怀疑是备份存储配置问题，能不能先重启服务？怎么在不破坏现场证据的前提下隔离或最小化修复？",
+    "After fixing the backup storage root cause, how long should I watch core metrics before writing the RCA and timeline?",
+    "备份存储需要回滚或降级时按预案怎么操作，时间线要记录哪些节点，生产高风险操作要不要双人复核？",
+    "备份存储故障恢复后，排查记录里除了根因和改进项，还要写清哪些内容和验证结果？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b913cf256a0ee7877851032211fb542b060d91f250bcd20626d2324866a622ec",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:24.636Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

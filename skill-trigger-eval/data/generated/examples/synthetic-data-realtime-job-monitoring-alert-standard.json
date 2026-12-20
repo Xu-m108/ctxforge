@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-realtime-job-monitoring-alert-standard",
+  "bodyHash": "sha256:a43dcf62352ecb6408c1312197a3b7b018d74344e65affac442c21cc646b6a9a",
+  "examples": [
+    "实时计算任务监控告警要覆盖成功率、延迟、饱和度和业务量，指标采集和看板怎么配？",
+    "给数据平台的实时计算任务设告警阈值时，持续时间和分级怎么定，怎么用抑制规则避免噪声？",
+    "实时计算任务告警上线前，接收人、值班群、升级路径和排查手册链接缺一项能上吗？",
+    "How do I verify real-time computing task alerts are reachable, readable, and actionable using simulated triggers?",
+    "实时计算任务告警上线后误报漏报多，怎么复盘并基于基线调整阈值和抑制规则？",
+    "指标口径变更时，实时计算任务的监控告警规则和指标字典要怎么同步，怎么通知下游？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:65709da226be922f09bf2e6fe6af077637670de1c8026905bf32a04079ee6b21",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:30.154Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

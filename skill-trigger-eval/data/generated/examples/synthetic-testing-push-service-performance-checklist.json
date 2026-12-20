@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-push-service-performance-checklist",
+  "bodyHash": "sha256:c61035df3f19ce95feca443876aab673b6b9ca94a719fb2aec802558635a9548",
+  "examples": [
+    "消息推送服务要优化了，优化前的延迟和吞吐基线还没采，我该先做哪些准备？",
+    "推送服务的 flame graph 和慢查询都看过了，瓶颈要怎么按收益/成本排序？",
+    "优化完推送链路后，我想做回归压测确认吞吐提升且功能正确性没降，冒烟和回归该怎么安排？",
+    "提交消息推送服务的缺陷时，环境、前置条件、复现步骤和预期结果怎么写才规范？",
+    "推送服务优化上线后，容量结论和遗留风险怎么记录，核心指标要持续观察多久？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:cbe356618522c7eec6257388768988923f8a064d037d18702ebe38680dfd5ac4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:43.252Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:121"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-admin-form-monitoring-alert-standard",
+  "bodyHash": "sha256:636b6bd00daf5065e7e7e98bacdc0b218082c482e0d34fe0dca8a0f27b8aa25b",
+  "examples": [
+    "管理后台表单的监控告警要先梳理哪些核心指标和日志字段？",
+    "给管理后台表单配告警规则时，阈值、持续时间和分级怎么设才不吵？",
+    "管理后台表单的告警接收人、值班群和升级路径怎么绑定？",
+    "怎么模拟触发管理后台表单告警，确认它可达、可读、可处理？",
+    "How to add alert notes and runbook links for admin forms?",
+    "管理后台表单的日志和埋点参数能写敏感信息吗？接口鉴权必须放服务端吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:bea1e73ce2340f7792b1d7c9019f19f830e9d1937c6345f22cdbc5816f8d34f1",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:41.227Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

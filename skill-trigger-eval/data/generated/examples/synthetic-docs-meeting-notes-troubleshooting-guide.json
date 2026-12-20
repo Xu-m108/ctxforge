@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-meeting-notes-troubleshooting-guide",
+  "bodyHash": "sha256:012cd34ea6e7803b71915898b650d8fcdd29c3133abd89df0f76fec1d1c9570e",
+  "examples": [
+    "会议纪要服务突然报错，我该怎么收集故障现象、影响范围和最近变更？",
+    "排查会议纪要故障时，怎么根据监控指标、日志和链路列出假设并逐项验证？",
+    "定位到根因后需要降级或回滚，会议纪要故障排查的时间线要怎么记录？",
+    "生产环境修复会议纪要故障要做高风险操作，双人复核和值班联系人怎么安排？",
+    "会议纪要故障恢复后，还要观察多久，复盘记录里要写哪些根因和改进项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:defeb1ed2558fafdc6da88612ffc1fa14f665ae9777575cda7d4add1762c0ed0",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:54.049Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:123"
+      ]
+    },
+    "warning": null
+  }
+}

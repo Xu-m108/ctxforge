@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-backend-rest-api-standard-process",
+  "categoryName": "后端与架构",
+  "split": "dev",
+  "bodyHash": "sha256:4a428aa17ac2b0ff01d04503557c263e98ba0a03d3d7473ec9a71911b995ccb4",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "REST API 的标准操作流程该怎么一步步执行？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "REST API 做 standard SOP 时，超时重试和幂等要怎么处理？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:58:58.806Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

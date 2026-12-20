@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-compliance-user-privacy-data-faq-best-practices",
+  "bodyHash": "sha256:02f62481bc34ec3d7307b5e2c3e41377663899a96ae31d589ba81e31fe6a8625",
+  "examples": [
+    "写用户隐私数据FAQ时怎么组织原因、推荐做法、示例和检查步骤，并标维护人与更新时间？",
+    "准备做个人信息保护检查，数据分级、脱敏、加密和 audit log 这几项检查项怎么列？最好附上最佳实践清单。",
+    "我们想把生产数据复制到测试环境做验证，数据脱敏和审批留痕要满足什么条件？能列一下易错点和反例吗？",
+    "做第三方供应商评估时，个人信息保护和等保测评相关检查项能参考第三方供应商评估表列一下吗？",
+    "我们准备整理用户隐私数据的常见问题，能帮我按场景分类并给每个问题补上原因、推荐做法和示例吗？",
+    "给用户隐私数据相关操作做检查时，请把最小权限、职责分离和审批留痕列成可执行的检查步骤。",
+    "生产数据要复制到测试环境，除了脱敏还要走什么审批？顺便帮我写一条不能明文复制的反例。",
+    "Can you outline personal information protection for audits, vendor checks, and incident reporting?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9d6524d5ee574b6f7dfa1ad1e6965e6a33b0ab719a0ebacecf19bba817507002",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:54.229Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:123",
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

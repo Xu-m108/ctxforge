@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-realtime-job-config-change-spec",
+  "bodyHash": "sha256:8258ae68fbf4d69c9072c0020b7ffc041c3f190b3be533c80efe0ffd862591c5",
+  "examples": [
+    "我要改实时计算任务的配置，怎么先记录当前配置基线和依赖方，还要备份旧配置或导出快照？",
+    "实时计算任务改配置前，测试环境要验证哪些正常路径、异常分支、权限边界和兼容性？",
+    "提交实时计算任务配置变更评审时，差异对比、影响范围、回退步骤和生效时间怎么写？",
+    "How to canary real-time task config and update config ledger?",
+    "共享配置项变更前，怎么确认下游依赖并在生效后核对关键业务流？",
+    "指标口径变了，实时计算任务配置变更后怎么同步指标字典并通知下游？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ce4a9988dce7f7bfd1ed0de1f75e89f9e939dd20fc3ec19cb89b0b5877e2db3c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:25.829Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

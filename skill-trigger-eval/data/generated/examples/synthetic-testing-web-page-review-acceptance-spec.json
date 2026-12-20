@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-web-page-review-acceptance-spec",
+  "bodyHash": "sha256:a2ba6acdfb1bafe8b505f3628137d72b4ba21ee2685f8371d12a18806f71719d",
+  "examples": [
+    "帮我准备 Web 前端页面的评审材料，把目标、范围、检查项、测试证据和风险说明都列清楚。",
+    "下周一验收这个 Web 前端页面，能按验收标准汇总冒烟测试、回归测试结果和用例优先级吗？",
+    "这条缺陷帮我按环境、前置条件、复现步骤、实际结果和预期结果重写，别只写有问题。",
+    "评审记录的结论、待办、负责人和截止时间都记上，关键待办没关闭前先别进入下一阶段。",
+    "上线后按约定周期复盘 Web 前端页面实际效果，并把遗留项补进归档记录，要检查哪些点？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3e50e8d6a665075375a15d862b8eecbe265d32944d7fbc27b06e18d7dfab6689",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:16.221Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:164"
+      ]
+    },
+    "warning": null
+  }
+}

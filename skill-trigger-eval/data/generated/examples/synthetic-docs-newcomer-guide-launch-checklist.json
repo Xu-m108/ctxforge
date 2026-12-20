@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-newcomer-guide-launch-checklist",
+  "bodyHash": "sha256:9d56a4e68cd8d99acadedd6a6ce1d1f82bfe864c5937e7cb560121c4a32f271d",
+  "examples": [
+    "新人指南这次上线前，检查清单里版本和配置差异、依赖、容量、权限、监控告警、回滚点都要怎么逐项核对？",
+    "清单里有一项没通过，负责人让先上线后面再补，这种未关闭项能放行吗？",
+    "预发或灰度环境的冒烟验证要确认哪些核心指标、日志和告警才算通过？",
+    "上线窗口内发布前后各要复核哪些内容，检查记录怎么留存当变更证据？",
+    "临时豁免某项上线检查时可以吗？需要补什么审批记录？",
+    "If an alert spikes right after the onboarding guide goes live, which rollback point should I use and how do I recover?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dec771b2572cdb2ec7427b82205a80455643457c392470087ada999f5b54011a",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:51.151Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

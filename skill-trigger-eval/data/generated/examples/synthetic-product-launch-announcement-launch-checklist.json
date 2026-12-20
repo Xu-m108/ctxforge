@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-launch-announcement-launch-checklist",
+  "bodyHash": "sha256:0842395c3f9f2a5012400835a3f3624a9fb80e218e14e7e4810b55a208575d04",
+  "examples": [
+    "帮我列一份上线公告的检查清单，把版本配置差异、依赖、容量、权限和回滚点都过一遍。",
+    "预发环境冒烟验证发现核心指标和监控告警没正常，未通过项怎么建整改跟踪？",
+    "上线窗口内复核清单后发布，完成后怎么检查核心链路并留存检查记录？",
+    "Can you review our release announcement checklist and flag any item missing an owner or approval?",
+    "有个检查项想临时豁免，审批记录怎么写，上线后清单作为变更证据怎么保留？",
+    "上线后出现异常，按回滚点恢复时怎么结合清单确认负责人和通过标准？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7f050c4845a35fe97e0862adf8a3ef5ddd75fdd5bbc417433a5ecbbbf8d6eec9",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:42.187Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

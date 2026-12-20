@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-data-sync-pipeline-config-change-spec",
+  "bodyHash": "sha256:d8e5d9c2bd716fa9fb2275e34352bbac126a748bbf4bf5db84e40cb3ed6662be",
+  "examples": [
+    "我要改数据同步管道的配置，怎么先记录当前配置基线、字段含义、依赖方，并导出旧配置快照？",
+    "在测试或预发环境验证数据同步管道配置时，正常路径、异常分支、权限边界和兼容性要依次怎么测？",
+    "What goes in a data sync pipeline config change review?",
+    "变更窗口里数据同步管道配置小步保存后，怎么观察灰度生效，异常时按回退步骤恢复并更新配置台账？",
+    "生产配置修改前除了备份旧值，共享配置项还要确认哪些下游依赖？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fa47cf0a74623a8b54df25bdf824b5d76a4342473b5b705508107dc82fe4c300",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:34.195Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

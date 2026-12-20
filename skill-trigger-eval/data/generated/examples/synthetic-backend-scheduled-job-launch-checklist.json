@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-scheduled-job-launch-checklist",
+  "bodyHash": "sha256:5d98bb0133c65e4de355af1cd330d9d2af82b48cd433fd163524116f6ba47a82",
+  "examples": [
+    "逐项核对时发现容量和监控告警项没通过，负责人、整改跟踪和回滚点怎么写才不算带风险上线？",
+    "预发或灰度环境做冒烟验证，核心指标、日志和告警要确认哪些点才算正常？",
+    "How to log a temporary waiver for a failed capacity check?",
+    "上线窗口内按清单复核后执行发布，完成后要留存哪些检查记录作为变更证据？",
+    "新增字段涉及 REST/gRPC 接口契约和错误码版本兼容，破坏性变更的版本升级与迁移计划怎么定？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:298626d6470ec34a8c055340fc250dce4a971a47e38229effc0b4983559fd7fc",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:23.327Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

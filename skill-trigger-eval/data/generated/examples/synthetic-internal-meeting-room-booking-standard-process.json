@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-internal-meeting-room-booking-standard-process",
+  "bodyHash": "sha256:538507b81af4a1761e854beb0effe2d8b2a291f619090700756d895a50e788fb",
+  "examples": [
+    "订会议室之前要确认哪些前置校验和权限，能按SOP带我走一遍吗？",
+    "预定会议室时如果重复提交或者权限不足，异常分支应该怎么兜底升级？",
+    "会议室预定完成后怎么核对结果并把操作记录归档到工单里？",
+    "What are the fallback steps when a meeting room booking request times out or gets submitted twice?",
+    "这个会议室预定卡在未定义的状态了，能直接跳过前置校验继续操作吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:48d67e7030270337bbc1beb26f6993044a6807a5eea569a3b5f3ecb96087c914",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:29.830Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

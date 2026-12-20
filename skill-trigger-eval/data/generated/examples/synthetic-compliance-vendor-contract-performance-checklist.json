@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-vendor-contract-performance-checklist",
+  "bodyHash": "sha256:24ed3bd845481971d781014de6a1bfc3d12dc45835323152dee4b3a978b1bb07",
+  "examples": [
+    "帮我梳理一下供应商合同性能优化前的目标与基准指标，延迟P95/P99、吞吐、资源占用和错误率都要有基线数据。",
+    "供应商合同性能优化里，怎么用火焰图和慢查询定位瓶颈，再按收益/成本把优化项排个序？",
+    "How to regression load test supplier contract optimization?",
+    "做供应商合同性能优化前，数据范围、系统边界、责任人和合规负责人这些前置条件要怎么确认才算完整？",
+    "压测时能不能把生产数据明文复制到测试环境或个人设备？确需使用的话，脱敏和审批留痕该怎么做？",
+    "优化上线前要怎么写清容量结论和遗留风险？上线后核心指标又该持续观察哪些？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5c3224cc2aa0ce7d018fa346cfe0433c35994e4a3359ff31cd1d8bed72a785c5",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:15.654Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

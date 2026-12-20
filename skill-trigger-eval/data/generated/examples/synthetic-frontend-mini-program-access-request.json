@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-mini-program-access-request",
+  "bodyHash": "sha256:a1f0671ffe48ed0ca1b759a3e3aa5c4021e46846495e41c84948fe1f4a1f7603",
+  "examples": [
+    "我要给新同学申请小程序后台权限，在权限平台填申请人、权限范围、用途和有效期这些项该怎么写才合规？",
+    "工单提交后审批卡住了，怎么跟踪审批链路，又怎么确认没有借用他人账号或绕过审批拿高权限？",
+    "临时权限快到期了，是先评估续期还是直接回收？回收后怎么确认令牌、密钥和访问入口都同步失效？",
+    "前端改版时语义化标签、键盘焦点和对比度这些无障碍检查怎么做？敏感信息能不能写进日志或埋点参数？",
+    "用组件和 Props/State 做状态管理、加副作用时，首屏性能、懒加载和构建产物这几块有什么要提前注意的？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:126b97019d9d408dcd9f8e8669bcc64df5f1f6e076c5652783a4baade872d0f2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:29.761Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:148"
+      ]
+    },
+    "warning": null
+  }
+}

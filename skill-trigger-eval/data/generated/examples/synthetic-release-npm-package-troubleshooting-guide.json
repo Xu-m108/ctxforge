@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-npm-package-troubleshooting-guide",
+  "bodyHash": "sha256:90cb2681057897a2a5145e3962892688a815d8d622f968b9cf3cf1276a2aac87",
+  "examples": [
+    "我们线上 npm 组件包报错了，帮我按故障排查手册收集现象、发生时间、影响范围和最近变更。",
+    "npm 组件包发布后 canary 通道监控指标异常，帮我从症状到可能原因列假设并逐项验证。",
+    "Need RCA for this npm component package failure with rollback point and timeline.",
+    "帮我看下制品库里 npm 组件包的语义化版本标签，以及 stable/canary 发布通道配置差异。",
+    "生产环境修 npm 组件包故障前，高风险操作要双人复核，帮我确认回滚点并记录每步时间点。",
+    "发布窗口外要改 npm 组件包，先帮我确认变更审批和回滚预案，别没确认回滚点就发布。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9674a7a9bd3248bd687d21064dad34a228b7d7a4885c30b2e1851e2e237915cf",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:07.319Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

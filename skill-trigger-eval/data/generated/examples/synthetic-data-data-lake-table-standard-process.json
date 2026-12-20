@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-data-lake-table-standard-process",
+  "bodyHash": "sha256:6befdf4adb0767f42880163fa71c0681b4bc70fc3eda7a6a12f2fd54dbadc59b",
+  "examples": [
+    "帮我把这次数据湖表操作的输入输出、参与角色和编号记成操作留痕，方便归档。",
+    "任务调度重跑后数据质量校验不一致，这种异常分支该怎么暂停并升级给负责人？",
+    "建事实表和维度表时，分区和数据血缘要怎么记录才能对上口径？",
+    "指标口径变更后，怎么同步更新指标字典并通知下游和数据责任人？",
+    "Set cold/hot layering and permissions for data lake tables?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8de94e299f26e3598beb8c6b932e35dec2eb6a0c8e15c2b95b41ef68e69b99dc",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:55.502Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

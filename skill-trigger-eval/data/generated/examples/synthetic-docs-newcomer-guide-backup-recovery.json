@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-newcomer-guide-backup-recovery",
+  "bodyHash": "sha256:99ab618cfd1b49c7f1f3a648532212c1db3511c35c42d020980fba2a60fa92dc",
+  "examples": [
+    "给新人指南定备份策略时，数据范围、保留周期、RPO/RTO 和备份存储位置要怎么明确？",
+    "全量备份和增量备份任务要怎么配？成功告警和备份文件完整性校验多久做一次？",
+    "光建了备份但没做过恢复演练，怎么在隔离环境跑完整恢复流程并记录耗时和一致性校验？",
+    "恢复前怎么确认目标环境和覆盖范围，避免用旧备份把生产里的新数据盖掉？",
+    "备份或恢复策略调整后，预案更新、通知相关方和演练问题项归档分别要做哪些事？",
+    "How often should we verify that our backups are readable and encrypted, and who should have access to the storage?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e5a61cf7cc48036e3538a006c0afc3c524ff8d039371799811b023c0ff667455",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:51.152Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

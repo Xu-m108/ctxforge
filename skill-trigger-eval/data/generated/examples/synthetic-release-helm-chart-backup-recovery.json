@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-release-helm-chart-backup-recovery",
+  "bodyHash": "sha256:24b187685c84c1d005c559cb19ca2f5d1f1baf2ea1584be911ba11c23c7e83d2",
+  "examples": [
+    "我们准备评审 Helm Chart 数据备份与恢复策略，怎么确定数据范围、保留周期和 RPO/RTO？",
+    "Helm Chart 的全量/增量备份任务配好后，成功告警和备份文件完整性校验怎么做才稳妥？",
+    "能在隔离环境按步骤演练一次 Helm Chart 数据恢复，并记录恢复耗时和数据一致性校验结果吗？",
+    "How to validate Helm Chart backup readability before release?",
+    "备份或恢复策略变更后，更新预案并通知相关方时，演练结果和问题项要怎么归档跟踪？",
+    "发布窗口外恢复生产环境 Helm Chart 数据，怎么确认目标环境、覆盖范围和回滚点，避免旧备份覆盖新数据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:155b7e4411ccd30aaf8df4a27a0e8bb0aff0596eb910fa54f88c29abe866193b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:35.062Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

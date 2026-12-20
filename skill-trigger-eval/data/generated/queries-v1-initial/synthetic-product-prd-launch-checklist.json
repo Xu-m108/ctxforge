@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-product-prd-launch-checklist",
+  "categoryName": "产品与需求",
+  "split": "dev",
+  "bodyHash": "sha256:6f9c76bc018652e034eb1f2d79a441834f667e72ceb5c94787683ede9aa831b6",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "上线前帮我把需求检查清单过一遍，重点核对验收口径和埋点。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "帮我 review 一下 PRD 上线 checklist，重点确认 acceptance criteria 和埋点口径。",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文名词（cross-lingual，中英混合，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:47.068Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

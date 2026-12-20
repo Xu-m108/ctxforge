@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-meeting-room-booking-config-change-spec",
+  "bodyHash": "sha256:beacc7a232c3cc48025c0831ecaaa891277402e382844eda92c8f2e0e1137e8f",
+  "examples": [
+    "改会议室预定的生产配置前，怎么记录基线、字段含义、依赖方并备份旧配置快照？",
+    "配置变更评审要附哪些材料？差异对比、影响范围、回退步骤和生效时间够吗？",
+    "在测试环境验证正常路径和权限边界后，生产上能一次批量推送吗？",
+    "会议室预定配置生效后怎么核对关键业务流，完成后配置台账要更新什么？",
+    "What should a config change review for the meeting room booking system include before we roll out?",
+    "共享配置项改动前要确认下游依赖吗？灰度生效怎么观察？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6122606b58ff63edf4a816870b51d5840d19533b9ebd94a3a7bf674b7c91eae4",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:29.831Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-tracking-requirement-launch-checklist",
+  "bodyHash": "sha256:8786b5e61beb5849553f588d9b15d039fbfd8f5f4f5d3c64da38dfab1f3b1ba5",
+  "examples": [
+    "埋点需求上线前，版本配置差异、依赖、容量、权限、监控告警和回滚点这些检查项怎么列清单？",
+    "埋点需求上线检查有未通过项时，负责人和结论怎么标注，整改跟踪该怎么建？",
+    "埋点需求在预发或灰度环境要做哪些冒烟验证，才能确认核心指标、日志和告警正常？",
+    "埋点需求上线窗口内按清单复核后发布，临时豁免需要什么审批记录，检查记录怎么留存？",
+    "埋点需求上线后核心链路异常，怎么按回滚点快速恢复并保留上线检查清单作为变更证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6a591b298835a4a536865ded7c5a795eca4b283b953ec4cdd8ddb4cc98b8b3ec",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.445Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:121"
+      ]
+    },
+    "warning": null
+  }
+}

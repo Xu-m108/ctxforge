@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-bi-report-backup-recovery",
+  "bodyHash": "sha256:fbd6e4da137f8c35e2474225bd21cb7f9ef4781fa9e9dcd3fd02f2b8866e5df3",
+  "examples": [
+    "BI 报表全量/增量备份任务怎么配成功告警，以及怎么定期校验备份文件完整性？",
+    "怎么在隔离环境按步骤演练 BI 报表恢复，记录恢复耗时和数据一致性校验结果？",
+    "恢复 BI 报表前怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？",
+    "How should I check backup file readability and encryption access for our BI report backups?",
+    "指标口径变更后，BI 报表备份预案怎么更新并通知下游，演练问题项怎么归档跟踪？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:bdfda92c2d4bf4cb3da6e5e39c5ce92b9d9a745d74fc36c80fa809c3be9e2f38",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:35.642Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

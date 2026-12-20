@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-open-platform-api-config-change-spec",
+  "bodyHash": "sha256:f35481192bb4befe697554ca7b720bcf41d523ed1599859e4ad9a4fe42b02089",
+  "examples": [
+    "开放平台 API 要改配置了，先帮我把当前配置基线、字段含义和依赖方整理清楚，再导出一份旧配置快照备份。",
+    "这次开放平台 API 配置变更评审材料还缺差异对比和回退步骤，能帮我补齐吗？",
+    "生产配置已经改动了，我想先小步保存并观察灰度生效的情况，异常时按回退步骤恢复，具体怎么操作？",
+    "共享配置项改完后怎么确认下游依赖没受影响？配置台账又该更新哪些内容？",
+    "提交缺陷的时候，环境、前置条件、复现步骤和实际结果、预期结果要怎么写才符合缺陷分级规范？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:67cfaac6d4df9e689de6dc198c60e18af68426d7fbbd205ebafbf52843b431f2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:00.589Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:157"
+      ]
+    },
+    "warning": null
+  }
+}

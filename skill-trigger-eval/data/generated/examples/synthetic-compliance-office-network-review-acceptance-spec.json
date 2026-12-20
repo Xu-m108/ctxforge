@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-compliance-office-network-review-acceptance-spec",
+  "bodyHash": "sha256:540ee3351051b08ab0b0646bd91c19d287e07a15aa29d0a7869994fe713db96d",
+  "examples": [
+    "办公网络评审前要准备哪些评审材料、检查项和测试证据？",
+    "What acceptance criteria and test evidence are needed for office network sign-off?",
+    "评审有未关闭的关键待办，还能进入下一阶段吗？",
+    "生产数据能明文复制到测试环境或个人设备吗，需不需要脱敏审批？",
+    "第三方供应商评估、个人信息保护和等保测评在验收检查项里怎么核对？",
+    "评审记录里的待整改项怎么跟踪复核，最后签字确认和归档？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f63b7cb95637cd7efec3636339352b35323fac6b7ba4c094586479584086f9e4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:59.136Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

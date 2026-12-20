@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-asset-requisition-config-change-spec",
+  "bodyHash": "sha256:4764a6c0ae3b3cbf4cd9b4dd425b076c63cc098605b7381da26959be7b668dc2",
+  "examples": [
+    "改资产领用配置前，帮我把当前配置基线、字段含义和依赖方记录下来并导出快照。",
+    "这次配置变更要在预发环境验证正常路径、异常分支、权限边界和兼容性，怎么安排？",
+    "提交配置变更评审时，差异对比、影响范围、回退步骤和生效时间该怎么写？",
+    "生产配置灰度生效时怎么小步保存并观察，异常时按回退步骤恢复？",
+    "Can you review this asset checkout configuration change and prepare a diff, rollback plan, and approval request?",
+    "配置改完后配置台账要更新哪些内容，怎么核对关键业务流是否正常？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b0f4ea92dcc26be46bebd258951c988131b1813f7c57dd74f1a7270b049d22a1",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:34.682Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

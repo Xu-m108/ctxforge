@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-mobile-app-launch-checklist",
+  "bodyHash": "sha256:722d3738117b47c55eb89584576b83f9e43e37684a295bf0109b6639fb2b4d59",
+  "examples": [
+    "帮我给移动端 App 上线前拉一份 Checklist，把版本/配置差异、依赖、容量、权限、监控告警和回滚点都列上，并标好负责人和结论。",
+    "检查项有一项没过、负责人也没确认，这种情况能不能直接上线？临时豁免需要走什么审批记录？",
+    "Release window 到了，帮我按移动端 App 上线检查清单复核一遍再发布，发完再扫一次核心链路并留档检查记录。",
+    "提缺陷时别只写“有问题”，帮我按环境、前置条件、复现步骤、实际结果和预期结果把缺陷描述补全。",
+    "上线后这份上线检查清单要留作变更证据吗？线上出现异常时，按回滚点恢复的步骤该怎么记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:551782d4182328fa95c4e89db0eb20b4fb27f1c3d5fd58ffebedb9082ba07b22",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:05.523Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:129"
+      ]
+    },
+    "warning": null
+  }
+}

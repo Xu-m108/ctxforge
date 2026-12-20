@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-prd-troubleshooting-guide",
+  "bodyHash": "sha256:0a9324b50deaf3aa39c18822fbac57822480b2fe6a50fa6921cf5b4372950953",
+  "examples": [
+    "PRD 对应的功能上线后报错了，先收集故障现象、错误码、发生时间和影响范围。",
+    "最近改过需求，受影响用户和系统有哪些？先别急着重启，保留现场证据。",
+    "按症状到可能原因列排查假设，监控、日志、链路和配置差异都要看吗？",
+    "定位到根因了，做最小化修复还是隔离？需要降级的话按预案记录时间线。",
+    "核心指标恢复后观察一个监控周期，再输出故障记录、根因和改进项？",
+    "A feature from the PRD is failing; can you check dashboards, logs, and recent requirement changes before we roll back?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a45f7aa758e9496ce77311c48f3e5ec33f388e7183a9205b94b3b7dfd4c7d571",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:57.830Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

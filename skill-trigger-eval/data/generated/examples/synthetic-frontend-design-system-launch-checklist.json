@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-design-system-launch-checklist",
+  "bodyHash": "sha256:74b5b96c0ddd882acc385d72672add39cf0db1fd380b030da8530fc67e6c3d65",
+  "examples": [
+    "设计系统这版上线前，帮我列一份上线检查清单，重点核对版本配置差异、依赖和回滚点，行吗？",
+    "预发环境冒烟验证还没做完，核心指标和监控告警都正常吗？没通过是不是不能带风险上线？",
+    "无障碍上线前要检查哪些项？语义化标签、键盘焦点和对比度都要负责人确认，临时豁免要审批记录吗？",
+    "Draft design system go-live checklist with owners, rollback.",
+    "首屏性能和懒加载的构建产物在灰度环境怎么做冒烟检查？埋点参数能不能写敏感信息？",
+    "上线窗口内按清单复核发布后，核心链路和检查记录还要留哪些证据？异常时怎么按回滚点恢复？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5ee0b4ab5e3c27b9e749d02c28aa47ae5b1f26b7033f0eea06711ec4a09fbfed",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:43.834Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

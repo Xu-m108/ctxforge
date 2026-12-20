@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-internal-wiki-monitoring-alert-standard",
+  "bodyHash": "sha256:2c9b7a388931276bfacc12cca639b09a2b2844b4b624e7870bd33e201f314902",
+  "examples": [
+    "给内部知识库配监控告警前，应该先梳理哪些核心指标和日志字段？",
+    "内部知识库的告警阈值、持续时间和分级怎么设，抑制规则要怎么配？",
+    "告警规则配好了但没绑接收人和值班群，这种状态能直接上线吗？",
+    "怎么给关键告警补上告警说明、排查入口和升级路径？",
+    "告警配完怎么模拟触发，验证它真的可达、可读、能处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3d83d3e6ca84bfae87a0cb1e90e3179038eb1485950694c08c1da7f66d731b8a",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:11.093Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:130"
+      ]
+    },
+    "warning": null
+  }
+}

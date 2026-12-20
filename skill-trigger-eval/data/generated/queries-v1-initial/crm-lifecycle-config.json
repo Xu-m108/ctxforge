@@ -1,0 +1,37 @@
+{
+  "skillId": "crm-lifecycle-config",
+  "categoryName": "内部系统与流程",
+  "split": "test",
+  "bodyHash": "sha256:baf65580cbb60096bf59121d6cf97496285223d3b05daae221c0ec5f9b11acb1",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "改CRM客户生命周期状态前，得先备份旧配置并确认回退方式",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "把CRM里lead到qualified的状态流转规则先在测试环境配好，再评审上线",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:36.515Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

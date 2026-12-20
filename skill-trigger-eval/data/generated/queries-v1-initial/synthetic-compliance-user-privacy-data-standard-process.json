@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-compliance-user-privacy-data-standard-process",
+  "categoryName": "合规与安全",
+  "split": "test",
+  "bodyHash": "sha256:7f0694f83d53d82edd6d5b4a17eadf047dabd7907ba8beb92377c06e41420014",
+  "slotBType": "english",
+  "slotBLang": "en",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "怎么把涉及的个人信息和敏感数据列个清单，再标上风险等级？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "english",
+      "lang": "en",
+      "text": "What's the standard way to process user privacy data, including approvals, data masking, and audit logs?",
+      "spec": {
+        "type": "english",
+        "lang": "en",
+        "instruction": "B：一条自然的英文用户请求，用英文询问正文所描述的流程/做法（english，纯英文，8–30 个英文单词，不要出现中文）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:41.883Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "feature-flag-rollout",
+  "bodyHash": "sha256:bd170306e689ed5ab25873afac29aa15f8ce15874a205566708ad6e4d0ac83db",
+  "examples": [
+    "我们准备把一个新功能从内部用户开始逐步放量，具体每一步怎么安排、什么时候该暂停或回滚？",
+    "Canary deployment is going out this afternoon — what checks should I finish before pushing it to the release channel?",
+    "灰度期间如果核心指标掉了，我该按什么步骤恢复到上一个稳定版本，回滚后还要补哪些记录？",
+    "这次生产环境的开关变更窗口是晚上，我还没提交变更单，能直接发吗？回滚点要怎么提前确认？",
+    "帮我看下发布前还要核对哪些东西，比如依赖版本、环境配置差异和制品完整性这些。",
+    "发布后已经完成冒烟验证，但还需要通知相关方，另外制品和版本标签要怎么留档才可追溯？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fd9e99a0e47922580f93ffce43b87f08421ed1014938150d7c000a451e1165da",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:32.034Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

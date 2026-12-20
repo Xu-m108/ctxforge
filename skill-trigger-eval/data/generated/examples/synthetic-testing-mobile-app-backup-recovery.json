@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-mobile-app-backup-recovery",
+  "bodyHash": "sha256:782fd12d67a099ca1da8f94090f02df530f319ff5077a595aab10f087df3c77a",
+  "examples": [
+    "我们移动端 App 要做到 RPO/RTO 目标，备份的数据范围、保留周期和存储位置该怎么定？",
+    "移动端 App 的全量/增量备份任务要怎么配成功告警，配置后怎么验证告警能触发？",
+    "How do I run a restore drill in an isolated environment and check data consistency and recovery time?",
+    "移动端 App 的备份文件完整性校验多久做一次，怎么确认备份文件可读？",
+    "备份或恢复策略变更后，预案要更新哪些内容，需要通知哪些相关方？",
+    "恢复操作前怎么确认目标环境和覆盖范围，避免用旧备份覆盖生产新数据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7b09c332d531feeaa781faeeacfd8a83d5cb001fe6444b0a242d4f80613a26e3",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:06.137Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-membership-benefit-standard-process",
+  "bodyHash": "sha256:2ee9ef844286b9696cd9ac6c4ed591bce19c7a73d803e00eb66e5561cff8bbd3",
+  "examples": [
+    "执行会员权益方案标准流程前，怎么梳理输入输出、参与角色、当前状态和要处理的业务对象编号？",
+    "会员权益方案的关键操作前，前置校验和权限确认具体要检查什么才能继续？",
+    "会员权益方案遇到未定义状态时，能跳过前置校验直接操作吗，应该先找谁确认？",
+    "会员权益方案操作完成后，怎么核对输出结果和预期一致，并通知相关方归档操作记录？",
+    "会员权益方案的每一步操作结果和关键编号、时间、操作人该怎么留痕，保证可追溯？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:aece9dc99bb29c09e569d4af58c82f2e3dc822b93ac57cddde1cad6cf828ac36",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:53.281Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:128"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-architecture-diagram-troubleshooting-guide",
+  "bodyHash": "sha256:2aa33d335f216ff691be86feacb253551abd6231eed592fb674a3e500e85bb1b",
+  "examples": [
+    "线上架构图页面打不开了，帮我收集报错信息、发生时间和影响范围，再确认最近有没有变更。",
+    "监控里核心接口延迟飙高，能按症状到可能原因列出假设，逐项看日志、链路和配置差异吗？",
+    "定位到是缓存配置写错了，先做最小化修复还是直接回滚？记得把时间线记下来。",
+    "修复后核心指标恢复了，要观察一个完整监控周期再输出排查记录和 RCA 吗？",
+    "生产环境要执行降级操作，是不是得双人复核并记录每一步的时间点和结果？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d35914dc6b26c27040989b5d7eda9ba2b6c5bd0db45b6bf4e072f668a31e1edb",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:57.814Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:141"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-db-change-script-standard-process",
+  "bodyHash": "sha256:402cc5e49724bc337e5e469c5ed4cca63be472a65e35c307d956a3d01ea56fc0",
+  "examples": [
+    "我们下周要发布数据库变更脚本，帮我把标准操作流程的步骤列一下，从版本号确认到操作归档。",
+    "灰度批次发布数据库变更脚本时，canary 通道的制品签名和变更单要怎么核对？",
+    "数据库变更脚本执行到一半超时了，异常分支该怎么兜底，什么情况下要升级给负责人？",
+    "发布窗口外要改生产库的变更脚本，变更审批和回滚点确认得先做哪些？",
+    "数据库变更脚本发布完成后，操作记录归档到工单里要留哪些关键编号、时间和操作人？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4757c6e16faa76fc0f6637ee9072cca71c9ab1e1fb293663d80b632412f21905",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:22.512Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:121"
+      ]
+    },
+    "warning": null
+  }
+}

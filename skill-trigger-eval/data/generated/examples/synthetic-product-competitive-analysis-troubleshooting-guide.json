@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-competitive-analysis-troubleshooting-guide",
+  "bodyHash": "sha256:7f26689003b30bcabf6fdc66e8406ffaf90c109ec4ad6a5db5b6e8b2ed38105a",
+  "examples": [
+    "竞品分析系统出故障了，先帮我收集现象、报错信息、发生时间和影响范围，再确认最近变更。",
+    "竞品分析故障排查时怎么结合监控指标、日志、链路和配置差异列出假设并逐项验证？",
+    "竞品分析问题定位到根因后，最小化修复、隔离、回滚或降级该怎么选，时间线怎么记？",
+    "竞品分析故障恢复后要观察多久，排查记录、根因和改进项分别怎么写？",
+    "生产环境排查竞品分析故障时，哪些高风险操作需要双人复核，每步时间和结果怎么留？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2b4954bedcc1d2a04fb7553c2cefd89ce062bd9f5da78731f5b8c21c5bab8282",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:41.129Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:146"
+      ]
+    },
+    "warning": null
+  }
+}

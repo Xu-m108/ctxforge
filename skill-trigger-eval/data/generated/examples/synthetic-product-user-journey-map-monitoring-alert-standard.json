@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-user-journey-map-monitoring-alert-standard",
+  "bodyHash": "sha256:2b03979be668fac14f1b050c0692e5d0607c3b84e29a6a1dda83068987d040fc",
+  "examples": [
+    "给用户旅程地图配置监控告警时，需要梳理哪些核心指标和日志字段？",
+    "用户旅程地图的成功率、延迟、饱和度和业务量，监控看板的告警阈值和持续时间怎么设比较合理？",
+    "告警的接收人、值班群和升级路径怎么绑定？排查手册链接要补在哪里？",
+    "怎么通过模拟触发验证告警可达、可读、可处理，再根据误报漏报调整抑制规则？",
+    "Our journey map alerts lack a receiver and runbook link—can we launch, and how do we set escalation paths?",
+    "用户旅程地图的需求发生变更时，原因、影响范围和决策人应该记在哪里，避免验收口径不一致？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0cc0bf517cc64f1cc0d6819446a9af88aa01560f5098963ef52c37ce2e365472",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.444Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

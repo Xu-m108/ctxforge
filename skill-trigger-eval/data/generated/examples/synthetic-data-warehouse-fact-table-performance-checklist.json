@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-warehouse-fact-table-performance-checklist",
+  "bodyHash": "sha256:f97fa06942969ae7d43e9f3590c220adc0a9bdb9eb9d826370b6c7cd1cb7d0c9",
+  "examples": [
+    "请先明确数仓事实表的性能目标、延迟P95/P99和吞吐基准，并采集优化前基线与压测数据。",
+    "数仓事实表慢查询多，帮我用监控、火焰图和链路追踪定位瓶颈，再按收益/成本排优化项。",
+    "数仓事实表优化改完后，帮我做回归压测，确认延迟和吞吐改善，且正确性和稳定性不下降。",
+    "数仓事实表优化上线前，帮我整理优化前后对比、容量结论和遗留风险，并安排上线后观察核心指标。",
+    "数仓事实表还没基线和压测数据，先帮我定位瓶颈再改配置，别直接上线。",
+    "Fact table metric changed: update dictionary, notify teams."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:bcde42fffc56b13206fb1504391a89b4c78420caf2227e5f530a997ecfba0fdd",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:26.189Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

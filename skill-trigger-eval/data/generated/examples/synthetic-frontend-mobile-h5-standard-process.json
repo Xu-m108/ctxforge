@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-mobile-h5-standard-process",
+  "bodyHash": "sha256:e482522d504bd3bbafe7578d24e353c046f40c6543f6d4cbd9a8ad0432ce2518",
+  "examples": [
+    "移动端 H5 标准操作流程开始前，前置校验要确认哪些输入输出、参与角色和操作权限？",
+    "移动端 H5 首屏性能不达标，懒加载、构建产物和 i18n 埋点接入要按什么标准逐步检查？",
+    "这个 H5 页面无障碍 a11y 要逐项检查语义化标签、键盘焦点和对比度吗，怎么做才不漏项？",
+    "组件里 Props/State 和副作用处理出现重复提交或权限不足时，异常分支该怎么兜底并升级给负责人？",
+    "移动端 H5 完成后，操作记录和关键编号、时间、操作人怎么归档到工单里留痕？",
+    "For mobile H5, how do I keep API auth server-side and sensitive data out of logs and tracking?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f8b885f1d7bc2d58fa6c046d7f1dc69cc987891a3c638d8ae464451e7efb1dd2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:24.308Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-tech-design-doc-performance-checklist",
+  "bodyHash": "sha256:af9f056ad4c06d7de7f0cff58e622eaa3f7c16d04d6258c4f547a29ba5f6d154",
+  "examples": [
+    "优化前先帮我采集延迟 P95/P99、吞吐和错误率的基线数据。",
+    "用火焰图和慢查询定位一下瓶颈，再按收益成本给优化项排个序。",
+    "We improved cache hit rate, now run a regression load test to confirm throughput and latency gains.",
+    "这次性能优化没做压测基线，能直接上线吗？",
+    "优化完成后帮我整理优化前后对比、容量评估结论和遗留风险。",
+    "缓存命中率上去了但核心链路正确性会不会受影响，需要回归哪些指标？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:826b94a8b63bdfca4d8a7bf72e14a52d54fbee37931a89b3115cec99e0e1c756",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:47.679Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

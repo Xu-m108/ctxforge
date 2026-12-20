@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-cloud-bucket-backup-recovery",
+  "bodyHash": "sha256:505a3e71a7c26c44a7485050fcb4a4a850861a605a0fc6e96a6cee191ec0f065",
+  "examples": [
+    "云存储桶全量/增量备份的RPO/RTO和保留周期怎么定？",
+    "How to set backup alerts and integrity checks for cloud storage buckets?",
+    "恢复演练在隔离环境怎么做耗时和一致性校验记录？",
+    "备份策略变更后要通知谁，预案和演练问题项怎么归档？",
+    "生产数据复制到测试环境前，脱敏审批和最小权限怎么留痕？",
+    "What encryption and access permissions should we confirm before bucket backups?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:edbebdbeee3c64b56eefcf04738660411d8bc7f794c31fe2a72aa8f1936af2f6",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:00.633Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

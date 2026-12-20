@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-log-platform-standard-process",
+  "bodyHash": "sha256:c9fd6d74cce8eb70aae4f081e055d758b0f1735d7a67903a56214fcdc3e82f61",
+  "examples": [
+    "我要在日志平台做一次变更，变更窗口和前置校验该怎么确认，做完还要留哪些操作痕迹？",
+    "日志检索时告警阈值和监控指标不一致，这算异常分支吗？我该先暂停还是升级给值班负责人？",
+    "容量和副本要调整，按变更操作规范需要哪些备份恢复和回滚方案？",
+    "值班交接时发现SLO没达标，根因分析还没结论，操作记录应该归档到工单还是哪里？",
+    "演练里遇到权限不足导致日志平台操作超时，异常分支的兜底步骤和升级路径是什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:85efe7097eb1f46a2f9b8ea2802d427d5d6effc6f659d48a18402d076892b281",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:03.062Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:126"
+      ]
+    },
+    "warning": null
+  }
+}

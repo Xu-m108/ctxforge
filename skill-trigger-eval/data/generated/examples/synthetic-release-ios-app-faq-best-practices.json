@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-ios-app-faq-best-practices",
+  "bodyHash": "sha256:1027ed44606a19bad6cf0cca4008d90bdd9546abaa2e5d9eb1088175bde927f0",
+  "examples": [
+    "帮我把 iOS 应用常见问题按使用场景分类整理成 FAQ，每个问题都要有原因说明、推荐做法和可执行的检查步骤。",
+    "stable 和 canary 两个发布通道的灰度批次怎么划分？发布前要准备哪些变更单和回滚点？",
+    "iOS 应用要发新版本了，怎么核对 major.minor.patch 版本号和制品签名是否都符合规范？",
+    "FAQ 里有些问答已经过期，怎么标注更新时间、维护人，并把过期条目下架？",
+    "如果要在发布窗口外改生产环境，变更审批和回滚预案模板该怎么走才合规？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4adbd7698f7c98f0df718a689f5029a44bd8892969ed408c63138b053f3680e1",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:11.833Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:156"
+      ]
+    },
+    "warning": null
+  }
+}

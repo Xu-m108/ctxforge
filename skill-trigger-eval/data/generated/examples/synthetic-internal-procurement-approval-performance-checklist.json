@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-procurement-approval-performance-checklist",
+  "bodyHash": "sha256:73b77e322eb9430ada35296b0edabf299a82a91bea533cdb49f6e3a08515fb19",
+  "examples": [
+    "采购审批页面响应慢，优化前要采集哪些基线和P95、P99延迟指标？",
+    "帮我用火焰图和慢查询定位采购审批的瓶颈，再按收益成本排序优化项。",
+    "改了采购审批的缓存后，回归压测要确认吞吐提升且功能没退化吗？",
+    "采购审批性能优化记录里，优化前后对比和容量结论该怎么写？",
+    "Can we skip baseline load testing and push the procurement approval optimization straight to production?",
+    "采购审批的缓存命中率偏低，先调配置还是先压测？上线后要看哪些核心指标？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:48ba54047396a74b9f97c0c58f053f097ac70317604db27798e17515ed49a12f",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:23.583Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

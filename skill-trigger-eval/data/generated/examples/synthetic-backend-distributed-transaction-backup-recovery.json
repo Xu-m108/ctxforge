@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-backend-distributed-transaction-backup-recovery",
+  "bodyHash": "sha256:a37579e86e60419554ca82fd7e77a18729708974fd7fccb1bdc8cbbd80be8943",
+  "examples": [
+    "我们刚定分布式事务的备份与恢复策略，RPO/RTO 目标、保留周期和备份存储位置要一起确认哪些点？",
+    "怎么给分布式事务的全量/增量备份任务配成功告警，并定期校验备份文件完整性？",
+    "帮我在隔离环境按步骤演练一次分布式事务数据恢复，记录恢复耗时和数据一致性校验结果。",
+    "备份或恢复策略变更后，应急预案要更新哪些内容、通知哪些相关方，演练问题项怎么归档跟踪？",
+    "Before restoring a distributed transaction backup, what should I check to avoid overwriting newer production data?",
+    "分布式事务相关接口新增字段时怎么保持向后兼容？破坏性变更要走怎样的版本升级和迁移计划？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2a402bddbf8da666e49a9abbb5d45743eaf2163bf970d01c27538163b7e8957b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:27.080Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

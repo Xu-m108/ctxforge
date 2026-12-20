@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-i18n-copy-standard-process",
+  "bodyHash": "sha256:dec8e2a40016708f4b3c6c0263ae444052ea94abfcee330491b257eaf6f21300",
+  "examples": [
+    "我们这次国际化文案要新增语言包，按标准操作流程先做哪些前置校验，i18n 的 key 和埋点参数怎么核对？",
+    "前端组件里那个 Props/State 的副作用，帮我按规范梳理无障碍的键盘焦点、语义化标签和对比度检查项",
+    "提交流程时碰到重复提交、超时和权限不足这些异常分支，兜底步骤怎么走，什么时候升级给负责人？",
+    "首屏性能这块懒加载和构建产物刚检查完，i18n 文案和埋点参数里别写敏感信息，归档记录要留哪些关键编号？",
+    "国际化文案流程跑完后要核对输出结果并通知相关方，工单里的操作留痕得写清操作人、时间和哪些编号？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:367f400d7bf66e3129bfd56781c73733664ec757e602156310049ed99397de76",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:45.808Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:131"
+      ]
+    },
+    "warning": null
+  }
+}

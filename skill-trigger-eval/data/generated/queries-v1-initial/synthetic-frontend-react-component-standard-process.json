@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-frontend-react-component-standard-process",
+  "categoryName": "前端与规范",
+  "split": "dev",
+  "bodyHash": "sha256:0667da07da397266626fd2c618b70982432182b377ac8513f235b627d7b3794d",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "帮我把这个React组件的加载、空态、错误和禁用状态都理清楚，交互和视觉也要对一遍。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "React组件里国际化文案和降级展示要怎么处理？键盘焦点顺序和对比度也要一起检查。旺",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:45.019Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

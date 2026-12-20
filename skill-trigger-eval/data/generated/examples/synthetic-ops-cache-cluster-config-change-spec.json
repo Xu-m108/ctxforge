@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-cache-cluster-config-change-spec",
+  "bodyHash": "sha256:305cca5853908373eabd543411da5cf50105e8e91d00831ca0fb0ef537a76be9",
+  "examples": [
+    "改缓存集群配置前，怎么记录当前配置基线、字段含义、依赖方和变更原因，并备份旧配置？",
+    "缓存集群配置要在测试或预发环境验证哪些内容？正常路径、异常分支、权限边界和兼容性都要测吗？",
+    "提交缓存集群配置变更评审时，差异对比、影响范围、回退步骤和生效时间要附哪些材料？",
+    "变更窗口内小步保存缓存集群配置并观察生效情况，如果异常怎么按回退步骤恢复并更新配置台账？",
+    "Before changing a shared cache cluster setting, how do I check downstream dependencies and roll back if it breaks?",
+    "生产缓存集群改配置不备份旧值行不行？生效后要先核对哪些关键业务流才能批量推送？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:05300cf044486dd83511cb79839c896332925437be38ba642c8306410a7c5841",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:26.174Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-prod-database-access-request",
+  "bodyHash": "sha256:bb9450281289f16ff71f4a494863d499ed1d9cb64d500e51feff3164278817aa",
+  "examples": [
+    "我要给生产数据库申请临时查询权限，工单里权限范围、审批人和到期时间该怎么填才符合最小权限原则？",
+    "生产数据库权限批下来后，怎么验证权限可用并记录工单号？到期前续期和不到期回收分别怎么走？",
+    "同事离职了，他的生产数据库账号权限要马上回收，怎么确认相关令牌、密钥和访问入口都同步失效？",
+    "生产数据库权限工单卡在审批环节，我应该找值班负责人还是按升级路径处理？",
+    "生产库要做破坏性变更，申请权限时除了备份和回滚方案，还需要在工单里写清哪些影响范围和通知对象？",
+    "Prod DB access: how to fill scope, approver, expiry?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:49e0f9a0cb6d6e058939bfec9788cb626ad06a403d201d7accce922714cb9031",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:57.844Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

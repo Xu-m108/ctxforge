@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-helm-chart-review-acceptance-spec",
+  "bodyHash": "sha256:3fa091c5923c26f3b8e4043194b7edc700a82b794f02a6f1665a27b391210f9d",
+  "examples": [
+    "帮我把这次 Helm Chart 评审要准备的材料列全：目标、范围、方案、检查项、测试证据和风险说明都别漏。",
+    "评审 Helm Chart 发布前，semver 版本标签和预发布标签具体怎么核对？制品签名要检查哪些项？",
+    "灰度批次和回滚点还没定，这次 Helm Chart 发布窗口内能不能直接推上去？",
+    "上周 Helm Chart 评审的待办还没闭环，帮我整理每条结论、负责人和截止时间，方便复核签字。",
+    "这次评审涉及生产环境变更，变更单提前审批和发布通道 stable/canary 的确认顺序应该怎么安排？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a7c86ab5089a45e9874053f69476b252280972c0f97f092e8e48bbfb7df4ff1c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:27.064Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:129"
+      ]
+    },
+    "warning": null
+  }
+}

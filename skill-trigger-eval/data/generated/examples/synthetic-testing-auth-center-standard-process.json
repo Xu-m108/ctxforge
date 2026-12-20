@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-testing-auth-center-standard-process",
+  "bodyHash": "sha256:11152f9ce534203cd9330700e0a7607a99fe3908554255bc7813be927f868521",
+  "examples": [
+    "在权限中心走标准操作流程时碰到权限不足或数据不一致，异常分支该怎么兜底、找谁升级？",
+    "帮我按缺陷分级与提交规范提一个权限中心的缺陷，写清环境、前置条件和复现步骤。",
+    "这次权限中心改动的测试范围、验收标准和测试数据，我该按什么要求确认？",
+    "冒烟测试和回归测试跑完了，帮我按测试报告模板整理一下测试结果和优先级。",
+    "帮我把权限中心这次要处理的输入、输出、参与角色和编号先梳理清楚。",
+    "权限中心这次冒烟测试和回归测试的用例优先级、断言和预期结果怎么安排？",
+    "权限中心操作时碰上超时、重复提交或权限不足，兜底步骤和升级路径是什么？",
+    "Please confirm permission center SOP pre-validation and permission checks first."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5f0e143bb4aa0f1f3a3b6ec98fe174dd292d5744e15a4f07eff67db51ade5ed4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:58.902Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:144"
+      ]
+    },
+    "warning": null
+  }
+}

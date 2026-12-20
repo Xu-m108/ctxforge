@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-payment-logs-backup-recovery",
+  "bodyHash": "sha256:b2d6012b3b00aa943b629695a7a3a1744d584e7db1d24848b61261a34bb16a8e",
+  "examples": [
+    "全量/增量备份任务要配成功告警，备份文件完整性校验怎么做？",
+    "支付交易日志恢复演练在隔离环境要记录哪些内容，恢复耗时和数据一致性怎么校验？",
+    "恢复前怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？",
+    "测试环境要用生产支付交易日志，脱敏、审批和最小权限怎么处理？",
+    "What RPO/RTO and encryption checks for payment log backups?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1c1b3e8adae1b07278127e03ee43d3e3456b9d92c902b1aba90057b1a6505621",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:43.552Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

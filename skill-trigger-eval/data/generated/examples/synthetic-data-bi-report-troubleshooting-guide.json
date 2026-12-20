@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-bi-report-troubleshooting-guide",
+  "bodyHash": "sha256:ca174bf003235aa868ec1c5d0b587de84a2890565c7de9a351e174c954b0ef71",
+  "examples": [
+    "BI 报表突然取数不对，报错码也出来了，帮我按故障现象和影响范围先理一下排查思路。",
+    "昨晚指标口径改过，今天同名指标数和下游对不上，是不是该同步指标字典并通知下游？",
+    "Can you walk me through RCA for this BI report failure, with timeline and minimal fix to isolate it?",
+    "数据质量校验任务失败了，调度重跑之前要不要先确认分区和事实表血缘，别把现场清了？",
+    "生产环境要回滚这次补数变更，需要双人复核吗，时间线和回滚步骤怎么记？",
+    "监控指标恢复了但还没观察满一个监控周期，故障排查记录和后续改进项该怎么写？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1816d3474cca0c1771ec9858f1d8f1a8f1ce156c9fb5af24484ee959bb895895",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:32.942Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-cloud-bucket-faq-best-practices",
+  "bodyHash": "sha256:02f524dd0d673db8594c19a96dee3565e84dc7633aa33de5199acbe0dd8957fd",
+  "examples": [
+    "帮我整理云存储桶最常见的提问和报错，按场景分类，并标出容易踩坑的做法。",
+    "针对云存储桶权限配置的问题，帮我写原因说明、推荐做法、示例和可执行的检查步骤。",
+    "给云存储桶做一份最佳实践清单，把权限、安全、性能的注意事项和排障手册链接补上。",
+    "云存储桶的合规与安全这块，least privilege、数据分级和审计日志要怎么写进常见问题？",
+    "云存储桶的常见问题需要定期校对版本和链接，维护人、更新时间和过期问答该怎么标注和下线？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6169461f4aa9839a441a616ccd50f18a27bcd49f2c869af8f3408d30c2899742",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:09.711Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:134"
+      ]
+    },
+    "warning": null
+  }
+}

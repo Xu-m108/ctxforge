@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-docker-image-troubleshooting-guide",
+  "bodyHash": "sha256:aa71f784a4d200964cb2dd08f5f26094b5372f3268569d6005d5ab19a417d8a4",
+  "examples": [
+    "发布窗口外要发布 Docker 镜像，变更审批和回滚点提前怎么准备？",
+    "canary 通道的镜像报错了，按故障排查手册怎么从监控和日志列出排查假设？",
+    "Docker image failed in canary; what does the troubleshooting playbook say to check first?",
+    "排查生产环境 Docker 镜像问题时，哪些高风险操作要双人复核并记录时间线？",
+    "镜像故障恢复后要输出故障排查记录、根因和改进项，RCA 和复盘怎么写？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a39bf6fd036a82f6fae280a25c4ed4741a7c8978914ff33158c4a35bb41ac184",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:04.742Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

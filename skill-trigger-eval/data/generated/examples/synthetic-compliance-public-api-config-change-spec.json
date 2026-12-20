@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-public-api-config-change-spec",
+  "bodyHash": "sha256:d1ad6281b07f640f1e831dd15ba8429ff94413ae926f59600f61089b568410ac",
+  "examples": [
+    "我要改对外 API 的生产配置，先帮我列一下配置基线记录、旧配置备份和依赖方确认要怎么做？",
+    "对外 API 配置变更提交评审前，差异对比、影响范围和回退步骤应该准备哪些内容？",
+    "How should I validate an external API config change in staging, including permission boundaries and compatibility?",
+    "对外 API 配置在变更窗口小步保存后，怎么观察生效情况，异常时按回退步骤恢复并更新配置台账？",
+    "共享配置项变更前，怎么确认下游依赖，避免未验证就批量推送影响关键业务流？",
+    "把生产数据复制到测试环境做对外 API 配置验证前，脱敏和审批要按什么要求走？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:384210a10c5b128d2f4d19cbe16ebd2f8e8871f9907f9207516a04f169274cfa",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:07.714Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-compliance-vendor-contract-launch-checklist",
+  "bodyHash": "sha256:3e316079c1b30655da573a1ee40c8c40ce24f8d90a17f5f9a0a21dc95b482d84",
+  "examples": [
+    "供应商合同上线前，预发或灰度环境的冒烟验证要确认核心指标、日志和监控告警哪些点？",
+    "供应商合同上线检查项有未通过的，能不能先发布再补整改？临时豁免要留什么审批记录？",
+    "供应商合同上线窗口内按Checklist复核后发布，完成后要留存哪些检查记录作为变更证据？",
+    "请按数据分级、脱敏、加密与审计日志要求，确认供应商合同上线时生产数据能不能复制到测试环境。",
+    "Confirm supplier contract go-live checklist rollback point."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1d5b4835b0ce3487e943835d811fe662e0384507a540417c9d55acb0582df48b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:20.548Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

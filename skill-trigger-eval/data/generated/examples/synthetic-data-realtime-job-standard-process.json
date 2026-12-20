@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-data-realtime-job-standard-process",
+  "bodyHash": "sha256:ca3017c9324303feefc6f5892bb0a789ada83ff6243e6acba80223aae1dc5d48",
+  "examples": [
+    "实时计算任务上线前，帮我把前置校验和权限确认按标准操作流程过一遍，并记录关键编号和操作人。",
+    "任务调度重跑时遇到重复提交，按异常分支该怎么处理，什么情况下要暂停并升级给负责人？",
+    "数据平台里事实表、维度表的分区和数据血缘要怎么记，才能保证操作留痕、结果可追溯？",
+    "冷热分层和权限分级按什么检查项设置，补数流程里哪些步骤必须先做数据质量校验？",
+    "实时计算任务前置校验时，数据质量校验和权限确认要逐项检查哪些内容？",
+    "遇到任务调度超时、重复提交或数据不一致，异常分支和升级路径怎么处理？",
+    "核对事实表、维度表的分区、数据血缘和冷热分层权限分级时要注意什么？",
+    "Please list checks before rerunning a data platform task"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ac58d8f3491ec48823621770f5e5c89ce6f136a45fec07e6f4dd7422d29d9b79",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:26.341Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "length:147",
+        "copied_from_body",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-static-site-backup-recovery",
+  "bodyHash": "sha256:86584f1f84b5a4308c3ff38d0b955d9c45250509e81f8c9007b316f921f80e57",
+  "examples": [
+    "我们前端静态站点的数据备份策略里，RPO/RTO 和保留周期一般怎么定比较合适？",
+    "How do I configure full and incremental backups for the frontend static site and set up success alerts?",
+    "恢复演练是不是得在隔离环境做？备份完整性校验和失败处理记录要包含哪些内容？",
+    "备份策略变更后要更新预案并通知相关方，变更单和演练结果归档具体怎么走？",
+    "恢复前怎么确认目标环境和覆盖范围，避免用旧备份覆盖生产新数据？",
+    "前端静态站点在发布窗口外改备份相关配置，需要提前准备哪些变更审批和回滚点确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8c031080d9ff9e4dcba4a5d384029598348de9aa10470a609ee720b806411ee3",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:22.315Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

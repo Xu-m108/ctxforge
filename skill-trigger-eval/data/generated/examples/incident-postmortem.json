@@ -1,0 +1,24 @@
+{
+  "skillId": "incident-postmortem",
+  "bodyHash": "sha256:ef254402d98a489af3057a35e6d07bde8abd8b3d5d9a5a2a5f562ab12ac84ed9",
+  "examples": [
+    "帮我按团队复盘规范整理这次线上事故的报告，要有时间线、根因分析和改进项跟踪。",
+    "告警恢复了，能直接关事件吗？还要确认哪些业务指标、通知谁并观察多久？",
+    "生产变更前我要检查哪些容量、副本、备份和权限？哪些步骤必须双人复核并记录时间线？",
+    "On-call 交接时，怎么把故障时间线、处置记录和未关闭的改进项交接清楚？",
+    "What should I check before rolling back a production change when key metrics look abnormal during the change window?",
+    "复盘报告里的改进项怎么跟踪到关闭？需要留存哪些操作记录和证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:cdd6fe21e778ec4a9cd8125064e8518e8195c14ebe870b6e4961ad4936bbfc40",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:21.490Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

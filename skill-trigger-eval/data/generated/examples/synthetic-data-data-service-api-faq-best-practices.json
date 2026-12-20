@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-service-api-faq-best-practices",
+  "bodyHash": "sha256:ec77fc223c33176c9812208b1afb1ab6b1d0d170f8ce67d08c09508a3d1d63fe",
+  "examples": [
+    "数据服务 API 的 FAQ 按场景分类整理时，报错和踩坑点该怎么归类才方便后续维护？",
+    "帮我给每条数据服务 API 常见问题补上原因说明、推荐做法和可执行检查步骤，并标注不适用场景。",
+    "整理数据服务 API 最佳实践清单时，权限分级、安全、性能、冷热分层和数据质量校验怎么写才不漏项？",
+    "数据平台里数据服务 API 的过期问答怎么定期淘汰，维护人和更新时间要怎么标注？",
+    "How do I update the data service API FAQ after metric definition changes and notify downstream?",
+    "帮我把数据服务 API 里数据血缘、分区和任务调度重跑相关的排查步骤补进 FAQ，并链接到排障手册。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e01d61f8d5d0525ee16939af2054c44538ce25a00c6b423a1494c434a18e22db",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:04.616Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-message-queue-faq-best-practices",
+  "bodyHash": "sha256:1ca3f2f30bb2ccca188e513fd3900c39d694b421483c3fa834dd84caa76588bf",
+  "examples": [
+    "帮我整理一份消息队列的常见问题与最佳实践清单，按场景分类并标出适用和不适用场景。",
+    "Any message queue timeout, retry, and idempotency pitfalls?",
+    "消息队列接口新增字段时，接口契约和错误码怎么保持版本兼容？破坏性变更的迁移计划怎么写？",
+    "帮我把消息队列相关的权限、安全和性能注意事项补进最佳实践清单，并链接到排障手册。",
+    "消息队列的事务一致性和链路追踪这块有哪些易错点和反例？帮我按场景整理。",
+    "消息队列的限流降级和熔断怎么做？帮我补上容量评估和检查项。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9269528d3da7898b1a6478875614c27404855b9f15ef12bfe490d28dd079d4c1",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:18.876Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

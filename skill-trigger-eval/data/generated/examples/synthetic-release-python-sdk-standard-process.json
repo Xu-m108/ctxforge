@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-python-sdk-standard-process",
+  "bodyHash": "sha256:0c49e224e6a6ba8f21abc6e7a12dbe7cf0167f10dbb978bd0bf36b3bc234926a",
+  "examples": [
+    "我要给Python SDK发新版本，语义化版本号怎么定？制品库和stable/canary通道怎么选？",
+    "Python SDK release timeout: what fallback and escalation steps should I use?",
+    "灰度批次发布Python SDK时，回滚点怎么设？制品签名要检查吗？",
+    "操作Python SDK发布时遇到重复提交或权限不足，按兜底步骤该怎么处理？",
+    "Python SDK发布完成后，核对结果和归档工单要记录哪些关键编号、时间和操作人？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:cc3f8cdc231512daaddf7511550cfcffdd608df52ce3fa83873823e5e752af7e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:28.505Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

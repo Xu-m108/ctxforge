@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-scheduled-job-config-change-spec",
+  "bodyHash": "sha256:76e8e203ad07e2742e915ff6b052eade2787c7cb3ca3e3917ac2e7a0b5dff2a8",
+  "examples": [
+    "我们有个定时任务要改配置，能帮我按配置变更规范整理当前配置基线和旧配置快照备份记录吗？",
+    "定时任务配置变更前，怎么核对字段含义和下游依赖方，避免影响共享配置项？",
+    "Draft a scheduled-job config change review with diff, impact, rollback steps, and effective time.",
+    "定时任务配置在预发环境验证时，要不要检查正常路径、异常分支和权限边界？",
+    "配置灰度生效后怎么核对关键业务流、更新配置台账，异常时按回退步骤恢复？",
+    "新增定时任务配置字段时，怎么保证接口契约和向后兼容，破坏性变更要不要走版本升级和迁移计划？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f6aa50b93b376c6768824ac28b1212ec6a8e90061d3e30ba8c869d3587146405",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:20.392Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

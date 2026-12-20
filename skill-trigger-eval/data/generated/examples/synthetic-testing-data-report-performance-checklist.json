@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-data-report-performance-checklist",
+  "bodyHash": "sha256:84eb9c1bb0d7e5886b9adadc78ae539762f2deadbfb1f1a79363c4a8f8dc06ad",
+  "examples": [
+    "帮我给这份数据报表做性能优化，先定延迟 P95/P99、吞吐和资源占用的基线指标，再采优化前基线数据。",
+    "数据报表优化前是不是要先做一轮压测拿基线？没基线和压测数据就改配置，我有点不放心，帮我理下步骤。",
+    "用火焰图和慢查询定位到报表瓶颈后，怎么按收益/成本给优化项排序，再安排回归压测？",
+    "数据报表优化上线后，优化前后对比、容量结论和遗留风险要记录哪些内容？核心指标还要持续看多久？",
+    "回归核心链路时吞吐提升了但错误率有波动，这种情况算优化达标吗，缺陷和遗留风险该怎么记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e477aa6308c0eb1e1e874b164740cfa19cd80265ecaf5d10caa9d41b3deca561",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:35.249Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:145"
+      ]
+    },
+    "warning": null
+  }
+}

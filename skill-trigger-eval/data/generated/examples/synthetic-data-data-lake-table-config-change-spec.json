@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-lake-table-config-change-spec",
+  "bodyHash": "sha256:f06b548ab08ff3983e9d1f8581efc38749c541a1ef22a11a35bfde3b72da3659",
+  "examples": [
+    "我要改一张数据湖事实表的分区字段配置，改之前需要记录哪些基线、依赖方和旧值备份？",
+    "维度表的共享配置项要调整，怎么确认下游依赖并做差异对比后再提交变更评审？",
+    "Draft a data lake table change review with impact scope, rollback steps, and effective time?",
+    "预发环境验证数据湖表配置时，正常路径、异常分支和权限边界分别要测哪些点？",
+    "指标口径变更后，指标字典和下游通知要怎么同步更新，避免同名指标有多种计算方式？",
+    "变更窗口里灰度生效后，怎么小步保存观察关键业务流，异常时按回退步骤恢复并更新配置台账？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2e4ef9ab6bb7d5b90d3664515447a68ccb286fbb2e0c38460af32553d3c40e8e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:58.738Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

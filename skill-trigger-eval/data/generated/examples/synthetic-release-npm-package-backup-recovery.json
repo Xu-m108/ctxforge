@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-npm-package-backup-recovery",
+  "bodyHash": "sha256:c8b74387125fb2c6c8643cd092f9bc4e777f2967603130228762dbc65fada9dd",
+  "examples": [
+    "我们准备给 npm 组件包做数据备份，RPO/RTO 和保留周期该怎么定？",
+    "npm 组件包的全量/增量备份任务怎么配成功告警并定期校验完整性？",
+    "在隔离环境演练一次 npm 组件包恢复，记录恢复耗时和数据一致性校验结果。",
+    "How to set npm package backup encryption and access control?",
+    "备份策略变更后，npm 组件包的恢复预案怎么更新并通知相关方？",
+    "发布窗口外修改 npm 组件包备份配置，变更单和回滚点要怎么确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:748a41b78c826b04e7e8722131b802c9624834883b6ad3e57f7bc59dc9d47711",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:06.684Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

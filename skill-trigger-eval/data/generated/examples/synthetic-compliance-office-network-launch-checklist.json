@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-compliance-office-network-launch-checklist",
+  "bodyHash": "sha256:fc215fadb84f90d6457037da1c503293b93c2d54e6e0535548389360dda42126",
+  "examples": [
+    "办公网络在预发或灰度环境做冒烟验证时，要确认哪些核心指标、日志和告警才算通过？",
+    "办公网络上线检查项没全部通过但上线窗口快到了，临时豁免要谁审批、怎么留审批记录？",
+    "办公网络上线完成后，检查清单作为变更证据要留存什么，异常时怎么按回滚点恢复？",
+    "生产数据要复制到测试环境做办公网络上线验证，明文复制行不行，确需使用要做哪些脱敏和审批？",
+    "办公网络上线前，版本/配置差异、依赖和容量这些检查项怎么标负责人和结论，未通过项怎么做整改跟踪？",
+    "预发或灰度环境做冒烟验证时，核心指标、日志和告警都正常，回滚点也要提前确认吗？",
+    "Office network go-live: least privilege and audit logs?",
+    "上线时想临时豁免某个检查项，需要谁审批、审批留痕怎么留？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5aafabd530170996d97b1ffe3bd51e50da70ae6fd23846ff75d5b6251611b977",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:50.533Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:146",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

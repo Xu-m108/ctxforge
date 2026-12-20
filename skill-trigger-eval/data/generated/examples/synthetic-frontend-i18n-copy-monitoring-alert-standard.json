@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-i18n-copy-monitoring-alert-standard",
+  "bodyHash": "sha256:913f9c8505b475e9f79e8d5f68016476ce810047631f35255f6be4c15766145f",
+  "examples": [
+    "我们新上线的国际化文案埋点，成功率、延迟、饱和度和业务量这几个核心指标该怎么配看板和告警规则？",
+    "国际化文案的告警阈值和持续时间怎么按基线定？误报太多的话，分级和抑制规则应该怎么调？",
+    "How do I set i18n alert receivers, on-call groups, and escalation paths?",
+    "告警上线前想模拟触发验证可达、可读、可处理，告警说明和排查手册链接应该怎么补？",
+    "首屏性能、懒加载、构建产物、i18n 埋点、无障碍（a11y）和对比度，国际化文案监控都要覆盖哪些？",
+    "国际化文案的前端埋点和日志里能放敏感信息吗？接口鉴权是不是必须在服务端完成？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5a0cb5c71b5f98ec8ec915e5f4abd074ac188ea85ef46619f0eaa9c3b172f7da",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:55.735Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

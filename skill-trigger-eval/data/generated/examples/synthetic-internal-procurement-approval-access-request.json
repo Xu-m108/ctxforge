@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-procurement-approval-access-request",
+  "bodyHash": "sha256:c8f757f56b7b34964a6e6d90facbaffc82ab0be1831a28668402c98dc318ff4a",
+  "examples": [
+    "我要申请采购审批的临时权限，工单里权限范围和有效期该怎么填？",
+    "采购审批权限申请提交后卡在负责人审批那一步，怎么跟踪进度？",
+    "临时权限快到期了，采购审批这边应该续期还是直接回收？",
+    "同事的采购审批权限回收后，怎么确认相关令牌和密钥都失效了？",
+    "Help me fill in the procurement approval permission ticket with approver and business reason.",
+    "采购审批的高权限能不能先借同事账号用一下，回头再补工单？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2346a8dd0f7d65633e62b6eec7cec084db130678a506c194978499edc9108015",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:23.582Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-internal-meeting-room-booking-monitoring-alert-standard",
+  "bodyHash": "sha256:73d38da80e230f9b9a7657a3dc5bb05cd515253447a4cef2aecfe19a35fccf14",
+  "examples": [
+    "会议室预定服务的成功率、延迟和业务量，分别该采哪些日志字段才能配看板？",
+    "给会议室预定告警设阈值时，持续时间和分级怎么定才能压住误报？",
+    "告警配好了但没绑值班群和升级路径，这种能直接上线吗？",
+    "How should I simulate a meeting-room booking alert to confirm it reaches the on-call group and includes a runbook link?",
+    "会议室预定告警说明里要写哪些排查入口，才能让接收人看懂并处理？",
+    "上线后发现会议室预定告警老是误报，阈值该按基线怎么复盘调整？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5ff03a2c4545d92d08b1144a72027baad88df44daa29deb1ac39e993781200be",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:35:30.653Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: "
+      ]
+    },
+    "warning": null
+  }
+}

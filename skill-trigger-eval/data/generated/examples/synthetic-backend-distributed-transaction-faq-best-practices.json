@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-distributed-transaction-faq-best-practices",
+  "bodyHash": "sha256:af10c485d7d5378b392c03179af9ab1f7bf0c3fbad3a1a526d34eb06b3e4e608",
+  "examples": [
+    "分布式事务常见问题的FAQ整理，应该怎么分场景归类并补充推荐做法？",
+    "给超时、重试、幂等和限流降级这几块补一份最佳实践清单和检查步骤。",
+    "REST/gRPC 接口契约要加字段，怎么保证向后兼容、不破坏现有调用方？",
+    "How should I document common distributed transaction pitfalls, with examples and scope notes?",
+    "分布式事务的易错点里要写清哪些场景不适用，再给出替代方案和反例。",
+    "消息队列和链路追踪相关的问题该多久校对一次，过期条目怎么标注维护人和下线？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7d7e8c480a0fa3f3e3cb626f332d63a3eaad4c2d35b0046e8f3963d50cca80b0",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:16.718Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

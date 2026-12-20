@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-design-system-access-request",
+  "bodyHash": "sha256:1889d937d7f9f4eaf72575f7f1775f4f8ccb519d735c19ec4d0e68d9225aa0cd",
+  "examples": [
+    "我要申请设计系统权限，提交前需要先明确目标浏览器、设计稿或交互规范与验收标准吗？申请人、权限范围和有效期又该怎么定？",
+    "在权限平台提交设计系统权限工单时，系统名称、权限级别、审批人和业务理由这几栏具体该怎么填？",
+    "设计系统权限审批通过后怎么按指引完成授权和账号配置？不共用账号的前提下要开哪些安全选项？",
+    "设计系统权限快到期了，应该续期还是直接回收？回收后怎么确认相关令牌和密钥都同步失效？",
+    "临时申请设计系统权限要不要写明到期时间？能不能先借用同事账号顶一下？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:eb325ba7b18d5bb59088c7487bcfb7cbf9114c281727f992951ac6c5be7c5f57",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:43.862Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:126"
+      ]
+    },
+    "warning": null
+  }
+}

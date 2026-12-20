@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-open-platform-api-faq-best-practices",
+  "bodyHash": "sha256:faeb4f7f97d5b9e078ebdfe170a0dfecfb0be5c292e2a1a378bf9c952600389f",
+  "examples": [
+    "帮我按场景分类整理开放平台 API 的常见问题，每个问题补上原因、推荐做法和检查步骤。",
+    "开放平台 API 的最佳实践清单里，权限、安全和性能注意事项怎么补全，并关联排障手册？",
+    "缺陷描述里除了复现步骤，环境和前置条件、实际结果与预期结果怎么写才规范？",
+    "Update open platform API FAQ owner and last-updated notes.",
+    "回归测试开放平台 API 时，用例优先级和断言与预期结果该怎么设置？",
+    "把开放平台 API 的测试点、自动化测试报告和质量度量整理成检查清单。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:835c42f8edd4040c000facde9912ae08a819239a626d71fd7e4ea2bf12b29800",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:17.907Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

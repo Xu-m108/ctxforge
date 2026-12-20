@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-docs-internal-wiki-standard-process",
+  "bodyHash": "sha256:1cca397ea5f2f9df4969e2cb80eb04b25c1c5aca478d2d54d61e99febca083ea",
+  "examples": [
+    "我这边要在内部知识库走一遍标准操作流程，先帮我梳理输入、输出、参与角色和对应的编号。",
+    "提交内部知识库操作时遇到重复提交和权限不足，兜底步骤是什么？什么情况下该暂停并升级？",
+    "知识库操作完成后，怎么核对输出跟预期一致，并把结果通知相关方、归档到工单？",
+    "内部知识库流程走到一半发现当前状态没定义，能先继续操作关键步骤吗？",
+    "处理内部知识库的标准操作流程前，怎么梳理输入、输出、参与角色和当前状态？",
+    "开始关键步骤前，前置校验和权限确认要留下什么记录？",
+    "遇到重复提交或权限不足这类异常分支，应该暂停还是继续？",
+    "超时或数据不一致时，兜底步骤和升级负责人怎么走？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:606de9cebab06e3510cb16bf1e487ff80d34711931eb4bfa4bfc917d51e014e1",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:58.479Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:129"
+      ]
+    },
+    "warning": null
+  }
+}

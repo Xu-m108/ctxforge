@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-procurement-approval-troubleshooting-guide",
+  "bodyHash": "sha256:6bc06a6962dd51cdd2e04b8de903804706172477ebbcce22e46807a014e8dfbb",
+  "examples": [
+    "采购审批出故障了，排查前先收集哪些故障现象、报错信息和受影响范围？",
+    "采购审批报错时怎么结合监控指标、日志、链路和配置差异列排查假设？",
+    "How do I run root cause analysis for a procurement approval outage and record the incident timeline?",
+    "采购审批故障定位到根因后，什么情况做隔离、降级或回滚，修复后要观察多久？",
+    "生产环境排查采购审批故障要做哪些高风险操作，为什么必须双人复核且不能盲目重启？",
+    "帮我写一份采购审批故障排查记录，包含根因、时间线和后续改进项。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:21820cfb2477333ff157d8813fb0c76826dcb4dfecb3eeb7f8c1226fe9a26fc8",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.459Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

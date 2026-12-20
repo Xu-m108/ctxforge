@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-growth-experiment-config-change-spec",
+  "bodyHash": "sha256:06533ebed7c26fa249151c2bd7e1b61a0c4efc852fc49943da45f5db4f8b73a3",
+  "examples": [
+    "增长实验改配置前，基线、字段含义和依赖方要记录到什么程度？",
+    "旧配置怎么备份或导出快照，回退步骤要提前写到哪？",
+    "测试环境要验证正常路径、异常分支和权限边界，兼容性怎么覆盖？",
+    "配置变更评审要附哪些差异对比和影响范围，生效时间怎么定？",
+    "共享配置项改动前怎么确认下游依赖，生效后先核对哪些业务流？",
+    "What should a growth experiment config change review include for diff, rollback, dependencies, and a staged rollout?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:37d8168bf35899732c4f8d4b78d5bea0eb51abe620b1562ada0c591c69c9201a",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:31.022Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

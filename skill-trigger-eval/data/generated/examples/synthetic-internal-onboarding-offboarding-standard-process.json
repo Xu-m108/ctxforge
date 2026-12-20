@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-onboarding-offboarding-standard-process",
+  "bodyHash": "sha256:018282d8ae39d7a8c0a8a78ed2b9f1853ea403483f6b8460a1973ad9172e2194",
+  "examples": [
+    "新同事入职要开通采购审批相关账号，标准流程的前置校验和权限确认怎么做？",
+    "办理离职手续时，怎么梳理要处理的业务对象编号和参与角色？",
+    "入职离职流程提交超时或重复提交了，异常分支按什么兜底步骤处理？",
+    "员工离职后采购审批权限和账号怎么回收？操作留痕要记录哪些内容？",
+    "What is the standard procedure for handling a new hire's onboarding steps in the procurement approval system?",
+    "入职离职手续办完后，怎么核对输出结果并通知相关方归档记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6506c62dd4a30ebcc8a9f5d8a9e092de4f55689f66c0985861d4a09daaff34df",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:23.584Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

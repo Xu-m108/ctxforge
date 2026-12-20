@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-tech-design-doc-troubleshooting-guide",
+  "bodyHash": "sha256:cbf77421b3cdc06c0eb3aa9ed9bcd14dae7ca393c20e3fb55c6d0f733aebec83",
+  "examples": [
+    "技术设计说明里的系统出故障了，排查前要收集哪些故障现象、报错、发生时间和影响范围？",
+    "怎么结合监控指标、日志、链路和配置差异列出排查假设并逐项验证？",
+    "定位到根因后，最小化修复、隔离、降级或回滚分别什么情况下用，时间线怎么记？",
+    "故障恢复后要观察多久，排查记录、根因分析和后续改进项怎么输出？",
+    "生产环境排查时哪些高风险操作需要双人复核，怎么避免盲目重启丢失现场证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:608cfd279b4665e1a39fee146b00fe2dff09ec471c0b6523ae13009ff92d16dd",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:33.785Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:125"
+      ]
+    },
+    "warning": null
+  }
+}

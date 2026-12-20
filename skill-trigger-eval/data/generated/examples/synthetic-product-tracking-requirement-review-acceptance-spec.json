@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-product-tracking-requirement-review-acceptance-spec",
+  "bodyHash": "sha256:6e2385740201ab1410a7667989aa3d7dd92b9718228ed4c4989be88291cd4b8e",
+  "examples": [
+    "评审前帮我把目标、范围、方案、检查项、测试证据和风险说明整理成完整的评审材料。",
+    "对没通过的整改项持续跟踪复核，全部关闭后在验收单上签字确认，并记录复核人。",
+    "评审和验收记录要归档，上线或交付后按约定周期复盘实际效果，把遗留项补充进去。",
+    "Please don't move to the next stage until the review passes and all key action items are closed and verified.",
+    "有人口头说验收标准变了，先记下变更原因、影响范围和决策人，别让评审记录只剩口头确认。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dc6d636adc1af6d024cc655f97ba1aeacac01de937f15f6e0bc4a16350ce34be",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:36:13.774Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-lineage-standard-process",
+  "bodyHash": "sha256:85139845860b85310dfed50e762fc081dc47d0d6c8d8079c61f2828b3838ac5f",
+  "examples": [
+    "我们在数据平台准备跑数据血缘图谱的标准流程，前置校验要确认哪些业务口径、数据来源和责任人？",
+    "事实表和维度表的分区血缘没对齐时，按异常分支应该先暂停并升级给谁？",
+    "跑数据质量校验发现同名指标口径不一致，怎么同步更新指标字典并通知下游？",
+    "What fallback and escalation steps apply when a data lineage task times out?",
+    "数据生命周期冷热分层和权限分级怎么按标准步骤做操作留痕并归档？",
+    "任务调度重跑后结果和预期不一致，工单里要记录哪些关键编号、时间和操作人？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:15507c614cc656d16b62e4796aa855463ecc405d323ca0f082dd0b4d6fc6bc32",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:02.100Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

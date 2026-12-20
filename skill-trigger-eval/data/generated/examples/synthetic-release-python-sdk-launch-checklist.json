@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-python-sdk-launch-checklist",
+  "bodyHash": "sha256:3a1b2056f771ae2c6ea305b0a8868d0f5a726b84c528a07db4fe47ce5314c053",
+  "examples": [
+    "帮我给 Python SDK 上线检查清单补上版本/配置差异、依赖、容量、权限、监控告警和回滚点，并标好负责人和结论。",
+    "Python SDK 发布前在预发或灰度环境做冒烟验证，核心指标、日志和告警具体要检查什么？",
+    "上线窗口内按清单复核并发布后，核心链路还要复查哪些点，检查记录怎么留存为变更证据？",
+    "有个 Python SDK 上线检查项没过，想临时豁免需要谁的审批记录，能不能带风险上线？",
+    "Please check Python SDK stable/canary, signing and rollback.",
+    "这次生产环境的 Python SDK 变更在发布窗口外，要不要先走变更单审批，并确认灰度批次和回滚点？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:cf548d1ff75ee8b9c50d75da0437585a8de42992af20124e68fc58148db7277d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:31.358Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

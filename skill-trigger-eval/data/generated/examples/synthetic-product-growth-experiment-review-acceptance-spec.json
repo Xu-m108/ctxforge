@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-growth-experiment-review-acceptance-spec",
+  "bodyHash": "sha256:4e1a688a9ce1582591eff7dda8abc129b16162b6d04c10a7e083b6d7ebad060a",
+  "examples": [
+    "增长实验评审前要准备哪些材料，比如目标、方案、检查项、测试证据和风险说明？",
+    "评审增长实验时怎么邀请相关方逐项核对标准，并把结论、待办、负责人和截止时间记清楚？",
+    "How should we track remediation items and get formal sign-off on the growth experiment acceptance record?",
+    "增长实验评审没通过或者关键待办没关闭，能进入下一阶段吗？",
+    "增长实验上线后怎么按约定周期复盘实际效果，并把遗留项补进归档记录？",
+    "评审记录只有口头确认没有签字可以吗，结论、责任人和时间点应该怎么留痕？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:46a8aa710c15dedeaca29be628a62f1def5bf9be2671bde2d08e67152b684f05",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:53.281Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

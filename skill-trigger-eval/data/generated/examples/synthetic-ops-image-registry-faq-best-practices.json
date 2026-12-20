@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-image-registry-faq-best-practices",
+  "bodyHash": "sha256:4c0fb9c1d5f800827f391650c7f1bafbbcecdb6bebf51dd8e3f5fa3730e20172",
+  "examples": [
+    "帮我整理一份容器镜像仓库的常见问题与最佳实践FAQ，按场景分类并写清原因和推荐做法。",
+    "镜像仓库的SLO、告警阈值和监控指标怎么设？能给个日志检索的示例吗？",
+    "把容器镜像仓库的容量、副本、备份恢复与演练检查项列成清单，并标注适用和不适用场景。",
+    "变更窗口里对镜像仓库做破坏性操作前，要确认哪些权限、影响范围和回滚方案？",
+    "Write an English FAQ on container image registry pitfalls?",
+    "更新镜像仓库FAQ时，怎么标注维护人、更新时间，并下线过期问答？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8031a11eb447831891645723acdc9cef63d86ddf3da63f44be85d18b2d214aad",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:13.373Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

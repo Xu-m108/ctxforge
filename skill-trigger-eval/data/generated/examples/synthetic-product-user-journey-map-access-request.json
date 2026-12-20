@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-user-journey-map-access-request",
+  "bodyHash": "sha256:5698fef1b24e646e03ce9fbbaf1292064e22c6d83907bd0a2cbf6ebf231c88cc",
+  "examples": [
+    "我要申请用户旅程地图的权限，申请人、使用人、权限范围和有效期该怎么写才符合最小权限原则？",
+    "在权限平台提交用户旅程地图权限申请时，系统对象名称、权限级别、审批人和业务理由怎么填？",
+    "用户旅程地图的临时权限快到期了，续期评估和到期回收流程怎么走？",
+    "用户旅程地图权限回收后，要确认哪些令牌、密钥和访问入口同步失效？",
+    "同事让我借用他的账号访问用户旅程地图，或者先绕过审批拿高权限，这样行吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ba6d87a8d8911b6142666edfd584863bd81ef4cb12ea564d178c2ca3af1a400a",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:31.353Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:130"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-file-storage-troubleshooting-guide",
+  "bodyHash": "sha256:4a13e37f015c2414ba8c60f533ea03a17d5cd19c15a84a01425a89b9d33e093f",
+  "examples": [
+    "文件存储服务刚报了超时和重试风暴，帮我先圈定影响范围和最近变更。",
+    "文件存储服务接口返回错误码，怎么结合日志、监控指标和链路追踪列出排查假设？",
+    "生产环境的文件存储服务做回滚或降级时，双人复核和时间线记录怎么落？",
+    "Help draft an RCA timeline for the file storage service incident, including root cause.",
+    "文件存储服务新增字段时，怎么保持接口契约向后兼容并安排版本迁移？",
+    "文件存储服务恢复后，核心指标要观察多久，排查记录里该写哪些复盘项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3f7cd1957826bd1dfc4c197ac6589f16ddc951f7e61a40a99023804d8e3251e2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:29.200Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

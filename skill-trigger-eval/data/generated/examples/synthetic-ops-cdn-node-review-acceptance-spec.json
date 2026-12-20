@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-cdn-node-review-acceptance-spec",
+  "bodyHash": "sha256:e5d7e7ac0461a20cfa378d86bfabaedbc94c5cb14ea84ba5bbda49621e40a2d8",
+  "examples": [
+    "CDN 节点评审前，评审材料、检查项和测试证据要准备哪些？",
+    "评审会上关键待办没关闭，CDN 节点还能继续验收吗？",
+    "CDN 节点验收单签字确认前，整改项怎么跟踪复核？",
+    "What should a CDN node review record include?",
+    "CDN 节点上线后按什么周期复盘，遗留项怎么补充？",
+    "CDN 节点验收时要核对哪些 SLO、告警阈值和监控指标？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:53ddb5605d98c9c98646b7105e36b3b3799a71de0efcda4280e7978b59699f63",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:01.799Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

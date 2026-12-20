@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-api-handbook-access-request",
+  "bodyHash": "sha256:d2698e72418fd9a3574cf96e4ff4345e8358a42dadf4fafa27fa61087a778d89",
+  "examples": [
+    "新人需要使用 API 使用手册，想申请只读权限，该填哪些申请人、权限范围和有效期信息？",
+    "我要在权限平台提工单申请接口写权限，需要写清哪些系统对象名称、权限级别、审批人和业务理由？",
+    "临时高权限审批通过了，账号配置和授权完成后我该怎样验证权限可用并留下工单号？",
+    "权限快到期了，怎么评估是否续期，以及不再使用时如何回收并确认令牌密钥同步失效？",
+    "Can I borrow a teammate's account for a quick API change, or what is the proper least-privilege approval path?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:87da711edc2b80596fcbaa39041654f80bdb2a8427c830b8343f40074b5f939d",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:55.147Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:146"
+      ]
+    },
+    "warning": null
+  }
+}

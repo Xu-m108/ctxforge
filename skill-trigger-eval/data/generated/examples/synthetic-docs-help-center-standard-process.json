@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-help-center-standard-process",
+  "bodyHash": "sha256:6430ea004f99ebbde904758df00db1e11fc1fbad4cf9db2bb68c27eca4c87ae9",
+  "examples": [
+    "帮我梳理用户帮助中心这个SOP的输入输出、参与角色和当前状态，并记下要处理的对象编号。",
+    "这次帮助中心流程走到一半超时了，按异常分支该怎么兜底，什么情况下该暂停升级给负责人？",
+    "我要把刚才那笔操作留痕归档到工单，关键编号、时间和操作人应该怎么记才完整？",
+    "执行关键步骤前需要做哪些前置校验和权限确认，能不能先给我一份检查顺序？",
+    "帮我把这个SOP整理成带前置条件和风险提示的提纲，避免别人直接照搬到生产环境。",
+    "Can you map the roles, inputs, outputs, and escalation path for the help center SOP before we run it?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3303c7f1df67d57d0370b5170f2b941fae3f5285c965f77f2794ca240f657d49",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:53.576Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

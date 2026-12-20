@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-android-app-backup-recovery",
+  "bodyHash": "sha256:d9b76ec1bc42781a1a9ede9a9dc0fcc12f2a10c5937445523efb7dd6761dc413",
+  "examples": [
+    "我们准备给Android应用做数据备份，怎么明确数据范围、保留周期和RPO/RTO目标？",
+    "全量/增量备份任务配好后，成功告警和备份文件完整性校验一般怎么设置？",
+    "恢复演练要在隔离环境做，记录恢复耗时和数据一致性校验有哪些检查项？",
+    "How should I set up the backup and restore strategy for an Android app, including RPO/RTO and encryption?",
+    "备份策略变更后，更新预案、通知相关方并归档演练结果该怎么走？",
+    "恢复操作前怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fc2079529fe2f5f01085384c449ea42844a790fec303b594ef8f7912773aceb2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:14.409Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-k8s-cluster-monitoring-alert-standard",
+  "bodyHash": "sha256:54c3f4284642257e9633d001609e4691c7b3941e2a3952b393b7e149690e8042",
+  "examples": [
+    "帮我梳理一下 Kubernetes 集群监控告警要观测的核心指标和日志字段，成功率、延迟、饱和度、业务量都别漏。",
+    "把 Kubernetes 集群的指标采集和看板配好，再给告警规则设阈值、持续时间、分级和抑制规则，避免告警噪声。",
+    "检查 Kubernetes 集群监控告警的接收人、值班群和升级路径是否绑好，告警说明和排查手册链接也要补上。",
+    "Simulate a Kubernetes alert and verify on-call reachability.",
+    "Kubernetes 集群监控告警上线前，确认生产环境权限、影响范围，以及破坏性操作的备份与回滚方案。",
+    "定期复盘 Kubernetes 监控告警的误报漏报，再调整 SLO 阈值和升级路径，具体怎么执行？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:907ad191126fbe84fba4204351a525046bad858cf448c461d01585815c8a5f78",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:01.776Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

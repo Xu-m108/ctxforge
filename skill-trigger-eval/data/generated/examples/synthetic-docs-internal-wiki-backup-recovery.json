@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-docs-internal-wiki-backup-recovery",
+  "bodyHash": "sha256:0a84491d0df5d4b7dd9df952fde9bdb59e117e8e036a4b1708cb551c7ca40ea8",
+  "examples": [
+    "全量和增量备份任务怎么配置成功告警？备份文件完整性校验主要检查哪些内容？",
+    "我们想验证备份能不能用，怎么在隔离环境做恢复演练并记录耗时和一致性结果？",
+    "恢复旧备份前要确认目标环境和覆盖范围，避免覆盖生产新数据，具体核对哪些点？",
+    "备份策略调整后，恢复预案、通知相关方和演练问题归档要做哪些事？",
+    "内部知识库备份要先明确哪些数据范围、保留周期和 RPO/RTO？",
+    "知识库的全量备份和增量备份任务怎么配成功告警？",
+    "备份文件放哪、怎么加密和限制访问权限，多久做一次完整性校验？",
+    "恢复演练放在隔离环境要记录哪些耗时和一致性校验结果？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:80e521c82172100f3b918ea00ce5bf158177ff74ea60f9188e2091af870d4372",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:58.479Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "copied_from_body",
+        "length:159"
+      ]
+    },
+    "warning": null
+  }
+}

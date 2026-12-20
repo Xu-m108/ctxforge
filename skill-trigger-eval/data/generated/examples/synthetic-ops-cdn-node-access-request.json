@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-cdn-node-access-request",
+  "bodyHash": "sha256:620adb4b1326bcc39c01309136ea934460210f9ff0265092b2865093f0b496d1",
+  "examples": [
+    "我想申请一个CDN节点的临时权限，权限范围和有效期该怎么填才符合最小权限原则？",
+    "在权限平台提交CDN节点权限申请时，审批人和业务理由怎么写更规范？",
+    "CDN节点权限审批通过后，账号授权、安全选项配置和验证权限的步骤能帮我梳理一下吗？",
+    "CDN节点权限到期前怎么评估续期，回收时要确认令牌、密钥和访问入口都失效吗？",
+    "生产环境申请CDN节点高权限前，影响范围和破坏性操作的备份回滚方案要怎么确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:13bbca6f303ca61ee2074153807dab54cfba16c39c3d16b4844311f303836d15",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:58.304Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:141"
+      ]
+    },
+    "warning": null
+  }
+}

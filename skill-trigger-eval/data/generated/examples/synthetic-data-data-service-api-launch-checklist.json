@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-data-service-api-launch-checklist",
+  "bodyHash": "sha256:335a26cd15fa878972ab71c0a31c6fdd8258c70c99125cb235f3e0dcc32c597c",
+  "examples": [
+    "数据服务 API 上线前，版本差异、依赖、容量、权限、监控告警和回滚点这些检查项应该怎么一项一项列出来？",
+    "上线检查清单里有一项没通过，负责人也没签字确认，能不能先发布再补？临时豁免要走什么流程？",
+    "发布前在预发环境做冒烟验证，具体要确认哪些核心指标、日志和告警才算通过？",
+    "指标口径改了，要不要同步更新指标字典并通知下游？怎么避免同名指标出现两种计算方式？",
+    "上线完成后检查记录要留存哪些内容？出现异常时按回滚点恢复，具体该怎么操作？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a9d7e9d0b4afa85e52c5d07ce751995bdf4ff16d58bb46366a140b6240c65453",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:55.968Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:130"
+      ]
+    },
+    "warning": null
+  }
+}

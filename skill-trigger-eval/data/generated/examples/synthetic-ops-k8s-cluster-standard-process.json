@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-k8s-cluster-standard-process",
+  "bodyHash": "sha256:2f2fb24a97d0de69738189b52b12709d5f8a3c6be72e78f3f895ddaa27f8a632",
+  "examples": [
+    "今晚变更窗口要按Kubernetes集群标准操作流程做副本扩容，前置校验和权限确认该检查哪些项？",
+    "Kubernetes集群操作时遇到重复提交导致数据不一致，异常分支的兜底步骤和升级路径怎么走？",
+    "值班交接给下一班前，Kubernetes集群标准操作流程里要保留哪些SLO、监控指标、告警阈值和操作记录？",
+    "Before a destructive Kubernetes cluster operation, what backup, rollback, and impact-scope checks should I complete?",
+    "Kubernetes集群变更后SLO没达标，想查监控指标和日志做根因分析，操作留痕要记哪些关键编号和时间？",
+    "Kubernetes集群备份恢复演练前，输入输出、参与角色和通知对象要怎么梳理，超时了该找谁升级？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:01e2cd2a290c9e4581c8381b367dcbb2bd547e4527ca953348c2a30f26ca8127",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:47.385Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

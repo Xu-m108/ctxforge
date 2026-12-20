@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-access-platform-troubleshooting-guide",
+  "bodyHash": "sha256:70910f971605776f0f84f5aa4896021a805a3eec38dc8b86f65398441fe94bbf",
+  "examples": [
+    "权限申请平台突然报错，帮我按故障排查手册先收集故障现象、报错信息、发生时间和影响范围。",
+    "权限申请平台故障排查前发现最近有变更，我应该先确认哪些受影响的用户和系统？",
+    "排查权限申请平台问题时，怎么根据监控指标、日志、链路和配置差异列出原因假设并逐项验证？",
+    "定位到根因后需要回滚权限申请平台的配置，涉及生产环境高风险操作要走什么复核和记录？",
+    "权限申请平台故障恢复后还要观察多久，排查记录和根因复盘需要写哪些内容？",
+    "How do I run a root cause analysis for the permission request platform incident without losing logs and evidence?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:20e880e543ebd145f573960133cae60a8193500db6deb31b2343c11b5c8ffa2d",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.454Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

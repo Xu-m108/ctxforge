@@ -1,0 +1,24 @@
+{
+  "skillId": "starforge-ci-onboarding",
+  "bodyHash": "sha256:87d4d97e8985232e9e15bcbbfdc120554d6952b177fb4529d75cdebb12d6aeed",
+  "examples": [
+    "我在 starforge 新建了服务仓库，接下来接入公司 CI 流水线要走哪些步骤？",
+    "接入 CI 的申请提交后被退回了，一般是什么原因，补材料时要注意什么？",
+    "审批通过后配置流水线权限时，怎么确认做到最小权限并设置安全选项？",
+    "How to verify CI access after approval and report failures?",
+    "临时权限到期前怎么评估续期，不需要了要怎么回收并归档？",
+    "申请接入 CI 时成本中心和资产编号这些信息怎么填，找谁审批？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3325ca1991ab7b895741be131ec35b3102b6aacd6bb18c553eff6fdf77397bb7",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:30.967Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

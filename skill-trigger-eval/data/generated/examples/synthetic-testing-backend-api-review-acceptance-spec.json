@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-backend-api-review-acceptance-spec",
+  "bodyHash": "sha256:3d912a1e298114b9e5f3646536742010b1cbbc146c4d46188740042b80f3b1e5",
+  "examples": [
+    "我们下周要对订单服务后端接口做评审与验收，帮我按规范列一下需要准备的评审材料、测试证据和风险说明清单。",
+    "后端接口评审会上有人只口头说通过，没记结论和待办，这种情况评审记录里应该写清哪些内容，责任人和截止时间怎么落？",
+    "For backend API review and acceptance, what acceptance criteria, test data, and target environment are needed?",
+    "后端接口冒烟测试和回归测试的测试证据要怎么整理进评审材料，缺陷分级和复现步骤要写到什么程度？",
+    "如果评审没通过或者关键待办还没关闭，能不能先进入下一阶段？评审记录里结论、责任人和时间点必须怎么记？",
+    "上线交付后按约定周期复盘后端接口的评审与验收效果时，遗留项和归档记录应该怎么补充？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:343b547a160b88787e3475d43a9ff15a90008ea4673b66fcdcaa679af83f205a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:30.965Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

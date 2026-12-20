@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-testing-mobile-app-standard-process",
+  "categoryName": "测试与质量",
+  "split": "test",
+  "bodyHash": "sha256:cf93f1545e58cfac3ad8c6459a93d2cb2b1b17e8b94262a85b4fb387f3d4fe9e",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "移动端 App 的标准操作流程怎么走，前置校验和异常分支该记录哪些内容？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "移动端 App 标准操作流程里，冒烟测试和回归测试的用例优先级、断言与预期结果怎么定？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:48.004Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

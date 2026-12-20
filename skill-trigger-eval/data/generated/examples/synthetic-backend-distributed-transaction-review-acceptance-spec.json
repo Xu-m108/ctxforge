@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-distributed-transaction-review-acceptance-spec",
+  "bodyHash": "sha256:7aa1f2b915de4464b9632b9f03e85dd9f0a73eb3be2b4446be9fd27ece601f9e",
+  "examples": [
+    "分布式事务评审前，接口契约、调用方和数据模型这些前置材料还没齐，我该先补哪几项？",
+    "评审会上逐项核对检查项后，结论、待办、负责人和截止时间要怎么记才不算口头确认？",
+    "分布式事务评审还没通过、关键待办也没关闭，能先进入下一阶段吗？",
+    "Need test evidence and risk notes for distributed transaction review?",
+    "接口新增字段时，REST/gRPC 契约怎么保持向后兼容，破坏性变更要走什么版本升级和迁移计划？",
+    "上线交付后，分布式事务的评审与验收记录怎么归档，复盘实际效果时要补哪些遗留项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:29f2eeb7320c3680a638fe06ce85620099fd6e06ebcd36d5e74353890888e45a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:21.343Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

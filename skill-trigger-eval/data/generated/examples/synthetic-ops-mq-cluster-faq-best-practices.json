@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-mq-cluster-faq-best-practices",
+  "bodyHash": "sha256:fe6869e01d367d7781dd565124028c3a9274c2aca1c01bc9380fb49a88afc9b6",
+  "examples": [
+    "帮我把消息队列集群最常被问到的报错和踩坑做法按场景整理成FAQ，每条给出原因和推荐做法。",
+    "这条最佳实践在哪些场景不适用？能不能标出限制条件、反例和替代方案？",
+    "FAQ里每个问题都要配示例和可执行的检查步骤吧？顺便写清楚适用和不适用场景。",
+    "Our message queue cluster FAQ has stale answers—how do we mark update dates, owners, and retire outdated entries?",
+    "消息队列集群的常见问题页面需要补充权限、安全和性能方面的最佳实践清单，还要链接到排障手册。",
+    "版本升级后哪些问答过期了？怎么根据反馈和维护周期定期更新内容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:bac7fa7b1e2f011e6982dbb415338767a9bac87a7c1549f92bf23c445864ed30",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:26.159Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

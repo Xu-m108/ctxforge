@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-android-app-config-change-spec",
+  "bodyHash": "sha256:c71ac5aa8059d3e233a6cbdea8c5e28a26882bb92a6dc1374b693476d2075977",
+  "examples": [
+    "帮我整理一份 Android 应用配置变更前的当前配置基线，记下字段含义、依赖方和变更原因，并备份旧配置快照。",
+    "Android 应用配置要在测试或预发环境验证正常路径、异常分支、权限边界和兼容性，能给我一份验证清单吗？",
+    "提交配置变更评审时需要附差异对比、影响范围、回退步骤和生效时间，帮我按这个要求检查一下材料。",
+    "发布窗口内做 Android 应用配置灰度，先小步保存观察生效情况，异常时按回滚点恢复并更新配置台账。",
+    "共享配置项改生产前要确认下游依赖并记录旧值，未验证前别批量推送，这些注意事项帮我列出来。",
+    "Please check the Android config diff, rollback point, and release window."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0e49d1e9ab4ff7daf7b9589e95e16705c71e36b7832e722b388817738559fa57",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:14.946Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

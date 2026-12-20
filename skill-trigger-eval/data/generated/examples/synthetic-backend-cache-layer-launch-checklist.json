@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-cache-layer-launch-checklist",
+  "bodyHash": "sha256:e75dc021a5415c2c8339b1bd1a243e258c3e05a015e1fb4b558b94316027319f",
+  "examples": [
+    "准备在预发环境做缓存层上线前冒烟验证，核心指标、日志和告警怎么确认正常？",
+    "有检查项没通过想申请临时豁免，审批记录和整改跟踪要怎么留？",
+    "这次缓存层上线涉及 REST/gRPC 接口契约和错误码变更，怎么保证版本兼容？",
+    "缓存层上线后如果超时重试、限流降级或熔断出问题，回滚点怎么快速恢复？",
+    "Please draft a cache layer launch checklist for capacity, dependencies, monitoring alerts, and rollback points."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d5cf68429a18daee7bea356f3dfbccd94c94db6b1a4d19181b5f6652b8c150f8",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:11.653Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

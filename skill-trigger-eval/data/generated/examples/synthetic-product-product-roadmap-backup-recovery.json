@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-product-roadmap-backup-recovery",
+  "bodyHash": "sha256:072b2b1e1f6e639669b779f73a9a07024d2e0d64d2f48e44873be348acf42490",
+  "examples": [
+    "版本路线图数据备份要覆盖哪些数据范围、保留周期和 RPO/RTO 目标？",
+    "怎么配置全量备份和增量备份任务，并设置成功告警和加密访问权限？",
+    "备份文件怎么做完整性校验和可读性检查，避免只备不练？",
+    "恢复演练要在隔离环境里记录哪些恢复耗时和数据一致性校验结果？",
+    "恢复操作前怎么确认目标环境和覆盖范围，避免旧备份盖掉生产新数据？",
+    "What should our backup and restore drill cover, including retention, encryption, alerts, and failed recovery handling?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b62b36c6626d3928f416e788c79c6b1469e38e4498602515778ad43f60e516ef",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.449Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

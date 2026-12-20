@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-third-party-sdk-backup-recovery",
+  "bodyHash": "sha256:693303dd71704a8768ea5214b9269c89146b6f5c17b1aa2a246098238aa95431",
+  "examples": [
+    "我们接入了第三方 SDK，备份的数据范围、保留周期和 RPO/RTO 目标一般怎么确定？责任人谁来定？",
+    "第三方 SDK 的全量/增量备份任务配好后，备份成功告警和备份文件可读性校验该怎么做？",
+    "How should we run an isolated restore drill for third-party SDK data and record recovery time and consistency checks?",
+    "第三方 SDK 备份或恢复策略变更后，恢复预案要怎么更新、要通知哪些相关方，演练问题怎么归档跟踪？",
+    "准备恢复第三方 SDK 数据前，怎么确认目标环境和覆盖范围，避免旧备份覆盖生产的新数据？",
+    "把生产数据复制到测试环境做第三方 SDK 恢复演练时，脱敏和审批留痕要走什么流程？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ad19fae45899c278271e3b6ea9781c1141dc358de5c21f69d1727c1acae08de1",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:55.829Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

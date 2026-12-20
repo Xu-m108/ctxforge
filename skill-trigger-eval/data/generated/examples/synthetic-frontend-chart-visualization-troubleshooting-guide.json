@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-chart-visualization-troubleshooting-guide",
+  "bodyHash": "sha256:f74a5c52a08d6b3c075524ad687dbaa563e4b07005315caccaa93e7ee0c6a427",
+  "examples": [
+    "图表可视化页面突然白屏，帮我按步骤先收集错误码、影响范围和最近变更，别直接重启。",
+    "前端图表组件偶发渲染错位，怎么按症状到可能原因列排查假设，再查监控日志和配置差异？",
+    "生产环境要回滚图表可视化变更，高风险操作需双人复核并记录时间线，帮我列检查项。",
+    "Need chart rendering RCA checklist with logs and rollback?",
+    "图表可视化排查时，a11y 的键盘焦点和对比度问题要不要一起看？能给我排查顺序吗？",
+    "首屏性能抖动和埋点上报异常同时出现，想按懒加载、构建产物、i18n逐项验证并输出复盘。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d104421192584cf7513e0a42cb7a993a8c521f67583b4fec571b93ee1b5ed989",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:44.787Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

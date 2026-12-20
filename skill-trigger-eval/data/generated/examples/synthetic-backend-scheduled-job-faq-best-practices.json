@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-scheduled-job-faq-best-practices",
+  "bodyHash": "sha256:ff885a73283bb0aaf512cbb92bf8b778b60dfff5e276f15ba1fc6f3947574019",
+  "examples": [
+    "帮我把定时任务里最常被问到的报错和踩坑做法按场景归类，并给出原因、推荐做法和检查步骤。",
+    "定时任务新增字段或接口时，怎么保证向后兼容？破坏性变更要走什么版本升级和迁移流程？",
+    "How should I write retry, idempotency, and timeout guidance for scheduled jobs so engineers can follow the check steps?",
+    "定时任务 FAQ 里的过期问答怎么标注或下线？维护人和更新时间应该怎么标？",
+    "定时任务的最佳实践清单里，权限、安全和性能方面具体要检查哪些点？",
+    "给定时任务的问题写推荐做法时，能不能同时标出适用场景、不适用场景和反例？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f36c9ae1c03c84e4d171fe1f9eb2fe36609bad4f475881c577a93f82fc42a36b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:22.822Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

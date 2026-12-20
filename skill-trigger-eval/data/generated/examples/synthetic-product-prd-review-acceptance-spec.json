@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-prd-review-acceptance-spec",
+  "bodyHash": "sha256:af16116f5e622554056d27f9d198f3828084dc324db15ffd64186f70a53df96d",
+  "examples": [
+    "明天 PRD 评审，我要准备目标、范围、方案、检查项、测试证据和风险说明，还缺什么？",
+    "评审会上怎么把结论、待办、负责人和截止时间记清楚，避免只口头确认？",
+    "还有两个关键待办没关闭，能不能先进入下一阶段？",
+    "验收单签字前，整改项要怎么跟踪复核才算全部通过？",
+    "What materials should I bring to the PRD review, including test evidence and risk notes?",
+    "上线后按约定周期复盘实际效果，遗留项应该补到评审记录还是验收单里？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:51ac95c58dffea8f4ab66fda0870ad19e6ed0f85dd8dc6f94f35e72302420314",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:10.469Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

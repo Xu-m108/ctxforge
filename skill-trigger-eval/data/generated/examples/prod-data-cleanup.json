@@ -1,0 +1,24 @@
+{
+  "skillId": "prod-data-cleanup",
+  "bodyHash": "sha256:bb4cfe04b868c096545c88c3b0456a32abb55c1a75a5a8e4928f4069806ffdbb",
+  "examples": [
+    "删历史日志表前要准备哪些备份和回滚方案？",
+    "生产库要 drop 一张旧表，审批和双人复核的步骤怎么走？",
+    "清理完日志表告警恢复了，能直接关闭事件吗？",
+    "What backup and rollback checks should I confirm before dropping an old table in prod?",
+    "变更窗口里清理表时监控指标异常了，怎么停并回滚？",
+    "值班交接时这次删表操作的时间线和证据怎么留？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4064b4386959eff2385389b5d2116287fb4420c0fa9484307f9de8db2e6e9d85",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:29.150Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

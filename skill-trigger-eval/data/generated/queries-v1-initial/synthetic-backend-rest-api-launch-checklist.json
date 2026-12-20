@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-backend-rest-api-launch-checklist",
+  "categoryName": "后端与架构",
+  "split": "dev",
+  "bodyHash": "sha256:a9002bb9c751b4a18a96709a515fa0e38d7f93594bb0404e9ae9d53d1fa79045",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "上线 REST API 前，帮我把契约、测试、监控和发布检查串一遍。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "我们 REST API 要新增字段，怎么保证向后兼容，破坏性变更该走什么版本升级流程？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:46.561Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

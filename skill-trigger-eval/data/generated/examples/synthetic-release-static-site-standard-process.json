@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-static-site-standard-process",
+  "bodyHash": "sha256:e3856a069642be43046cfedb8a30df1a0f07fdaa3158b9686f53eb3bc2840704",
+  "examples": [
+    "我们这次前端静态站点发布该按什么标准操作流程走？目标版本号和负责人怎么确认？",
+    "前端静态站点上线前，代码/配置评审结论和上下游系统操作权限要怎么核对？",
+    "How do I handle timeout or duplicate submission in the frontend static site exception branch?",
+    "如果发布窗口外要变更生产环境，变更单和回滚点要先确认哪些？",
+    "发布通道选 stable 还是 canary，灰度批次和制品签名怎么安排？",
+    "操作留痕要记录哪些关键编号、时间和操作人，完成后怎么归档工单？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d40f9df1826333a9ef38a4531683f5c886c7b58238cb8c57a04ca327216875cf",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:19.991Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-access-platform-review-acceptance-spec",
+  "bodyHash": "sha256:c7ebd65e3e6b7dfdacc3511e0c9977eef52553db736c71464d0f7e2ec8605511",
+  "examples": [
+    "权限申请平台的评审材料要准备目标、范围、方案、检查项和测试证据，帮我列个清单。",
+    "邀请负责人和相关方参加权限申请平台评审时，怎么记录结论、待办、负责人和截止时间？",
+    "权限申请平台的待整改项要跟踪复核，全部通过后在验收单上签字确认，流程怎么走？",
+    "评审未通过或关键待办没关闭前，权限申请平台能进入下一阶段吗？",
+    "权限申请平台上线后按约定周期复盘实际效果并补充遗留项，评审记录怎么归档？",
+    "What should the review and acceptance record for the permission request platform include, and when is sign-off required?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ec8203a11c4c5f2295f0bd52608eb963d4ae8526db7f7d39912986649c753290",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.455Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

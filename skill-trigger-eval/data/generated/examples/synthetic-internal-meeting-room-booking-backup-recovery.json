@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-internal-meeting-room-booking-backup-recovery",
+  "bodyHash": "sha256:ae353509ab96a6ed818b47b2554bdb3d74791b9d11cb243361eb641466c32bee",
+  "examples": [
+    "全量备份和增量备份任务怎么配成功告警？备份文件完整性多久校验一次？",
+    "光有备份不做恢复演练行不行？在隔离环境演练要记录哪些指标？",
+    "恢复时怎么确认目标环境和覆盖范围，避免用旧备份盖掉生产新数据？",
+    "How often should we run a restore drill for meeting room booking backups, and what should it verify?",
+    "备份策略变更后要通知哪些相关方？演练的问题项怎么归档跟踪？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:651607113f1c46b5f13eb9a62922806ac04dc0b08414570823035fd98e46270b",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:29.831Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

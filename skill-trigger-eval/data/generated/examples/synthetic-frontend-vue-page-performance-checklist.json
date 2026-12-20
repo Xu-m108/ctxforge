@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-vue-page-performance-checklist",
+  "bodyHash": "sha256:ebc937f6dd1321812646a5316b1efa4828ecee30ec9ff404d21daa4591995b15",
+  "examples": [
+    "帮我给这个 Vue 页面采一版首屏性能基线和延迟 P95/P99，再按收益/成本排优化项。",
+    "Vue 页面做懒加载和构建产物优化前，怎么用火焰图定位瓶颈？",
+    "请检查这个 Vue 页面的组件和状态管理，Props/State 与副作用有没有导致不必要重渲染，并给回归压测建议。",
+    "Please run an a11y check on the Vue page: semantic tags, keyboard focus, and contrast.",
+    "上线前帮我确认 i18n 和埋点没有把敏感信息写进前端代码或参数，接口鉴权也在服务端完成。",
+    "压测后延迟和吞吐改善了，但缓存命中率下降，怎么做容量评估并回归核心链路？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2c0582b93ca932e3eae54511b0ae724d5f3573c8e803f180e26ace5b5a66788d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:24.821Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

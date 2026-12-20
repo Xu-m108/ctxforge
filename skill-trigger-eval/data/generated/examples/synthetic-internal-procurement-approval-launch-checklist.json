@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-procurement-approval-launch-checklist",
+  "bodyHash": "sha256:e2bc4efeaf17d53ca15410168c3c3d5593aa60bcea336c7fae76fa414c0f6ed9",
+  "examples": [
+    "采购审批上线前要核对哪些版本配置差异、依赖、容量、权限和回滚点？",
+    "上线检查清单里没通过的项怎么建整改跟踪，为什么不能带风险上线？",
+    "Outline smoke test steps in pre-release or canary before the procurement approval release window?",
+    "采购审批发布前在预发环境冒烟验证，要确认哪些核心指标、日志和告警正常？",
+    "上线窗口内复核检查清单后怎么留存记录，事后异常如何按回滚点快速恢复？",
+    "采购审批有检查项来不及过，临时豁免要怎么走审批记录才不算违规上线？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:aacee28d4b2950ba1d8c7efb2fe5c3107ac954edc528691db42c6ff1f65c19f0",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.459Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

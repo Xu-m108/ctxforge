@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-office-network-backup-recovery",
+  "bodyHash": "sha256:b2b958f269d75af41099d020365f772f9bb2fb8b45372162ef796f59a7ea8151",
+  "examples": [
+    "办公网络备份的数据范围、保留周期、RPO/RTO和存储位置怎么定，加密和访问权限怎么配？",
+    "备份任务设置成功告警后，怎么定期校验备份文件完整性，避免只创建备份却不做恢复演练？",
+    "恢复演练要在隔离环境做，恢复耗时、数据一致性校验和失败处理方式分别怎么记录？",
+    "备份或恢复策略变更后，更新预案、通知相关方，以及演练结果和问题项归档跟踪怎么落实？",
+    "测试环境要用生产数据做恢复验证，能不能直接明文复制？脱敏和审批留痕怎么走？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5624f1506b4b5b3a25eb63821887c514651997ec8538e87377b3adc2f1ccbd71",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:46.350Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:127"
+      ]
+    },
+    "warning": null
+  }
+}

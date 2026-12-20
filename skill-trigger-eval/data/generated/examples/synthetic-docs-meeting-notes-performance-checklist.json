@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-meeting-notes-performance-checklist",
+  "bodyHash": "sha256:0404030a775a05f886a26f38fb4b8b8af01956c5a6ec2b316381590878a37fee",
+  "examples": [
+    "优化会议纪要性能前，怎么采集延迟、吞吐、资源占用和错误率的基线数据？",
+    "会议纪要响应慢，怎么用火焰图、慢查询或链路追踪定位瓶颈并排优先级？",
+    "会议纪要性能优化做完回归压测，要确认哪些吞吐、延迟和稳定性指标不下降？",
+    "会议纪要的缓存命中率提升了，但P95延迟没降，检查表里下一步该怎么排查？",
+    "会议纪要优化报告里，优化前后对比、容量结论和遗留风险该怎么记录？",
+    "Can we ship a meeting minutes performance change without a baseline, or should we profile bottlenecks first?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:da58bf05d252989fcbce1c841fb79a251d5504c200a9cfc596267eb3715fa9d1",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:54.050Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

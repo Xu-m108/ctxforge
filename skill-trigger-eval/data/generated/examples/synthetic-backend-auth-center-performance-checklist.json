@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-auth-center-performance-checklist",
+  "bodyHash": "sha256:885e26e99e0a343e607424e453bbbf2e5662d25795b89c0c7642c52705698957",
+  "examples": [
+    "帮我确认鉴权中心性能优化前的基线指标，延迟 P95/P99、吞吐和资源占用都要采集，没压测数据先别改代码。",
+    "鉴权中心接口超时和重试这块，先用链路追踪和火焰图定位瓶颈，再按收益成本排优化项。",
+    "鉴权中心缓存命中率不高，慢查询也偏多，帮我做一轮优化后回归压测，确认吞吐和延迟没退化。",
+    "Check auth center REST/gRPC error codes before optimization.",
+    "鉴权中心新增字段想保持向后兼容，如果必须做破坏性变更，帮我走版本升级和迁移计划。",
+    "鉴权中心上线后核心指标怎么持续观察？把优化前后对比、容量结论和遗留风险整理出来。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:eac9a2953113ace5bbd9a449786fe6f757ed26704b32bec4b0f8f4eeeaaf3235",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:27.316Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

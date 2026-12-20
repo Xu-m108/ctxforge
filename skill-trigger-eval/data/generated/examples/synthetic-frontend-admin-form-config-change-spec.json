@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-admin-form-config-change-spec",
+  "bodyHash": "sha256:2c9d4824c1076edbfde3452c6cbfb4e04ff928550c9612f1a25c1c783729d12b",
+  "examples": [
+    "我要改管理后台表单里的一个共享开关配置，先帮我整理当前配置基线、字段含义和依赖方，并导出旧配置快照，可以吗？",
+    "管理后台表单配置做变更评审前，差异对比、影响范围和回退步骤具体要附哪些内容？帮我列个检查清单。",
+    "我在预发环境改了管理后台表单的字段配置，怎么验证正常路径、异常分支、权限边界和兼容性？给个验证顺序吧。",
+    "管理后台表单配置灰度生效后，如果关键业务流不对，回退步骤怎么走？还有配置台账要更新哪些内容？",
+    "管理后台表单改 i18n 文案和埋点参数时，怎么避免把敏感信息写进前端代码或日志？接口鉴权是不是必须在服务端做？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5eec5bd7eb8ea10588f6e93343bb43dea0e8492202b79d23c0b62ecb5a1be9bb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:35.423Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:134"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-cache-layer-standard-process",
+  "bodyHash": "sha256:266e4815136d1cbac6d350227ab1f19fa49302dcde51ec112ba0e1cca52b7d52",
+  "examples": [
+    "缓存层操作遇到超时和重复提交，按标准操作流程该怎么走异常分支和升级路径？",
+    "缓存层操作完成后，要把哪些关键编号、时间和操作人归档到工单里？",
+    "For the cache layer SOP, what idempotency and retry rules apply when a request times out?",
+    "缓存层新增字段时，怎么按标准操作流程保证 REST/gRPC 接口契约向后兼容，要不要走版本升级？",
+    "缓存层出现数据不一致或权限不足时，兜底步骤和限流降级、熔断该怎么处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d7a86d6ee3ad44ff3a35a16efcf5f242b02d71ff5089b9ce2636419b8567855d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:08.653Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-go-service-review-acceptance-spec",
+  "bodyHash": "sha256:f09e111448ee41e287f30865a9234fb13d9e6614ed65a4a12460d473946fbfdc",
+  "examples": [
+    "帮我把这次 Go 微服务评审要用的材料按目标、范围、方案、检查项、测试证据和风险说明整理一版，缺的标出来。",
+    "评审会上逐项核对完验收标准后，结论、待办、负责人和截止时间该怎么记，才能避免只口头确认？",
+    "Verify semantic version and artifact signing before sign-off?",
+    "发布窗口外要改生产环境，变更单和回滚点没确认，能直接走 stable 通道发布吗？",
+    "灰度批次上线后发现异常，回滚后复盘要补哪些遗留项和归档记录？",
+    "关键待办还没关闭、评审结论也没签字确认，这时候能进入下一阶段吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9603538cefa06db88832f5f7ab92e1f6813c4f56b85e8c83f031f29674ef0321",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:20.196Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

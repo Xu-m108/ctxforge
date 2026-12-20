@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-docker-image-standard-process",
+  "bodyHash": "sha256:5dd7ad4839c3f01571b2e0fabe16a04792f46ce3979eb3f264891b02445c1366",
+  "examples": [
+    "帮我确认这次 Docker 镜像发布的目标版本号、负责人和代码评审结论，并先做前置校验和权限确认。",
+    "这次 Docker 镜像用语义化版本还是预发布标签？帮我核对制品库、stable/canary 发布通道和制品签名。",
+    "发布窗口外要动生产环境，变更单审批和回滚点还没确认，能不能先帮我走完再发布 Docker 镜像？",
+    "灰度批次发布遇超时、重复提交、权限不足或数据不一致，兜底暂停升级负责人，留痕要记哪些关键编号？",
+    "Docker 镜像发布完成后，帮我核对输出结果、通知相关方，并把关键编号、时间和操作人归档到工单里。",
+    "Please check Docker image semver, signature, stable channel."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:735faffed50610ad1a8c222a39342e793927d8574cab461e60c2dd4d974f6751",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:10.530Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

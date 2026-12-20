@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-internal-internal-im-bot-troubleshooting-guide",
+  "bodyHash": "sha256:8a8a0112b4df3e88f293b938ebe4224c6b61d9bd6f2cc7724461c941ff2cd621",
+  "examples": [
+    "IM 机器人突然不回复了，故障现象、报错时间和影响范围要先怎么收集？",
+    "排查 IM 机器人时，怎么根据最近变更和监控日志列出“症状到可能原因”的假设？",
+    "生产环境的 IM 机器人要回滚或降级，双人复核和时间线记录该怎么配合？",
+    "Before restarting the internal IM bot, how do I confirm the impact scope and avoid destroying log evidence?",
+    "定位到根因后做最小化修复，核心指标要观察多久才算恢复？",
+    "故障复盘记录里，根因、时间线和后续改进项分别要写到什么粒度？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f6b1b1ae5606d12f95ef4b0980b5131e391c33222decd64fe4c422f75df3f2d2",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:35:30.681Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: "
+      ]
+    },
+    "warning": null
+  }
+}

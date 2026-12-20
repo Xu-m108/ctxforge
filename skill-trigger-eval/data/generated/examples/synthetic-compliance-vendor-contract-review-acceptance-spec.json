@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-vendor-contract-review-acceptance-spec",
+  "bodyHash": "sha256:dcc251e051f909de4bc25f314f1ec4817d6c42366ef36585f506d58c8fcc660a",
+  "examples": [
+    "供应商合同评审前，评审材料里到底要准备哪些检查项、测试证据和风险说明？",
+    "供应商合同评审会上，评审记录怎么记结论、待办、负责人和截止时间才规范？",
+    "供应商合同验收单签字确认前，关键待办还没关闭能不能进入下一阶段？",
+    "Supplier contract review: how to apply least privilege and separation of duties?",
+    "供应商合同验收归档后，审计日志和测试证据要保留多久，复盘时怎么补遗留项？",
+    "把生产数据复制到测试环境做供应商合同验收，什么情况下必须脱敏并走审批？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5338aa4194cab5de469238977bf9fe6cb2d71fe1066fbde2e47d2d4376bd5a1c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:12.355Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

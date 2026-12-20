@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-adr-backup-recovery",
+  "bodyHash": "sha256:fd5118e1f36589fc1ddbfedc047846409197afa1a4ba742cd2c68af006292c4f",
+  "examples": [
+    "帮我梳理这套 ADR 备份的数据范围、保留周期、RPO/RTO 目标和备份存储位置。",
+    "给全量备份和增量备份任务加上成功告警，并安排定期校验备份文件完整性。",
+    "在隔离环境做一次恢复演练，记录恢复耗时和数据一致性校验结果。",
+    "恢复前先确认目标环境和覆盖范围，别用旧备份把生产新数据盖掉。",
+    "备份策略变更后，帮我把更新后的预案通知相关方，并归档演练问题。",
+    "Set up full and incremental backups with success alerts and verify backup integrity regularly."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4da3ecca6314e27eba112e0d5d72b13bb78cf78abfc49be2f6c0e1cc68bee45c",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:35.525Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-cdn-node-performance-checklist",
+  "bodyHash": "sha256:85b0df64b3aa0415386c4411ee8b91f00c21afec96a90c5b0d8b016f06b83ae7",
+  "examples": [
+    "我们准备优化 CDN 节点，没有优化前基线和压测数据可以直接上线吗？",
+    "用火焰图和慢查询定位完 CDN 节点瓶颈后，怎么按收益/成本排序优化项？",
+    "CDN node perf check: backup and rollback before prod?",
+    "CDN 节点优化后回归压测，怎么确认吞吐和延迟改善且功能正确性没下降？",
+    "CDN 节点性能优化完成后，优化前后对比、容量结论和遗留风险该怎么记录并持续观察？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7dae17672992dd1bc37a599825ca1f864333ba52ab022631739b13e3db17c4c6",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:00.363Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

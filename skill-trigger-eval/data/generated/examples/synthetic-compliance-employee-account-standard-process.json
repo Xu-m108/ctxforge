@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-compliance-employee-account-standard-process",
+  "bodyHash": "sha256:823bccef055ff9e1440827b2d4b7778fb8657db32f7798b4b71feec4a3003895",
+  "examples": [
+    "在员工账号操作中怎么落实最小权限、职责分离和审批留痕？给我一份可执行的检查项。",
+    "把生产数据复制到测试环境做员工账号验证前，脱敏和审批要怎么做才符合个人信息保护要求？",
+    "员工账号操作完成后，怎么核对输出与预期一致，并把关键编号、时间和操作人归档到工单？",
+    "处理员工账号时，前置校验和权限确认分别要查哪些项，输入输出和参与角色怎么记？",
+    "员工账号操作遇到超时或重复提交这种异常分支，兜底步骤和升级负责人怎么走？",
+    "员工账号操作完成后，要把哪些关键编号、时间和操作人留痕归档到工单？",
+    "Check employee account data classification and audit logs?",
+    "处理员工账号时，生产数据不能明文复制到测试环境或个人的设备，需要哪些脱敏和审批？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:87e1055b41eb2a9577b1c179ff2dfad54136f6764fd1b56102d91345300eb6f7",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:05.862Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:122"
+      ]
+    },
+    "warning": null
+  }
+}

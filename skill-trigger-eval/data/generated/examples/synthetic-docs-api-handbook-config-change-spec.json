@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-api-handbook-config-change-spec",
+  "bodyHash": "sha256:85d3ffc97906b62e6045cfe446c9757b05b1a9ced804367204857c40505365cb",
+  "examples": [
+    "准备修改 API 使用手册的开关配置，改动前怎么记录当前基线、字段含义和依赖方并备份旧配置？",
+    "这次配置变更想在预发环境验证正常路径、异常分支和权限边界，需要准备哪些测试和回退步骤？",
+    "提交配置变更评审时，差异对比、影响范围、回退步骤和生效时间应该怎么整理才容易通过？",
+    "生产配置灰度生效后出现异常，按什么顺序回退并核对关键业务流？",
+    "After a config switch is enabled for a small group, what checks tell me whether it is safe to roll out to everyone?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6768333c008c9de22a9cd3cdff7a1fab48f3d553dbbc8ab1f9ac783761e33f6f",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:55.147Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:137"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-help-center-troubleshooting-guide",
+  "bodyHash": "sha256:a88e75194ab13addd1e5275eb150caa7172f8e3152d737e955f660f2d75159e8",
+  "examples": [
+    "用户帮助中心突然报错，先帮我收集故障现象、错误码、发生时间和影响范围，再确认最近变更。",
+    "监控指标和日志对不上，怎么按症状到可能原因列排查假设并逐项验证？",
+    "定位到根因后要做最小化修复还是隔离，涉及回滚降级时时间线怎么记？",
+    "核心指标恢复了，还要观察多久才能出故障排查记录和根因分析？",
+    "生产环境准备重启前，哪些现场证据不能清掉，双人复核该怎么走？",
+    "Can you build an RCA timeline from the help center logs and recent changes without restarting the service?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a0477932e1b1720a0cab00b1c3c68084d6059871c257ed91316f6ace67e45d64",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:53.589Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

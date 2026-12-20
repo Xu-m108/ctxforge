@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-data-lineage-backup-recovery",
+  "bodyHash": "sha256:49d077111168b2386ecf527bb11312c2ed0a677e37d00b5d2ba4fa82fb9f2a0c",
+  "examples": [
+    "数据血缘图谱的备份策略我该怎么定？RPO/RTO 目标、保留周期和备份存储位置还没确认，加密和权限也想一起看看。",
+    "备份任务都配好了，恢复演练该怎么在隔离环境里跑？需要记录恢复耗时、数据一致性校验和失败处理方式吗？",
+    "全量备份文件的完整性校验和可读性检查一般多久做一次？复用前要不要先确认备份文件能读？",
+    "我想用旧备份恢复生产环境，覆盖范围怎么先确认？怕把生产里的新数据直接冲掉。",
+    "指标口径变更后，数据血缘图谱的备份与恢复预案怎么更新？指标字典又该怎么同步通知下游？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f3d032fed84124e172df77d3b980b2e19e18e9bb48934c8a34407a630f1cce42",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:04.283Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:147"
+      ]
+    },
+    "warning": null
+  }
+}

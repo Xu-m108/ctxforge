@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-cache-layer-faq-best-practices",
+  "bodyHash": "sha256:fa6fc4ac8f0204f85c8a7c5ae97367536a852bd07e013ea08b0a19ca9a3925d3",
+  "examples": [
+    "缓存层最近老是踩坑，帮我按最佳实践整理一份常见问题清单，按场景分类并附上原因和检查步骤。",
+    "缓存层和消息队列一起用时总出现一致性问题，帮我梳理事务一致性、缓存更新和链路追踪上的易错点。",
+    "给缓存接口新增字段怎么保证向后兼容？破坏性变更要走哪些版本升级和迁移步骤？",
+    "帮我整理一份缓存层常用术语速查，把超时、重试、幂等、限流降级和熔断都列清楚。",
+    "缓存层的问答有些已经过期了，帮我核对版本和链接，标注更新时间与维护人并淘汰过期条目。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:acf9990321f54b864d2abfc799f8f5c8df5f9b923a3c728a1a9352900fcea74b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:13.234Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:132"
+      ]
+    },
+    "warning": null
+  }
+}

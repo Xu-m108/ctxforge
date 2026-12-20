@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-quality-rule-performance-checklist",
+  "bodyHash": "sha256:3b709b09fd9872225b261efa6cbdc7276fdf5d619717ad188d78fe14c13a9607",
+  "examples": [
+    "帮我给数据质量规则做一份性能优化检查表，先采集优化前的延迟P95、吞吐和资源占用基线。",
+    "数据平台这条质量校验任务太慢，能先用火焰图、慢查询和链路追踪定位瓶颈，再按收益成本排序优化项吗？",
+    "事实表和维度表分区裁剪优化完，怎么做回归压测确认吞吐提升且数据质量校验不退化？",
+    "Skip baseline/load test for data quality rule optimization?",
+    "指标口径变更后，指标字典和下游通知怎么同步，冷热分层、权限分级要一起检查吗？",
+    "优化上线后，容量评估结论和遗留风险怎么留档，核心指标要持续观察哪些？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:afa23688b81517e15ac98f3932126fe60598830423fb2cdeab92880341a1a14b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:48.087Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

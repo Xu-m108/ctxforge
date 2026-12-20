@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-internal-im-bot-faq-best-practices",
+  "bodyHash": "sha256:20c705cf5e54d31e73acf4033cb8d75c67254794d23b57808eedf692a8a02310",
+  "examples": [
+    "内部 IM 机器人最常被问到的问题和报错，怎么按场景分类整理成 FAQ？",
+    "每个问题除了原因说明，还要补推荐做法、示例和可执行的检查步骤吗？",
+    "内部 IM 机器人最佳实践清单里，权限安全和性能方面的易错点怎么写？",
+    "How often should we review and update the internal IM bot FAQ, and who is the content maintainer?",
+    "某个场景的经验能直接当通用规则吗？怎么标注适用场景和限制条件？",
+    "过期的问答条目和失效链接怎么处理？更新时间和维护人怎么标？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:cd17726daafac5731d73d3b5744d4c3ff58acb2c8670aec2896b8ffa197ed09c",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:20.051Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

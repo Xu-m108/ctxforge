@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-data-report-config-change-spec",
+  "bodyHash": "sha256:32f2ff13831facf6465f8d7fcc005f5e514e256cd7190ef9750c169503a6f5d7",
+  "examples": [
+    "数据报表配置变更前，怎么记录当前配置基线、字段含义和依赖方，并导出旧配置快照？",
+    "数据报表配置变更评审要附哪些材料？差异对比、影响范围、回退步骤和生效时间怎么整理？",
+    "在测试或预发环境改数据报表配置时，正常路径、异常分支、权限边界和兼容性都要验证吗？",
+    "变更窗口里数据报表配置怎么小步保存并观察生效？出异常时按什么回退步骤恢复？",
+    "改共享配置项前怎么确认下游依赖？配置生效后关键业务流要核对哪些内容？",
+    "What should the data report config defect report include: environment, preconditions, repro steps, actual vs expected?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c22796b7bf81e2ea8415cc009dc978ff4e3a7f01d4b6b51b8714b5bec8410d0d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:35.226Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

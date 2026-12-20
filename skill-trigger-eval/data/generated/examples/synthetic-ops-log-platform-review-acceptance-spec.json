@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-log-platform-review-acceptance-spec",
+  "bodyHash": "sha256:13f228188cd5767082fac0552f66029c996ac7e6fa2233410cfd0d3af70a237d",
+  "examples": [
+    "日志平台评审要准备哪些评审材料和检查项？结论、待办、负责人和截止时间怎么记录？",
+    "评审里发现告警阈值、容量副本的整改项，怎么跟踪复核并在验收单签字确认？",
+    "日志平台上线评审没通过或关键待办没关闭，能不能先进入下一阶段？",
+    "在变更窗口做日志平台变更，评审材料里要写清备份恢复与演练和风险说明吗？",
+    "验收后评审记录怎么归档？上线后复盘实际效果和遗留项按什么周期做？",
+    "Need log platform test evidence and sign-off checklist?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e37429c436af7497e932479972231c4e44df0beb5f0f0440f8a08793ab523793",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:07.941Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

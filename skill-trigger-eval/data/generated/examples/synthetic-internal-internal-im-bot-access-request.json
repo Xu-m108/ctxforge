@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-internal-internal-im-bot-access-request",
+  "bodyHash": "sha256:4192823864f3f9598973450484f3a3c40042a068823b670f670634b130711be9",
+  "examples": [
+    "给内部 IM 机器人申请权限时，申请人、使用人、权限范围和有效期该怎么写清楚？",
+    "在权限平台提 IM 机器人权限工单，系统对象、权限级别、审批人和业务理由要怎么填？",
+    "审批通过后配置机器人账号，哪些安全选项必须开，怎么避免和别人共用账号？",
+    "How do I verify the internal IM bot permission works and record the ticket number after approval?",
+    "临时权限快到期了，续期评估和到期回收分别要走什么流程？",
+    "权限回收后，机器人相关的令牌、密钥和访问入口要怎么确认已经同步失效？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1efb223805c12cd4a153a3e8ba931aee3d48a7bcc31bf6485b8335206f12a2b9",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:35:30.682Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: "
+      ]
+    },
+    "warning": null
+  }
+}

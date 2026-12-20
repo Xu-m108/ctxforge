@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-frontend-react-component-troubleshooting-guide",
+  "categoryName": "前端与规范",
+  "split": "test",
+  "bodyHash": "sha256:73d3b8f67fa6c6697743acb7a21d3268f69fa0b709fee71fc42b63a329abb2ac",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "React 组件在线上报错了，想按故障排查手册的流程一步步定位根因",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "React 组件挂了，想按 troubleshooting 流程先收集报错日志和影响范围，再定位 root cause",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:43.743Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

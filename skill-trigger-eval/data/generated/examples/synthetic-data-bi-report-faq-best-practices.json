@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-bi-report-faq-best-practices",
+  "bodyHash": "sha256:3badd6dd33e2dcb5cb0710038e99a2cfacb614428c3ea15812610d4a5d98783a",
+  "examples": [
+    "帮我把 BI 报表里最常被问到的报错按场景分类整理成 FAQ，每个问题给出原因、推荐做法和检查步骤，可以吗？",
+    "Write a BI report best-practice checklist for permissions, security, and performance.",
+    "数据平台里的事实表、维度表、分区和数据血缘，怎么整理成 BI 报表常见问题的排查清单？",
+    "给 BI 报表 FAQ 补充限制条件和替代方案时，怎么避免把特定场景经验当成通用规则？",
+    "BI 报表 FAQ 要定期更新时，怎么标注维护人和更新时间，并淘汰过期问答？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a1b2c5ddce2054032163356e725ec2240cdda4fed0b2d1bd9b0823306e3ab36a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:38.672Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-office-network-faq-best-practices",
+  "bodyHash": "sha256:51741501f39c523206e65b90fa4cfc5788e5ac261a27ef117043feacbc5cda92",
+  "examples": [
+    "帮我按场景分类整理办公网络的常见问题，给每个问题补上原因说明、推荐做法和可执行检查步骤。",
+    "办公网络的最佳实践清单还缺权限、安全和性能注意事项，帮我补齐并链接到相关排障手册。",
+    "麻烦校对办公网络FAQ的版本和链接，按更新时间与维护人检查，把过期问答标注或下线。",
+    "整理常见问题时请标清适用和不适用场景，并给出限制条件和替代方案，别把特定场景经验当通用规则。",
+    "同事想把生产数据明文复制到测试环境，我该怎么提醒他先做脱敏和审批、避免放到个人设备？",
+    "Please review our office network FAQ for outdated answers, then update version links and maintainer notes."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ceb2f8a5da98bf8c33be238ef6f5eb5f836c1a7b9464334d6d5ef81b98d7cc8a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:50.089Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

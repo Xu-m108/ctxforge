@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-helm-chart-config-change-spec",
+  "bodyHash": "sha256:57945bdebdbbe5f25290cfdf7fdf0e2c7a7d267958504a9200aa3d943796f831",
+  "examples": [
+    "帮我按 Helm Chart 配置变更规范准备这次发布的配置变更评审材料，要有差异对比、影响范围和回退步骤，可以吗？",
+    "我要改生产 Helm Chart 的共享配置项，先帮我备份旧配置快照并确认下游依赖方，免得影响别人。",
+    "Prep Helm Chart config review: semver, rollback point?",
+    "这次 stable 通道的 Helm Chart 发布，先帮我在测试环境验证字段开关和兼容性，再提交变更单评审，行吗？",
+    "灰度生效后帮我核对关键业务流，先别批量推送；异常按回退步骤恢复并更新配置台账。",
+    "我要在发布窗口外改生产 Helm Chart 配置，能先帮我确认回滚点和变更审批都齐了吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dcb0edb2fc071de96011eabc9c9a7f7c4401de940657b088b15c3d1023e6f95b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:30.900Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

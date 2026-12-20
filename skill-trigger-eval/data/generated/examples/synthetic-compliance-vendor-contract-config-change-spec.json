@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-vendor-contract-config-change-spec",
+  "bodyHash": "sha256:27242d0e3195e3d5607c5580a8bde18faac8371d5b4517f894a99ecc9166789c",
+  "examples": [
+    "供应商合同配置要变更，我先记录当前配置基线和依赖方，具体怎么建档备份？",
+    "供应商合同的配置改完怎么在预发环境验证权限边界和兼容性？",
+    "What should I include in the config change review for supplier contract updates, like diff and rollback steps?",
+    "供应商合同生产配置生效后，我怎么核对关键业务流并决定是否批量推送？",
+    "供应商合同变更时，哪些个人信息保护和供应商评估的要求必须满足？",
+    "供应商合同配置变更的回退步骤和配置台账更新，具体要做到什么程度？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6f9dd4688c4783603f0725fc523c5a306b70d6c55b96e49362214f31df691e82",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:09.602Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

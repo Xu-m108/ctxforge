@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-employee-account-monitoring-alert-standard",
+  "bodyHash": "sha256:59ed59321954549eea1cc00713abacb7d8091c5988638f463e65f47958c71631",
+  "examples": [
+    "我们团队要上线员工账号的监控告警，怎么配置指标和告警规则，才不会噪声太多？",
+    "How should I set up alert suppression, escalation paths, and on-call groups for employee account monitoring?",
+    "员工账号监控的告警配置，接收人、值班群和排查手册链接要怎么绑定才算完整？",
+    "监控告警规则配好后，怎么用模拟触发来验证告警可达、可读、可处理？",
+    "生产环境里的员工账号数据要复制到测试环境做告警验证，需要走什么脱敏和审批流程？",
+    "定期复盘员工账号监控的误报和漏报时，阈值和持续时间应该怎么评估调整？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3827a5ec5d081ca0be240f69c46dce1ba0038b6f37b83ca9c46e7bb2121c3081",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:04.660Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

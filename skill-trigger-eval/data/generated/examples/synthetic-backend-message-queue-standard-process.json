@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-backend-message-queue-standard-process",
+  "bodyHash": "sha256:a88d689b00abed76b3970ca9befbadb4a5a6f35329c3fa40c2e72101d031c361",
+  "examples": [
+    "消息队列处理时遇到重复提交或者数据不一致这种异常分支，按标准操作流程应该怎么兜底和升级？",
+    "What should I check in the message queue SOP when a REST/gRPC contract changes—backward compatibility and versioning?",
+    "消息队列这边出现重复提交、超时和数据不一致，异常分支的兜底步骤怎么走，什么情况该升级给负责人？",
+    "消费积压得厉害，按容量评估与限流降级的指引，阈值和熔断策略该怎么定？",
+    "给消息队列接口新增字段，REST/gRPC 契约要保持向后兼容，破坏性变更需要走版本升级和迁移计划吗？",
+    "这次操作结果要可追溯，关键编号、时间和操作人怎么留痕并归档到工单里？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d532295f966ccf6db87b7b466228c9e6eca5f28d7b17ddbabc3feabdd45dbf1d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:05.462Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:126"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-product-tracking-requirement-backup-recovery",
+  "bodyHash": "sha256:d42a49cc96dd9e1dcb52a3159deca9d5e4a13756e55a3f58bf42441075e801ac",
+  "examples": [
+    "帮我把这批埋点需求的数据范围、保留周期、RPO/RTO 目标和备份存储位置先定清楚，同时确认加密方式与访问权限。",
+    "给埋点数据配好全量和增量备份任务，加上成功告警，并定期校验备份文件是否完整可读。",
+    "我想在隔离环境做一次恢复演练，记录恢复耗时、数据一致性校验结果，以及失败时怎么处理。",
+    "备份策略改完后记得更新恢复预案并通知相关方，把演练结果和问题项一起归档跟踪。",
+    "如果只是有人口头改备份保留周期，先记录变更原因、影响范围和决策人，别直接动生产恢复策略。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0e256e58623c8582cc2f73a247b0de4d8e17960abcf6c128b1d7630618f899f4",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:36:13.773Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "length:164"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-quality-rule-launch-checklist",
+  "bodyHash": "sha256:7907a9d43f23bd622e53f660ca947871cb879543860d86b743c8fde88d0ace1a",
+  "examples": [
+    "数据质量规则上线前核对版本配置差异和依赖，未通过项怎么建整改跟踪？",
+    "预发环境冒烟验证数据质量规则，核心指标、日志和告警要看哪些点？",
+    "What capacity, permission, and rollback checks should be on the data quality rule go-live checklist?",
+    "上线窗口按 Checklist 复核有未通过项，临时豁免要不要审批记录？",
+    "数据质量规则上线后要留存检查清单作为变更证据吗，核心链路还要再查吗？",
+    "指标口径变更时怎么同步更新指标字典并通知下游，避免同名指标多种算法？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:790f93f6052c09cc4eac693c6d4c1f6fcbec58d3f3f586ec069699dc42ffc1c4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:45.858Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

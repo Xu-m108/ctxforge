@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-release-notes-troubleshooting-guide",
+  "bodyHash": "sha256:805f03f3f48f76f459ef90b646c3d41a6e6e7487c45e4cd8d55d6838fdcb2aad",
+  "examples": [
+    "发布说明里的线上故障刚出现，先要收集哪些故障现象、报错、时间和影响范围？",
+    "排查时怎么根据监控、日志、链路和配置差异列出可能原因并逐项验证？",
+    "还没确认影响范围和最近变更，为什么不能直接重启或清理现场证据？",
+    "定位根因后要做最小化修复、隔离还是回滚降级，时间线怎么记？",
+    "核心指标恢复后要观察多久，最后排查记录里要写哪些根因和改进项？",
+    "Which production troubleshooting actions need two-person review, and what should be logged at each step?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9405a0e29f01a758a2c24662c888f352499f5755f32f86345a4ce76af63bdedd",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:11.094Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

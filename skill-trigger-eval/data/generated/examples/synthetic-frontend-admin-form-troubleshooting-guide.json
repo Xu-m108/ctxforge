@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-admin-form-troubleshooting-guide",
+  "bodyHash": "sha256:78550039ab34fab6a7eeba3b82b785155f805700e38449a19fe4c51d5f4ddb0e",
+  "examples": [
+    "管理后台表单提交后一直转圈，帮我按故障排查手册梳理排查步骤，以及要收集哪些日志和监控指标。",
+    "管理后台表单报错了，我想先确认影响范围和最近变更，再查错误码和日志，应该按什么顺序来？",
+    "管理后台表单的键盘焦点和对比度有问题，按无障碍检查清单该怎么逐项检查并修复？",
+    "管理后台表单首屏加载慢，懒加载和构建产物怎么排查，顺便确认埋点里有没有敏感信息？",
+    "管理后台表单的 Props/State 副作用导致重复提交，涉及生产环境回滚时怎么做双人复核并记录时间线？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7ed7744270f12a33ac57b18afc1bfde9d0284d302476392f0c843b7f69b9c683",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:32.921Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:162"
+      ]
+    },
+    "warning": null
+  }
+}

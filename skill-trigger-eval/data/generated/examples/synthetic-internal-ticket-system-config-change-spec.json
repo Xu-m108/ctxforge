@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-ticket-system-config-change-spec",
+  "bodyHash": "sha256:4a97ee17fd73aadf06b79666ff1a621780b3764c2253509f7c81791b3cb58182",
+  "examples": [
+    "工单系统要改配置了，怎么记录当前配置基线、字段含义和依赖方并备份旧配置？",
+    "配置变更前在测试环境要验证哪些正常路径、异常分支和权限边界？",
+    "提交配置变更评审时，差异对比、影响范围、回退步骤和生效时间怎么准备？",
+    "变更窗口里小步保存配置后，怎么观察生效并确认下游依赖没受影响？",
+    "生产配置改完异常了，按回退步骤恢复后配置台账要怎么更新？",
+    "Can you walk me through the config change review and rollback steps for the ticket system?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8a2c793e01c677b55cc329e198e5b1a42a54a0bfc25c6c774e36501505bbbcd5",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.452Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

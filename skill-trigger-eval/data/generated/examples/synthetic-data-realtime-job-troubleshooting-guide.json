@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-realtime-job-troubleshooting-guide",
+  "bodyHash": "sha256:cf2f3b5cba6ed8c5be02f6cfe59757db4aebc8584e1eeb0903fd2c681673b999",
+  "examples": [
+    "实时计算任务报错了，先帮我梳理故障现象、影响范围和最近变更，别急着重启。",
+    "数据平台任务调度失败要重跑，帮我确认分区和数据血缘影响，需不需要先隔离？",
+    "Can you do an RCA and timeline for this real-time task failure using error codes and monitoring metrics?",
+    "实时计算任务监控指标和日志都正常但指标口径对不上，怎么按症状列假设逐项验证并更新指标字典？",
+    "生产环境要降级或回滚，需要双人复核并记录时间线，能帮我列一下检查项吗？",
+    "这次实时计算任务故障复盘要输出根因和改进项，数据变更和补数流程的时间点也要写进去吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f7dbfb7bf9715cbc10e24e7ec550892d928a7b80f8b0048bf4db76f6a50f5d54",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:26.692Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-employee-account-review-acceptance-spec",
+  "bodyHash": "sha256:0800c3a7a389901bda000928aa21253d90ba60cef4ec45dcbbedd82d0bbb8e13",
+  "examples": [
+    "员工账号评审前要准备哪些材料？目标、范围、方案、检查项、测试证据和风险说明都齐了吗？",
+    "邀请相关方评审员工账号时，逐项核对标准后，结论、待办、负责人和截止时间怎么记录？",
+    "员工账号验收的待整改项全部复核通过后，签字确认、归档和按周期复盘遗留项怎么做？",
+    "Need least-privilege and approval-trail evidence?",
+    "员工账号的数据分级、脱敏、加密和审计日志，评审时要核对哪些检查项？",
+    "生产数据能明文复制到测试环境或个人设备吗？确需使用时脱敏和审批怎么走？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7d9eb64aad37a1e546bc97c672066416263a2cb7b2b5de15cd2423f900581c7e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:07.476Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

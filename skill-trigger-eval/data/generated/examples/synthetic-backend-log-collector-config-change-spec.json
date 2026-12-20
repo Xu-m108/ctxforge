@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-log-collector-config-change-spec",
+  "bodyHash": "sha256:e7c356d205ae8f29c46d1ca5d081009e07e851e5e92013c15c7228f88c5ef548",
+  "examples": [
+    "我要改日志采集服务的生产配置，先帮我把当前配置基线和旧配置快照备份出来，字段含义也标一下。",
+    "日志采集服务在预发环境改配置，REST/gRPC 接口契约、错误码和兼容性怎么验证？",
+    "提交日志采集服务配置变更评审前，帮我整理差异对比、影响范围、回退步骤和生效时间。",
+    "在变更窗口里，给小步保存日志采集服务配置后，生效后先核对哪些关键业务流？异常怎么回退？",
+    "共享配置项调整时，怎么确认日志采集服务的下游依赖，避免没验证就批量推送？",
+    "Rollback and migration for breaking log collection config?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f2f590c325988bba6b4b09a88c95bdf0ffa708dca24717862995b4547e04ad29",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:40.926Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-code-repo-management-troubleshooting-guide",
+  "bodyHash": "sha256:8fc45dd8152c7e3188c10ae530259940189a6e5f31b82693e04746ca49bbb41a",
+  "examples": [
+    "代码仓库出故障了，现象、报错、发生时间和影响范围要先收集哪些信息？",
+    "怎么根据监控指标、日志、链路和配置差异列出排查假设并逐项验证？",
+    "代码仓库定位根因后，最小化修复和隔离措施怎么做？需要回滚降级时时间线怎么记？",
+    "We need to run a root cause analysis for the code repository incident and confirm recovery over one monitoring cycle.",
+    "排查代码仓库问题时能直接重启吗？生产环境高风险操作要双人复核吗？",
+    "代码仓库故障复盘记录里，根因分析和后续改进项应该包含什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0ef72dc2d643c4d39f4b3392343a13a95e6bc35889bd2009b911603c6dbe3696",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:20.052Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

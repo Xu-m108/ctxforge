@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-release-ios-app-monitoring-alert-standard",
+  "bodyHash": "sha256:4dfe3a3a5cfd9de1151a4ecae138570b062aa2891746d6ee6992b8cce5aa21ca",
+  "examples": [
+    "iOS应用监控告警配置里，核心指标和日志字段还缺哪些？帮我按成功率、延迟和业务量梳理一下。",
+    "帮我把iOS应用监控告警的阈值、持续时间、分级和抑制规则配好，怎么设才不吵？",
+    "上线前帮我把iOS应用的告警接收人、值班群、升级路径和排查手册链接都绑定好，别漏告警说明。",
+    "帮我模拟触发一遍iOS应用监控告警，确认告警可达、可读、可处理，再复盘误报漏报怎么调。",
+    "这次发布窗口外要改生产环境的iOS应用监控告警，变更审批和回滚点都确认好了吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f066d5f8bc2feb02b6b63aef80c6b2aa63dceff72c2c65dccae32956c3b78562",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:19.054Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content",
+        "length:144"
+      ]
+    },
+    "warning": null
+  }
+}

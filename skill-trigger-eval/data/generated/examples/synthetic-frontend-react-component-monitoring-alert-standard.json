@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-frontend-react-component-monitoring-alert-standard",
+  "bodyHash": "sha256:edc4cfeba00794956deb511831398389245536dde0b64dc6377aba7da7ed7eb4",
+  "examples": [
+    "告警规则配好了但没人接手，怎么绑定接收人、值班群和升级路径，再补上告警说明和排查手册链接？",
+    "怎么用模拟触发验证告警可达、可读、可处理，然后定期复盘误报漏报再调整阈值规则？",
+    "前端代码、日志和埋点参数里能不能写用户手机号？接口鉴权是不是必须在服务端完成？",
+    "React 组件的首屏性能、懒加载和 i18n 埋点要怎么接进看板，构建产物指标又该怎么设阈值？",
+    "帮我给React组件配置监控告警，核心指标、看板和告警阈值怎么设比较合理？",
+    "React组件监控告警的接收人和值班群怎么绑定，升级路径要配哪些？",
+    "告警规则老误报，React组件监控的阈值和持续时间怎么基于基线调？",
+    "How should I verify React component monitoring alerts are reachable and actionable with a simulated trigger?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2051df41b7b83723decac2c9b1d62592ecb5742cb0e5cc92e26de11e610a2825",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:14.528Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:135"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-audit-logs-backup-recovery",
+  "bodyHash": "sha256:acd578654a24eb43d7c73b5fdb53edc6822527fe0091c4ce6f592313d6e0163b",
+  "examples": [
+    "安全审计日志的保留周期和 RPO/RTO 目标怎么确定，备份存储位置和加密访问权限要确认哪些？",
+    "恢复演练要在隔离环境按什么步骤做，恢复耗时和数据一致性校验怎么记录？",
+    "Can security audit logs be copied to test without masking?",
+    "安全审计日志备份策略变更后，预案更新、通知相关方和问题项归档跟踪怎么做？",
+    "恢复安全审计日志前，怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:95bdc24f9d9bbb0f07c5cceb5e62a56bbfaada55aec7aa565fe33c33ead70fa6",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:22.061Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

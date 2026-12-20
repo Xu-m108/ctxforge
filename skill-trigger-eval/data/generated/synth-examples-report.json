@@ -1,0 +1,24 @@
+{
+  "model": "opencode/deepseek-v4.1-flash-free",
+  "transport": "cli",
+  "batchSize": 1,
+  "targets": 1000,
+  "cached": 1000,
+  "generated": 0,
+  "failed": 0,
+  "totalCalls": 0,
+  "totalPromptTokens": 0,
+  "totalCompletionTokens": 0,
+  "qcRejected": 0,
+  "totalAttempts": 1150,
+  "models": {
+    "deepseek-v4.1-flash-fast": 673,
+    "opencode/deepseek-v4.1-flash-free": 215,
+    "deepseek/deepseek-v4.1-flash": 112
+  },
+  "warnings": [],
+  "counts": {
+    "withAtLeast5": 1000
+  },
+  "failures": []
+}

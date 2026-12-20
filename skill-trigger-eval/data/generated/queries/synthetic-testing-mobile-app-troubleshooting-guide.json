@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-testing-mobile-app-troubleshooting-guide",
+  "categoryName": "测试与质量",
+  "split": "dev",
+  "bodyHash": "sha256:b269a48f0b480d3d9cfc45b0f4afc6f313c961c6e9e028c3cf090a06a33344e6",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "移动端 App 线上出问题，怎么根据故障现象和日志定位根因并做复盘？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "移动端 App 故障排查手册里，遇到 crash 先看 monitoring 和日志，再按 RCA 记录 timeline 吗？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:48.005Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

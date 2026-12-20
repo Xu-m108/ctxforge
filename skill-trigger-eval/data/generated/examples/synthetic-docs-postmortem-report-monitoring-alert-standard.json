@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-postmortem-report-monitoring-alert-standard",
+  "bodyHash": "sha256:543d53203de6c25375e531dbfa3b72f7b1274e3a7f558acc20b432292328ee72",
+  "examples": [
+    "做监控告警配置前，帮我梳理成功率、延迟、饱和度和业务量这些核心指标，以及要采集的日志字段。",
+    "帮我配好指标采集、看板和告警规则，设置合理的阈值、持续时间、分级和抑制规则，别让告警太吵。",
+    "告警要绑定接收人、值班群和升级路径，还要补上告警说明和排查手册链接。",
+    "告警规则配好了，帮我做一次模拟触发，确认能收到、看得懂、能处理，之后定期复盘误报漏报。",
+    "这条告警还没定接收人，也没有说明和排查入口，可以先上线再说吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:41beebf9563961b12651365b47cd181106c247d39555f9ecc04607bfb5e9b7f8",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:53.015Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:133"
+      ]
+    },
+    "warning": null
+  }
+}

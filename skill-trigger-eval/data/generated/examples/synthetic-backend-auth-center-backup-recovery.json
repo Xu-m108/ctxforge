@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-auth-center-backup-recovery",
+  "bodyHash": "sha256:f3e6713aa3f855e0869dd978b0955e72c0513050fc0fcc86fba9382c8104fb85",
+  "examples": [
+    "鉴权中心的数据范围、保留周期、RPO/RTO、备份存储位置和加密权限该按什么顺序确认？",
+    "怎么给鉴权中心配全量/增量备份任务，并设置成功告警和定期校验备份文件完整性？",
+    "帮我在隔离环境演练鉴权中心恢复流程，记录恢复耗时、数据一致性校验和失败处理方式。",
+    "鉴权中心备份或恢复策略变更后，预案更新、通知相关方和演练问题归档要怎么跟进？",
+    "恢复鉴权中心数据前，怎么确认 target environment 和覆盖范围，避免旧备份覆盖生产新数据？",
+    "How to keep auth center backup/restore API backward compatible and handle breaking changes with version migration?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:808d122d4a89c798ba4f15ed684f723bd0b22552752f4055747b0baad5dabc32",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:30.072Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

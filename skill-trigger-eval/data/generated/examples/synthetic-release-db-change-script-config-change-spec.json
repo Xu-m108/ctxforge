@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-db-change-script-config-change-spec",
+  "bodyHash": "sha256:54513f43eb95034d208d60e2708e9b542a1c0c891e5ac5723a59e73184bcf83d",
+  "examples": [
+    "帮我在测试环境验证数据库变更脚本配置的异常分支、权限边界和兼容性。",
+    "提交配置变更评审时，请帮我附上差异对比、影响范围、回退步骤和生效时间。",
+    "Can you outline the rollback steps and rollback point for a production database migration script configuration change?",
+    "这个数据库变更脚本配置变更涉及生产环境，而且当前在发布窗口外，我需要先确认哪些变更审批已经完成？",
+    "变更窗口内小步保存数据库变更脚本配置并观察生效情况，完成后请帮我更新配置台账。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:27250eafc9c4ad327581269543db40c3fc799f61813641596abf1628968cb36b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:23.908Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

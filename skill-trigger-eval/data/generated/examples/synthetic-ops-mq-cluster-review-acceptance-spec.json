@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-mq-cluster-review-acceptance-spec",
+  "bodyHash": "sha256:6f395b7db4b0ee874bd0d09a8e1ce1be53ba7c9d955b338188769259db2cb211",
+  "examples": [
+    "下周消息队列集群要做方案评审，评审材料里目标、范围、方案、检查项和风险说明该怎么准备？",
+    "评审会上要逐项核对验收标准并记录结论和待办，负责人和截止时间怎么登记比较规范？",
+    "有些待整改项还没闭环，能不能先进入下一阶段？复核后要不要在验收单上签字确认？",
+    "消息队列集群交付验收需要准备哪些测试证据和检查项才能通过评审？",
+    "After the message queue cluster review, what should we archive and how often do we follow up on leftover action items?",
+    "评审记录只口头确认行不行？怎么把结论、责任人和时间点写清楚再归档？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:051250834e412822ad5ad03f249a5f1d761dac293e39099e836cf5c2aaafdb1a",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:26.158Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

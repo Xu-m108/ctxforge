@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-onboarding-offboarding-review-acceptance-spec",
+  "bodyHash": "sha256:d4677f10c35449a45131e8dd65c0c738d46664e6f7d987df3ac9114c4e88fc7a",
+  "examples": [
+    "入职离职手续评审要准备哪些材料：目标、范围、方案、检查项、测试证据和风险说明？",
+    "评审会上怎么逐项核对验收标准并记录结论、待办、负责人和截止时间？",
+    "评审未通过或关键待办没关闭，能不能先进下一阶段？",
+    "What should be included in the review record, and who needs to sign off on the acceptance form?",
+    "评审通过后怎么归档评审与验收记录，交付后多久复盘实际效果？",
+    "待整改项跟踪复核完成后，验收单签字确认要走什么流程？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9ab96f54ece72189f3dc9f510d2476372b3f42f06a8edafb523b64739d3ca6fb",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:26.447Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

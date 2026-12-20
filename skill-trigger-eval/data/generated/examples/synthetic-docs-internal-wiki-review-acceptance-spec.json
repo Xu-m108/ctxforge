@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-internal-wiki-review-acceptance-spec",
+  "bodyHash": "sha256:14c4db081afd4f88c0da8fa6f91a86008b1b9d0a0758687b08b2a5dce438abc4",
+  "examples": [
+    "内部知识库项目评审前，需要准备哪些目标、范围、检查项和测试证据材料？",
+    "评审会上发现的问题，结论、待办、负责人和截止时间应该怎么记录？",
+    "关键待办还没关闭，内部知识库能不能先进入下一阶段？",
+    "整改项复核通过后，验收单和评审记录要哪些人签字、怎么归档？",
+    "上线后按什么周期复盘内部知识库实际效果，并把遗留项补进记录？",
+    "If an internal knowledge base review leaves unresolved risks, what should be recorded before the project proceeds?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:37974b8103e5c7758ac4af9217d9327a51778dc2d2f69dc241df9c8ed5107c02",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:11.094Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

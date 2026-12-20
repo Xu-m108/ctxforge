@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-chart-visualization-monitoring-alert-standard",
+  "bodyHash": "sha256:e4534c9a093e6ba06818aec055370f00fc1e7bf7483453c7cf925d20860b2d1e",
+  "examples": [
+    "图表可视化看板接监控告警时，成功率、延迟、饱和度这些核心指标和日志字段怎么梳理？",
+    "监控告警的阈值、持续时间和分级怎么设？定期复盘误报漏报时怎么调整抑制规则？",
+    "告警接收人、值班群和升级路径怎么绑定，模拟触发验证要确认哪些内容？",
+    "图表组件的无障碍检查要关注语义化标签、键盘焦点和对比度吗？",
+    "图表可视化上线前，首屏性能、懒加载、构建产物、i18n 埋点以及敏感信息和接口鉴权边界怎么检查？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1314990fa2da6737dc8444ef59de9b80f73d79f127e036aaded4eea78b8142bb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:41.114Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:124"
+      ]
+    },
+    "warning": null
+  }
+}

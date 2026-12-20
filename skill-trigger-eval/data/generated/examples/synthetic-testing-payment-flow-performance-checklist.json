@@ -1,0 +1,27 @@
+{
+  "skillId": "synthetic-testing-payment-flow-performance-checklist",
+  "bodyHash": "sha256:e5fe5b7433928e64cb66802f0adead5908b535568ce5435c0177f5c6517cdfc7",
+  "examples": [
+    "支付核心链路上线前，我该怎么定延迟 P95/P99、吞吐和资源占用的基准指标，并先采集优化前基线？",
+    "压测时支付核心链路吞吐没上去，能用火焰图、慢查询和链路追踪帮我定位瓶颈，再按收益/成本排优化项吗？",
+    "Can you run a regression load test after payment core path optimization and confirm P95 latency and throughput improve?",
+    "支付核心链路改完缓存后，怎么用链路追踪和缓存命中率做容量评估，并记录优化前后对比和遗留风险？",
+    "缺陷描述只写“有问题”被退回了，帮我按环境、前置条件、复现步骤、实际结果和预期结果补全，并标缺陷分级。",
+    "做支付核心链路的性能优化检查表时，冒烟测试和回归测试的用例优先级、断言与预期结果应该怎么安排？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:10fce7f94fc441c48d53454d5dd9a7d2069a4619f402cc2c72fbbeeb09cb6e99",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:57.232Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content",
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

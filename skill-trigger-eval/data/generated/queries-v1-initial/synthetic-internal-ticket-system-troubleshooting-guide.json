@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-internal-ticket-system-troubleshooting-guide",
+  "categoryName": "内部系统与流程",
+  "split": "dev",
+  "bodyHash": "sha256:0e6ee6a0a4a62904d08f0f3088b4f19872063264e149503689f60c49051f608a",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "我想申请工单系统相关权限，具体要走哪些步骤？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "工单系统里提交权限申请时，成本中心和资产编号这些材料要提前备好吗？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:36.870Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

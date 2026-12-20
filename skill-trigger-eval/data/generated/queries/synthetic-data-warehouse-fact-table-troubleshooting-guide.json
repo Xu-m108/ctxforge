@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-data-warehouse-fact-table-troubleshooting-guide",
+  "categoryName": "数据平台",
+  "split": "test",
+  "bodyHash": "sha256:7671555a504c93d6e16278c5808b048678a88d606e1eb0b4d33cb48367e826e4",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "数仓事实表数据有问题，想按排查思路找根因并记录时间线。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "数仓事实表某个分区指标异常，帮我按症状排查、做 RCA 并记录时间线。",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:43.740Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

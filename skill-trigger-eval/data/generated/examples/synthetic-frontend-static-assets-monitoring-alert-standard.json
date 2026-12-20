@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-frontend-static-assets-monitoring-alert-standard",
+  "bodyHash": "sha256:78d43f51d16adb81ead1c70b7c0066488dd5d6065de4b2dd96df5462ec52e750",
+  "examples": [
+    "给静态资源告警配置接收人、值班群和升级路径时，排查手册链接和告警说明要放在哪里？",
+    "怎么用模拟触发验证静态资源告警可达、可读、可处理，复盘误报和漏报时阈值该按什么调整？",
+    "前端埋点参数和日志里不能写敏感信息，静态资源相关接口的鉴权是不是必须在服务端完成？",
+    "首屏性能、懒加载、构建产物和 i18n 这些前端项目，做静态资源可观测性接入要检查哪些项？",
+    "我们静态资源监控告警配置要怎么梳理成功率、延迟、饱和度和业务量这些核心指标和日志字段？",
+    "静态资源看板的告警阈值、持续时间和分级怎么按基线设，才能减少噪声？",
+    "上线前发现静态资源告警没有接收人、说明或排查入口，是不是不能直接上线？",
+    "模拟触发验证静态资源告警时，怎么确认告警可达、可读、可处理，并定期复盘误报和漏报？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dbde7956d38837bf4fe6ef99f544f7e99411feb3306fb3e31e3d26859424d193",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:57.889Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:146",
+        "length:140"
+      ]
+    },
+    "warning": null
+  }
+}

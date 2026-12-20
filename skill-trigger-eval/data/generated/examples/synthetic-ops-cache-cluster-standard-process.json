@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-cache-cluster-standard-process",
+  "bodyHash": "sha256:d5d216ab62641567b75067d0a9793a0e76d533c7dda287a27404acf0543490f5",
+  "examples": [
+    "执行缓存集群标准操作前，怎么梳理输入、输出、参与角色和需要处理的对象编号？",
+    "缓存集群的操作步骤能跳过前置校验直接做关键步骤吗？每一步结果要怎么留痕？",
+    "操作缓存集群时遇到超时、重复提交或者权限不足这些异常分支，该按什么兜底步骤处理？",
+    "缓存集群操作完成后怎么核对输出结果与预期一致，并把记录归档到工单里？",
+    "For the cache cluster SOP, which roles should be involved and when do we escalate to the on-call owner?",
+    "缓存集群操作到一半发现数据不一致，是不是应该先暂停并升级给负责人？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:39f80ff3acac7ff2fb65364520ee326d0001cb77f8c3e9be7fdbaa7e31b1c1b5",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:26.174Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

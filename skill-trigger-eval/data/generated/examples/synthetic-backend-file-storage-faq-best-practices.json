@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-file-storage-faq-best-practices",
+  "bodyHash": "sha256:fd87811759a4873034737f4ecb72ab1af453ce8a06be18a65665deda732e24a8",
+  "examples": [
+    "整理文件存储服务常见问题：按场景分类报错和踩坑做法，给每个问题配原因、推荐做法、示例和检查步骤，并标出适用边界。",
+    "文件存储服务接口契约新增字段时怎么保持向后兼容？如果要做破坏性变更，版本升级和迁移计划该怎么写？",
+    "Can you draft an FAQ for file storage service on timeout, retry, idempotency, and rate limiting fallback?",
+    "把文件存储服务的权限、安全、性能注意事项整理成最佳实践清单，覆盖事务一致性、缓存、消息队列和链路追踪，并链接排障手册。",
+    "文件存储服务FAQ里过期的错误码和链接怎么处理？是标注更新时间和维护人，还是直接下线？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0bed42901f1be67dd6bbc605b6c2e80e904cfa5eb3bb55241b33a54f70013606",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:35.766Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-launch-announcement-troubleshooting-guide",
+  "bodyHash": "sha256:b74fd2fc954b767c333e0c6103a28a4865e33ae71ccd2139feb9ec6c58b2db17",
+  "examples": [
+    "线上刚发完公告就报错，帮我收集故障现象、错误码、发生时间、影响范围和最近变更。",
+    "这个故障的监控指标、日志和链路都看了还是没头绪，怎么列症状到可能原因的排查假设？",
+    "根因还没定位，能不能直接重启服务？我该怎么保留现场并按预案做回滚或降级？",
+    "What should a production incident RCA timeline include, and who needs to double-check high-risk recovery steps?",
+    "故障恢复后核心指标要观察多久，排查记录里的根因和后续改进项怎么整理？",
+    "发现配置差异导致的异常，做最小化修复和隔离时怎么记录每步时间点和结果？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8ac6367d63777e03675acc85b7550ed3d31457cb8140029533eab8c6fcd6ebc4",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:42.187Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

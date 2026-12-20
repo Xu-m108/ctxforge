@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-search-service-backup-recovery",
+  "bodyHash": "sha256:3a8a663d5d490f3452f6e3104c10876972273d453d883de071c8dbeaa475e06c",
+  "examples": [
+    "搜索推荐服务的数据范围、保留周期、RPO/RTO和备份存储位置，配加密权限时该怎么确认？",
+    "给搜索推荐服务配全量/增量备份任务时，成功告警和备份文件完整性校验要怎么设置？",
+    "在隔离环境演练搜索推荐服务恢复流程，要记录哪些恢复耗时、数据一致性校验和失败处理方式？",
+    "备份策略变更后，搜索推荐服务的恢复预案要怎么更新并通知相关方，演练问题项怎么归档跟踪？",
+    "恢复操作前怎么确认目标环境和覆盖范围，避免旧备份覆盖搜索推荐服务的生产新数据？",
+    "How to write a search recommendation service restore-drill defect report with repro steps and expected results?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1261b6e372b0673b336216144723f7946d3440b560fb6661d9181162a549d8bb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:48.596Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

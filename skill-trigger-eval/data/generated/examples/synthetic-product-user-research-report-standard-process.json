@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-user-research-report-standard-process",
+  "bodyHash": "sha256:c6fb0464a2acb57b3dc49338228afedec7a425a88d92810b2d85fa006336be1c",
+  "examples": [
+    "开始整理这轮用户调研报告前，输入、输出、参与角色和当前状态该怎么梳理？",
+    "提交调研报告前的前置校验和权限确认具体要查哪些东西？",
+    "遇到重复提交或者数据不一致这种异常分支，兜底步骤和升级给谁要怎么定？",
+    "调研报告完成后怎么核对输出结果，并把关键编号、时间和操作人留痕归档？",
+    "What should I do if the user research report submission times out or shows inconsistent data?",
+    "有个状态在流程里没定义，我是先暂停找负责人确认，还是继续往下走？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:53e632f514ae9a4c988f1b5470e57b84197439254e302bdf108b06c2d232aaa0",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:10.469Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "skillId": "meeting-notes-template",
+  "categoryName": "文档与知识",
+  "split": "test",
+  "bodyHash": "sha256:7606bef2a47a5929d7ee9c11c0b0c3d131efa78c4504e9a3bdda49c63153e67f",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "会开完后，怎么把待办事项和负责人都记清楚？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "会议纪要的行动项要写负责人和截止时间，模板里有没有示例？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:43.344Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

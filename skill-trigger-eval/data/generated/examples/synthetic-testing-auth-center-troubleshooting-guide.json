@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-auth-center-troubleshooting-guide",
+  "bodyHash": "sha256:80a6964c76a4102931e981a409ef3386140143ff6ea0578e98a237b7c0ca390f",
+  "examples": [
+    "权限中心出现报错时，我要先收集哪些故障现象、错误码、影响范围和最近变更来开始排查？",
+    "排查权限中心故障时，监控指标、日志、链路和配置差异具体该按什么顺序核对，怎么列出从症状到可能原因的假设？",
+    "权限中心定位到根因后，什么时候该做最小化修复、隔离，什么情况下按预案回滚或降级，时间线怎么记？",
+    "权限中心生产环境排查时，哪些高风险操作必须双人复核，怎么记录每步时间点，又怎样避免盲目重启或清理现场证据？",
+    "权限中心故障复盘时，测试报告模板、缺陷分级与提交规范和测试用例设计指南分别该怎么用，冒烟与回归测试结果要写到什么程度？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:427cf9cad510d260bbe640096bdfb8066517e9afdeee6d7c03232672b07657fa",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:54.813Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:212"
+      ]
+    },
+    "warning": null
+  }
+}

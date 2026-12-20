@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-backend-api-monitoring-alert-standard",
+  "bodyHash": "sha256:dd18f493117ce653eec769cb41e2914e11e6e107b6972a7cd16922d356a3c304",
+  "examples": [
+    "后端接口要接监控告警时，核心指标、日志字段和监控平台接入方式先怎么梳理？",
+    "后端接口的指标采集、看板和告警规则里，阈值、持续时间、分级和抑制规则怎么设置？",
+    "告警规则配完后，接收人、值班群、升级路径、告警说明和排查手册链接要检查哪些？",
+    "怎么通过模拟触发验证告警可达、可读、可处理，并定期复盘误报和漏报？",
+    "How do I report a backend API alert misfire with environment, preconditions, steps, actual and expected results?",
+    "回归测试时，后端接口监控告警的测试点、用例优先级、断言和预期结果怎么设计？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c5ffb507d3fa97773ff2daf93b17c72eb8d3aeab4bb0647db85f55a78014db2c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:22.873Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

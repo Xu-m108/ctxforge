@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-prod-database-config-change-spec",
+  "bodyHash": "sha256:bdfb48bf80630f4c356238be27089d84bf3e11fc97a33c678c679083d9a5a27f",
+  "examples": [
+    "生产数据库配置变更前，怎么记录当前配置基线、字段含义和依赖方，并备份旧配置或导出快照？",
+    "提交生产数据库配置变更评审时，要附上哪些差异对比、影响范围、回退步骤和生效时间材料？",
+    "修改共享配置项前要确认哪些下游依赖？配置生效后怎么核对关键业务流，未验证前能不能批量推送？",
+    "变更窗口里怎样小步保存并观察生产数据库配置生效，异常时按回退步骤恢复，完成后更新配置台账？",
+    "能不能把生产数据明文复制到测试环境或个人设备？确需使用时必须完成哪些脱敏和审批？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:399389bb437e2b93e0e8069e7565116ae91aebb84a83792fee31bee9bd04d098",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:49.647Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:157"
+      ]
+    },
+    "warning": null
+  }
+}

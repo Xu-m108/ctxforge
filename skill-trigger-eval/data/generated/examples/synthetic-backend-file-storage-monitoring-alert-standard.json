@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-backend-file-storage-monitoring-alert-standard",
+  "bodyHash": "sha256:1a8060f65827ff16bc543c184f07854ca3939070ce64084b15a7056f99f1f424",
+  "examples": [
+    "帮我梳理文件存储服务的成功率、延迟、饱和度和业务量指标，以及需要采集的日志字段。",
+    "给文件存储服务配置指标采集、看板和告警规则，阈值、持续时间、分级和抑制规则都要设合理。",
+    "文件存储服务告警要绑定接收人、值班群和升级路径，并补上告警说明和排查手册链接。",
+    "模拟触发文件存储服务告警，验证它可达、可读、可处理，再根据复盘结果调整误报漏报规则。",
+    "文件存储服务有些告警没配接收人、说明或排查入口，是不是不能直接上线？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fbda42b0f3cf45b637c05eed0a62faecbf86cde777d60276b32bac4d2aca47c2",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:25:34.984Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:167"
+      ]
+    },
+    "warning": null
+  }
+}

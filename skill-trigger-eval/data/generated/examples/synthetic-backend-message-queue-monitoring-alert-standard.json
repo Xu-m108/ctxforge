@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-message-queue-monitoring-alert-standard",
+  "bodyHash": "sha256:7c82d364c3be958b4ceadc716ef8dc32bfcdd80d99f905aa2c11edc389c4db24",
+  "examples": [
+    "消息队列的告警阈值和持续时间怎么设比较合理？能基于基线给个建议吗？",
+    "给消息队列告警绑定接收人、值班群和升级路径，还要补上排查手册链接。",
+    "How do I configure suppression rules and severity for queue alerts?",
+    "新增消息队列接口字段时怎么保持向后兼容？破坏性变更要走什么版本升级和迁移计划？",
+    "告警上线前没有接收人、说明或排查入口，是不是不能直接上？模拟触发怎么验证？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1d05fbb354526e2a5222486fdcb6d03ef60a1c9d2d5ea5c4998d2a751e0241fb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:10.881Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

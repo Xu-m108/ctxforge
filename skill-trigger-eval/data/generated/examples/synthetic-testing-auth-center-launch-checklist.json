@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-auth-center-launch-checklist",
+  "bodyHash": "sha256:b7f7ca8f637b1e7ac0c0df19a202395b0d4e3cafac4cd9681f8e52957e0c291c",
+  "examples": [
+    "权限中心上线前，版本/配置差异、依赖、容量、权限、监控告警和回滚点怎么列成Checklist并标负责人和结论？",
+    "预发或灰度环境做完冒烟验证后，核心链路、日志和监控告警要怎么复核才能进上线窗口？",
+    "Permission center go-live: failed item, no owner sign-off—proceed?",
+    "权限中心上线检查时提缺陷，环境、前置条件、复现步骤、实际结果和预期结果怎么写才不被退回？",
+    "上线检查项里有人想临时豁免未通过项，需要补哪些审批记录才不算带风险上线？",
+    "权限中心上线后异常，按回滚点恢复前要留存哪些检查清单当变更证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b35f551c9de683f3d86232afd54579c5ee9f06a23f974b132f41cd156f0a708f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:58.955Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

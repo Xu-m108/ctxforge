@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-pricing-strategy-performance-checklist",
+  "bodyHash": "sha256:80a205eaf3a1ed4a88e3ec3a8a36f47b93ff59f4d37deee14534f9be1d7db7aa",
+  "examples": [
+    "定价策略优化前要定哪些性能目标，延迟、吞吐、资源占用和错误率基线怎么采集？",
+    "怎么用监控、火焰图、慢查询或链路追踪定位瓶颈，并按收益和成本排序优化项？",
+    "优化后回归压测要看哪些指标，怎么确认吞吐和延迟改善且功能稳定性没下降？",
+    "没有基线和压测数据能不能直接上线性能优化，先定位瓶颈再改代码配置的步骤是什么？",
+    "缓存命中率低导致延迟 P95 偏高时，容量评估和优化前后对比记录怎么做？",
+    "What baseline, load test data, and P99 latency evidence do I need before shipping a pricing strategy performance change?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1e30bc77ca070407bae7f2d5e6617cd91d59af3bc8a7a27b422b15298e32cbb7",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:04.895Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variant": "dual-ai",
+  "backend": "vector",
+  "alpha": 0.4,
+  "topK": 5,
+  "minScore": 0.4798,
+  "aggregation": "max",
+  "embedding": {
+    "model": "Qwen3-Embedding-0.6B",
+    "dimensions": 1024,
+    "baseUrl": "http://127.0.0.1:8766/v1"
+  }
+}

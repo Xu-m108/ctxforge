@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-bi-report-access-request",
+  "bodyHash": "sha256:aa1e61828b5f3916b88b0f1705c96b9c8e08aed1dbd9de03a78bc8bc1db0c3ca",
+  "examples": [
+    "我要申请BI报表权限，工单里的系统/对象名称、权限级别、审批人和业务理由该怎么填才符合规范？",
+    "给同事申请两周的临时BI报表权限，工单上怎么写到到期时间，到期后按什么步骤回收？",
+    "审批通过后，我怎么验证BI报表权限已可用、记录工单号，并确认账号不共用且启用必要安全选项？",
+    "BI报表的指标口径发生变更时，怎么同步更新指标字典并通知下游，避免同名指标出现多种计算方式？",
+    "权限回收后，怎么确认相关令牌、密钥和BI报表访问入口都已同步失效？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e8a2b31f6a755ada86615a134032a9cd9459be3b1edc8062172928db413e941b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:43.257Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:157"
+      ]
+    },
+    "warning": null
+  }
+}

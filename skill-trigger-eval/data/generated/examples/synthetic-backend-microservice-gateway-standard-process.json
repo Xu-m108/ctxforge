@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-microservice-gateway-standard-process",
+  "bodyHash": "sha256:e29148dba0d3fa40d254c1ee186e78110a8e9c6d2c5f7de332a99bb395482fd8",
+  "examples": [
+    "微服务网关改接口时，REST/gRPC 接口契约和错误码版本兼容要怎么核对？给个检查清单。",
+    "网关调用下游超时后该重试还是走幂等兜底？限流降级和熔断的触发条件怎么定？",
+    "Can you outline the microservice gateway SOP, including pre-checks, escalation path, and operation records?",
+    "网关接口新增字段要保持向后兼容，破坏性变更的版本升级和迁移计划该怎么写？",
+    "梳理微服务网关操作里事务一致性、缓存、消息队列和链路追踪分别要留哪些记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8ab06e18adad7ecf0fe588a050f01e41001464414f01727af8c33319e58cdda8",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:42.528Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

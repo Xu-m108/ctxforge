@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-log-platform-troubleshooting-guide",
+  "bodyHash": "sha256:87a17c7718710c7a16a65623c8a67a837a41776ba4f60cff13c33e7dcd3a9af7",
+  "examples": [
+    "日志平台告警阈值被触发，我先查哪些监控指标和日志检索条件来定位？",
+    "生产环境日志平台故障排查时，哪些高风险操作需要双人复核，每步时间点怎么记？",
+    "Can you give RCA steps for a logging platform incident with timeline and rollback?",
+    "日志平台容量告警了，副本和备份恢复演练这块该按什么检查项过一遍？",
+    "值班交接时发现日志平台错误码突增，升级路径和通知对象怎么确认？",
+    "变更窗口内做日志平台降级回滚，怎么按故障应急预案和回滚手册操作并输出复盘？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c390854c3fa19f0a79e0e1a0e392a1a60da97b7a6c930b8598f3f8d44e9d0472",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:06.070Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

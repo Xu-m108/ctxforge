@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-cloud-bucket-monitoring-alert-standard",
+  "bodyHash": "sha256:784073b766c552fea1118c399bcb6e06d75e9249a57916349d0a4b101076274a",
+  "examples": [
+    "帮我把云存储桶监控要观测的核心指标和日志字段梳理成清单，指标包括成功率、延迟、饱和度和业务量，方便后面配采集。",
+    "云存储桶告警的阈值、持续时间和分级该怎么定才合理？还要配哪些抑制规则来避免噪声？",
+    "告警接收人、值班群和升级路径应该怎么绑定？排查手册链接放在告警说明的哪个位置比较合适？",
+    "我想模拟触发一次云存储桶告警，验证它可达、可读、可处理，再定期复盘误报和漏报，流程怎么走？",
+    "How should I set up least privilege, separation of duties, and approval records for cloud storage bucket monitoring?",
+    "生产数据能不能直接明文复制到测试环境或个人设备来测云存储桶告警？需要先做脱敏和审批吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:07da215e6b879ba4dad3d51f3c13af1e876b48338aa56845e8c24c0e66173f99",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:03.473Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

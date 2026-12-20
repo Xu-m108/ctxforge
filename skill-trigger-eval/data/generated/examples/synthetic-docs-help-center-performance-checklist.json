@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-help-center-performance-checklist",
+  "bodyHash": "sha256:f78a0969a9e72fa3d6203b251b43b9bfbe41904d7459624661ce48cb3503feef",
+  "examples": [
+    "用户帮助中心响应慢，先帮我定延迟P95/P99、吞吐、资源占用和错误率的基准指标。",
+    "压测数据有了，怎么用火焰图、慢查询和链路追踪定位瓶颈，再按收益成本排序？",
+    "缓存命中率低导致数据库压力大，优化后要做哪些回归压测才算稳定？",
+    "优化不能牺牲正确性和可观测性，核心链路回归要覆盖哪些场景？",
+    "帮我整理优化前后的对比、容量结论和遗留风险，上线后重点观察哪些指标？",
+    "Can you capture a performance baseline for the help center and rank bottlenecks by impact versus effort?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fffdfcd9aa8fd89e9e0294615605a7c44aed5a7b8c8aa1ae7ae348d769b188bc",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:53.602Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

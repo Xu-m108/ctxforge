@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-frontend-react-component-access-request",
+  "categoryName": "前端与规范",
+  "split": "test",
+  "bodyHash": "sha256:8b8f6d705c28686d087ce8755c3eca354d76a716dd7878657585ad0b2f442339",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "组件权限申请这块，按规范把加载、空态、错误和禁用状态都处理一下",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "React组件权限申请时，Props/State和副作用怎么处理，还要补键盘焦点和对比度检查",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:45.721Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

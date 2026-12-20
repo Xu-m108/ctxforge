@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-push-service-config-change-spec",
+  "bodyHash": "sha256:6ee5f01d3406820d89b0d5239eb6e770bc64adb332ea94ee108bc146cb12a9ef",
+  "examples": [
+    "我要改消息推送服务的配置，先帮我把当前配置基线、字段含义和依赖方整理出来，并导出快照备份。",
+    "这次消息推送服务配置变更，帮我在预发环境按正常路径、异常分支、权限边界和兼容性做验证。",
+    "提交配置变更评审前，帮我整理差异对比、影响范围、回退步骤和生效时间，确认审批材料齐全。",
+    "Push service config change: rollback steps and ledger update?",
+    "共享配置项改动前，帮我确认下游依赖，改完先跑冒烟测试和关键业务流核对，别急着批量推送。",
+    "线上消息推送配置灰度生效后，帮我按用例优先级整理回归测试结果和缺陷分级，复现步骤要写清环境、前置条件和实际结果。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3d17bc0b51d2889c04870c69027c39145e6979d936c076d199d2a2282c091047",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:42.539Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

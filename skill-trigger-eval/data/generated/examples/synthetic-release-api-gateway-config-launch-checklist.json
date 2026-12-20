@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-release-api-gateway-config-launch-checklist",
+  "bodyHash": "sha256:37ac9bd40c84500ecdd7093c26a0c646a782b0322cce745c75906bb311ad1705",
+  "examples": [
+    "帮我按上线检查清单核对 API 网关配置的版本差异、依赖和容量，并标清各项负责人和结论。",
+    "预发环境做 API 网关配置冒烟时，核心指标、日志和告警要怎么看才算通过？",
+    "网关配置上线前监控告警和回滚点还没确认，能直接发布吗？",
+    "Can I release API gateway config with a pending check item?",
+    "临时豁免一项上线检查需要谁的审批记录，事后清单怎么留作变更证据？",
+    "发布窗口外要改生产环境 API 网关配置，变更审批和回滚点该怎么提前确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c4dc788ae29ca2bd73c24290032b0350a9b25177f678e21fc07fff6c5bee9b1d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:40.761Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

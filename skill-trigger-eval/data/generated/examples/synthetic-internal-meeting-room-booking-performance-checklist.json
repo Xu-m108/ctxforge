@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-meeting-room-booking-performance-checklist",
+  "bodyHash": "sha256:fc136ed0f8078a853da7beeba151515f2157e382ad22323b84b0d46c4aff09d7",
+  "examples": [
+    "优化会议室预定性能前，怎么定延迟P95/P99、吞吐和错误率的基准指标？",
+    "用火焰图、慢查询和链路追踪定位瓶颈后，优化项怎么按收益成本排序？",
+    "缓存命中率很低导致会议室预定变慢，能直接改配置上线吗？",
+    "优化做完回归压测要确认哪些？吞吐延迟改善之外功能稳定性怎么保证？",
+    "Our meeting room booking API is slow; can we optimize it without baseline or load test data?",
+    "会议室预定性能优化后，优化前后对比、容量结论和遗留风险怎么记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e0705d840e25343c872c37998a75d93ab29a55fd5e7e0166e1dbebd4cbfd41ae",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:29.831Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

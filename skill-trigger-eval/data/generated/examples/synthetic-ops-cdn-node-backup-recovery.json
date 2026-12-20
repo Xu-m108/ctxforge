@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-cdn-node-backup-recovery",
+  "bodyHash": "sha256:c3d7e4b3d965f1ba4f6c5c3032ee7467f781be2156a0689ccf157828ad829d47",
+  "examples": [
+    "我们准备给 CDN 节点做数据备份与恢复策略，RPO/RTO 和保留周期该怎么定？",
+    "全量/增量备份任务配好后，怎么设置成功告警并定期校验备份文件完整性？",
+    "恢复演练要在隔离环境怎么做，恢复耗时和数据一致性校验记录哪些项？",
+    "How do we plan a CDN node data backup and recovery drill without overwriting production data?",
+    "备份或恢复策略变更后，预案更新和通知相关方要走哪个变更窗口和升级路径？",
+    "生产环境恢复前怎么确认权限、影响范围和回滚方案，避免旧备份覆盖生产新数据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:224848e3256eeb80c01f5b808c763783975e3a9b11ee05d731a9a0a524d02e00",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:59.090Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

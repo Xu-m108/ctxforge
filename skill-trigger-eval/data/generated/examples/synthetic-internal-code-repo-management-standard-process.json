@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-code-repo-management-standard-process",
+  "bodyHash": "sha256:85954591dc2c5fba51580563a1532d092cf0134115a2630748c52c3f5a2f4d2f",
+  "examples": [
+    "代码仓库管理这件事，输入、输出、参与角色和当前状态怎么先梳理清楚？",
+    "代码仓库操作前的前置校验和权限确认具体要做哪些步骤？",
+    "代码仓库操作遇到重复提交、权限不足或数据不一致，兜底步骤和升级路径是什么？",
+    "How do we handle a timeout in the code repository management SOP and archive the operation record?",
+    "代码仓库操作完成后怎么核对输出与预期一致，并把记录归档到工单？",
+    "遇到未定义的状态能不能先停下来确认？操作留痕要记录哪些编号、时间和操作人？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1f80326d146c24bafebf73a82edf4e4f9219a3a2d79d01d619163166fb103d86",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:20.051Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

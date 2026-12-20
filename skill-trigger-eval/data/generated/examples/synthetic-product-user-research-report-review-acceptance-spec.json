@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-user-research-report-review-acceptance-spec",
+  "bodyHash": "sha256:529437c863dd32af5f2785a7f60433e08f28ca30645348b8ee3772d2af65d9f8",
+  "examples": [
+    "用户调研报告要验收了，评审材料里的目标、范围、方案、检查项和测试证据怎么准备？",
+    "评审会上逐项核对验收标准后，结论、待办、负责人和截止时间记在哪里？",
+    "关键待办还没关闭，能不能先进入下一阶段，验收单上要怎么体现风险？",
+    "整改项复核通过后，签字确认和评审记录归档要包含哪些内容？",
+    "上线后按约定周期复盘实际效果，遗留项怎么补进验收记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:699ba9a75b144eda6c4942041230ca0e1f5da98211fc31018b201c307f7eb4ff",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:18.523Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:140"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-lake-table-performance-checklist",
+  "bodyHash": "sha256:4b0fcf74e3309d7cb63f821878ef8beb2a27d1a764e04780daa74f9d27935ce0",
+  "examples": [
+    "优化数据湖表前，怎么确认业务口径、数据来源、更新频率和数据责任人都明确了？",
+    "数据湖表性能优化先别改代码，怎么用监控、火焰图和慢查询定位瓶颈并排收益/成本？",
+    "数据湖表回归压测时，要确认吞吐、延迟 P95/P99、资源占用和错误率都改善且功能稳定性不下降吗？",
+    "事实表、维度表口径变更时，指标字典和下游通知怎么同步，避免同名指标多种计算方式？",
+    "数据湖表优化上线后，容量结论、遗留风险和 P95/P99 核心指标怎么记录并持续观察？",
+    "What baseline and stress data for data lake table latency P95/P99?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2aa997a3512cb6f00f3861edbfbca62f6e631059bedb3c99a259d21d835deb90",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:02.318Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

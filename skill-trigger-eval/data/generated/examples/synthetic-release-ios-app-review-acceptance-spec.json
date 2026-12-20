@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-ios-app-review-acceptance-spec",
+  "bodyHash": "sha256:e6be5b5657ef61a0c9b2ed6ba16079a787368c7141c5ae84b9fcf981b969c28e",
+  "examples": [
+    "iOS 应用评审前要准备的评审材料、检查项和测试证据清单能帮我列一下吗？",
+    "帮我核对下这次 iOS 应用验收的验收标准、风险说明和签字确认有没有漏项。",
+    "评审结论和待办里如果有没关闭的项，能按负责人和截止时间帮我整理复核清单吗？",
+    "发布窗口外要改生产环境，变更单和回滚点应该提前怎么确认？",
+    "Verify iOS version tags, stable/canary channel, signature?",
+    "灰度批次上线后，评审与验收记录该怎么归档，后续复盘要补哪些遗留项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:189bf2ec6acd4212037ed03816ce5de6948605c24fff6e901fe04741689f0998",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:13.796Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

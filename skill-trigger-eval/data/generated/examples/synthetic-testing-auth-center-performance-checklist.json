@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-auth-center-performance-checklist",
+  "bodyHash": "sha256:55dcb0c6c97d356f6905c91af58d14e6320500d84339eb5ee55946831054f5c9",
+  "examples": [
+    "权限中心性能优化前，我要先采集哪些基准指标，比如延迟 P95/P99、吞吐、资源占用和错误率？",
+    "用火焰图、慢查询和链路追踪定位权限中心瓶颈后，怎么按收益和成本给优化项排序？",
+    "权限中心逐项优化后要做回归压测，怎么确认吞吐和延迟改善且功能正确性、稳定性不下降？",
+    "权限中心优化上线前，没有基线和压测数据是不是不能直接上？先定位瓶颈再改代码配置对吗？",
+    "权限中心性能优化记录里，优化前后对比、容量结论和遗留风险分别要写哪些内容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ec4cb8a66fe560b53c0d5fb19452612413b6709e86f4ba036f89be06a90d85ea",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:00.659Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:167"
+      ]
+    },
+    "warning": null
+  }
+}

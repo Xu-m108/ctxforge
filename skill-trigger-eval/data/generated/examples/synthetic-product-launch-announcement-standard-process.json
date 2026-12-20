@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-launch-announcement-standard-process",
+  "bodyHash": "sha256:6cbaba8cde433689030dd7d1706724779d511b096f74def211ae09efbe4202e3",
+  "examples": [
+    "帮我按SOP梳理这次上线公告的输入输出、参与角色和当前状态，把要处理的编号列出来。",
+    "上线公告变更了范围边界和验收标准，帮我记录原因、影响范围和决策人，免得验收口径不一致。",
+    "上线公告里埋点指标和A/B实验结论对不上，走异常分支时该按什么升级路径处理？",
+    "How should I run the pre-checks and permission confirmation for an upcoming release announcement SOP?",
+    "这个需求的优先级和版本路线图有依赖风险，能帮我做前置校验并确认灰度验证方案吗？",
+    "提交上线公告时遇到重复提交和数据不一致，兜底步骤是什么，怎么留痕归档到工单？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3d33dcf71249aed47f6c4396811d03ceb4f23fdd15df4225f680be105af800b5",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:42.185Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

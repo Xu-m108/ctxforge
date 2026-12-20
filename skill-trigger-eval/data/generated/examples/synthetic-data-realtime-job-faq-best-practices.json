@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-realtime-job-faq-best-practices",
+  "bodyHash": "sha256:8b2dcfc32ebf28512e8c84f609be1dee1baf0db2b1cf0c728f17ea0f3afbd2b9",
+  "examples": [
+    "帮我按场景整理实时计算任务的常见报错，说明原因、推荐做法和检查步骤。",
+    "实时计算任务的最佳实践清单里，补上权限分级、性能注意事项和排障手册链接。",
+    "任务调度重跑前，怎么核对分区、数据血缘和数据质量校验，判断能不能重跑？",
+    "这份FAQ里哪些是特定场景经验？帮我补限制条件和替代方案，别写成通用规则。",
+    "Write a real-time task FAQ with cause, fix, example, limits."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c20c3651761c0aff99d483123f8b4ad7caa366980d8916862376f5dbad400802",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:37.733Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

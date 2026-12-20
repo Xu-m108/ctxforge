@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-ops-mq-cluster-monitoring-alert-standard",
+  "bodyHash": "sha256:392813e7798b190e18bcf1c04de2b79d80aca3de854741e1f9813d0eb0a31343",
+  "examples": [
+    "给消息队列集群配一套监控告警，核心指标要覆盖成功率、延迟、饱和度和业务量，看板也一起搭好。",
+    "告警阈值该按什么基线来定？帮我设置合理的阈值、持续时间和分级，再加一些告警抑制规则避免刷屏。",
+    "消息队列集群的告警规则配好了，但告警接收人、值班群和升级路径还没绑定，该怎么补？",
+    "上线前怎么用模拟触发验证告警是否可达、可读、可处理？顺便看看排查手册链接有没有配上。",
+    "消息队列集群的SLO和告警阈值多久复盘一次？帮我根据误报和漏报情况调整规则。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c5adfc1ed5ad1c8a4a46a3570f23b12c9c2df8276abcf7c929dd4ae5a6c312c6",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:26.158Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:129"
+      ]
+    },
+    "warning": null
+  }
+}

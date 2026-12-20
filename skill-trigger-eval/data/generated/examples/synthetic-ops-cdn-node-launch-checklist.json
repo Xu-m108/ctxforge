@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-ops-cdn-node-launch-checklist",
+  "bodyHash": "sha256:0b382795c417b042b0f1ead34e5ed71a5f1dcc951e3a5d093476e2c9173e83ed",
+  "examples": [
+    "CDN 节点上线前要核对版本/配置差异、依赖、容量、权限、监控告警和回滚点，具体检查项有哪些？",
+    "预发或灰度环境做 CDN 节点冒烟验证时，要确认哪些核心指标、日志和告警正常工作？",
+    "上线窗口内按清单复核后发布 CDN 节点，完成后核心链路还要检查并留存检查记录，步骤是什么？",
+    "CDN 节点上线有检查项没通过，但想临时豁免，需要什么审批记录？",
+    "CDN 节点上线前，版本和配置差异、依赖、容量、权限这些检查项怎么逐项核对并标注负责人？",
+    "有检查项没通过、负责人也没确认，能不能先上线？临时豁免要走什么审批记录？",
+    "CDN 节点发布前要在预发或灰度环境做冒烟验证，具体要确认哪些核心指标、日志和告警？",
+    "What CDN node go-live checklist items and owner sign-offs must I confirm before the change window?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:02409128525990f54d4d72e36ae78fdadd8107f8ca7f2b7447358f85105c9de6",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:01.493Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:128"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-pricing-strategy-faq-best-practices",
+  "bodyHash": "sha256:3c6713db7c05a25df0975f616255faa582438985b5f0eb7d3f7d15da61223936",
+  "examples": [
+    "帮我整理一份定价策略常见问题清单，按场景归类，并给每个问题附上原因和推荐做法。",
+    "定价策略里哪些做法只适用于特定场景，能不能补充不适用的条件和替代方案？",
+    "我想给定价策略 FAQ 加一份最佳实践清单，里面要包含权限、安全和性能方面的注意事项。",
+    "定价策略的问答内容该多久更新一次，过期条目怎么标注或下线才符合维护规范？",
+    "定价策略需求变更影响到 PRD 验收标准时，变更原因、影响范围和决策人该怎么记录？",
+    "Help me turn our pricing strategy FAQs into a categorized guide with examples and executable check steps."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c644cdc498578e7c19bfadc12505574be0c68d8941e942fc85aecfa0c7d57e48",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:31.341Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

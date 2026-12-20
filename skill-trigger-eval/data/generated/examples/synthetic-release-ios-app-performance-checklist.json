@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-ios-app-performance-checklist",
+  "bodyHash": "sha256:8e32d9a3b814e0bb1cc2fd4cb464c5cdc377893697740c81d9cd36cc3a49a843",
+  "examples": [
+    "帮我给这次 iOS 应用性能优化定一下延迟 P95/P99、吞吐、资源占用和错误率的基线与压测指标。",
+    "iOS 应用优化前先用火焰图、慢查询和链路追踪定位瓶颈，并按收益/成本把优化项排个序。",
+    "优化完做回归压测后，怎么确认吞吐和延迟有改善、功能正确性和稳定性没下降？",
+    "这次准备走 canary 发布通道，iOS 应用性能优化的灰度批次和回滚点应该怎么定？",
+    "发布窗口外涉及生产环境变更，iOS 应用性能优化的变更审批和回滚预案要提前准备什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:deb334e36171b759ac49ab713294abe8735cf8af03b88cc1b5a811bd8448a9df",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:14.393Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:136"
+      ]
+    },
+    "warning": null
+  }
+}

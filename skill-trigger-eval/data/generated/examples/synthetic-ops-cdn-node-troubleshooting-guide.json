@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-cdn-node-troubleshooting-guide",
+  "bodyHash": "sha256:72fc54bbfdb43289e96f2f0abf5c055deb9e5044194a3470d5fabf30c70bac15",
+  "examples": [
+    "CDN 节点突然报错，影响范围还没摸清，能按故障排查手册带我一步步收集现象、查日志和监控吗？",
+    "值班交接时发现 CDN 节点 SLO 掉到告警阈值以下，我要先看哪些监控指标和最近变更？",
+    "CDN 节点故障定位到根因后需要降级或回滚，按预案操作要注意什么、时间线该怎么记录？",
+    "生产环境要重启 CDN 节点，双人复核和权限确认怎么走，破坏性操作前备份与回滚方案怎么准备？",
+    "故障修复后核心指标恢复了，还要观察一个监控周期并输出 RCA 和复盘改进项，排查记录怎么写？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4285c9a650f5dd132a7a7748ff3dc746aa3fbbcd26aa68cdaa95f067db8a8341",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:56.012Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:123"
+      ]
+    },
+    "warning": null
+  }
+}

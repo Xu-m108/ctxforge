@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-push-service-access-request",
+  "bodyHash": "sha256:74118e835ca1e833ccb2340765a76729c8b051777d4772aa6b668c0b76b17996",
+  "examples": [
+    "我要申请消息推送服务权限，申请单里的申请人、使用人、权限范围、用途和有效期怎么填才符合最小权限原则？",
+    "在权限平台提交消息推送服务权限申请后，怎么跟踪审批链路？审批通过后的授权和账号配置要注意哪些安全项？",
+    "How should I fill in applicant, scope, and expiration when requesting message push service access in the ticket system?",
+    "消息推送服务的临时权限必须写到到期时间吗？到期前怎么评估续期，不再需要时怎么回收？",
+    "消息推送服务权限验证可用后要不要记录工单号？后续权限归档和访问入口失效检查怎么做？",
+    "给消息推送服务提缺陷时，描述里要写环境、前置条件、复现步骤、实际结果和预期结果吗？缺陷分级怎么定？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:bc61bd522a3a89059a93a0f3b641dbd6b365874a4f768b51f702c17a6e82b462",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:39.472Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-design-system-standard-process",
+  "bodyHash": "sha256:4a8fddfa22c48a955d53e04249f2537156514b7cd8237e81a23484000b104035",
+  "examples": [
+    "我们团队要统一设计系统的前端与规范流程，能帮我梳理清楚这次改动的输入和输出、参与角色和当前状态吗？",
+    "新组件上线前，请按标准操作流程做前置校验，确认操作权限和验收标准，并保存每一步结果。",
+    "组件状态管理和 Props/State 副作用出现重复提交风险时，异常分支怎么保底处理，什么情况升级给负责人？",
+    "帮我把无障碍检查清单过一遍：语义化标签、键盘焦点和对比度都达到 a11y 要求了吗？",
+    "首屏性能想优化懒加载和构建产物，也请确认 i18n 和埋点参数里没有敏感信息。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b51f6dedc01346f6e9fa2cb036eee18b816af336ea605fdd008d210962271921",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:42.474Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:141"
+      ]
+    },
+    "warning": null
+  }
+}

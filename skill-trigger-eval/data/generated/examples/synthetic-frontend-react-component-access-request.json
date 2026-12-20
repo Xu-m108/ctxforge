@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-react-component-access-request",
+  "bodyHash": "sha256:ca4c04fd87dbff8b4ac65be5a0b22447e54a31df09fff77f8ee6f8ec1de44459",
+  "examples": [
+    "我要给 React 组件申请权限，申请单里要写清申请人、使用人、权限范围、用途和有效期吗？",
+    "提交权限申请工单时，系统对象名称、权限级别、审批人和业务理由这些字段怎么填？",
+    "审批通过后，账号授权和配置要注意什么？能不能借用同事账号或绕过审批申请高权限？",
+    "权限验证可用后工单号怎么记录？到期前续期和不再需要时回收权限分别怎么处理？",
+    "Can React component logs include sensitive data? Must API auth be server-side?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7a50bc3e23fb3de9231d50003c50ac1ffe64db868d31ce8952ceec0c5fbb1fdd",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:16.080Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

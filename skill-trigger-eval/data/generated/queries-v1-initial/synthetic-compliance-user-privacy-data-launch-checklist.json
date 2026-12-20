@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-compliance-user-privacy-data-launch-checklist",
+  "categoryName": "合规与安全",
+  "split": "test",
+  "bodyHash": "sha256:a60887e6de4c2ca11104ff95a92b2e7252bff25227fafb407e69dd2073cef381",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "上线前得先走完合规评审吧，没通过是不是就不能发生产？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "上线前怎么确认 least privilege 和 audit log 都留好了？需要备哪些 evidence 给 review？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文名词（cross-lingual，中英混合，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:41.654Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

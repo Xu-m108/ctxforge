@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-cloud-bucket-config-change-spec",
+  "bodyHash": "sha256:f95dafa6ea8d97db22f4fc4c977b037ce781123496f78f743727c81e0b05bcc6",
+  "examples": [
+    "我要改云存储桶配置，怎么先记录当前配置基线和字段含义并备份旧配置？",
+    "云存储桶配置变更前，怎么在预发环境验证正常路径、异常分支和权限边界？",
+    "提交云存储桶配置变更评审时，差异对比、影响范围、回退步骤和审批留痕怎么准备？",
+    "How do I confirm downstream dependencies for a shared cloud storage bucket config change?",
+    "云存储桶配置灰度生效后，怎么核对关键业务流并更新配置台账？",
+    "测试环境要用生产数据验证云存储桶配置，明文复制前要做哪些脱敏和审批？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f15c766c15fb415747552aa6778fc23fdfa2300282213a47462ed7e2aaf7de68",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:00.831Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-backend-rest-api-launch-checklist",
+  "categoryName": "后端与架构",
+  "split": "dev",
+  "bodyHash": "sha256:dc9fe954c5aa53c17c4e58f69cbcd93ac2b694db19969d98da95fb1620035569",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "REST API 上线前要逐项检查哪些内容？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "REST API 上线检查清单里预发冒烟验证和回滚点怎么确认？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:58:58.806Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

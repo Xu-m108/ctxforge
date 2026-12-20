@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-competitive-analysis-backup-recovery",
+  "bodyHash": "sha256:0ab9c35ba1fb4d76998ed28001d3e04442784880fbbb8f4d17c993adeb0ed7f5",
+  "examples": [
+    "竞品分析的数据备份范围、保留周期、RPO/RTO 目标和存储位置该怎么定，加密和访问权限怎么确认？",
+    "帮我配置竞品分析的全量和增量备份任务，加上成功告警，并定期校验备份文件完整性。",
+    "竞品分析恢复演练要在隔离环境怎么走，恢复耗时、数据一致性校验和失败处理怎么记录？",
+    "竞品分析备份或恢复策略变了以后，预案更新、相关方通知和演练问题归档该怎么做？",
+    "恢复竞品分析数据前怎么确认目标环境和覆盖范围，避免旧备份把生产新数据盖掉？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d06ec1b7230dd630de3ffb064aa42963ac3df559b2d8c2c0e751aad2906a734c",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:41.129Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:141"
+      ]
+    },
+    "warning": null
+  }
+}

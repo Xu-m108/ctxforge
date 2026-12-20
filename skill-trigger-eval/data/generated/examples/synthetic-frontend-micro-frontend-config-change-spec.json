@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-frontend-micro-frontend-config-change-spec",
+  "bodyHash": "sha256:5a4d2f8657f10caa0aadecdad30d3ce6eade4a24310913bc6d1812ac67eabac1",
+  "examples": [
+    "我要改微前端子应用配置，先怎么记录当前配置基线、字段含义并备份旧配置？",
+    "帮我在预发环境验证这次微前端子应用配置变更，重点看正常路径、异常分支和权限边界。",
+    "提交微前端子应用配置变更评审时，差异对比、影响范围、回退步骤和生效时间怎么整理？",
+    "Need rollback and grayscale steps for a micro-frontend sub-app config change?",
+    "共享配置项要改，怎么确认下游依赖方并走变更评审，避免影响其他微前端子应用？",
+    "前端埋点参数和日志里能写敏感信息吗？接口鉴权是不是必须放在服务端做？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9e6fec387a47b88ccde10aafb41a686797988466a5b1569cb1aa096364ada993",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:05.738Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

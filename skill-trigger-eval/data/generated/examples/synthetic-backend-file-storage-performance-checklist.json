@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-file-storage-performance-checklist",
+  "bodyHash": "sha256:8da25d293ee4d209e5980af68df5ca6fd24ac815c0fc20145b26cae51e830224",
+  "examples": [
+    "文件存储服务性能优化前，怎么确认 REST/gRPC 接口契约、调用方、数据模型和容量预期？",
+    "压测时怎么采集文件存储服务优化前的延迟 P95/P99、吞吐和资源占用基线？",
+    "请用监控、火焰图、慢查询和链路追踪帮文件存储服务定位瓶颈，并按收益/成本排序优化项。",
+    "How do I regression-load-test file storage optimization and verify latency?",
+    "文件存储服务优化上线后，变更记录要包含优化前后对比、容量结论和遗留风险，还要持续观察哪些核心指标？",
+    "文件存储服务新增字段或接口怎么保持向后兼容？破坏性变更的版本升级和迁移计划该怎么走？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:af916f98a62774388483d03066e7a55ad2f6b3e50617b811f5efd1bff0c1d3ad",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:34.450Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

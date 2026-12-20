@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-cdn-node-standard-process",
+  "bodyHash": "sha256:c082859ab21db88dd82ecbd1438e6a7db6a4e3ea4557ba7ce6a8cb81d0561f9a",
+  "examples": [
+    "我要在变更窗口内对CDN节点按SOP走一遍，帮我先梳理输入输出、参与角色、值班负责人和升级路径。",
+    "Before the CDN node change, can you confirm the impact scope, on-call owner, escalation path, and notification targets?",
+    "CDN节点操作碰到超时或重复提交这类异常分支时，兜底步骤是什么，什么情况要暂停并升级给负责人？",
+    "CDN节点操作完成后，帮我核对输出结果与预期是否一致，并把关键编号、时间和操作人归档到工单。",
+    "CDN节点上线前的前置校验要查哪些SLO、告警阈值、监控指标和日志检索项？",
+    "帮忙整理CDN节点容量、副本、备份恢复演练的检查项，并说明值班交接时升级路径怎么留痕。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b2ee66f819a1831f36081227e90f918cf90dd834adb759eb403a56ca269ba448",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:57.497Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

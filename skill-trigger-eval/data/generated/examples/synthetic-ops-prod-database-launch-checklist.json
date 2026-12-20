@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-prod-database-launch-checklist",
+  "bodyHash": "sha256:c2db3e89ebded8bb8202ba248bb8fcd288717d477f643b5ca61b205653067183",
+  "examples": [
+    "生产数据库上线前，怎么列出并核对版本配置差异、依赖、容量和权限这些检查项？",
+    "发布窗口前负责人还没在检查清单上确认通过，这种情况能直接上线吗？",
+    "Can you walk me through the production database go-live checklist, including rollback point and smoke checks?",
+    "预发环境做冒烟验证时，怎么确认核心指标、日志和监控告警都正常工作？",
+    "上线检查清单里容量、副本、备份恢复与演练这些术语，分别需要核对什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:897815a8e34437759c78649fd2f75cbd30cb39c5d3e72f9a54d261b68171478f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:53.011Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

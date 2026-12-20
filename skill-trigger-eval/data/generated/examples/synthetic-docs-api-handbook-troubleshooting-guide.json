@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-api-handbook-troubleshooting-guide",
+  "bodyHash": "sha256:257789c0fcaa9fcb5930f0a7aecf4e376c2764c0e7e6c4703db00b9aecd4a863",
+  "examples": [
+    "线上 API 突然大量超时，我该怎么先收集报错、发生时间和影响范围，避免遗漏现场证据？",
+    "接口报 503 前刚发过配置变更，能按症状到原因的思路帮我列几个排查假设并逐项验证吗？",
+    "排查到根因需要回滚或降级时，按什么步骤做最小化修复并记录时间线？",
+    "故障恢复后核心指标要观察多久，排查记录、根因和后续改进项该怎么整理出来？",
+    "What logs, metrics, and trace data should I check to confirm a root cause before restarting a failing API service?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a1cadb77baaa8171e13871324bb41c08de79e85f8a64a15266fb48d44c8aef45",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:55.146Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:124"
+      ]
+    },
+    "warning": null
+  }
+}

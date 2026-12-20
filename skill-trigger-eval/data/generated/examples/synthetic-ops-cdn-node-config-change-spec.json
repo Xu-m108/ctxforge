@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-cdn-node-config-change-spec",
+  "bodyHash": "sha256:5bf777b06fd64bfb2c75f40e6861931ae76235de36ccf7831db0111603bb4da3",
+  "examples": [
+    "帮我把这次 CDN 节点配置变更的当前配置基线导出来，备份旧配置，并记录字段含义、依赖方和变更原因。",
+    "在预发环境改完 CDN 节点配置后，帮我验证正常路径、异常分支、权限边界和兼容性，再提交评审。",
+    "这次 CDN 节点配置变更评审还缺差异对比、影响范围和回退步骤，帮我补齐并确认生效时间。",
+    "变更窗口里先小步保存 CDN 节点配置并观察生效，异常就按回退步骤恢复，完成后更新配置台账。",
+    "CDN 节点配置生效后，帮我 check 一下关键业务流和监控指标，未验证前不要批量推送，也确认共享配置项的下游依赖。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:74cd57e61083cb6d5c5ffafb17d1b7ef45f8e93baa4d71188a7c1459ba9d48e4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:00.359Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:134"
+      ]
+    },
+    "warning": null
+  }
+}

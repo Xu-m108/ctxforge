@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-audit-logs-troubleshooting-guide",
+  "bodyHash": "sha256:bad489d54152aa540ead036c1b19da1d96a5bc31da03d4a7d71b117c2daaa38c",
+  "examples": [
+    "安全审计日志报警了，先帮我梳理故障现象、影响范围和最近变更，再列排查假设。",
+    "排查安全审计日志问题前，怎么确认系统入口、日志监控查看权限和值班联系人？",
+    "定位到根因后要做最小化修复或隔离，涉及回滚降级时该怎么记录时间线？",
+    "生产环境排查安全审计日志时，哪些高风险操作需要双人复核并记录每步结果？",
+    "What masking rules apply to audit logs in compliance review?",
+    "安全审计日志排查时能不能把生产日志明文复制到测试环境？需要走什么脱敏和审批？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:48aef6e037ab35baf6b9e2316cc374f8ef5e06341cbc8b5a19426727792d84e3",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:15.703Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

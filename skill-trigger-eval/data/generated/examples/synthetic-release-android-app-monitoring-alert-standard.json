@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-release-android-app-monitoring-alert-standard",
+  "bodyHash": "sha256:b86c0cde1045170e35e385c83fc9ac3518c7fc765fe3c79afaa47c7b2250204f",
+  "examples": [
+    "我们新版本的 Android 应用要上线了，帮我按监控告警配置标准列一下需要观测的核心指标和日志字段。",
+    "How to set Android app alert thresholds and inhibition?",
+    "告警配好后怎么用模拟触发验证可达、可读、可处理，误报漏报又该怎么复盘？",
+    "Android 应用走 canary 灰度批次发布时，变更单、发布窗口和回滚点要怎么确认？",
+    "Android 应用的告警规则怎么设阈值、持续时间和分级，还要加抑制规则避免噪声？",
+    "帮我看下告警接收人、值班群和升级路径配全了吗，排查手册链接也补一下？",
+    "Can you simulate an alert trigger for the Android app monitoring setup and check reachability?",
+    "发布窗口外要改生产环境，变更审批和回滚点怎么确认，才符合发布变更管理规范？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:98a528056926741c29d59f3fae738f9b26e401949842827a510b896d70a2e7ab",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:21.008Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

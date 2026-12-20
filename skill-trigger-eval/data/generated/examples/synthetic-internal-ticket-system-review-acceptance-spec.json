@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-ticket-system-review-acceptance-spec",
+  "bodyHash": "sha256:ead45e11b39d4c41deab573a8fd81dcae4fba0886b2880e338bc3455b7d86478",
+  "examples": [
+    "工单系统评审前要准备哪些材料：目标、范围、方案、检查项、测试证据和风险说明？",
+    "评审会上怎么逐项核对验收标准并记录结论、待办、负责人和截止时间？",
+    "评审没通过、关键待办没关闭之前，能不能进入下一阶段？",
+    "待整改项复核通过后，验收单和评审记录怎么签字确认并归档？",
+    "上线交付后按约定周期复盘实际效果，遗留项要怎么补充进评审记录？",
+    "Can you help prepare the review and acceptance materials for the ticket system, including test evidence?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:00912b54a32c193aa73066c451a31c3f0181257a974bbe88726fce28419d934d",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.452Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

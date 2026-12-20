@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+  "bodyHash": "sha256:57f9f0c9ae9c05189037ab819bc972d5cadbbd3a3cddb7ff428efd21a52d0554",
+  "examples": [
+    "微服务网关报 504 了，先帮我确认影响范围和最近变更，再按症状→可能原因列排查假设。",
+    "网关的日志、监控指标和链路追踪对不上，怎么逐项验证超时、重试和幂等相关的根因？",
+    "生产环境微服务网关要做限流降级或回滚，双人复核和时间线记录具体怎么执行？",
+    "微服务网关故障恢复后，排查记录、RCA 和后续改进项应该包含哪些内容？",
+    "Can you help me run an RCA for a microservice gateway incident, covering timeline, rollback, and core metric recovery?",
+    "微服务网关新增字段或接口时，怎么保证 REST/gRPC 契约向后兼容，破坏性变更怎么走版本升级和迁移计划？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ea699822dca21d3cc4169208ecd6a110e96425127c2472b85f689a4cd731cd7b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:45.017Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

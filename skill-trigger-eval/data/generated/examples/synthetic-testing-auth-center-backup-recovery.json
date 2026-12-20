@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-auth-center-backup-recovery",
+  "bodyHash": "sha256:7fa8096188448f9cb8b9f93c82d613b036ec2e1448a784cc15fedc8197ae7392",
+  "examples": [
+    "权限中心的备份保留周期和RPO/RTO目标该怎么定？加密和访问权限也要一起确认吗？",
+    "权限中心 backup 任务要配全量还是增量，成功告警和文件完整性校验怎么安排？",
+    "隔离环境演练权限中心恢复时，怎么记录耗时、一致性校验并避免旧备份覆盖生产数据？",
+    "权限中心备份恢复策略变更后，预案更新和通知相关方要怎么做？",
+    "How to check permission center backup readability?",
+    "提交权限中心备份恢复相关缺陷时，环境、前置条件、复现步骤、实际和预期结果怎么写才规范？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e9e54892ad14cbe92a6c5cde116e67150347ef4ff6134208171530a6d3e6ce42",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:00.500Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

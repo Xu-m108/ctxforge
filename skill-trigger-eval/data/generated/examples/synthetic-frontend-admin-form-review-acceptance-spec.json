@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-admin-form-review-acceptance-spec",
+  "bodyHash": "sha256:a9bb3c542691647f5b988e144d4d15e912185871f9b351ce2f5a7e371abb3d3e",
+  "examples": [
+    "下周要过管理后台表单的评审，帮我把评审材料列一下，目标、范围、检查项、测试证据和风险说明都得齐。",
+    "这次管理后台表单评审该邀请哪些相关方？逐项核对标准后，结论、待办、负责人和截止时间怎么记才不遗漏？",
+    "管理后台表单的待整改项怎么跟踪复核？全部通过后在验收单上签字确认的具体流程是什么？",
+    "评审验收记录归档后，上线后按约定周期复盘实际效果并补充遗留项，这块具体怎么落地？",
+    "管理后台表单验收时，无障碍这块的语义化标签、键盘焦点和对比度要按哪些检查项逐条核对？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fdbb6a8052a579c88d1f0d1ec720fafbe069602eaafc3fb8c675030988b42ebf",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:34.829Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:144"
+      ]
+    },
+    "warning": null
+  }
+}

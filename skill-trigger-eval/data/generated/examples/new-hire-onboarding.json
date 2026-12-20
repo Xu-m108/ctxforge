@@ -1,0 +1,24 @@
+{
+  "skillId": "new-hire-onboarding",
+  "bodyHash": "sha256:7be99697c7a6d56f9ff1677555893a3e4df00746a0f06993a8111259b6e15f71",
+  "examples": [
+    "新同事下周入职，账号开通和内网权限申请从哪发起，要填哪些用途和负责人信息？",
+    "入职当天的设备领用和培训安排怎么走工单，需要写资产编号和成本中心吗？",
+    "权限申请被主管退回了，说材料不全，我该补什么并怎么重新提交审批？",
+    "开通权限时怎么确保最小化并设置安全选项，临时权限期限和共用账号有什么要求？",
+    "临时权限快到期了，怎么评估续期；不需要时怎么回收权限和归档记录？",
+    "How do I submit a new hire access request and track approval?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:60a36973cfe71b904f6cc30509c64a03d6e7aa13e7b6a1975b952efbecb6f315",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:35.011Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-data-data-quality-rule-faq-best-practices",
+  "bodyHash": "sha256:c74e0c4da5622a8bc7f2914ddfdabe0b773014559e912045d9cdccf9963758f1",
+  "examples": [
+    "数据质量校验老报错，能说说常见踩坑原因、反例和可执行的检查步骤吗？",
+    "What are the common FAQs and best practices for data quality rules, including applicable and non-applicable scenarios?",
+    "数据质量规则的最佳实践清单里，权限分级、冷热分层和性能方面有哪些注意事项？",
+    "FAQ里的问答过期了，给我一套定期校对版本链接、标注维护人并下线旧条目的更新做法。",
+    "帮我把指标口径变更同步到指标字典并通知下游，具体要走哪些检查步骤？",
+    "数据质量校验清单里，任务调度与重跑有哪些易错点和反例需要补充？",
+    "How to write cold/hot tiering and data lineage practices?",
+    "权限分级和冷热分层的最佳实践清单能帮我列一下吗，顺便标出适用和不适用场景。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e91abac4fa6854b052052e2b2f7b3ba2891494a996e512a85012d31d55fa531d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:52.797Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "copied_from_body",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

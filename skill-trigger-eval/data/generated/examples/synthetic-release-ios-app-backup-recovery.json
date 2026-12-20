@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-ios-app-backup-recovery",
+  "bodyHash": "sha256:24dbc1e4d41c05bd7351db86984c1099ad1719e7e89f72a80a0d511f37273620",
+  "examples": [
+    "我们 iOS 应用要上新版本，数据备份策略的全量和增量范围、保留周期和 RPO/RTO 该怎么定？",
+    "增量备份任务配好后，成功告警和定期校验备份文件完整性要怎么落地？",
+    "How do I run a recovery drill in an isolated environment and record recovery time and data consistency checks?",
+    "恢复前怎么确认目标环境和覆盖范围，避免用旧备份覆盖生产新数据？",
+    "iOS 应用备份或恢复策略变更后，更新预案并通知相关方要按什么流程走？",
+    "发布窗口外涉及生产环境的变更，变更审批和回滚点确认该怎么做？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:67572b1c995a01bb1ed7d7ddfb8a79764aff34f6691317b0ded49c47623f59fb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:09.939Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

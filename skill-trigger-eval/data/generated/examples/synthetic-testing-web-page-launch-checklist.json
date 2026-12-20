@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-web-page-launch-checklist",
+  "bodyHash": "sha256:47ad88e754ce4bb3af87414a7ac28f0950d25f407752db5c100ac792ac84aeac",
+  "examples": [
+    "Web 前端页面上线前，版本/配置差异、依赖和权限这些检查项怎么分给负责人并记录结论？",
+    "Run staging smoke checks before Web frontend release?",
+    "上线窗口内按 Checklist 复核发布后，怎么确认核心链路和监控告警正常并留存检查记录？",
+    "检查项没全部通过、负责人也没确认，能不能先上线？临时豁免要走什么审批记录？",
+    "缺陷描述除了写“有问题”，还要补环境、前置条件、复现步骤和实际/预期结果吗？",
+    "上线后如果核心链路异常，回滚点怎么提前在检查清单里确认并快速恢复？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:63e9c4eec62b3f001b74f5a9cad50c0f31df99e888cf48fd7e8a08ae2b773985",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:12.351Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-onboarding-offboarding-backup-recovery",
+  "bodyHash": "sha256:5785dcf7b48894574be480d857d244f76d7f928db59ffa9ede9993124df3fd55",
+  "examples": [
+    "入职离职手续的数据要定备份策略，数据范围、保留周期和 RPO/RTO 怎么明确？",
+    "全量备份和增量备份任务怎么配置，成功告警和完整性校验要做哪些？",
+    "在隔离环境演练恢复流程时，恢复耗时和数据一致性校验怎么记录？",
+    "How often should I validate backup file readability, and what should the restore drill record?",
+    "恢复操作前要怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？",
+    "备份策略调整后要通知哪些相关方，演练的问题项怎么归档跟踪？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:35a22d30dc58952c4092782c0f8d124e702da0517060c58fe3b9f0101558b334",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:26.447Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

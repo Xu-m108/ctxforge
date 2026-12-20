@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-backend-api-standard-process",
+  "bodyHash": "sha256:b9e56179207c8c7663ef14defb67ac6d2e5aad935d5b2a600d588b0d15d3087c",
+  "examples": [
+    "后端接口执行前的前置校验和权限确认具体要检查哪些项，验收标准和测试范围怎么确认？",
+    "后端接口操作遇到超时、重复提交、权限不足或数据不一致这些异常分支时，兜底步骤和升级路径怎么处理？",
+    "后端接口做完冒烟测试后，回归测试的用例优先级和断言预期结果怎么安排才符合标准操作流程？",
+    "提交后端接口缺陷时，怎么按缺陷分级把环境、前置条件、复现步骤、实际结果和预期结果写完整？",
+    "How do I verify backend API output and archive operation records per SOP?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6933c28377b43d3e6cc43740d2a1377af24dd67ecdd2273d08c9926b74854b38",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:23.323Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

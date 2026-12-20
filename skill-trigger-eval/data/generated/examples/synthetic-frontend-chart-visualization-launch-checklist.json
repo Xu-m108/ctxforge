@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-chart-visualization-launch-checklist",
+  "bodyHash": "sha256:8365b2bc4a6b3289699effe017ccb3a156aa38647ded478e7dc69f539b99a002",
+  "examples": [
+    "图表可视化发版前，预发或灰度环境冒烟要确认哪些核心指标、日志和告警？",
+    "What a11y checks should chart components pass pre-launch?",
+    "首屏性能、懒加载、构建产物和 i18n 埋点，图表上线前分别怎么验？",
+    "图表埋点参数里能写用户手机号吗？接口鉴权是不是必须放服务端？",
+    "上线后发现异常按回滚点恢复后，检查清单还要保留吗？临时豁免怎么审批？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c41abd1fb0b03089d2f6c402c7fa83a641879a21e1ef36dfdc684fcf97d7cf09",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:38.165Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

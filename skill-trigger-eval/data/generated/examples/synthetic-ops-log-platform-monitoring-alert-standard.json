@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-log-platform-monitoring-alert-standard",
+  "bodyHash": "sha256:e5b60df3309bf6115199776e1bdbe53f6813a80de358ee8c8659611e3856772a",
+  "examples": [
+    "给日志平台配告警规则时，持续时间和分级怎么定比较合理？顺便加上告警抑制，别让噪声太多。",
+    "Can you verify each logging platform alert has a receiver, description, and runbook link before go-live?",
+    "告警规则配好了，帮我绑定值班群和升级路径，再做一次模拟触发，验证告警可达、可读、可处理。",
+    "定期复盘时想看看日志平台告警的误报和漏报情况，阈值要不要基于基线重新评估？关键告警的升级路径怎么设？",
+    "生产环境调整日志平台告警配置前，先帮我确认权限和影响范围，破坏性操作要有备份和回滚方案，并核对变更窗口和值班交接。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:eee6bdc7dc32a0fa028a7945c96f01f9f6e810436f4b5f6992d3d6aa9760a163",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:03.826Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

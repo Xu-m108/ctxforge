@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-api-handbook-standard-process",
+  "bodyHash": "sha256:7d2db53762477d3c6cf22260c7d08524531b5053ac8852521b45e9c21fdcf1c8",
+  "examples": [
+    "处理这个 API 请求前，帮我先理清输入、输出、参与角色和当前状态。",
+    "执行标准流程前先做前置校验和权限确认，每步结果都保存下来。",
+    "接口超时后又重复提交了，按异常分支该怎么兜底处理？",
+    "The operation failed with insufficient permission; should I pause and escalate to the owner?",
+    "完成后核对输出和预期是否一致，并把关键编号、时间和操作人归档到工单。",
+    "遇到未定义的状态能跳过前置校验直接往下走吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d0483db61d7eedc0bf5c18e7689fd8db5971e035a0bc7360a43cae72421fa515",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:47.680Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

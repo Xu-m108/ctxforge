@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-data-service-api-standard-process",
+  "bodyHash": "sha256:09ec24b2046f8e2d173eb7c2f0fd670f9659e39ae2987991939a3bb18453d25c",
+  "examples": [
+    "数据服务 API的SOP里，超时和重复提交这些异常分支分别怎么兜底、按什么升级路径找负责人？",
+    "数据平台新上线的数据服务 API，涉及事实表和维度表的分区、数据血缘，怎么核对完再归档到工单？",
+    "How do I handle a permission-denied branch in the data service API standard operating procedure?",
+    "数据服务 API的指标口径要变更，指标字典和下游通知按什么顺序同步更新？",
+    "数据平台任务调度重跑后数据不一致，按数据质量校验清单和补数流程该怎么处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1b156df4fcaf21fc8212a0bc3a72bb802e7f4eb45e9d983d050923c637481746",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:57.663Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

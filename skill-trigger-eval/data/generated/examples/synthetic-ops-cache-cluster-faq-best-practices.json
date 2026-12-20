@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-cache-cluster-faq-best-practices",
+  "bodyHash": "sha256:723ab237fcad1894a3aa28715dc9c7ff976d3cc26bf93f18db418fcb2552fb14",
+  "examples": [
+    "缓存集群老被问重复的问题，比如连接报错和热点 key，怎么按场景整理成 FAQ 并给原因和推荐做法？",
+    "我想整理一份缓存集群最佳实践清单，权限、安全和性能方面的注意事项该怎么写进去并链接到排障流程？",
+    "有个缓存调优经验大家到处套用，但其实只适合特定场景，FAQ 里怎么标明适用条件、反例和替代方案？",
+    "How do I keep the cache cluster FAQ current—mark the owner and update date, and retire outdated answers?",
+    "缓存集群的常见报错条目放久了链接失效，该怎么定期校对版本、更新内容并下线过期问答？",
+    "每个缓存集群 FAQ 除了写推荐做法，还要不要放示例和可执行的检查步骤？适用场景怎么标？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5e36b50ca62c4cfb6e48a6447a8d2edb531b07f893d00ea3301e544bdb7c5b37",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:24.635Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

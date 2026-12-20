@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-metric-dictionary-access-request",
+  "bodyHash": "sha256:b540544f32445faddf49da81eb0b0815ca3533c09faf802b6b4d1f024354b71c",
+  "examples": [
+    "我要申请数据平台里指标口径字典的只读权限，权限范围只到事实表和维度表，工单里的审批人和业务理由该怎么填？",
+    "请说明指标口径字典的临时权限到期前怎么续期，以及不再使用时回收后要确认哪些令牌和访问入口失效。",
+    "提交指标口径字典权限申请时，最小权限原则怎么落到权限级别和有效期上？需要填数据平台对象名称吗？",
+    "口径变更后要同步更新指标字典并通知下游，避免同名指标出现多种计算方式，这在权限申请流程里怎么留记录？",
+    "同事让我借用他的账号先查指标口径字典，我不想绕过审批，应该怎么在工单系统里补申请高权限？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:25cc82cf3ed9d0e5368abd9f7a266a235a0bbe154d842a9329f220e323261bd1",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:50.714Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:163"
+      ]
+    },
+    "warning": null
+  }
+}

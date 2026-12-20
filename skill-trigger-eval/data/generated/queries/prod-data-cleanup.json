@@ -1,0 +1,37 @@
+{
+  "skillId": "prod-data-cleanup",
+  "categoryName": "数据平台",
+  "split": "test",
+  "bodyHash": "sha256:bb4cfe04b868c096545c88c3b0456a32abb55c1a75a5a8e4928f4069806ffdbb",
+  "slotBType": "english",
+  "slotBLang": "en",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "生产数据库要清理日志表、删表，审批备份和回滚该怎么做？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "english",
+      "lang": "en",
+      "text": "What is the approved procedure for backing up and dropping log tables during production database cleanup?",
+      "spec": {
+        "type": "english",
+        "lang": "en",
+        "instruction": "B：一条自然的英文用户请求，用英文询问正文所描述的具体对象或任务（english，纯英文，8–30 个英文单词，不要出现中文，必须带上正文里的具体对象/系统/任务词）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:54:45.632Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

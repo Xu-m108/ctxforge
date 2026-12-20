@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-scheduled-job-performance-checklist",
+  "bodyHash": "sha256:3c1d8737988388f460793c90c0fbb9f63794db77b1dae5bd6486105449e56f89",
+  "examples": [
+    "我们有个定时任务最近吞吐上不去，帮我按检查表梳理先采哪些基线指标，再看看火焰图和慢查询？",
+    "定时任务压测P95延迟偏高，怎么用链路追踪定位瓶颈并按收益/成本排序优化项？",
+    "定时任务加了缓存和消息队列后，回归压测要确认哪些指标，怎么记录优化前后对比和容量结论？",
+    "How do I set timeout, retry, and idempotency for a scheduled job before regression load testing?",
+    "给定时任务做限流降级和熔断时，怎么确认不牺牲正确性和可观测性，变更后回归核心链路？",
+    "定时任务新增接口字段怕破坏兼容，检查表里对REST/gRPC契约和破坏性变更迁移计划有什么要求？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:28f35f19363695b76000f71959c4da7b5c9f2759564c2dabd83b3f4ba4cce072",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:23.852Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

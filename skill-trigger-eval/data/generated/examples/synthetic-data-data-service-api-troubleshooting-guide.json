@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-service-api-troubleshooting-guide",
+  "bodyHash": "sha256:9ef2fd542ea662364ffe64c94975d4d398d93765330c3ea27290386e6f7ca043",
+  "examples": [
+    "数据服务 API 报错码出来了，帮我按故障排查手册收集故障现象、影响范围和发生时间。",
+    "数据平台的 API 出故障了，最近变更怎么核对？按症状到原因列排查假设再逐项验证要怎么做？",
+    "Draft an RCA timeline for 数据服务 API outage, incl. rollback.",
+    "指标口径改了，怎么同步更新指标字典并通知下游，避免同名指标出现两种计算方式？",
+    "生产环境要回滚这个 API 的配置，高风险操作的双人复核和时间线记录该怎么留？",
+    "数据服务 API 恢复后核心指标要观察一个监控周期吗？排查记录和后续改进项写什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e02d4f4f38db0ed4fa0b2506bcc8172fb349edb4ea1bb9073de3e5dc51debff2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:57.600Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

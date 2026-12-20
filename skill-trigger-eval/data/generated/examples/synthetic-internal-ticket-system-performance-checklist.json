@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-ticket-system-performance-checklist",
+  "bodyHash": "sha256:91bdc8310e262d8cfa17495b49e443b322281b3e1dc46d2ee93c11bc927023d6",
+  "examples": [
+    "优化工单系统前，怎么确定延迟 P95/P99、吞吐、资源占用和错误率的基准指标？",
+    "用火焰图、慢查询和链路追踪定位瓶颈后，优化项按收益和成本怎么排序？",
+    "每项性能优化做完都要回归压测，怎么确认吞吐和延迟改善且功能没退化？",
+    "工单系统缓存命中率低导致慢查询，应该先定位瓶颈还是直接改代码？",
+    "性能优化完成后，容量评估结论和遗留风险要记录哪些内容？",
+    "How do I collect a baseline and run load tests before optimizing ticket system latency?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4e3eb0f4d32db5676a7d0c9372fcff639e3302c5930c4e4b6811e267a05006a2",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.452Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

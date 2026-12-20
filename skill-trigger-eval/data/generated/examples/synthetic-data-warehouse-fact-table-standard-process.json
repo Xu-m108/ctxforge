@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-warehouse-fact-table-standard-process",
+  "bodyHash": "sha256:a16bec8cc00aec7a8e82fa52521d1bf80693810e8d182df1fc9702bd76835cb7",
+  "examples": [
+    "我准备在数据平台重跑昨天的事实表分区，前置校验和权限确认该怎么走？",
+    "数仓事实表SOP里遇到任务超时或重复提交，异常分支该按什么兜底步骤处理，什么时候升级给负责人？",
+    "事实表口径变更后，指标字典和下游通知要怎么同步，才能避免同名指标出现多种计算方式？",
+    "帮我按数仓事实表SOP梳理这次操作的输入输出、参与角色和对象编号，操作留痕要记哪些关键信息？",
+    "事实表做冷热分层和权限分级调整前，数据生命周期和数据责任人要怎么确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:296b74caf77221d0be9dd5a58f5f6fb68ab42dbda7d54f5636717d0a22496fed",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:19.679Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:156"
+      ]
+    },
+    "warning": null
+  }
+}

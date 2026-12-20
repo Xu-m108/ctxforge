@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-chart-visualization-standard-process",
+  "bodyHash": "sha256:010698c468f43272d32d18d05f25d33b931288916cfdbd20ca50d46d409411d8",
+  "examples": [
+    "键盘焦点和对比度不达标，无障碍检查清单该怎么逐项过？",
+    "首屏性能不理想，懒加载和构建产物这部分要检查哪些项？",
+    "遇到超时或权限不足这类异常分支，按SOP该怎么兜底、什么时候升级给负责人？",
+    "What key IDs, timestamps and operator info should I log for traceability in the chart visualization SOP?",
+    "i18n 文案和埋点参数里能不能写手机号？组件里的接口鉴权必须放服务端吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:278b7fd01028e36bc9f52f5978da7df1171bd072527e3df0c690213e71eb73db",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:37.161Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

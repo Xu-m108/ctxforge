@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-auth-center-config-change-spec",
+  "bodyHash": "sha256:893219b99bfa912975140bc5ef2c91682f78142a36dba7a598c99a94e4d59d71",
+  "examples": [
+    "我要改权限中心的一个共享配置项，生产变更前怎么备份旧值并确认下游依赖方？",
+    "权限中心配置变更评审要附哪些材料，差异对比、影响范围、回退步骤和生效时间都得准备吗？",
+    "权限中心配置变更的 baseline 快照怎么导出，变更完成后配置台账要更新哪些字段？",
+    "在预发环境改完权限中心配置后，冒烟测试和回归测试分别要核对哪些关键业务流？",
+    "权限中心配置审批通过后，变更窗口里小步保存发现异常怎么回退，未验证前能批量推送吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:926ffd511f9f0718a52ad00260bb28da9aefc043875c2e795805c83df4ce8974",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:58.626Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:127"
+      ]
+    },
+    "warning": null
+  }
+}

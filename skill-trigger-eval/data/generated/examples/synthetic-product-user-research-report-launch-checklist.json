@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-user-research-report-launch-checklist",
+  "bodyHash": "sha256:21133522a7e891e93978d642f4f0f4725290e5c1bd649fa09409e61650568cc4",
+  "examples": [
+    "帮我把用户调研报告这次上线的检查清单列出来，版本配置差异、依赖、容量、权限和回滚点都要有负责人和结论。",
+    "预发环境冒烟还没跑完，能不能先别发？我想确认核心指标、日志和告警都正常再进上线窗口。",
+    "有个检查项没过，但业务催着上线，临时豁免要走什么审批记录才不算带风险上线？",
+    "上线完成后除了再看核心链路，检查清单要留哪些记录才算变更证据？",
+    "这次需求变更影响了验收标准，帮我在清单里补上变更原因、影响范围和决策人。",
+    "Can you review the launch checklist for the user research report and flag any missing rollback point or owner sign-off?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8e8ed26f4ca4d9b5300f9f966a0c084ed8a0a0dd61e373038c588549197802cd",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:18.508Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

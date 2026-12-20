@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-message-queue-review-acceptance-spec",
+  "bodyHash": "sha256:01a93e25dcfa1d92e318df8f0da4c305cf43cac8fc3544b326e408d147c6a077",
+  "examples": [
+    "下周要评审消息队列的接口契约和版本兼容，评审材料里该放哪些检查项和测试证据？",
+    "消息队列改造有破坏性变更，版本升级和迁移计划要怎么写才符合评审与验收规范？",
+    "评审会上只口头确认没记录结论和待办，这样能算通过验收吗？",
+    "Message queue acceptance checklist for idempotency and retry evidence?",
+    "消息队列事务一致性和链路追踪的验收检查项，评审记录里结论和待办怎么写？",
+    "评审签字确认后，消息队列上线复盘要按什么周期归档并补充遗留项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2c71cc04b8377a4b0ebfcdfb9f0c8a93322d9a7f7b7683171bb3a20c755a37ed",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:08.613Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

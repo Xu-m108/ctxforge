@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-db-change-script-faq-best-practices",
+  "bodyHash": "sha256:22f6a0b91692166976627e122f73ce37009b4d19e52c6198d8326d13266425a9",
+  "examples": [
+    "每个数据库变更脚本常见问题都补上原因说明、推荐做法、示例和可执行检查步骤，并标注适用与不适用场景，行吗？",
+    "数据库变更脚本的最佳实践清单里，权限、安全和性能注意事项怎么补，还要链到标准流程或排障手册？",
+    "Can you verify our database change script release version tag and artifact signing?",
+    "发布窗口外要改生产库的数据库变更脚本，变更审批和回滚点该怎么提前确认，避免没确认就直接发布？",
+    "数据库变更脚本的FAQ要多久根据反馈和版本变化更新？过期条目怎么标注或下线，更新时间与维护人怎么标？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2302d4a50ac68962372d25c9dbbea9d0f30f1c95bcb9d19daffd4c6f72aa6248",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:29.759Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

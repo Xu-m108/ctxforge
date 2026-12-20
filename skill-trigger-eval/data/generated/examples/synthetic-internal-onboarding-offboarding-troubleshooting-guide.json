@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-onboarding-offboarding-troubleshooting-guide",
+  "bodyHash": "sha256:7df62c82175df7e954d7a5dd41669b51b2e97aec3eb16a197ca07bc8c7f5c5fa",
+  "examples": [
+    "入职离职手续报错了，先怎么收集故障现象、报错信息和影响范围？",
+    "帮我按“症状→可能原因”列一下排查假设，结合监控指标、日志和配置差异验证。",
+    "定位到根因后要做最小化修复还是隔离降级？回滚预案和时间线怎么记录？",
+    "An onboarding issue just occurred; how do I check recent changes and affected users before restarting anything?",
+    "生产环境高风险操作要做双人复核，每一步的时间点和结果记在哪里？",
+    "核心指标恢复后还要观察多久，故障排查记录和后续改进项怎么写？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d0d27700645dc13cc7fc2fbe0fd4e09e65761935c553adb301efa7ad49c038db",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:26.446Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

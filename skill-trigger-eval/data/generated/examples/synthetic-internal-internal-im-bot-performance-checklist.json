@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-internal-im-bot-performance-checklist",
+  "bodyHash": "sha256:79302469b9fdf4fab0004dd63006713f85a83a4c843e3fd28a0be30320e5635b",
+  "examples": [
+    "内部 IM 机器人延迟 P95/P99 基线怎么采？压测环境要准备些什么？",
+    "用火焰图和慢查询定位内部 IM 机器人瓶颈后，优化项按收益和成本怎么排序？",
+    "We need a regression load test for the internal IM bot after optimization, checking throughput and error rate.",
+    "缓存命中率低导致内部 IM 机器人吞吐上不去，该从哪些指标入手排查？",
+    "内部 IM 机器人优化上线后，容量评估结论和遗留风险要记录哪些内容？",
+    "没有压测数据能直接改配置上线吗？性能优化怎么保证功能正确性不下降？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:aec8f60affa29739a74eac02a5ad8d229fbf1dd5d23dfe8e7839b7b9a6e75fb6",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:20.050Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

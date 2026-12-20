@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-employee-account-troubleshooting-guide",
+  "bodyHash": "sha256:6ed4d8e244d7507cf89236bcdb705ab6ad8b7ac5400f20e8a9f07a8dca2b0a8c",
+  "examples": [
+    "想给员工账号做一次最小权限复核，职责分离和审批留痕要检查哪些项？",
+    "We need to roll back the employee account fix in production—how do we handle two-person review and record the timeline?",
+    "排查员工账号故障时，能把生产数据直接复制到测试环境吗？脱敏和审批有什么要求？",
+    "员工账号这块的第三方供应商评估和等保测评，具体要看哪些检查项？",
+    "员工账号故障已经恢复，帮我整理一份含根因分析、时间线和复盘改进项的排查记录。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d5857cbf878de53ccf41c40119578470a9c1eb673c26cf7d2e36735321cec60b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:03.352Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

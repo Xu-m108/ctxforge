@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-frontend-mini-program-backup-recovery",
+  "bodyHash": "sha256:e2dede0994de57339bfc070fa2e9379bc5b4c22b9911c8ced79125c4bf9e5bf1",
+  "examples": [
+    "帮我给小程序配置全量/增量备份任务和成功告警，并定期检查备份文件完整性。",
+    "我想在隔离环境做一次小程序数据恢复演练，需要记录恢复耗时、数据一致性校验和失败处理方式。",
+    "备份或恢复策略变更后，预案更新要通知哪些相关方？演练结果和问题项怎么归档跟踪？",
+    "恢复小程序数据前怎么确认目标环境和覆盖范围，避免用旧备份覆盖生产的新数据？",
+    "小程序的数据备份范围、保留周期和 RPO/RTO 目标该怎么定？加密和访问权限要确认哪些？",
+    "全量备份和增量备份任务怎么配成功告警？备份文件完整性校验多久做一次比较合适？",
+    "帮我在隔离环境走一遍小程序恢复演练，记录恢复耗时、数据一致性校验和失败处理方式。",
+    "备份策略调整后，恢复预案要怎么更新、通知哪些相关方？演练问题项怎么归档跟踪？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:aae171ae21ad078c27631ecdc813e308bc65a57397797573a9f82a738e83cb7b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:36.032Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:164"
+      ]
+    },
+    "warning": null
+  }
+}

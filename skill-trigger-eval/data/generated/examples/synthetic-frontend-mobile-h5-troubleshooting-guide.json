@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-mobile-h5-troubleshooting-guide",
+  "bodyHash": "sha256:29afd98d2f66220d5d6d9513cae34af00fe07f7ce7481ebe42b3b0638e6ce326",
+  "examples": [
+    "我们移动端 H5 页面突然白屏，能帮我先收集故障现象、报错信息、发生时间和影响范围，再确认最近变更吗？",
+    "移动端 H5 首屏性能掉得厉害，监控和日志都看了但没头绪，能按症状到可能原因列排查假设并逐项验证吗？",
+    "生产环境移动端 H5 要回滚，高风险操作怎么双人复核并记录时间线？隔离和降级预案也要注意什么？",
+    "故障恢复后，怎么验证核心指标并观察一个监控周期，最后输出故障排查记录、根因分析和改进项？",
+    "移动端 H5 的埋点参数和日志里能写用户手机号吗？接口鉴权必须放在服务端吧？",
+    "Can you check mobile H5 a11y for semantic tags and keyboard focus?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d36c33f9590bb3bb7613df9556a8721da64b2595938d6dffa4579f5974bdd4a3",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:27.262Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

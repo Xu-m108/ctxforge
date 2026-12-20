@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-docker-image-config-change-spec",
+  "bodyHash": "sha256:4c26dcf86fb1be5ea917c7d23ca595c9fa7ea415151e186b4ab90db9c0aeb49d",
+  "examples": [
+    "帮我把 Docker 镜像配置变更的当前基线、字段含义和依赖方记到配置台账，并备份旧配置快照。",
+    "Docker 镜像配置新增 canary 开关，先在预发环境验证正常路径、异常分支和兼容性，再提交变更评审吗？",
+    "请给这个 Docker 镜像配置变更单补上差异对比、影响范围、回退步骤和生效时间，方便走审批。",
+    "发布窗口内按灰度批次小步保存 Docker 镜像配置，异常时按回滚点恢复；窗口外动生产要先补审批吗？",
+    "Check shared config dependencies and downstream owners for this Docker image change?",
+    "这次 Docker 镜像发布要用语义化版本和预发布标签，能确认制品库里的 stable/canary 通道和制品签名吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3e9eb7044d740d10ea25f452683edf308d5e39fb3297982861e4f09e6f28f51f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:12.475Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

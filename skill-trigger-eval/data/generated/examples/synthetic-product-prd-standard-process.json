@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-prd-standard-process",
+  "bodyHash": "sha256:e12d708bdf1c867d7b274a7c02f4639555cf58f72e196fb8410fec4b71001e8c",
+  "examples": [
+    "写这个功能的 PRD 前，先帮我把输入输出、参与角色和当前状态理清楚。",
+    "需求里涉及的业务对象和编号要记录哪些？上下游系统和操作权限确认了吗？",
+    "流程走到关键步骤时超时了，异常分支的兜底步骤和升级路径是什么？",
+    "重复提交导致数据不一致，是该暂停还是找负责人升级处理？",
+    "PRD 的范围边界、验收标准和优先级路线图要怎么和依赖风险一起写？",
+    "For this PRD, can you list the user stories, acceptance criteria, and out-of-scope items before we review dependencies?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:039de5544f35fc3de6b5cb49b9434dbab1007d1ec48fac2d6140feeb2e21671a",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:57.830Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-design-system-troubleshooting-guide",
+  "bodyHash": "sha256:9d29c02bf00c1108f9afa34da3bf8caa0637192e26f6dfb85b3bb62b560e7c29",
+  "examples": [
+    "设计系统里一个组件的 Props/State 更新后副作用反复触发，帮我按故障排查流程列出可能原因和验证步骤？",
+    "设计系统无障碍 a11y 检查发现键盘焦点顺序乱、对比度不达标，能按规范给我排查和修复清单吗？",
+    "首屏性能掉得厉害，懒加载和构建产物也有异常，帮我结合 i18n 与埋点一起排查下？",
+    "线上错误码暴增、日志和监控指标都对不上，怎么按症状到可能原因做根因分析并记录时间线？",
+    "生产环境需要回滚这次设计系统组件变更，双人复核和时间线记录该怎么按预案执行？",
+    "Can API auth stay server-side, no secrets in frontend code?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:374a0b4157475c9220c7e78648a0d947fbed46d39020a0c30f508d8512a88e94",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:46.589Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

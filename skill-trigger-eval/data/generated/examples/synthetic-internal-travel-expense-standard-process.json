@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-travel-expense-standard-process",
+  "bodyHash": "sha256:f3b24ab91cb3ff45d01914074a60e95a8d9f0029517bcdd1b600476e0d3b6648",
+  "examples": [
+    "差旅报销的标准操作流程里，输入、输出、参与角色和当前状态怎么梳理？",
+    "差旅报销按SOP执行时，前置校验和权限确认要先做什么，关键步骤怎么保存结果？",
+    "差旅报销遇到超时、重复提交、权限不足或数据不一致，异常分支怎么兜底和升级？",
+    "差旅报销完成后怎么核对输出结果与预期一致，并通知相关方归档操作记录？",
+    "差旅报销流程里出现未定义的状态，能不能直接跳过前置校验继续执行？",
+    "Walk me through the travel reimbursement SOP, including pre-checks, exception branches, and escalation paths."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3ebd04a70b6ba549ce4c0b1556ed6d42686a9a7215bd317e7757c939e9ac73de",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.456Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

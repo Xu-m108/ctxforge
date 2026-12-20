@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-frontend-vue-page-standard-process",
+  "bodyHash": "sha256:3f3fae232dec8b8cd56959852b3cf2ec679905eff05c2a599f7be4ba8896fcdc",
+  "examples": [
+    "Vue 页面遇到重复提交、超时或数据不一致这些异常分支，兜底步骤和升级路径怎么走？",
+    "上线前帮我检查 Vue 页面的首屏性能、懒加载、构建产物、i18n 和埋点有没有漏项。",
+    "无障碍 a11y 这块，Vue 页面的语义化标签、键盘焦点和对比度要怎么逐项核对？",
+    "Vue page SOP: must API auth be server-side, and no sensitive data in logs or analytics?",
+    "Vue 页面里的组件 Props/State、状态管理和副作用，按规范应该怎么组织？",
+    "无障碍检查里的语义化标签、键盘焦点和对比度，我该怎么逐项核验？",
+    "How to handle timeout or duplicate submit in Vue page SOP?",
+    "首屏性能、懒加载和构建产物怎么检查，权限不足或数据不一致时怎么兜底升级？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b96968761b42ccb5497cdc44773f367655b658bb70135c3021deef65616c6f2c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:25.123Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

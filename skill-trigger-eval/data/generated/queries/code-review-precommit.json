@@ -1,0 +1,37 @@
+{
+  "skillId": "code-review-precommit",
+  "categoryName": "内部系统与流程",
+  "split": "dev",
+  "bodyHash": "sha256:b3b0cd2b8febbc038d3a1ebc6f6c60a199d081a32081262aa995a241d1cafd9a",
+  "slotBType": "english",
+  "slotBLang": "en",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "我准备提 PR，帮我列出提交代码前的自检项、PR 评审流程和合入前检查清单。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "english",
+      "lang": "en",
+      "text": "Can you list the pre-commit self-check items, PR review process, and merge checklist for code changes?",
+      "spec": {
+        "type": "english",
+        "lang": "en",
+        "instruction": "B：一条自然的英文用户请求，用英文询问正文所描述的具体对象或任务（english，纯英文，8–30 个英文单词，不要出现中文，必须带上正文里的具体对象/系统/任务词）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:54:43.349Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

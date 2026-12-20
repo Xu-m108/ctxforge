@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-prod-database-review-acceptance-spec",
+  "bodyHash": "sha256:0f9c17a420c0aa004cf279f3f5ec43d3718b6655718d322542281a4edbe1b6c6",
+  "examples": [
+    "新生产数据库上线评审，材料里要准备哪些检查项、测试证据和风险说明？",
+    "生产数据库评审没通过、关键待办还没关闭，可以先进入下一阶段吗？",
+    "What must a production DB review record capture at sign-off?",
+    "生产数据要明文复制到测试环境排查问题，脱敏和审批怎么做？",
+    "供应商评估和等保测评时，生产数据库评审要保留哪些审计日志和测试证据？",
+    "评审结论和待办只口头确认了，归档前还要补哪些签字确认和风险说明？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5a8c4c64bfc13260076a54cb08569ec0e8f8c0955f90354330ba443a404a1810",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:53.613Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

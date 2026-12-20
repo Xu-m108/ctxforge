@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-competitive-analysis-launch-checklist",
+  "bodyHash": "sha256:c0e315d6aa239ec079ce5e19509eea3c8ae81ade5855ef0d7d241ee75cf5510a",
+  "examples": [
+    "帮我把竞品分析上线前的版本配置差异、依赖、容量、权限和回滚点列成一份检查清单。",
+    "竞品分析上线检查里有未通过项，怎么标负责人和结论并建立整改跟踪？能不能带风险上线？",
+    "竞品分析发布前在预发环境要做哪些冒烟验证，怎么确认核心指标、日志和告警都正常？",
+    "竞品分析上线窗口内复核清单后执行发布，发布完还要再查什么，检查记录怎么留存？",
+    "竞品分析上线范围临时变了，需求变更要记录哪些原因、影响范围和决策人？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fb54663b94aba50cbcba59525d9db34117b2ff65f225555dd7dee5d8ca8303e6",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:41.128Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:134"
+      ]
+    },
+    "warning": null
+  }
+}

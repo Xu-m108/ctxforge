@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-backend-api-troubleshooting-guide",
+  "bodyHash": "sha256:e09aea2d8550b8d0157eb8a183bfa3401d92e29ab8d9e4a43516f784f8484281",
+  "examples": [
+    "后端接口报错了，按流程先收集故障现象、错误码和影响范围，再列排查假设。",
+    "帮我查下最近变更和配置差异，用日志、监控指标和链路把后端接口的根因定位出来。",
+    "生产环境要回滚了，按规范是不是得双人复核并记录每一步时间点？",
+    "缺陷单不能只写“有问题”，按缺陷分级与提交规范补上环境、前置条件、复现步骤和预期结果。",
+    "For smoke and regression tests, how do I set case priority, assertions, and expected results?",
+    "故障排查结束后，除了根因分析还要输出哪些改进项，并观察一个监控周期验证核心指标？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c2b5897dad4a11694b8c7ab3982ab050e925f0970e869204852c17ed2505c381",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:17.918Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

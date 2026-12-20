@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-membership-benefit-review-acceptance-spec",
+  "bodyHash": "sha256:8724caeb056898e9f56d84b10b46ea6e60d6f1104358614cfb2dfa2bd502ca65",
+  "examples": [
+    "会员权益方案评审前要准备目标、范围、检查项和哪些测试证据？",
+    "评审会上逐项核对会员权益方案标准后，结论、待办和截止时间怎么记录？",
+    "关键待办还没关闭，会员权益方案能进入下一阶段吗？",
+    "验收单签字前怎么复核会员权益方案的整改项和风险说明？",
+    "评审记录归档后，上线多久复盘会员权益方案的实际效果并补充遗留项？",
+    "What materials and test evidence do we need for the membership benefits review and sign-off?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4473eb54a1d36a3ab65ddba190c29b6b3e5c3579b1ec58af04e40f0f2e3d74e4",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:48.422Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

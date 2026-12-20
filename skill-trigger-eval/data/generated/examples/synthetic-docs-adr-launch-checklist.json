@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-adr-launch-checklist",
+  "bodyHash": "sha256:7e9c45db7e5cfc7128e42fc4cf258b81e59287c0999a456f619f8371984898ec",
+  "examples": [
+    "ADR 上线前帮我把版本和配置差异、依赖、容量、权限、监控告警和回滚点逐项列成检查清单。",
+    "ADR 上线检查项怎么标负责人和结论，遇到未通过项该怎样建整改跟踪并避免带风险上线？",
+    "ADR 发布前在预发或灰度环境做冒烟验证，要确认哪些核心指标、日志和告警正常？",
+    "ADR 上线窗口内按清单复核后发布，完成后还要检查哪些核心链路，检查记录怎么留存？",
+    "ADR 检查项没全通过或负责人没确认时，临时豁免要怎么审批留痕才能上线？",
+    "Can you turn the ADR release checklist into a sign-off table with owners, pass criteria, and a rollback point?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8844695de10cda7768729c9e0d7f694c5debfde887761b070818ca3fa74ad45b",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:43.085Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

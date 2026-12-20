@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-static-site-monitoring-alert-standard",
+  "bodyHash": "sha256:9c00e8a29faa012b8d564c865bb7503a57da099a854efbeebf9fb2816c341e93",
+  "examples": [
+    "给前端静态站点配告警规则时，阈值、持续时间和分级怎么设才能避免噪声？还需要加抑制规则吗？",
+    "告警接收人、值班群和升级路径怎么绑定？排查手册链接要放在告警说明的哪里？",
+    "How do I simulate trigger alerts for the frontend static site to verify they are reachable, readable, and actionable?",
+    "发布前端静态站点前要确认语义化版本和预发布标签，制品库和发布通道（stable/canary）怎么核对？",
+    "发布窗口外改生产环境，变更单和回滚点怎么提前审批？灰度批次怎么安排？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dfb7ae7b4d407547d49676ed7e57f60af859a949d6dc6dce9cffedb3ff10c09d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:22.020Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

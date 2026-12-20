@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-go-service-config-change-spec",
+  "bodyHash": "sha256:b2e7366064d793cb3ae0e0dce1ff4b549560782c6ec96870e991083f3c90ef1b",
+  "examples": [
+    "帮我把这次 Go 微服务配置变更的当前基线、字段含义和依赖方记清楚，并先备份旧配置。",
+    "上线前先在预发环境验证配置的正常路径、异常分支、权限边界和兼容性，具体怎么操作？",
+    "提交配置变更评审时，差异对比、影响范围、回退步骤和生效时间都要一起附上吗？",
+    "Can I set canary release channel before the release window?",
+    "共享配置项改动还要确认下游依赖，发布窗口外改生产配置更得提前审批并确认回滚点吧？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d7df0ce66fbff985f840682d104eeed5f275a0df36b18eb5c2c5a50c2233c92b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:22.691Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

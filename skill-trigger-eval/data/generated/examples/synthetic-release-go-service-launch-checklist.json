@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-release-go-service-launch-checklist",
+  "bodyHash": "sha256:70a98528bace85982bd73dbd5ffec7626b45119f7890553f1e32d90905bc01c5",
+  "examples": [
+    "预发环境冒烟验证时核心指标、日志和告警都正常，上线窗口内按清单复核后还需要留存哪些检查记录？",
+    "Can you check semantic versions, artifact signatures, and rollback points in our Go microservice launch checklist?",
+    "有个检查项没通过但生产环境急着上线，临时豁免要审批记录吗，发布窗口外还能直接发布吗？",
+    "上线后检查清单要保留哪些变更证据？核心链路异常时怎么按回滚点快速恢复？",
+    "帮我列一份 Go 微服务上线前的检查清单，要覆盖版本/配置差异、依赖、容量、权限、监控告警和回滚点。",
+    "预发冒烟验证时核心指标和告警都正常，但有两个检查项负责人还没确认，这种情况能直接按清单发布吗？",
+    "发布窗口内我要走 stable 通道发 Go 微服务，怎么结合变更单和灰度批次复核上线检查项并留存记录？",
+    "这次上线有个检查项要临时豁免，需要补什么审批记录？另外回滚点应该怎么确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b6bfd99ad4b7705841a12dbbb1996eb68e362e9debb76cc9fc4a0e22ab324805",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:21.154Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:142"
+      ]
+    },
+    "warning": null
+  }
+}

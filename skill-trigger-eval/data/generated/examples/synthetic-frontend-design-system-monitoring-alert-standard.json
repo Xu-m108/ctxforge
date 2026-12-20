@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-design-system-monitoring-alert-standard",
+  "bodyHash": "sha256:f2652117b4109ad95a87c0b6bf16ce76141334205ea1b35126a84e490ed4d912",
+  "examples": [
+    "帮我梳理一下设计系统监控告警要观测的核心指标和日志字段，列成清单。",
+    "设计系统告警的阈值、持续时间、分级和抑制规则，怎么配才不产生噪声？",
+    "Set on-call and escalation paths for design system alerts?",
+    "告警上线前，接收人、告警说明和排查手册链接这几项要怎么检查才算齐？",
+    "模拟触发告警后，怎么确认告警可达、可读、可处理，并复盘误报和漏报？",
+    "前端代码、日志或埋点参数里带了敏感信息，监控告警配置要怎么调整？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1e1944913bfe0e0c717492c4073a3c774eba85f01416fe87bef381a4ece85cec",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:46.198Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

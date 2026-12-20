@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-mq-cluster-backup-recovery",
+  "bodyHash": "sha256:560e7d7d84a990f1654f8dd0e78b69ab0e0ec966aa54e1b26e6f830fd9799ae7",
+  "examples": [
+    "消息队列集群的 RPO/RTO 目标是 15 分钟，全量和增量备份任务怎么配？",
+    "备份成功告警一直没配，怎么定期校验消息队列备份文件完整性？",
+    "消息队列恢复演练要在隔离环境做，恢复耗时和数据一致性校验怎么记？",
+    "How do I test restoring the message queue cluster backup without overwriting production data?",
+    "消息队列备份的保留周期、加密方式和访问权限要怎么定？",
+    "备份策略调整后预案要更新并通知谁，演练问题项怎么归档跟踪？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ad7fd2b281e8af4a3c682a09103b172d23d0f278a66fcf764c08493efb278c1b",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:11.160Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

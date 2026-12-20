@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-help-center-launch-checklist",
+  "bodyHash": "sha256:3af1adc851088cd9c2b688ba2ad3588c8cb05a9ee39f27b6e9a52e8d858cff62",
+  "examples": [
+    "用户帮助中心这次上线，帮我把版本配置差异、依赖、容量、权限、监控告警和回滚点列成检查清单。",
+    "灰度环境冒烟验证要覆盖哪些核心指标、日志和告警，才算可以进发布窗口？",
+    "有项检查没过但负责人想先发，临时豁免的审批记录该怎么留？",
+    "上线后核心链路要再核对哪些点，检查记录存到哪里当变更证据？",
+    "帮我按Checklist逐项标负责人和结论，没通过的建立整改跟踪。",
+    "What should we verify in the staging smoke test before the help center release window opens?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6437b5c2693751e162df51f677f345b546bedae977262430af2acf829e87ca58",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:53.589Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

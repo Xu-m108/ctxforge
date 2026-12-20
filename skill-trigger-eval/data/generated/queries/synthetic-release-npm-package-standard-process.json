@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-release-npm-package-standard-process",
+  "categoryName": "发布与部署",
+  "split": "dev",
+  "bodyHash": "sha256:cab694ccb85ff235ecb70a56376d0831c7cc3b82252923552efd3c6599a77a98",
+  "slotBType": "english",
+  "slotBLang": "en",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "npm 组件包发布时按标准流程走，版本号和评审结论要先确认吗？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "english",
+      "lang": "en",
+      "text": "What is the standard procedure for publishing an npm package, including version number and review sign-off?",
+      "spec": {
+        "type": "english",
+        "lang": "en",
+        "instruction": "B：一条自然的英文用户请求，用英文询问正文所描述的具体对象或任务（english，纯英文，8–30 个英文单词，不要出现中文，必须带上正文里的具体对象/系统/任务词）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:53.878Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-chart-visualization-performance-checklist",
+  "bodyHash": "sha256:12959601190c4816f0c10ecae0ab4b04302303c1e1bb0fe460e3721d91263612",
+  "examples": [
+    "帮我按图表可视化性能优化的检查项，先采集优化前基线和压测数据，并确认延迟P95、吞吐和资源占用目标。",
+    "用火焰图和慢查询定位图表可视化瓶颈后，能帮我按收益/成本排序优化项吗？",
+    "Run chart visualization perf checklist with baseline data.",
+    "帮我检查图表组件的状态管理和Props副作用，确认懒加载、构建产物和埋点不影响首屏性能。",
+    "图表可视化优化完请做回归压测，确认吞吐和延迟改善且功能正确性、稳定性不下降，并记录优化前后对比。",
+    "上线前帮我检查图表可视化有没有基线和压测数据，并确认接口鉴权在服务端、敏感信息没写进前端代码日志埋点。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c1c16340a93cd1868ce6936c79c3adbfc65d505c692129e683a279539947abda",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:43.230Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

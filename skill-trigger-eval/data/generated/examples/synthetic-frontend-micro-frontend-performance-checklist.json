@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-micro-frontend-performance-checklist",
+  "bodyHash": "sha256:e02d4ea44bfe9eb050d427bb1f689b64fd7f37e3aff0c5b0335674f20120ed9f",
+  "examples": [
+    "微前端子应用做性能优化检查前，要先明确目标浏览器、验收标准以及性能目标和压测环境吗？",
+    "微前端子应用首屏慢，怎么用火焰图和链路追踪定位瓶颈，再按收益/成本排优化项？",
+    "微前端子应用改完懒加载和构建产物后，回归压测要确认延迟P95/P99、吞吐和错误率都不下降吗？",
+    "How do I baseline P95 latency for a micro-frontend sub-app before optimizing?",
+    "微前端子应用优化时，a11y 的语义化标签、键盘焦点和对比度也要一起检查吗？",
+    "微前端子应用优化后，埋点参数和日志里能写敏感信息吗，接口鉴权放前端做行不行？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8d3dc9ac67494ba1580b89aeba4f94abeb09d82ab1a573ff853efb8f7e817a36",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:59.763Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

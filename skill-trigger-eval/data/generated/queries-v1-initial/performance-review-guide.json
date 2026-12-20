@@ -1,0 +1,37 @@
+{
+  "skillId": "performance-review-guide",
+  "categoryName": "文档与知识",
+  "split": "test",
+  "bodyHash": "sha256:e91d4e8f743b4723bc3b778800286576d5249d65d5897f80f538e610c59614cc",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "帮我把自评模板里的评分标准和面谈步骤再梳理一遍，顺便补上常见问题。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "绩效 review 的 self-assessment 模板能不能按团队规范整理一下，顺便检查过期链接和版本记录？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文名词（cross-lingual，中英混合，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:43.114Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

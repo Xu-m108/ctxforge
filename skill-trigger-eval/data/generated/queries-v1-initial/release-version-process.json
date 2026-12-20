@@ -1,0 +1,37 @@
+{
+  "skillId": "release-version-process",
+  "categoryName": "发布与部署",
+  "split": "test",
+  "bodyHash": "sha256:c82afe48ba47d8181ba41612465b7588c9b217e65899b9bfc8ed0bb092c294f5",
+  "slotBType": "english",
+  "slotBLang": "en",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "正式发版前怎么检查、走审批和安排发布窗口？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "english",
+      "lang": "en",
+      "text": "What's the standard process for a formal release, including pre-release checks, approvals, and the release window?",
+      "spec": {
+        "type": "english",
+        "lang": "en",
+        "instruction": "B：一条自然的英文用户请求，用英文询问正文所描述的流程/做法（english，纯英文，8–30 个英文单词，不要出现中文）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:41.472Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

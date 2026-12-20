@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-i18n-copy-faq-best-practices",
+  "bodyHash": "sha256:ebafd011d0e60d55305bb0f9d0eacb056460b3f3cfa8fdd9d8e9e13aa1f73b5e",
+  "examples": [
+    "帮我按场景整理国际化文案常见问题的FAQ，把报错和容易踩坑的做法也归类放进去。",
+    "给FAQ里每个问题补上原因说明、推荐做法、示例和可执行的检查步骤，并标清适用与不适用场景。",
+    "整理国际化文案最佳实践清单时，把权限、安全和性能注意事项也加上，并链接到排障手册或标准流程。",
+    "Refresh i18n FAQ: add owner, date, remove stale answers.",
+    "首屏性能、懒加载、构建产物和i18n埋点有哪些易错点、反例和推荐做法？",
+    "无障碍检查里语义化标签、键盘焦点和对比度该怎么写检查步骤和反例？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9e7736951c8bfda4bab5a9906e92a3f237fd2d3da86ade4cdae8c3bce377849d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:50.350Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

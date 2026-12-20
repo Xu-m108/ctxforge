@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-data-data-sync-pipeline-review-acceptance-spec",
+  "bodyHash": "sha256:8b601ca0bfcfe1712bbae169a8fac5de6f349e56852ea5f1d67828b068c9f8a5",
+  "examples": [
+    "帮我把数据同步管道评审要准备的材料清单列一下，包括目标、范围、方案、检查项、测试证据和风险说明。",
+    "我们的数据同步管道评审还没通过，关键待办也没关闭，现在能进入下一阶段吗？",
+    "评审记录里要写清楚哪些内容，怎么避免只口头确认？结论、责任人和时间点具体怎么写？",
+    "数据同步管道上线交付后按什么周期复盘实际效果并补充遗留项，归档评审与验收记录要注意什么？",
+    "数据同步管道评审会上，怎么逐项核对验收标准，并把结论、待办、负责人和截止时间记下来？",
+    "Need data sync pipeline checklist: fact tables, lineage?",
+    "指标口径变更后，怎么同步更新指标字典并通知下游，避免同名指标出现两种算法？",
+    "数据同步管道评审没通过，关键待办也没关闭，能先进入下一阶段吗？帮我确认边界。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:24abb64f59596d85aa844c0cdf4467f5979a1ce8577543b6177fa52a90966988",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:37.929Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "copied_from_body",
+        "length:131",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

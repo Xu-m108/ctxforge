@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-architecture-diagram-standard-process",
+  "bodyHash": "sha256:268f4b2b08b9679949184868d203883dc8f3df78684993a4b26229068bc0605a",
+  "examples": [
+    "先帮我梳理这张架构图的输入、输出、参与角色和上下游系统，并确认操作权限。",
+    "执行前先做前置校验和权限确认，把要处理的具体对象和编号记录下来。",
+    "遇到重复提交或权限不足这种异常分支，按兜底步骤处理还是直接升级给负责人？",
+    "每一步关键操作的结果都保存下来，最后核对输出和预期是否一致。",
+    "完成后记得通知相关方，并把关键编号、时间和操作人归档到工单里。",
+    "Follow the architecture diagram SOP step by step and record each result for traceability."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:199e13cc2aa75a2169d0ecb9063792670a5dbcc9a42701e3d3f285cd94435849",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:35.527Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

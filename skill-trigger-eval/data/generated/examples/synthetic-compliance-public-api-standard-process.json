@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-public-api-standard-process",
+  "bodyHash": "sha256:377478c5f6e0092b300ef3a3250e57ac16e62b63f5f8e72a273e6ca0449e0096",
+  "examples": [
+    "对外 API 标准操作流程里前置校验和权限确认具体要查哪些项？帮我列一下，别漏了最小权限和职责分离。",
+    "对外 API 操作中遇到超时或重复提交这种异常分支，兜底步骤和升级路径怎么走？",
+    "External API SOP: how do I handle permission-denied or data-inconsistency exceptions and record the escalation?",
+    "把生产数据明文复制到测试环境前，对外 API 相关操作要完成哪些脱敏和审批？",
+    "对外 API 标准操作流程完成后核对结果并归档时，要记录哪些关键编号、时间和操作人？",
+    "对外 API 涉及个人信息保护时，供应商评估表和等保测评分别要确认什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:77210b71197a087144db51c1fce10269b1d84e52166603a1583bf315de4f1f14",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:06.470Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

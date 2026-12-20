@@ -1,0 +1,35 @@
+{
+  "skillId": "synthetic-compliance-prod-database-launch-checklist",
+  "bodyHash": "sha256:e7e45f1b5716281e5b0a1c9fd156ab4343d6f789c8ba45c917803e8eb51ebec7",
+  "examples": [
+    "检查项没通过时，怎么按清单建整改跟踪？临时豁免要走什么审批留痕？",
+    "What to smoke-test in staging for prod DB go-live checklist?",
+    "生产数据不能明文复制到测试环境吧？确需使用要先做脱敏和审批吗？",
+    "Checklist 里最小权限、职责分离、审计日志和供应商评估，个人信息保护与等保测评的通过标准怎么定？",
+    "生产数据库上线前，怎么把版本配置差异、依赖、容量和权限这些检查项列成清单并标注负责人？",
+    "预发环境做完冒烟验证后，核心指标、日志和告警要确认到什么程度才能进入上线窗口？",
+    "What approval record is needed for a temporary exemption on a failed production DB checklist item?",
+    "上线结束后，生产数据库的 Checklist 怎么留存为变更证据，异常时按回滚点恢复？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ba2d8dfb5ea36ab08f0acc9bd6a868e7825e1bf57523af245a2f0a5f3a05892a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:57.174Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:168",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

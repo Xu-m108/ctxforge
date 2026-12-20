@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-onboarding-offboarding-performance-checklist",
+  "bodyHash": "sha256:3ec2fefa87842280379eebed9aaa1f791662d078c2b5d04223abd281bf101b36",
+  "examples": [
+    "优化入职离职手续性能前，延迟 P95/P99、吞吐和错误率这些基准指标怎么采集？",
+    "用火焰图、慢查询和链路追踪定位瓶颈后，怎么按收益成本排序优化项？",
+    "优化改完要做回归压测，怎么确认吞吐延迟改善且功能稳定性不下降？",
+    "How do I approach performance optimization without baseline and load test data? Can I ship it directly?",
+    "缓存命中率和容量评估结果要写进优化前后的对比记录里吗？",
+    "性能优化上线后核心指标要持续观察多久，遗留风险怎么记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f5876d061501339cd5465994bf9dfb7eccf1d315a973998929d3b6d6914863ea",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:26.447Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

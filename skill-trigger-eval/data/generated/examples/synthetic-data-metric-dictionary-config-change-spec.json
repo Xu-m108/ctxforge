@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-metric-dictionary-config-change-spec",
+  "bodyHash": "sha256:68cafad15ebdb3de6038d4bb333976dd50aaeb4830fab1e23102cbfd72d76c11",
+  "examples": [
+    "我要改指标口径字典中某个指标的口径，变更前要备份哪些配置基线和字段含义？",
+    "指标口径字典改完口径后，下游依赖方和指标字典要怎么同步通知，避免同名指标多种计算方式？",
+    "配置变更评审要附哪些材料？差异对比、影响范围和回退步骤都得准备吗？",
+    "What should I check in staging for metric dictionary changes?",
+    "生产环境改共享配置项前，除了备份旧值，还要确认哪些下游依赖和权限边界？",
+    "变更窗口灰度生效后怎么核对关键业务流、数据质量校验和配置台账，异常时怎么回退？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2a43e719eb8ef26766d9a7f632d1716fc505a7be0181a40d005b8daba5116c10",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:51.248Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

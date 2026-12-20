@@ -1,0 +1,37 @@
+{
+  "skillId": "deploy-readiness-checklist",
+  "categoryName": "发布与部署",
+  "split": "test",
+  "bodyHash": "sha256:28e6fdf3faef273aa9d934c5161108dce5128227b4471339565bdf48cb3b9a1e",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "新服务第一次上线前，得按检查清单把容量、监控告警和回滚安排都确认一遍吧？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "新服务上线走 canary 灰度时，至少观察一个完整监控周期，变更单里需要提前登记回滚点吗？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:54:43.911Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

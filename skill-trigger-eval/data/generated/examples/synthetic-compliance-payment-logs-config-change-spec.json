@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-payment-logs-config-change-spec",
+  "bodyHash": "sha256:1290f98e0a8ef26a075322029c9b51e87d5669b77fdffc8145117df24de6579e",
+  "examples": [
+    "我要改支付交易日志的配置，怎么先记录当前配置基线和字段含义并备份旧值？",
+    "What should a payment transaction log config change review include for diff comparison and rollback steps?",
+    "支付交易日志配置变更前，怎么在预发环境验证权限边界和兼容性？",
+    "上线支付交易日志配置时，灰度生效后要核对哪些关键业务流，异常怎么按回退步骤恢复？",
+    "共享配置项改完支付交易日志后，怎么确认下游依赖并更新配置台账？",
+    "把生产支付交易日志数据复制到测试环境前，脱敏和审批留痕分别要怎么做？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3e3b8c832aad07041cf08edec965ad0815d2e300ac18498b3824f2f5c1eb4177",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:41.020Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

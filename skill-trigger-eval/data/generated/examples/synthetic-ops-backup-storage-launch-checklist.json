@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-ops-backup-storage-launch-checklist",
+  "bodyHash": "sha256:76560e480fafa8750fef8ef54d979cd17ba6ac6ec7cdfe03bde8a51879526d26",
+  "examples": [
+    "备份存储要上线了，版本和配置差异、依赖、容量、权限、监控告警和回滚点这些检查项怎么列？",
+    "上线检查清单里有一项没过，负责人也没确认，能不能先发布再补整改？临时豁免要走什么审批？",
+    "备份存储上线前怎么在预发或灰度环境做冒烟验证，确认核心指标、日志和告警都正常？",
+    "上线后检查清单还要保留吗？如果出现异常，怎么按清单里的回滚点快速恢复？",
+    "备份存储上线前逐项核对时，负责人和结论怎么标注，未通过项怎么建整改跟踪避免带风险上线？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dedfb8795e68641565018bdfb48e45282e990aa3ec7e292ba9d268c90e411f7e",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:24.636Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:125"
+      ]
+    },
+    "warning": null
+  }
+}

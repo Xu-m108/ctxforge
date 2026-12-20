@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-product-prd-backup-recovery",
+  "categoryName": "产品与需求",
+  "split": "dev",
+  "bodyHash": "sha256:b6cad8711a0a5c03ae96f8ebf57d7f5bfcd54c24be75edb8401f8b324aa4272d",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "PRD 的数据备份和恢复演练该怎么安排，多久校验一次？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "备份任务要配全量和增量，RPO/RTO 定好后在隔离环境做恢复演练并校验文件完整性",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:59:06.648Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

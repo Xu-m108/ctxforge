@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-compliance-employee-account-launch-checklist",
+  "bodyHash": "sha256:76015b06a3781862cd85384daa36bfa62c105738c668f1756cb7c8a5998039bf",
+  "examples": [
+    "员工账号上线前，帮我把版本/配置差异、依赖、容量、权限、监控告警和回滚点列成清单，并标好负责人和通过标准。",
+    "Employee account go-live checklist items and rollback point?",
+    "发布窗口内按 Checklist 复核后再发布，完成后怎么再次检查核心链路并留存检查记录？",
+    "生产数据能直接明文复制到测试环境或个人设备做员工账号验证吗？不能的话数据分级、脱敏和审批要做哪些？",
+    "员工账号上线前帮我列一下检查项，重点看版本配置差异、依赖容量、权限和回滚点。",
+    "预发环境做员工账号冒烟验证时，核心指标、日志和监控告警要确认到什么程度才算通过？",
+    "员工账号上线检查有未通过项，责任人还没确认，能先带风险发布吗？临时豁免要留什么审批记录？",
+    "Please draft an employee account go-live checklist with least privilege, separation of duties, and audit logs."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:641e86af2f4dbcede135a413296cef559f5be016a15747794b51b57011d5d11c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:11.553Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

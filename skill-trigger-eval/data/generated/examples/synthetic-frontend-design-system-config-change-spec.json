@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-design-system-config-change-spec",
+  "bodyHash": "sha256:554753407a0ac74c9e266f89ec0774d10bdc507f5fe8bf2a4ac5ba1add4344c7",
+  "examples": [
+    "设计系统配置变更前，怎么记录配置基线、字段含义并备份旧配置快照？",
+    "我要改共享配置项，变更评审里的差异对比、影响范围和回退步骤怎么写？",
+    "How do I test a design system config change in staging for compatibility and rollback?",
+    "灰度生效后要核对哪些关键业务流？异常时回退步骤怎么执行？",
+    "组件 Props/State 变更涉及无障碍和键盘焦点，评审时该检查哪些项？",
+    "前端代码和埋点参数不能写敏感信息，接口鉴权放服务端要怎么确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:800df0701d1b69c38d13939872eb8d659ce53018974b53ed4e286ac499f711db",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:43.711Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

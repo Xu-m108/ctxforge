@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-code-repo-management-review-acceptance-spec",
+  "bodyHash": "sha256:a29f410a641d9e022cf491262bbdbe0320a7b2f1915427b118a469b07f86b6f5",
+  "examples": [
+    "代码仓库管理评审前要准备哪些验收材料、检查项和测试证据？",
+    "评审会上怎么记录结论、待办、负责人和截止时间？",
+    "待整改项跟踪复核后，验收单签字确认要走什么流程？",
+    "评审记录归档后，上线多久复盘实际效果并补充遗留项？",
+    "What materials and test evidence should I prepare for a code repository management review?",
+    "关键待办还没关闭，评审没通过能进入下一阶段吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f54060745907162a02e96af9089f12eea1145bdd9cdcfbd687051c6ab0a41d62",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:20.053Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

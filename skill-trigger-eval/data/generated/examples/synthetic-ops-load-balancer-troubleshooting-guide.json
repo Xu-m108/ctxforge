@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-load-balancer-troubleshooting-guide",
+  "bodyHash": "sha256:ce6da3727c7b5cd448bea72c376cbc02a596fc8befcaa54378b008b63195438f",
+  "examples": [
+    "线上负载均衡器出现 502 错误码，帮我按故障排查流程收集故障现象、影响范围和最近变更，先别重启。",
+    "负载均衡器告警阈值一直触发，怎么结合 SLO 和监控指标、日志检索列出排查假设并逐项验证？",
+    "Load balancer outage: rollback/isolation steps and timeline?",
+    "生产环境要执行降级或回滚，按变更窗口做双人复核，并把每步时间点记下来。",
+    "值班交接时怎么确认负载均衡器故障的升级路径和通知对象，避免漏掉影响范围？",
+    "排障完要输出根因分析、时间线和复盘改进项，顺便检查备份恢复演练记录。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:561145b2c949ce87006170fd85655fa8516398a1dd0d0e713393d544c950ae17",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:13.552Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

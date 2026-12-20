@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-open-platform-api-backup-recovery",
+  "bodyHash": "sha256:c11abb9ad25ce645617858158b67ec0e42181a61243d46de80b739871ffc0e41",
+  "examples": [
+    "开放平台 API 的数据备份，保留周期和 RPO/RTO 目标一般怎么定？",
+    "帮我把开放平台 API 的全量备份和增量备份任务配好，并加上备份成功告警。",
+    "How do I run a restore drill for the open platform API backup in an isolated environment?",
+    "恢复演练后怎么校验备份文件完整性和数据一致性，还要记录恢复耗时？",
+    "备份或恢复策略变更后，怎么更新恢复预案并通知相关方，演练问题项又该怎么归档跟踪？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:90fccc136e0c78472e307df0b0061dd40a4f8e1f79f5cb623c90b0949778531c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:02.739Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

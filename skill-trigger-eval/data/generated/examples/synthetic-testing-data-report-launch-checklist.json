@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-testing-data-report-launch-checklist",
+  "bodyHash": "sha256:45d505796d6b7e2c1de97e57b0dbbe6053462daf7b9be9553994ad9fafe51123",
+  "examples": [
+    "预发环境做冒烟验证时，核心指标、日志和监控告警要怎么检查并留存记录？",
+    "这次上线有个检查项没通过，想申请临时豁免，审批记录应该怎么留？",
+    "缺陷描述要包含环境、前置条件、复现步骤、实际结果和预期结果，能按缺陷分级与提交规范给我个示例吗？",
+    "上线完成后我想保留检查清单作为变更证据，如果核心链路异常，按回滚点快速恢复的步骤是什么？",
+    "帮我列一份数据报表上线前的检查清单，覆盖版本/配置差异、依赖、容量、权限、监控告警和回滚点，并标清负责人和结论。",
+    "数据报表准备上线，先在预发或灰度环境做冒烟验证，确认核心指标、日志和告警都正常再继续，可以吗？",
+    "上线窗口内按Checklist复核后再发布，发布完再检查核心链路，这个节奏对吗？",
+    "Data report defect: include env, repro, actual, expected?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dae794a633f650c4ec076a17acd4ea75219690fc23453bc4abe21bc486853fbe",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:39.026Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:143"
+      ]
+    },
+    "warning": null
+  }
+}

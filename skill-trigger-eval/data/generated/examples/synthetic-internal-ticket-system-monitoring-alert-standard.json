@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-ticket-system-monitoring-alert-standard",
+  "bodyHash": "sha256:c33db25ded1f4d6ff3113d709722845ed08a4a79d7492d8d3865a02efbefab4a",
+  "examples": [
+    "工单系统监控要先梳理哪些核心指标，比如成功率、延迟、饱和度和业务量？",
+    "配置告警规则时阈值、持续时间、分级和抑制规则怎么设才不吵人？",
+    "告警要绑定哪些接收人、值班群和升级路径，告警说明里要放排查手册链接吗？",
+    "怎么用模拟触发验证告警可达、可读、可处理，并复盘误报漏报？",
+    "关键告警没配升级路径、没写接收人，能直接上线吗？",
+    "How should I set alert thresholds and suppression rules for ticket system monitoring?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:70e633db445b9519e761f48820bc5a4a8e20c08339189c1538cd29cab22b199c",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.452Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

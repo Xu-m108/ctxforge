@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-launch-announcement-performance-checklist",
+  "bodyHash": "sha256:c59626abdf71891cb8b2e8e72f395c26518da8927bee9224b121de4f3a8b478f",
+  "examples": [
+    "上线公告前性能优化该先定哪些目标和基准指标？延迟P95/P99、吞吐、资源占用和错误率都要采基线吗？",
+    "没有压测数据就想直接改代码优化，这样行吗？先怎么用火焰图、慢查询和链路追踪定位瓶颈？",
+    "缓存命中率低导致吞吐上不去，优化项怎么按收益和成本排序再逐项实施？",
+    "After a performance fix, what regression load tests confirm latency and throughput improved?",
+    "优化前后对比和容量评估结果怎么写，上线后还要持续观察哪些核心指标？",
+    "改完性能后功能正确性和可观测性不能降，回归核心链路要检查什么，遗留风险怎么记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fffe08459e0c136aa7ad560fe65dce4b38e4644383fec90c157487a2361cda53",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:42.188Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-scheduled-job-performance-checklist",
+  "bodyHash": "sha256:7aefaa66317b2f5f8f7e261b9bafdb447073e87e6dd95c469ee4b84525ac113e",
+  "examples": [
+    "定时任务优化前还没采集基线和压测数据，现在直接上线风险大吗？我该怎么补？",
+    "Help me make a scheduled-job performance checklist covering P95/P99 latency, throughput, and resource usage.",
+    "用火焰图和慢查询定位定时任务瓶颈后，怎么按收益/成本排序优化项并做回归压测？",
+    "定时任务性能优化后，我需要记录优化前后对比、容量结论和遗留风险，有测试报告模板可以参考吗？",
+    "测试与质量里缺陷描述要写环境、前置条件、复现步骤、实际结果和预期结果，能给我一个定时任务性能问题的缺陷示例吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:53ae592f5183af18f5fff06aaa1c1c316d8d363ee9949d8feabb484dbea1dc33",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:18.148Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-doc-workspace-standard-process",
+  "bodyHash": "sha256:bd915ddbb9a6769fd3854a5c2fae86ac7b5ddf8b35ef6cc70582d42c38629aa9",
+  "examples": [
+    "协作空间标准操作流程里，前置校验要确认哪些业务对象和操作权限？",
+    "操作关键步骤时遇到超时、重复提交或权限不足，异常分支怎么兜底升级？",
+    "协作空间操作完成后怎么核对输出结果并通知相关方，操作记录归档到哪？",
+    "关键编号、时间和操作人要怎么留痕才算可追溯？",
+    "What should I do if a collaboration space operation times out or hits insufficient permissions?",
+    "遇到未定义的状态能先跳过前置校验继续执行吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4cee4da06f2fe3b9bcf648888a6c10c52f456abfb9088bce46b8c3e718c455f7",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:20.054Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

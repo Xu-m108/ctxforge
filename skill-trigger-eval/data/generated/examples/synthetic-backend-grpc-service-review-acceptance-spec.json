@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-grpc-service-review-acceptance-spec",
+  "bodyHash": "sha256:116349b8b4b883fa73d86e9419730aa37f168820dcbc23a3d8c0af4727ddc344",
+  "examples": [
+    "评审gRPC服务接口契约和容量预期时，超时、重试、幂等、限流降级与熔断这些检查项和测试证据怎么准备？",
+    "What should the gRPC service review record cover for conclusions, owners, and deadlines before we sign off?",
+    "gRPC服务评审的待整改项还没关闭，能先进入下一阶段吗？",
+    "新增REST/gRPC接口字段怎么保持向后兼容，破坏性变更要走什么版本升级和迁移计划？",
+    "帮我整理gRPC服务验收单的签字确认和归档清单，记录里要写清结论、责任人和时间点。",
+    "gRPC服务上线交付后按约定周期复盘，要补充哪些遗留项和风险说明？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:05ec99936d03ab0ec1d67bbf1c7149a507334f0a60e34f7d1bb2ba112bf24a1d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:08.607Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

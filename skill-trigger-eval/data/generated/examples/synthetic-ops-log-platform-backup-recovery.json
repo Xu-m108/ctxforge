@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-ops-log-platform-backup-recovery",
+  "bodyHash": "sha256:d2fc64486eff14204506df254e041288433a8a897f6acdab958ea486ae8e9528",
+  "examples": [
+    "日志平台的全量/增量备份任务怎么配置成功告警？备份文件完整性校验一般多久做一次？",
+    "我想在隔离环境演练日志平台恢复流程，需要记录恢复耗时、数据一致性校验和失败处理方式吗？",
+    "恢复日志平台数据前怎么确认目标环境和覆盖范围，避免用旧备份覆盖生产新数据？回滚方案要准备什么？",
+    "日志平台备份或恢复策略变更后，预案更新、通知相关方和演练问题归档跟踪该怎么走？",
+    "日志平台的数据保留周期和RPO/RTO目标怎么定？备份放哪儿、要不要加密？",
+    "给日志平台配全量备份和增量备份任务时，成功告警和备份文件完整性校验该怎么设？",
+    "在隔离环境做日志平台数据恢复演练，要记录哪些恢复耗时和数据一致性校验项？",
+    "How to verify log platform backup readability before restore?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:28b81100082f26223ac547654b1486baa8c341c096955dfbb82b5bd1231c517b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:06.521Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:127",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-i18n-copy-review-acceptance-spec",
+  "bodyHash": "sha256:7b9805426ed2e1da6b8ec9c2b71237ab9b1dfb8b77e90c8d7abdefc2ab2a90fc",
+  "examples": [
+    "帮我准备一份国际化文案评审与验收材料，里面要包含目标、范围、方案、检查项、测试证据和风险说明。",
+    "组织国际化文案评审时，逐项核对标准后怎么记录结论、待办、负责人和截止时间？帮我列个记录格式。",
+    "评审没通过或者关键待办还没关闭前，国际化文案能不能进入下一阶段？帮我确认下这个流程要求。",
+    "上线后按约定周期复盘国际化文案效果时，归档的评审与验收记录里要检查哪些遗留项？",
+    "帮我检查前端代码、日志和埋点参数有没有写入敏感信息，接口鉴权是不是都在服务端完成。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:070c9357037ebeb707f9d60e36e350ef448053849c3ec68dc64ebc96c8558063",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:51.022Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:123"
+      ]
+    },
+    "warning": null
+  }
+}

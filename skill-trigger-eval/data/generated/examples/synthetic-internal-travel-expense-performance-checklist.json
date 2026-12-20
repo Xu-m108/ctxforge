@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-travel-expense-performance-checklist",
+  "bodyHash": "sha256:6488f76c6afa504395d448c26c50460af57fa86df1bf12620471e8d6cdd87e2f",
+  "examples": [
+    "差旅报销系统响应慢，想按性能优化检查表做一轮压测，优化前要先采集哪些基准指标？",
+    "报销查询延迟 P99 偏高，用火焰图和慢查询能怎么定位瓶颈，优化项按什么排序？",
+    "Can you help me build a baseline and load test plan for the travel reimbursement service's throughput and error rate?",
+    "差旅报销做缓存优化后缓存命中率上去了，回归压测要确认哪些功能和稳定性指标？",
+    "性能优化上线前没有基线数据可以吗？要不要先补压测环境再改代码或配置？",
+    "帮我整理报销系统优化前后的延迟对比、容量评估结论和遗留风险，方便上线后继续观察。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8c38a23ed94ca58fa28f2ba6d4ce1f260429d757656be93b210997e10a92bbd8",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.459Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

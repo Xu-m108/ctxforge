@@ -1,0 +1,37 @@
+{
+  "skillId": "prod-data-cleanup",
+  "categoryName": "数据平台",
+  "split": "test",
+  "bodyHash": "sha256:bb4cfe04b868c096545c88c3b0456a32abb55c1a75a5a8e4928f4069806ffdbb",
+  "slotBType": "english",
+  "slotBLang": "en",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "生产库删表前怎么走审批、备份和复核？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "english",
+      "lang": "en",
+      "text": "How should I handle approval, backup, and execution before dropping or cleaning up tables in production?",
+      "spec": {
+        "type": "english",
+        "lang": "en",
+        "instruction": "B：一条自然的英文用户请求，用英文询问正文所描述的流程/做法（english，纯英文，8–30 个英文单词，不要出现中文）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:39.457Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

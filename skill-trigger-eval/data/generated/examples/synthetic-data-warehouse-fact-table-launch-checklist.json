@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-warehouse-fact-table-launch-checklist",
+  "bodyHash": "sha256:ba910012521e9eff325a2f97058c3125c8d7b5c5f41c2c8c58318594ac054f02",
+  "examples": [
+    "帮我列一下这次数仓事实表上线前要核对的版本差异、依赖、容量、权限和回滚点，并逐项标明负责人和结论。",
+    "预发环境的事实表冒烟验证还没做，核心指标、日志和监控告警都确认正常后才能进发布窗口吗？",
+    "上线检查里有未通过项，能不能先带风险上线？临时豁免需要什么审批记录？",
+    "Can you check 这个事实表上线检查里的负责人和通过标准，并把未通过项建个整改跟踪？",
+    "如果这次数仓事实表的口径变了，是不是要先更新指标字典并通知下游，避免同名指标出现多种计算方式？",
+    "Verify fact table partitions and data lineage before release."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:948e6b0dd3ad2e3d0125222fa482dd238e32846ac505f98a1f85aa36251c8785",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:20.809Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-data-report-backup-recovery",
+  "bodyHash": "sha256:f1c14325273af6243ace010fc230ced57a0b17ddb196cbf453cd5ad9ec5a0ec5",
+  "examples": [
+    "数据报表的备份策略里，RPO/RTO、保留周期、备份存储位置和加密访问权限该怎么定？",
+    "帮我配置数据报表的全量/增量备份任务，设置成功告警，并定期校验备份文件完整性和可读性。",
+    "怎么在隔离环境做数据报表的恢复演练，记录恢复耗时、一致性校验和失败处理方式？",
+    "备份或恢复策略变更后，预案怎么更新、通知哪些相关方，演练结果和问题项怎么归档跟踪？",
+    "恢复操作前要确认目标环境和覆盖范围吧？怎么避免用旧备份覆盖生产新数据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:87f4ba5a9ff90672146c47e643c042ee161374c88e7dc9f1a024876bc7f1af42",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:40.711Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:142"
+      ]
+    },
+    "warning": null
+  }
+}

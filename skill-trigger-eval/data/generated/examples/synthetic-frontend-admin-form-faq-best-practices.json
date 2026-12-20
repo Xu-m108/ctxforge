@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-admin-form-faq-best-practices",
+  "bodyHash": "sha256:f7a6ae1bb6a1d3315f6c5b753a8ea9dd830dfa79cb0abda7f21e4cef5ed59ff1",
+  "examples": [
+    "表单的错误提示和键盘焦点总是不一致，能给我一份无障碍 a11y 检查清单吗？",
+    "Where is API auth enforced, and what stays out of form logs?",
+    "首屏性能、懒加载和构建产物这块，管理后台表单常见问题里有哪些易错点和反例？",
+    "i18n 文案和埋点参数在管理后台表单里怎么处理？顺便给我最佳实践清单。",
+    "过期的 FAQ 条目和旧链接怎么标注维护人、更新时间？哪些该直接下线？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4b668926d3fda2080eaf0f892873899af131a261bd0a521b0a1ecf4f83acd929",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:40.426Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

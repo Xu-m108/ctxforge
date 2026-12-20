@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-meeting-notes-review-acceptance-spec",
+  "bodyHash": "sha256:8dc2a2172b73eaefcc3b24eac6bfc23c60ef8ac042d5acab4fe2799a82bbea1a",
+  "examples": [
+    "下周要评审这批会议纪要，你能帮我列一份评审材料清单吗？要把目标、范围、检查项、测试证据和风险说明都列进去。",
+    "评审会上有人只口头说通过了，我该怎么把结论、待办、负责人和截止时间补记到评审记录里？",
+    "有几个整改项还没复核完，负责人都催着进下一阶段了，这种情况按规范能放行吗？",
+    "会议纪要验收单签字前，需要确认哪些关键待办已经关闭？帮我理一下签字确认前的核对点。",
+    "What should a meeting-minutes review record include so we can archive it with version history and access permissions?",
+    "评审记录归档后，上线交付满一个周期要复盘哪些内容？遗留项应该怎么跟踪？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:96c9d990927d0d45fded30e903a73ea6feeab802cf6dbb69305372c59c8a35f2",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:51.136Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

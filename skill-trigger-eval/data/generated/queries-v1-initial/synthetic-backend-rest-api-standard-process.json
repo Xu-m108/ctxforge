@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-backend-rest-api-standard-process",
+  "categoryName": "后端与架构",
+  "split": "dev",
+  "bodyHash": "sha256:99c2c545002128cfb4bf9519cd7690b659fe706c4babe11e2a022165de5ab6d1",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "帮忙把接口的输入输出约定和错误码先定下来，再补几个调用示例",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "帮我看下这个 REST API 的 timeout、retry 和幂等设计有没有问题",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文名词（cross-lingual，中英混合，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:45.922Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

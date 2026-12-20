@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-travel-expense-review-acceptance-spec",
+  "bodyHash": "sha256:d30ca1f78067d5bbed8a4b1be7d2193fe0ac743af2d002948d0a95fb817b30bc",
+  "examples": [
+    "差旅报销项目要过评审，验收材料里除了目标和范围，还要准备哪些检查项和测试证据？",
+    "帮我把报销评审会的结论、待办、负责人和截止时间整理成正式记录，不能只口头确认。",
+    "What should I do if a travel reimbursement review fails or key action items are still open before sign-off?",
+    "差旅报销验收单签字前，待整改项要怎么跟踪复核，全部通过后记录归档到哪里？",
+    "报销系统上线交付后，按约定周期复盘实际效果要补哪些遗留项？",
+    "评审材料里的风险说明和测试证据不够，邀请相关负责人参加评审前还应准备什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1111e1d5692cbc2991e2b50326e6b1a5fde3630e8f4d33c21aa11d74cecf509c",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.459Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

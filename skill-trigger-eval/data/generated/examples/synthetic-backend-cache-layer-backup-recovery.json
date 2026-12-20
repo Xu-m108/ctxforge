@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-backend-cache-layer-backup-recovery",
+  "bodyHash": "sha256:ff8b0290c565e33ff0a50482d56e747741cb97db91f6114d31270deae79dcb54",
+  "examples": [
+    "全量/增量备份任务怎么配成功告警，还怎么定期校验备份文件完整性？",
+    "我想在隔离环境演练一次缓存层恢复流程，要记录恢复耗时和数据一致性校验，怎么安排？",
+    "恢复操作前怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？",
+    "缓存层备份或恢复策略变更后，预案更新、相关方通知和演练问题归档跟踪该怎么做？",
+    "缓存层的数据备份与恢复策略该怎么定？帮我明确数据范围、保留周期、RPO/RTO 目标和备份存储位置，并确认加密和访问权限。",
+    "我想在隔离环境里按步骤演练一次缓存层恢复流程，需要记录恢复耗时、数据一致性校验和失败处理方式，该怎么安排？",
+    "恢复操作前怎么确认目标环境和覆盖范围？我担心拿旧备份把生产里的新数据覆盖掉。",
+    "备份或恢复策略改完之后，预案要更新并通知相关方，演练结果和问题项该怎么归档跟踪？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d58283a812f7e9caef49d68f996685141aa8af7a10226e01236229bda9a6aeca",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:17.076Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:154",
+        "length:127"
+      ]
+    },
+    "warning": null
+  }
+}

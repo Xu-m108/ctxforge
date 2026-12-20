@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-growth-experiment-monitoring-alert-standard",
+  "bodyHash": "sha256:8f1873fb2d4b6f7e375f2c8bc6b3f4e70d85fc3ce95506f74228aea7901d760d",
+  "examples": [
+    "增长实验的监控告警要观测成功率、延迟、饱和度和业务量，日志字段该怎么梳理？",
+    "给增长实验配置告警阈值、持续时间和分级抑制规则，怎么避免告警噪声太多？",
+    "What context and troubleshooting links should growth experiment alerts include so on-call engineers can act fast?",
+    "怎么用模拟触发验证增长实验的告警是否可达、可读、可处理，并定期复盘误报漏报？",
+    "增长实验的告警没有接收人、说明或排查入口，能不能直接上线？",
+    "增长实验的关键告警怎么绑定值班群和升级路径，确保夜间也有人及时响应？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:50a37deb0cb09fa0f0ee1e9b5faf66840a2d825fc8606466e21f2c34aa1f1117",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:53.281Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

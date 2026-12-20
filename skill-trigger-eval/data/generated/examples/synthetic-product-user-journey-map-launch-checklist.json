@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-user-journey-map-launch-checklist",
+  "bodyHash": "sha256:4f12b4908f93691d5fe06aba12b88e22653afde8578e9603ef630487211c0ed4",
+  "examples": [
+    "帮我列一份用户旅程地图上线前检查清单，要覆盖版本配置差异、依赖、容量、权限和监控告警。",
+    "用户旅程地图上线检查有未通过项，负责人和整改结论怎么标？临时豁免要什么审批记录？",
+    "上线前怎么在预发环境做用户旅程地图的冒烟验证，核心指标、日志和告警要确认到什么程度？",
+    "用户旅程地图上线窗口内复核清单后准备发布，回滚点应该怎么提前确认和保留？",
+    "发布完成后用户旅程地图的核心链路还要复查哪些内容，检查记录怎么留存当变更证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6f906af566eac3b299d3412fb7e6975305feca5a305ebc8535825d5c56e310e8",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:31.353Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:127"
+      ]
+    },
+    "warning": null
+  }
+}

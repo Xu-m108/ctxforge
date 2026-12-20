@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-admin-form-standard-process",
+  "bodyHash": "sha256:fdfc25d197ee7bb87184c444c7b5233f8e74be674bbed0494139b4c4c40d076d",
+  "examples": [
+    "管理后台表单提交前的前置校验和权限确认按标准操作流程该怎么执行？",
+    "管理后台表单遇到重复提交或超时这类异常分支，标准操作流程里的兜底和升级步骤是什么？",
+    "帮我按无障碍检查清单核对这个管理后台表单的语义化标签、键盘焦点和对比度是否达标。",
+    "Admin form: how to manage props/state and side effects per SOP?",
+    "管理后台表单的 i18n 文案和埋点参数怎么接，才不会把敏感信息写进日志？",
+    "管理后台表单首屏性能、懒加载和构建产物优化后，怎么核对结果并留痕归档？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f3366580268260cfe45fcec59b40678eec48631dded559721effb8f465d49a21",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:41.166Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

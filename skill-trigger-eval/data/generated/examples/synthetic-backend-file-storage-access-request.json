@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-file-storage-access-request",
+  "bodyHash": "sha256:f0f9660875bc603f51a3677439c5655f1003198e635b7443b8c9f1dab9ee4be3",
+  "examples": [
+    "我要给文件存储服务申请权限，申请人、使用人、权限范围和有效期怎么填才符合最小权限原则？",
+    "在权限平台提交文件存储服务权限申请时，审批人和业务理由应该怎么写？",
+    "文件存储服务权限工单审批通过后，账号配置和安全选项要怎么处理，才能不共用账号？",
+    "文件存储服务临时权限申请时，到期时间怎么标注，审批链路要跟到哪一步？",
+    "文件存储服务新增 REST 接口字段时，怎么保持 REST/gRPC 接口契约向后兼容并安排版本升级？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0ac7db1b414932f915a34eeb21dedbd5c1e3dac3e2034c7090c0127b27b3a2c2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:29.056Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:132"
+      ]
+    },
+    "warning": null
+  }
+}

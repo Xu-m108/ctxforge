@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-testing-payment-flow-monitoring-alert-standard",
+  "bodyHash": "sha256:4ffb8524d7fe2d22e3e3712f1a8c2b804417add25eeeeea844640b60d3919650",
+  "examples": [
+    "帮我梳理支付核心链路的成功率、延迟、饱和度和业务量指标，以及要采集的日志字段。",
+    "配置支付核心链路的指标采集、看板和告警规则时，阈值、持续时间和分级怎么设才能减少噪声？",
+    "告警规则建好后，怎么绑定接收人、值班群、升级路径，并补上排查手册链接？",
+    "帮我用模拟触发验证支付核心链路的告警是否可达、可读、可处理，并整理误报漏报复盘。",
+    "没有接收人、告警说明或排查入口的支付核心链路告警，上线前该怎么检查拦截？",
+    "Draft payment defect: environment, steps, actual, expected."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5b2622093eb791c6da488464caa66884e8eafc055ac692716031ac5248a4842f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:43.698Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

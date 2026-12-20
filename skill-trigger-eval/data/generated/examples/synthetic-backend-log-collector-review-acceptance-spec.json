@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-log-collector-review-acceptance-spec",
+  "bodyHash": "sha256:b5fdb48cdf9a404a63675468ce932d2a5d9f32cfa00b1b58c5567ef9f2c25913",
+  "examples": [
+    "日志采集服务新增字段时，REST/gRPC 接口契约怎么保持向后兼容？破坏性变更要走怎样的版本升级和迁移计划？",
+    "评审会上怎么逐项核对日志采集服务的验收标准，并把结论、待办、负责人和截止时间记录清楚？",
+    "日志采集服务还有关键待办没关闭，能进入下一阶段吗？全部通过后验收单和评审记录怎么签字确认并归档？",
+    "Need a review checklist for log collection service timeout and retry?",
+    "日志采集服务上线后按约定周期复盘，实际效果和遗留项该怎么补充记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dc9a1a3cfa2eca29c6ae99d8200b148d1933dcd0ca7a3db916c7d56d6c4d2945",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:49.555Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

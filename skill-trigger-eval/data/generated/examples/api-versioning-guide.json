@@ -1,0 +1,24 @@
+{
+  "skillId": "api-versioning-guide",
+  "bodyHash": "sha256:4dcc568667a1639ed763691106fe87b9fae9b9061a069d8a0856a596a918dd26",
+  "examples": [
+    "我们准备给用户接口加个必填参数，这算破坏性变更吗？要不要升版本？",
+    "老版本接口要下线了，怎么制定废弃通知和迁移计划，避免调用方突然报错？",
+    "How to set retry and backoff for a timed-out downstream API?",
+    "接口返回慢导致调用方重试放大流量，除了退避还该怎么配合幂等和限流？",
+    "新接口上线前要补哪些单测和集成测试，覆盖超时、依赖失败和权限校验？",
+    "发布后怎么配指标、日志和链路追踪，来判断错误率和延迟是否异常？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b0f87ab6bf7be99bc81edf12a5df872cc96edfdaef3f3ff58389db17981f76e1",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:33.645Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

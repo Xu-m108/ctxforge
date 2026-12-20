@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-postmortem-report-troubleshooting-guide",
+  "bodyHash": "sha256:5ee30f20fca64e59280464b2e0f66d0d30d629a50ee86b728f9a86fd587bfe41",
+  "examples": [
+    "线上刚出了故障，帮我把故障现象、报错、发生时间和影响范围先收集齐全。",
+    "根据监控指标、日志、链路和配置差异，帮我列出从症状到可能原因的排查假设。",
+    "根因定位后需要回滚，帮我按预案整理降级和回滚步骤，并记下时间线。",
+    "修复后核心指标恢复了，帮我确认要观察多久，并输出排查记录、根因和改进项。",
+    "排查前发现最近有变更，能先帮我确认影响范围和变更记录，再决定要不要重启吗？",
+    "Please arrange a dual review for this production fix and record each step with its timestamp."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f06709781cdfc760fbb1a3a35f6665b55c751ad8a5412633929de8c71bbaf664",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:52.987Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

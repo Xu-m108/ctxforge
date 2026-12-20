@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-release-notes-backup-recovery",
+  "bodyHash": "sha256:dad1ba48415073681b207e39f75abfe3d397d1ab485da645aa259342e28d653c",
+  "examples": [
+    "我们要做发布说明数据的备份策略，先帮我把数据范围、保留周期和 RPO/RTO 目标理清楚。",
+    "帮我配一下全量和增量备份任务，备份成功要发告警，另外还要定期校验备份文件完整性。",
+    "光有备份我不放心，帮我在隔离环境安排一次恢复演练，记录恢复耗时和数据一致性校验结果。",
+    "恢复操作前先帮我确认目标环境和覆盖范围，别用旧备份把生产的新数据盖掉了。",
+    "备份策略改完后，帮我把预案更新一下、通知相关方，再把演练结果和问题项归档跟踪。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3cf041b38645c4801854d0f6a9a7f55ca3405e296b4f867b3ca7156eaf81ae27",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:22.552Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:135"
+      ]
+    },
+    "warning": null
+  }
+}

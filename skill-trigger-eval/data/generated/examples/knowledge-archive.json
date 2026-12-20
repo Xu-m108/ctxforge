@@ -1,0 +1,26 @@
+{
+  "skillId": "knowledge-archive",
+  "bodyHash": "sha256:17d36f54c823bfec60f62d125f5ca129cd69ff508f4f86b99e7cd40a2d8e9717",
+  "examples": [
+    "我想把上个季度的验证记录按规范沉淀到知识库，步骤怎么走、目录索引怎么更新？",
+    "要写一份验证记录归档说明，提纲里该包含哪些部分才能把来源材料补齐？",
+    "How do I archive old validation records and update the index?",
+    "归档前 review 一遍，怎么核对事实、链接和版本号，发现歧义找谁评审？",
+    "知识库里有记录过期了、链接也失效，按规范该标注替代版本还是直接下线？",
+    "写验证记录的归档说明时，示例里能用真实账号密码吗？敏感信息怎么处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3981d342b93b7d1632abeb792a260e417e77717bcefe3cbfbdea94f3bbddfcce",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:36.870Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

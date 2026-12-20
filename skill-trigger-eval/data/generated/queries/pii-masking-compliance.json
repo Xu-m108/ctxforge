@@ -1,0 +1,37 @@
+{
+  "skillId": "pii-masking-compliance",
+  "categoryName": "合规与安全",
+  "split": "dev",
+  "bodyHash": "sha256:3524a157b6ed36160e94efbe1e5a241959854ca07655f037f9c80b7f1d152bee",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "往测试环境导用户手机号前得先做脱敏，审批和合规这块有什么要求？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "把用户表手机号做 PII 脱敏后导入 test 环境，approval 流程和合规要求怎么走？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文对象名词（cross-lingual，中英混合，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:54:48.923Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-distributed-transaction-monitoring-alert-standard",
+  "bodyHash": "sha256:192815820b39d516f0c11877ab5125c1b47606fa5ba6bf017922ea865bec68b5",
+  "examples": [
+    "分布式事务的监控告警配置，核心指标和日志字段该怎么梳理？",
+    "帮我给分布式事务的看板配告警规则，阈值、持续时间和分级怎么设比较合理？",
+    "告警接收人和值班群怎么绑定？升级路径和排查手册链接也要补上吧？",
+    "How can I simulate-trigger distributed transaction alerts?",
+    "分布式事务告警阈值总误报，怎么基于基线定期复盘误报和漏报？",
+    "新增分布式事务相关接口字段时，怎么保证告警配置向后兼容不搞破坏性变更？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7a829658ea2c603b35b869453a7bc3fae67b092aec4001a00109a7249ad3a1e1",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:16.031Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-mobile-h5-access-request",
+  "bodyHash": "sha256:d32bf54533a13437ca107b7dc21fcc8c3aa5bea9081667f8a3682739aa5c715c",
+  "examples": [
+    "我要给移动端 H5 申请一个临时权限，申请人、使用人、权限范围和到期时间该怎么填才符合最小权限原则？",
+    "审批通过后，移动端 H5 权限的账号配置要注意什么？能不能和别人共用账号，安全选项要怎么启用？",
+    "权限用完要回收时，除了在工单里归档，还要检查哪些 token、密钥和访问入口同步失效？",
+    "移动端 H5 前端代码和埋点参数里能不能写敏感信息？接口鉴权是不是必须放在服务端做？",
+    "临时权限快到期了，我想续期或者回收，在审批链路和工单号记录上应该怎么处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c1bdaeacd37221c3ab1848355bde0080df4e24b5c445a8ddca65af0e0c6d8255",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:27.666Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:140"
+      ]
+    },
+    "warning": null
+  }
+}

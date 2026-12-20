@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-go-service-troubleshooting-guide",
+  "bodyHash": "sha256:8d501f43cc644d840ff8dc0a24d6da7a15fd50ba89effd329c9f969500e32d25",
+  "examples": [
+    "线上 Go 微服务突然报错，影响范围还没确认，我先该收集哪些故障现象和时间线信息？",
+    "帮我按排查假设核对监控指标、日志和链路差异，判断这次 Go 微服务故障的根因。",
+    "生产环境需要做最小化隔离修复，涉及高风险操作时怎么双人复核并记录时间点？",
+    "发布窗口外要变更 Go 微服务，灰度批次和回滚点还没确认，变更审批该提前准备什么？",
+    "故障恢复后要输出 RCA 和复盘，核心指标恢复后还要观察一个监控周期吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f053e9561123137a6bee229847df704afa4552ce1787aa34e6de3f08977f92a9",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:17.087Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:139"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-ticket-system-faq-best-practices",
+  "bodyHash": "sha256:c8aade4736b974f89cec07cb99dd9429978bf67e7f6388810808f3a2f86ee930",
+  "examples": [
+    "帮我整理工单系统里最常被问到的报错和踩坑问题，按场景分类并给出原因和推荐做法。",
+    "给新人整理一份工单系统常见问答的最佳实践清单，要标注每条适用的场景和不适用的情况。",
+    "我想更新工单系统的FAQ，帮我把过期问答下架并补上更新时间和维护人。",
+    "这条临时权限申请过了有效期还没回收，按工单系统的常见问题处理该怎么提醒负责人？",
+    "请把工单系统里关于服务目录、申请材料和资产编号的易错点整理成带示例和检查步骤的问答。",
+    "Help me turn the recurring ticket approval and SLA questions into an FAQ with best practices and escalation paths."
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5d8e71dbfadce0617aa3f16c32f7185aab6a056cfa844e84fa0bd616c5736682",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.453Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

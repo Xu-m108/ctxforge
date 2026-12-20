@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-user-journey-map-config-change-spec",
+  "bodyHash": "sha256:40705633c05c9a28e959b3f741efeef320a4b5d3dfc60d515d5292da4976b633",
+  "examples": [
+    "用户旅程地图配置变更前，当前基线、字段含义、依赖方和变更原因要记录到什么程度？",
+    "改用户旅程地图配置前怎么备份旧配置或导出快照，回退步骤要准备哪些内容？",
+    "用户旅程地图的配置要在测试环境验证正常路径、异常分支、权限边界和兼容性，具体怎么核对？",
+    "配置变更评审要附差异对比、影响范围、回退步骤和生效时间，审批通过后才能操作吗？",
+    "用户旅程地图配置生效后为什么要小步观察、不能直接批量推送，配置台账怎么更新？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:cb4d5f744073bab1bb3c535b37b33a6cc57089213c09ee306b4297c3cd8686af",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:31.353Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:121"
+      ]
+    },
+    "warning": null
+  }
+}

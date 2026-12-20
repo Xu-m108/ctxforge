@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-release-notes-standard-process",
+  "bodyHash": "sha256:5d20e41e2f0ab205d6111c4f2a61d891d39fbfc78fcac8a4bf903f81341ccdcd",
+  "examples": [
+    "执行发布说明的标准流程前，要梳理哪些输入、输出、参与角色和当前状态？",
+    "发布说明流程里前置校验和权限确认还没做完，能先操作关键步骤吗？",
+    "发布说明操作遇到超时或重复提交，应该按什么兜底步骤处理并找谁升级？",
+    "提交时提示权限不足或者上下游数据不一致，发布说明流程该怎么暂停处理？",
+    "发布说明完成后怎么核对输出、通知相关方，并把关键编号和时间留痕？",
+    "If a release notes task reaches an undefined state, why should we pause and escalate instead of forcing the next step?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9ae47245cb7f6bb49e37d05e97d5a32b608f2c629a2c4b5aa7aff504d03f8988",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:11.094Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

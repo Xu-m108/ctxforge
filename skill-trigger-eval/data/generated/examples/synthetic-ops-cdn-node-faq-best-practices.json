@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-cdn-node-faq-best-practices",
+  "bodyHash": "sha256:aaa896155c12eb185724d22df9d3832ef59b8d2033175aa01689ddff58bba639",
+  "examples": [
+    "帮我整理一份CDN节点常见问题与最佳实践，先按场景归类高频问题、报错和踩坑做法。",
+    "CDN节点FAQ每条都要写原因、推荐做法、示例和可执行检查步骤吗？不适用的场景怎么标？",
+    "CDN节点常见问题条目更新时，维护人和更新时间怎么标注，过期问答是下线还是保留说明？",
+    "How to mark stale CDN node FAQ entries and maintenance owners?",
+    "值班交接时，CDN节点常见问题的SLO、告警阈值和升级路径要核对哪些内容？",
+    "生产环境处理CDN节点故障前，怎么确认变更窗口、权限影响范围，并准备备份与回滚方案？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ed33b4ef574e1fc62e99d01b0ea7db0bdd2bbe3cd42e82763b3cc49f15d16409",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:01.118Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

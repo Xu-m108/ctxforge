@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-backend-grpc-service-faq-best-practices",
+  "bodyHash": "sha256:1393670b82222018ce47b1536d17491410d30c7617b03d0ecb73fcb2275675ea",
+  "examples": [
+    "我们 gRPC 服务上线后超时和重试老出问题，能帮我整理一份常见问题清单，把原因、推荐做法和检查步骤都写清楚吗？",
+    "我们准备给 gRPC 接口加字段，怎么保持向后兼容？如果要做破坏性变更，版本升级和迁移计划该怎么走？",
+    "帮我梳理一下 gRPC 服务里事务一致性、缓存、消息队列和链路追踪这几块的易错点和反例。",
+    "gRPC 常见问题的内容需要定期更新，怎么标注维护人和更新时间，过期的问答条目该怎么下线？",
+    "帮我把 gRPC 服务最常见的报错按场景整理成 FAQ，每个问题写清原因、推荐做法和可执行检查步骤。",
+    "gRPC 接口要新增字段时怎么保持向后兼容？如果必须做破坏性变更，版本升级和迁移计划该怎么走？",
+    "gRPC 服务排查超时和链路追踪问题时，帮我按错误码、日志规范、事务一致性和缓存这几个方向列出检查步骤。",
+    "这个 gRPC 限流降级的经验只适用于高并发场景吗？请给出限制条件和替代方案，别把特定场景做法当成通用规则。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e4d7551df4735af29ab3eb2bba81f17d799f5f87acdc6ac0d760b7854cda87a0",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:08.581Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:136",
+        "length:138",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

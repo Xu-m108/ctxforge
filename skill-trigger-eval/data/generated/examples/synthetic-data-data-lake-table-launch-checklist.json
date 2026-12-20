@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-data-lake-table-launch-checklist",
+  "bodyHash": "sha256:4345ad5393e5a025ef031c3e5846489555b322cded46a9fa6ba2a82003ed70f8",
+  "examples": [
+    "数据湖表上线前要核对哪些检查项？版本差异、依赖、容量、权限和回滚点分别由谁确认？",
+    "What checklist items, owners, and rollback points should I verify before a data lake table goes live?",
+    "在预发环境对数据湖表做冒烟验证时，核心指标、日志和监控告警要确认到什么程度才算通过？",
+    "数据湖表上线后要留存检查清单作为变更证据，真出异常时怎么按回滚点快速恢复？",
+    "数据湖表的指标口径变更后，指标字典和下游通知怎么同步，避免同名指标出现多种计算方式？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f5b79a52472b2344ef93579927df5a9f9e43ce4e22eba78cb5bb8d73ed2faa55",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:52.097Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

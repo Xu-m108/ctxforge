@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-data-report-review-acceptance-spec",
+  "bodyHash": "sha256:e309bb0bd9a810cb347c62d9ade51731911346da3f4ee4a9e5eef703bfc1bfd5",
+  "examples": [
+    "帮我准备数据报表评审与验收的评审材料，目标、范围、方案、检查项、测试证据和风险说明都要齐。",
+    "评审会上不能只口头确认吧？评审记录里结论、待办、负责人和截止时间怎么写才规范？",
+    "还有待整改项没关闭，数据报表评审能先进入下一阶段吗？后续跟踪复核要怎么做？",
+    "提交数据报表缺陷时，环境、前置条件、复现步骤、实际结果和预期结果分别怎么写？",
+    "Draft a data report checklist: evidence, risks, sign-off.",
+    "数据报表上线后，评审与验收记录按什么规则归档？复盘实际效果时遗留项怎么补？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:04eb6e5904873b00d308cfe68c7e3779402eab21fd9dd227c36f6d918a51b2ac",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:40.027Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

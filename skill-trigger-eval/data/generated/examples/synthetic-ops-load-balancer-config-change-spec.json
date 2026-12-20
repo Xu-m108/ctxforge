@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-load-balancer-config-change-spec",
+  "bodyHash": "sha256:c4c180eac98408efd5e3d7bbd6a93b68e7dcd66d646e1c310fb68c5cd98aabf2",
+  "examples": [
+    "我准备改负载均衡器的配置，怎么记录当前配置基线、字段含义和依赖方，并备份旧配置？",
+    "负载均衡器改完在预发环境验证时，除了正常路径，还要测哪些异常分支和权限边界？",
+    "生产环境批量推送负载均衡器配置前，共享配置项的下游依赖和回退步骤要怎么确认？",
+    "负载均衡器配置在变更窗口灰度生效后出现异常，怎么按回退步骤恢复并更新配置台账？",
+    "提交负载均衡器配置变更评审时，差异对比、影响范围和回退步骤需要写到什么程度？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fda679aead1265338ec0e801c7b3962531c802d72276042aa2b345fb5837f695",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:12.515Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:135"
+      ]
+    },
+    "warning": null
+  }
+}

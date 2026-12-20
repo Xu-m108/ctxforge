@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-postmortem-report-performance-checklist",
+  "bodyHash": "sha256:98a374ab5aa38654ad3c2e9758b3106ae649252a25c24b6b1b6216dce6ca23fc",
+  "examples": [
+    "帮我先明确延迟、吞吐、资源占用和错误率这些性能目标，再采集优化前基线与压测数据。",
+    "通过监控、火焰图、慢查询和链路追踪帮我找瓶颈，再按收益和成本给优化项排序。",
+    "这几项优化做完了，帮我安排回归压测，确认吞吐和延迟改善且功能正确性、稳定性没下降。",
+    "优化上线后要记录前后对比、容量结论和遗留风险，核心指标需要持续观察哪些？",
+    "没有基线也没有压测数据，能不能先把代码和配置改了直接上线，之后再补数据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:192ab51964bbed746ef74446eb11dd2c752b741a758af9ebc45c2ad781b874f4",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:53.002Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:130"
+      ]
+    },
+    "warning": null
+  }
+}

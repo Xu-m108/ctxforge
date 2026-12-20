@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-tracking-requirement-standard-process",
+  "bodyHash": "sha256:c8c3f93467cf60bd22a7ff0dd570dab1e10793b8ec5c8081f944447e8a43360b",
+  "examples": [
+    "处理埋点需求前，前置校验和权限确认要检查哪些内容，输入输出和参与角色怎么梳理？",
+    "埋点需求执行到一半遇到超时、重复提交、权限不足或数据不一致，异常分支的兜底步骤是什么？",
+    "埋点需求的关键步骤完成后，怎么核对输出结果，并把操作记录、关键编号和操作人归档到工单？",
+    "埋点需求碰到未定义的状态，是应该先停下来确认还是找负责人升级？升级路径怎么走？",
+    "For a tracking requirement SOP, what should I record each step so IDs, timestamps and the operator stay traceable?",
+    "埋点需求发生变更时，原因、影响范围和决策人怎么留痕，避免口头变更影响验收？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9a252cc2f954b0a87270221c52fa69e26a46bbcd70fc402bf9cd2317c9d2f443",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.444Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

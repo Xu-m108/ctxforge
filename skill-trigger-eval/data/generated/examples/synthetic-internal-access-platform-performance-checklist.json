@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-internal-access-platform-performance-checklist",
+  "bodyHash": "sha256:2efd6cd4b743708affbd2de1704905a98a9ebe464ceb3c1519185bc1d29ba490",
+  "examples": [
+    "我要优化权限申请平台的响应速度，怎么先明确延迟、吞吐、资源占用和错误率的性能目标并采集基线？",
+    "权限申请平台压测后延迟P95偏高，怎么用火焰图、慢查询和链路追踪定位瓶颈？",
+    "优化项很多时，怎么按收益和成本排序，并逐项做回归压测确认稳定？",
+    "权限申请平台的优化上线前没有压测基线数据，能不能直接发布？",
+    "性能优化完成后需要记录哪些优化前后对比、容量结论和遗留风险？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4d26dea6069d47b62d2b9c5716aea7cf50cfba9c727e5ad350eca56a60b72ea9",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.454Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:128"
+      ]
+    },
+    "warning": null
+  }
+}

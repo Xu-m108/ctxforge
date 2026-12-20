@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-mini-program-faq-best-practices",
+  "bodyHash": "sha256:5bd4b447a718e0e7696055a41f6086c7dc8b30c3daca4b399e817bb39e67d585",
+  "examples": [
+    "帮我整理一份小程序的无障碍检查清单，重点看语义化标签、键盘焦点和对比度，还要标清不适用场景。",
+    "小程序首屏性能优化时，懒加载、构建产物和埋点分别要注意什么？最好给个可执行的检查步骤。",
+    "Audit a mini program FAQ for stale entries and owners?",
+    "小程序里不要把敏感信息写进前端代码、日志或埋点参数，这条规范怎么落地检查？接口鉴权为什么必须在服务端做？",
+    "整理小程序最佳实践时，怎么避免把特定场景经验当成通用规则，并补上限制条件和替代方案？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8f58ecb87cdd551a610a06c33dc43e4e361859dd972b56d44aedb84803288324",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:32.282Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

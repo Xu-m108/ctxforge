@@ -1,0 +1,27 @@
+{
+  "skillId": "synthetic-docs-postmortem-report-standard-process",
+  "bodyHash": "sha256:7920b7d9d814a3db9830cd4f520eddfdf9741c5f8c1530a8402982f00a922b8d",
+  "examples": [
+    "这次故障复盘要走标准流程，先帮我把输入、输出、参与角色和需要处理的故障编号理出来。",
+    "关键步骤执行前先做前置校验和权限确认，每一步的结果都要保存留痕。",
+    "提交时超时了还被重复提交，这种异常分支按兜底步骤怎么处理，要不要暂停并升级给负责人？",
+    "操作完成后帮我核对输出结果和预期是否一致，并通知相关方。",
+    "帮我把这次故障复盘的操作记录归档到工单里，关键编号、时间和操作人都要能追溯。",
+    "操作里遇到权限不足导致数据不一致时，我该按什么兜底步骤处理，需要暂停升级吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b1ce785aa41107e78a2afd656179a01b78f26e98fe637da2f7632c593021b670",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:22.553Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "length:132"
+      ]
+    },
+    "warning": null
+  }
+}

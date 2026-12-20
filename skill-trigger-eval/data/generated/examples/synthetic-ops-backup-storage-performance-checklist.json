@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-backup-storage-performance-checklist",
+  "bodyHash": "sha256:eed51b6a4c838426d1dc6b33daceb2d85dfeace14acea3eeb2a7868f4126f7d5",
+  "examples": [
+    "备份存储最近延迟偏高，优化前要采集哪些基线指标和压测数据？",
+    "怎么用火焰图、慢查询和链路追踪定位备份存储的瓶颈，并排出优化优先级？",
+    "备份存储优化做完后，回归压测要确认吞吐、延迟和功能稳定性哪些指标？",
+    "优化上线后核心指标怎么持续观察，优化前后对比和遗留风险记在哪里？",
+    "没有压测基线的备份存储优化能不能直接上线，应该先做什么？",
+    "Our backup storage throughput dropped after a cache change; how do I find the bottleneck and validate the fix?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3d5fd4d9bcb3a4bba74388d2d6df107bce887703cc8bdae84c31c6a6966944f9",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:33.785Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

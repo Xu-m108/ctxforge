@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-adr-troubleshooting-guide",
+  "bodyHash": "sha256:7147772fe0daa6e3ee9afa55976d52cc655e9f75f46cc1af2978782a010dde01",
+  "examples": [
+    "ADR 出故障后，我先要收集哪些现象、报错、发生时间和影响范围，才能确认最近变更和受影响对象？",
+    "排查 ADR 故障时，怎么结合监控指标、日志、链路和配置差异，列出“症状→可能原因”的假设并逐项验证？",
+    "找到 ADR 故障根因后，什么情况做最小化修复或隔离，什么情况按预案回滚降级，时间线怎么记？",
+    "ADR 修复后要观察多久才能确认恢复，故障排查记录、根因分析和后续改进项该怎么写？",
+    "ADR 故障时能不能先重启服务或清理现场？为什么排查前得先确认影响范围和最近变更？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:18923f97349b034f96abf2378ec41b4903d27a1fdca81bc684ab7d4ffa94c1c8",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:43.085Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:132"
+      ]
+    },
+    "warning": null
+  }
+}

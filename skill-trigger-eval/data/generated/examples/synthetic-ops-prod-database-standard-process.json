@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-prod-database-standard-process",
+  "bodyHash": "sha256:cb5d468c0d60d0803c653a2b997a2420036086c8f3912c9ee0ab79b24464ecaf",
+  "examples": [
+    "生产数据库要做变更窗口内的操作，前置校验和权限确认我该按什么顺序做？",
+    "生产数据库操作超时了，按异常分支该先暂停还是直接升级给值班负责人？",
+    "生产数据库操作完成后，关键编号、时间和操作人归档到工单时怎么记？",
+    "Destructive production DB change: backup and rollback plan?",
+    "值班交接时，生产数据库的容量、副本和备份恢复演练记录要核对哪些项？",
+    "SLO 告警阈值触发了，生产数据库排障时先查监控指标还是日志检索？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2a215e3aa63f5fb6943e4fbda3b025b8ff4b5cd2e30cc52dbdfb59b27adf7bed",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:53.452Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

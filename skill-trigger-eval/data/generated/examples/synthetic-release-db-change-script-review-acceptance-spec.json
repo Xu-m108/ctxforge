@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-db-change-script-review-acceptance-spec",
+  "bodyHash": "sha256:1db5c24ee5149e6a01fe45ab14b475b81e7b475a4c8b95b65e7ea85b4c0dd794",
+  "examples": [
+    "准备数据库变更脚本评审材料时，测试证据和风险说明要包含什么？",
+    "What to check before approving a canary DB script release?",
+    "评审会记录里要写清哪些结论、待办、负责人和截止时间？",
+    "数据库变更脚本的语义化版本和 stable/canary 发布通道怎么确定？",
+    "发布窗口外做生产环境数据库变更，变更单审批和回滚点要怎么确认？",
+    "待整改项复核通过后，验收单签字确认和归档具体由谁负责？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:884fa9a534350b26fec20733f376172172a9748893042f4908e82724b125825e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:26.918Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-mq-cluster-access-request",
+  "bodyHash": "sha256:61030d7d4c915776d808eff100ae1902b0b79d7a14311c4d37a73e93a0d1d724",
+  "examples": [
+    "我要给新同事申请消息队列集群的生产消费权限，工单里用途和有效期怎么写？",
+    "消息队列临时高权限申请必须写明到期时间吗，能不能先借用别人的账号？",
+    "MQ 权限申请卡在审批人那一步，审批链路要怎么跟踪和催？",
+    "How do I apply for least-privilege access to the message queue cluster and get it approved?",
+    "消息队列权限到期不用了，回收后还要确认令牌和密钥同步失效吗？",
+    "申请消息队列集群某个 topic 的只读权限，对象名称和权限范围怎么填？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:33ffe7972bae8016f39ebd6400dc7fd1003fd291234e86891208d3469ac0f444",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:11.160Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

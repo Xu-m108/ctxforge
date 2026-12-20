@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-testing-search-service-monitoring-alert-standard",
+  "bodyHash": "sha256:aa75f16c9ff24e7ef9ce1b9787ab4576826cabaadb02ccaa47d7651c71c1d95e",
+  "examples": [
+    "搜索推荐服务要配监控告警，成功率、延迟、饱和度和业务量这几类核心指标以及日志字段该怎么梳理？",
+    "给搜索推荐服务设告警阈值、持续时间和抑制规则时怎么分级，才能避免噪声和误报？",
+    "搜索推荐服务的告警绑定接收人、值班群、升级路径和排查手册链接，有什么规范要求？",
+    "怎么模拟触发搜索推荐服务的告警，验证它可达、可读、可处理，并定期复盘误报漏报？",
+    "提搜索推荐服务的缺陷时，描述里要包含环境、前置条件、复现步骤和实际/预期结果吗？",
+    "What should the test report and quality metrics cover for the search recommendation service monitoring setup?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c8e885253004027d913de8480933eaa5a342a25425c91bf6a3f43d99ed012c42",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:06.817Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:无法从模型输出中解析 JSON（期望 array）: "
+      ]
+    },
+    "warning": null
+  }
+}

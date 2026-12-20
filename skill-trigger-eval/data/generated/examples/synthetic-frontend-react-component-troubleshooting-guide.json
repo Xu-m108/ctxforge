@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-react-component-troubleshooting-guide",
+  "bodyHash": "sha256:73d3b8f67fa6c6697743acb7a21d3268f69fa0b709fee71fc42b63a329abb2ac",
+  "examples": [
+    "React 组件线上报错时，怎么按症状到可能原因列排查假设，并确认影响范围和最近变更？",
+    "组件 Props/State 或副作用出问题，日志和监控指标该重点看什么，怎么验证根因？",
+    "RCA for React component failure with timeline & rollback?",
+    "生产环境修复 React 组件故障要双人复核，哪些高风险操作必须记录时间点和结果？",
+    "做无障碍 a11y 检查时，语义化标签、键盘焦点、对比度，还有首屏性能懒加载该怎么排查？",
+    "前端日志和埋点参数能写 sensitive info 吗？接口鉴权是不是必须服务端完成？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:da262144d381f29f3d30d28a93c30155f69130e622d107f26cf7b897363bf71d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:17.641Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

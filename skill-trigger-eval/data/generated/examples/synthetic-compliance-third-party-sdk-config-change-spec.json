@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-third-party-sdk-config-change-spec",
+  "bodyHash": "sha256:18c9e23c79153774867f3fb935af3ac6c10cec30b6c6fe100d4c8ccee1b0cea6",
+  "examples": [
+    "帮我整理第三方SDK这次配置变更的基线快照，记录字段含义、依赖方和变更原因，并备份旧配置。",
+    "第三方SDK配置变更在预发环境怎么验证正常路径、异常分支、权限边界和兼容性？",
+    "提交第三方SDK配置变更评审时，请附上差异对比、影响范围、回退步骤和生效时间，并确认审批留痕。",
+    "变更窗口里第三方SDK开关先小步保存并观察，异常按回退步骤恢复，完成后更新配置台账，具体怎么做？",
+    "共享配置项改动前要确认哪些下游依赖？生产配置备份和旧值记录怎么留痕？",
+    "Prod data to third-party SDK test env: need masking and approval first, right?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:51afd61f8ba95916f1dcf61f0915bfa09d4fd7da6f69af5936020b1dd42774df",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:57.246Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

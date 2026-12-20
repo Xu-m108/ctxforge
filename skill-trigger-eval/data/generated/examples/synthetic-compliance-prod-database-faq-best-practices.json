@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-prod-database-faq-best-practices",
+  "bodyHash": "sha256:4654dbf18794366c8ac140a4c3728247747173a1fb6cbd19b0bfe8478d28d9be",
+  "examples": [
+    "帮我把生产数据库常见问题按场景分类整理，每个问题配上原因、示例和检查步骤。",
+    "Draft a production database FAQ with causes and best practices.",
+    "生产数据库的最佳实践清单里，最小权限、职责分离和审批留痕要写哪些检查项？",
+    "我想把生产数据复制到测试环境，脱敏和审批该按什么流程走？",
+    "帮我给每条推荐做法标注适用和不适用场景，避免把特定经验当成通用规则。",
+    "生产数据库这些问答怎么定期校对版本和链接、标注维护人，还要淘汰过期条目？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1a9273297c16e0101b8b2337734a5685aa0bb3dbcf6b586dbf63149e5b099758",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:56.345Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-vendor-contract-backup-recovery",
+  "bodyHash": "sha256:4948aebaaac47083bc5aa42dc0b558652e91da687d7b8b787dc17127f8c17648",
+  "examples": [
+    "我们准备给供应商合同做备份，怎么定保留周期、RPO/RTO 和备份存储位置？",
+    "供应商合同的全量备份和增量备份任务怎么配成功告警，还要定期做完整性校验？",
+    "我想在隔离环境演练一次供应商合同数据恢复，需要记录哪些耗时和一致性检查项？",
+    "备份策略变更后，怎么更新预案、通知相关方并把演练问题项归档跟踪？",
+    "恢复操作前怎么确认目标环境和覆盖范围，避免用旧备份覆盖生产新数据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:cefdfa778e19d30a5f98fc9c86647d438aa7513ca6b26aeee3901423b5aa0272",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:11.446Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:125"
+      ]
+    },
+    "warning": null
+  }
+}

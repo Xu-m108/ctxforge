@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-grpc-service-troubleshooting-guide",
+  "bodyHash": "sha256:9402b207386c6d4298eb516adc59a501b68d077010be143485b05f092f2982c9",
+  "examples": [
+    "gRPC 服务突然大量超时，帮我先确认影响范围和最近变更，再列出排查假设。",
+    "线上 gRPC 调用返回错误码，怎么从监控指标、日志和链路追踪逐项验证根因？",
+    "Need gRPC RCA: error code, impact, timeline, recovery.",
+    "gRPC 服务需要回滚或降级时，怎么按预案做最小化修复并记录时间线，生产操作要双人复核吗？",
+    "排查 gRPC 服务故障时能直接重启吗？我怕会清掉日志和监控现场证据。",
+    "gRPC 接口新增字段，怎么确认 REST/gRPC 接口契约和版本兼容，避免破坏性变更？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4fc6faa0355080b09b6c24f7f02764a306e711b40b2f0df895de0cab4f9eae63",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:04.986Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

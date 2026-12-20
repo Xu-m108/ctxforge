@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-membership-benefit-performance-checklist",
+  "bodyHash": "sha256:3774f5af5e8cf70347aeb94b0eb90a5bcdf0cfdc0af804a36112fafbee3f5665",
+  "examples": [
+    "会员权益方案的接口延迟 P95 和 P99 超标了，优化前要先采集哪些基准指标？",
+    "我想用火焰图和慢查询定位会员权益方案的性能瓶颈，优化项怎么按收益成本排序？",
+    "会员权益方案加缓存后要做回归压测，吞吐和延迟改善多少才算达标？",
+    "压测环境里会员权益方案的错误率和资源占用也要看吗，容量结论怎么记录？",
+    "优化上线后核心指标要持续观察哪些，遗留风险写在哪里？",
+    "Can we ship the membership benefits performance fix without a baseline and load test results?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:adc06e2007c829331936333bcf05786c2c51e1775c9b77c46b4909d631b7ed50",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:48.422Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

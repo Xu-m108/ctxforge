@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-bi-report-standard-process",
+  "bodyHash": "sha256:d505b7be68839e11b1ce530a5a8d35347849b31630e766d79f4cb6903a780747",
+  "examples": [
+    "帮我按BI报表标准操作流程过一遍，先确认指标口径和数据责任人，再做前置校验，行吗？",
+    "BI报表任务调度失败要重跑，怎么核对事实表、分区和数据质量校验并留痕？",
+    "Check lineage and dimension table before BI report update.",
+    "同名指标出现两种计算方式，口径变更后怎么更新指标字典并通知下游？",
+    "数据补数流程里遇到重复提交或权限不足，异常分支和升级路径怎么走，还要留痕到工单吗？",
+    "BI报表的数据生命周期做冷热分层和权限分级时，前置校验要注意哪些点？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:81dbaa21276954968d1d34341cb0f89e6b1e6ce05a16c8dbcb1a2f597543a3ef",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:35.421Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

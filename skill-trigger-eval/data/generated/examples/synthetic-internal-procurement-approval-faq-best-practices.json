@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-procurement-approval-faq-best-practices",
+  "bodyHash": "sha256:e8f070271f9adfc8a8b87e1d17704dd19603d9ade666bbc944dfe2fb96e20d87",
+  "examples": [
+    "采购审批新人常问的报错和踩坑做法，怎么整理成按场景分类的常见问题？",
+    "写采购审批的常见问题时，原因说明、推荐做法和限制条件要怎么给？",
+    "采购审批的最佳实践清单里，权限、安全和性能注意事项怎么补？",
+    "采购审批的问答内容过期了，更新时怎么标注维护人和更新时间？",
+    "How can I make sure a procurement approval FAQ answer is not treated as a universal rule?",
+    "采购审批常见问题里的示例和检查步骤怎么写才方便照着执行？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:18d631a71a468a0ec741900ac69f5700c81a7493e70969c5fb9cabd17fd84b96",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:23.584Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

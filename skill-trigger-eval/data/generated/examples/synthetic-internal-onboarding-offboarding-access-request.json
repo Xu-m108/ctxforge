@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-onboarding-offboarding-access-request",
+  "bodyHash": "sha256:093a4868ffe48bc13818050124593430406f05658fd5ad04bbcf76d1d447a8d7",
+  "examples": [
+    "我要给入职离职手续的同事申请权限，怎么确定申请人、使用人、权限范围和有效期？",
+    "在权限平台提交申请时，系统对象名称、权限级别、审批人和业务理由怎么填？",
+    "审批通过后按什么指引完成授权配置，账号安全选项要启用哪些？",
+    "How do I request temporary access with a clear expiry date and follow the least privilege rule?",
+    "新人入职要借用别人的账号先用一下，这样行不行？不共用账号该怎么处理？",
+    "离职员工的权限到期回收后，怎么确认相关令牌、密钥和访问入口都失效了？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5beb26958525807aa249d0ebb083766bdf3fe7158c0b7e939b039a3561e3e6bf",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:26.446Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

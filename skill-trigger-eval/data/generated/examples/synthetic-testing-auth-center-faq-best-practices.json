@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-auth-center-faq-best-practices",
+  "bodyHash": "sha256:a9b87543b91071ce953b7300472847e7147680488d21ca7c9e4467d0986adae1",
+  "examples": [
+    "帮我把权限中心常见问题按场景分类整理，把最常被问到的报错和容易踩坑的做法都列进去。",
+    "给这个权限中心常见问题补上原因说明、推荐做法、示例和可执行的检查步骤，并标清适用与不适用场景。",
+    "把权限中心的最佳实践清单补全，再写上权限、安全和性能方面的注意事项，链接到相关排障手册。",
+    "权限中心常见问题的问答内容该定期更新了，帮我根据反馈和版本变化更新时间、维护人，并淘汰过期条目。",
+    "提交缺陷时别只写“有问题”，要把环境、前置条件、复现步骤、实际结果和预期结果都写清楚。",
+    "Add smoke/regression test examples to permission center FAQ?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e75e32103577b024a6b799102035b1ba0c7d2f2d76a7f41ce0d1df098ffbf4b4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:07.672Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

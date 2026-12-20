@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-release-npm-package-launch-checklist",
+  "categoryName": "发布与部署",
+  "split": "dev",
+  "bodyHash": "sha256:615b44a03f91a0e491de5a67c05f88eaf9bd1422b494b3731274de327c737705",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "上线前对照清单把依赖、环境差异和回滚预案都检查一遍",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "发布 npm package 前帮我跑一遍上线 checklist，确认版本标签和回滚点都没问题",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文名词（cross-lingual，中英混合，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:37.929Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

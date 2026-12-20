@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-membership-benefit-troubleshooting-guide",
+  "bodyHash": "sha256:f453a0c6472ae081b5fb63580e7808bba4deacd2891a029f048ab4be5c5526f2",
+  "examples": [
+    "会员权益方案出故障时，先收集哪些现象、报错、发生时间和影响范围，以及最近变更？",
+    "怎么结合监控指标、日志、链路和配置差异，按症状到可能原因列假设并逐项验证？",
+    "Once we find the root cause of a membership benefits incident, what minimal fix or isolation steps should we take?",
+    "会员权益方案排查时发现需要回滚或降级，怎么按预案操作并记录时间线？",
+    "会员权益方案故障排查时能直接重启吗，生产高风险操作怎么双人复核并记录时间点？",
+    "会员权益方案问题修复后怎么确认核心指标恢复并观察一个监控周期，还要输出哪些复盘内容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c4703a41d32f5572070d4ba3eb1a8a3470a34218682e289f2c29e8c64b3f3a85",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:53.281Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

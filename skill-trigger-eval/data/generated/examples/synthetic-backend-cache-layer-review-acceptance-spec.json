@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-cache-layer-review-acceptance-spec",
+  "bodyHash": "sha256:8937ca63bf6a3acc99752e352e8fae2180fc8c4a69d7c9efc06416a35a31c7d7",
+  "examples": [
+    "我们准备做缓存层的评审，帮我按规范把评审材料里的检查项和测试证据清单列一下。",
+    "缓存层验收单里除了结论还要写什么？责任人和截止时间怎么记录才不算口头确认？",
+    "缓存层评审中超时、重试、幂等和限流降级这几项没过，关键待办还没关闭，能进入下一阶段吗？",
+    "缓存层交付后按约定周期复盘实际效果，遗留项和验收记录该怎么归档？",
+    "新增缓存接口评审要邀请哪些相关方，签字确认是在验收单还是评审记录上做？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:37198f9ae430d00eae378f081ee7ff01d2014cedc14b42d0eeaf7fdef6053e18",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:12.405Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:137"
+      ]
+    },
+    "warning": null
+  }
+}

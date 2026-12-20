@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-scheduled-job-troubleshooting-guide",
+  "bodyHash": "sha256:56e1f52f91ef60e636796cda8da9c64eaae325b65e74563bd388f097ccbc3d10",
+  "examples": [
+    "定时任务突然大面积超时重试，我该先看哪些监控指标、日志和链路追踪来确认影响范围？",
+    "定时任务报错后，怎么结合错误码和接口契约，按“症状 → 可能原因”列排查假设并核对配置差异？",
+    "定时任务定位根因后要隔离、降级或回滚，涉及生产高风险操作时怎么双人复核并记录时间线？",
+    "给定时任务新增字段或接口时，怎么保持向后兼容？破坏性变更要走什么版本升级与迁移计划？",
+    "定时任务恢复后怎么验证核心指标、观察一个监控周期，并输出 RCA、根因和后续改进项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fd4f2b975a7bf1ea79931868f856dbe6eccd03801851ecd48b6241e38c8f6a63",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:21.076Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:151"
+      ]
+    },
+    "warning": null
+  }
+}

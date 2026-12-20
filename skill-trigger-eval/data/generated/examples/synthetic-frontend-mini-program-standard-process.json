@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-mini-program-standard-process",
+  "bodyHash": "sha256:067fe98d8b0162ef70f72d36071c05b67117696f90f367857e974c5f8321c85b",
+  "examples": [
+    "小程序上线前怎么按标准操作流程做前置校验和权限确认？",
+    "小程序异常分支遇到超时或重复提交时，兜底步骤、升级路径和操作留痕怎么处理？",
+    "Permission-denied in mini program SOP: how to branch and log?",
+    "小程序组件用 Props/State 和状态管理时，怎么避免副作用并做无障碍检查？",
+    "小程序首屏性能优化时，懒加载、构建产物和埋点接入要注意什么？",
+    "小程序开发时怎么确保敏感信息不写入前端代码、日志或埋点参数，接口鉴权放服务端？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:22d9d9aeef04a1ec0c4f53ee0c23d89bb95078247240ff9079d148b0da6a6004",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:30.645Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

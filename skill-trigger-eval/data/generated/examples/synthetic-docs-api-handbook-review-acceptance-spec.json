@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-docs-api-handbook-review-acceptance-spec",
+  "bodyHash": "sha256:0035bfc7566b5b0ee74f265ae5fa12b3000b0ae89e53f8e971b8418ed6d4a71e",
+  "examples": [
+    "API 使用手册改版后要组织评审验收，我应该提前准备哪些目标范围、方案、测试证据和风险说明？",
+    "评审会上逐项核对检查项后，结论、待办负责人和截止时间怎么记录才清楚？",
+    "评审没通过或者关键待办还没关闭时，能不能先进入上线阶段，后续怎么跟踪复核？",
+    "验收通过后需要谁在验收单上签字，评审记录要归档哪些材料并按什么周期复盘？",
+    "API 使用手册评审前要准备哪些材料，测试证据和风险说明怎么放？",
+    "评审会上逐项核对后，结论、待办、负责人和截止时间怎么记录？",
+    "还有关键待办没关闭，能不能先进入下一阶段？",
+    "整改项复核通过后，验收单上要谁签字，记录怎么归档？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:30ffec56dcebc61b694ec04c10dce93a53729525d5bfcf677b6dd7786430820a",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:58.479Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "length:147",
+        "length:152"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-api-handbook-launch-checklist",
+  "bodyHash": "sha256:86dde4200ee1e2154bbd6e947b1a73b6707d3899ffbe37d00e03f67ff851d966",
+  "examples": [
+    "API 上线前帮我列检查清单：版本差异、依赖、容量、权限、监控告警和回滚点。",
+    "有两项检查没通过，负责人也没确认，能先上线吗？",
+    "上线前在预发环境做冒烟验证，确认核心指标、日志和告警都正常。",
+    "The checklist has a failed item; can we get a temporary exemption with an approval record?",
+    "异常时按回滚点恢复，检查清单要保留下来作为变更证据。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dcebe99bf6fe01b1a08c363305ada8454f9dd8b0a3fc7d0d8d9749b5296a8127",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:47.680Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

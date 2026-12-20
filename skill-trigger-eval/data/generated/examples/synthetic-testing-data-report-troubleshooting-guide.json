@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-testing-data-report-troubleshooting-guide",
+  "bodyHash": "sha256:aeb3a0ff60b96920706a4da4d3af0270d5b1c387bc4751f625ca75bfa2aaeabf",
+  "examples": [
+    "数据报表突然报错，能帮我按故障现象、影响范围和最近变更先梳理排查步骤吗？",
+    "线上数据报表指标异常，监控和日志都看了但没头绪，能帮我列“症状→可能原因”的排查假设吗？",
+    "Draft a data report bug with repro and expected results.",
+    "数据报表故障要回滚，能给我一份按时间线记录隔离/降级/回滚操作和复盘改进项的模板吗？",
+    "排查生产环境数据报表问题前，怎么确认影响范围和最近变更，避免盲目重启或清理现场证据？",
+    "数据报表修复后怎么验证核心指标恢复并观察一个监控周期，测试报告里质量度量写哪些？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e1bf68c1eb8a40b84412e2ac317f421c993d1a744e26b718b26f3c9ef3784bd7",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:55.849Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

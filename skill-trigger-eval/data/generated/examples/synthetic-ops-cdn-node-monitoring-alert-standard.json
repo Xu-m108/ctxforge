@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-cdn-node-monitoring-alert-standard",
+  "bodyHash": "sha256:c5fe19ea1f8f6144e01681cc627dd397a4c6eb2209540f33199526f5b721b1ac",
+  "examples": [
+    "我们准备给CDN节点上的告警规则做一次梳理，告警阈值和持续时间该怎么定才不容易误报？",
+    "CDN节点监控看板要接入SLO指标，成功率、延迟、饱和度和业务量这些核心指标怎么配置采集和日志字段？",
+    "新配的CDN节点告警还没绑接收人和值班群，能直接上线吗？还需要补哪些告警说明和排查入口？",
+    "How should I configure alert inhibition and escalation paths for CDN node monitoring?",
+    "告警分级和升级路径已经配好，怎么通过模拟触发验证CDN节点告警可达、可读、可处理？",
+    "CDN节点监控告警的误报和漏报定期复盘时要调整哪些规则？变更窗口和值班交接要注意什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:26e612c065928185ab02c46a20b617a4e352b8ce0d623f64396e8e6874c3ddbd",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:00.699Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

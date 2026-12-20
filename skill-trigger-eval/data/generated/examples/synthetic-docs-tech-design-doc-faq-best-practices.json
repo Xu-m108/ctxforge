@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-docs-tech-design-doc-faq-best-practices",
+  "bodyHash": "sha256:e204e314270710eedf46f1d3954ae1d6e31913210355e663a7fb4074b964f0b1",
+  "examples": [
+    "帮我把用户最常问的报错和踩坑做法按场景分类整理成常见问题。",
+    "这条经验只适用于小流量场景，帮我标注适用边界和替代方案。",
+    "帮我把过期问答下线，并给每条内容标上更新时间和维护人。",
+    "整理常见问题时怎么避免把特定场景的经验写成通用规则？",
+    "我们准备整理一批技术设计常见问题，能按使用场景把踩坑做法归类吗？",
+    "每条 FAQ 除了原因，还要写推荐做法、示例和可执行检查步骤吗？",
+    "帮我给这些最佳实践补上权限、安全和性能方面的注意点，并关联排障手册。",
+    "怎么标清每条经验适用的限制条件和替代方案，避免被当成通用规则？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6f31313d980f6c3e5e9f1aeea6ea64bd1821eab1ba550eac703e54f992a68c77",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:58.466Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "copied_from_body",
+        "length:124"
+      ]
+    },
+    "warning": null
+  }
+}

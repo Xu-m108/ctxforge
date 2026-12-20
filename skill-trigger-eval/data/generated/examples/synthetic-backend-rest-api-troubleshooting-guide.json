@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-rest-api-troubleshooting-guide",
+  "bodyHash": "sha256:e1a16533295cf1e2a76f957c25fd844833fc870ca91c66a003358f4cadb6a570",
+  "examples": [
+    "我们商城下单接口从下午三点起大量返回 502，影响范围还在扩大，能帮我按 REST API 故障排查手册梳理一下排查步骤吗？",
+    "怎么在排查 REST API 故障时先拉出超时、重试和限流降级的监控指标，再按症状逐条验证可能原因？",
+    "刚定位到一个接口的根因，需要给日志和链路追踪证据做隔离措施，还要写 RCA 时间线，具体怎么记录才符合规范？",
+    "目前准备修复 REST API 的幂等性和事务一致性问题，怎么避免盲目重启或清理现场证据？",
+    "接口错误码改版上线后，怎么在新增字段和版本兼容之间做取舍，并观察监控指标一个监控周期后再输出故障排查记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:01428699598d143dc27786e59239c9fcdec06c073991895e7adaad284c6369f5",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:56.819Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:201"
+      ]
+    },
+    "warning": null
+  }
+}

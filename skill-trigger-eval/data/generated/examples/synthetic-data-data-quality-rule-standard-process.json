@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-quality-rule-standard-process",
+  "bodyHash": "sha256:59171fe64f59ad7a40a77229f56c052bf42ca76cbb8cf5afa61e1f3e42e5650c",
+  "examples": [
+    "我要查事实表分区数据不一致，按标准操作流程先做哪些前置校验？",
+    "数据平台里指标口径改了，怎么同步更新指标字典并通知下游？",
+    "How do I rerun a failed data quality check task per SOP?",
+    "维度表补数时权限不足或任务超时，按补数流程怎么兜底升级？",
+    "数据质量校验重跑后仍有异常，我应该暂停任务并升级给数据责任人吗？",
+    "这次数据质量规则操作的工单记录要归档，得留哪些关键编号、时间和操作人？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:76bca62724767b689f4aa9edfb6e1a51b66e6694f6d39d0722de5a910c3524ab",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:44.885Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

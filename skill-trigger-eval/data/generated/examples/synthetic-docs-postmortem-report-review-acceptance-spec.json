@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-postmortem-report-review-acceptance-spec",
+  "bodyHash": "sha256:5f1be07f8a2f22dd42c72afbb7177e8d289d29da47a7d5a2e6a0c424b801ae3f",
+  "examples": [
+    "帮我准备这次故障复盘报告的评审材料，把目标、范围、检查项、测试证据和风险说明列清楚。",
+    "故障复盘报告的评审会要邀请哪些相关方？帮我把结论、待办、负责人和截止时间记成评审记录。",
+    "评审没通过、关键待办还没关闭，能不能先进入下一阶段？我想确认这个边界怎么处理。",
+    "待整改项复核通过后，验收单和评审记录上的签字确认流程怎么走？",
+    "Please help me archive the fault postmortem review notes and sign-off checklist after all follow-up items pass.",
+    "上线交付后按约定周期复盘实际效果时，遗留项应该怎么补充到评审与验收记录里？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8fd48f6a960c3fa35d8ff0d7ffd6d99cb808c71ae353bb6a886b43eebce16676",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.439Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

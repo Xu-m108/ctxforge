@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-sync-pipeline-faq-best-practices",
+  "bodyHash": "sha256:d828e0b21db44f9e050bb2ba87547cbf99248936a07c91db94776a6993e8cf3d",
+  "examples": [
+    "帮我把数据同步管道里最常被问到的报错按场景分类，逐条补上原因、推荐做法和检查步骤。",
+    "指标口径变更后，怎么同步更新指标字典并通知下游，避免同名指标出现两种计算方式？",
+    "数据同步管道任务调度失败需要重跑，有哪些最佳实践和易错点，哪些场景不适用？",
+    "整理数据平台FAQ时，怎么把事实表、维度表、分区和数据血缘的常见问题写清楚并标注适用场景？",
+    "Write a data sync FAQ on data lineage, rerun, permissions.",
+    "帮忙补一份数据质量校验、冷热分层和权限分级的注意事项清单，并链接到数据变更与补数流程。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:71b3d01f47225ef384ed08d667f9bd663e49ed38e89caeb1f6e2f5b67554d47e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:36.038Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

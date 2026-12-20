@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-code-repo-management-access-request",
+  "bodyHash": "sha256:89670bcf7f3e7abc372320483ed6825e0e5d96bc2f5b032515d566c88a27c7d1",
+  "examples": [
+    "我要给新同事申请代码仓库管理权限，工单里审批人和权限范围该怎么填？",
+    "临时代码仓库管理权限到期前要怎么评估续期，不需要了怎么回收？",
+    "权限回收后还要确认哪些令牌、密钥和访问入口同步失效？",
+    "申请高权限时业务理由和有效期怎么写才符合最小权限原则？",
+    "How do I submit a code repository management permission request with approver and business justification?",
+    "审批通过后怎么完成授权配置并记录工单号，能借用同事账号吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5b8bfbcfdb66561eeb8825af591ed0a4358fc756d5c0dcd9b5b3943c249b2591",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:20.052Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-open-platform-api-performance-checklist",
+  "bodyHash": "sha256:8967e34beb62b438e7644e93fe2f341ea60a9b4012f3bea6f5f0c7fb39f31e17",
+  "examples": [
+    "开放平台 API 优化前要采集哪些基准指标？延迟 P95/P99、吞吐和资源占用怎么定目标？",
+    "开放平台 API 压测后吞吐上去了，怎么用火焰图和慢查询确认瓶颈已经定位准？",
+    "改完开放平台 API 的缓存配置后，回归压测要确认哪些指标，缓存命中率下降能不能直接上线？",
+    "开放平台 API 优化上线后要记录哪些前后对比、容量结论和遗留风险，核心指标要持续观察多久？",
+    "开放平台 API 的测试报告里，缺陷描述必须写清环境、前置条件、复现步骤、实际结果和预期结果吗？",
+    "How to prioritize open platform API tests and assertions?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6980730859325e7fe5fb65d958fedb087477ebb26a25010ffa2ab28e59f033e7",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:02.387Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

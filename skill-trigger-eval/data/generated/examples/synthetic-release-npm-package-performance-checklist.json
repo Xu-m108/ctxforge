@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-npm-package-performance-checklist",
+  "bodyHash": "sha256:7258b4d25c739e97ada2b78ef42d3e7c60f8dac678ab497d0349205f034bea5a",
+  "examples": [
+    "我们npm组件包要发新版本了，按性能优化检查表是不是得先采基线数据，P95/P99延迟和吞吐在压测环境怎么采？",
+    "For our npm package release, which baseline metrics—P95/P99 latency, throughput, resource usage—should I capture first?",
+    "火焰图和慢查询都跑过了，瓶颈已经定位，接下来按收益/成本排序后怎么逐项做优化和回归压测？",
+    "npm组件包走canary发布通道灰度上线，发布窗口前的变更单和回滚点要怎么提前准备确认？",
+    "优化前核对了语义化版本号和制品签名，制品库里的预发布标签这块还有哪些要确认的？",
+    "优化后吞吐上去了但缓存命中率掉了，性能和可观测性这块该怎么权衡处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:960cc7b19d19561611131595e4cfdd5d49ebfb6bfd7604d1c418bbd59b30aa35",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:03.964Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-user-research-report-access-request",
+  "bodyHash": "sha256:738d94009cce416ff09cb6b924381b67bd359a6732bf694b1dfb833579bc1c37",
+  "examples": [
+    "我要申请用户调研报告的查看权限，申请人和使用人不一样，权限范围和有效期该怎么写？",
+    "在权限平台提工单时，系统对象名称、权限级别、审批人和业务理由要填到什么程度？",
+    "临时权限只用到下周，工单里怎么注明到期时间才不会变成长期高权限？",
+    "审批通过后配置账号时，哪些安全选项要开，怎么避免和别人共用账号？",
+    "权限到期回收后，我还要确认哪些令牌、密钥和访问入口已经同步失效？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e88391958cbecf51a0b3e256b5929bd703661fb23e1930d777b27b471197367b",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:18.522Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:134"
+      ]
+    },
+    "warning": null
+  }
+}

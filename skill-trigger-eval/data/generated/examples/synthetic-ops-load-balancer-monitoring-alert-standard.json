@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-ops-load-balancer-monitoring-alert-standard",
+  "bodyHash": "sha256:85139d71d268875a22ba9654eef8ae1e2540c93224ac38243444a2fdbb233c67",
+  "examples": [
+    "帮我梳理负载均衡器需要观测的成功率、延迟、饱和度、业务量指标和日志字段。",
+    "负载均衡器告警要绑定接收人、值班群和升级路径，补充告警说明与排查手册链接。",
+    "模拟触发负载均衡器告警，验证是否可达、可读、可处理，再定期复盘误报漏报并调整规则。",
+    "没有接收人、说明或排查入口的负载均衡器告警能上线吗，阈值是不是得按基线来设？",
+    "负载均衡器监控到底要盯哪些核心指标？成功率、延迟、饱和度怎么拆开看？",
+    "告警阈值别拍脑袋定，怎么基于基线设持续时间和告警分级？",
+    "告警抑制规则怎么配才不会把真正关键的告警也一起压掉？",
+    "每条告警都得绑接收人和值班群，升级路径怎么写进告警说明里？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:905950a23148fc67417c4ad35242ad98eca2c044d19324f2bb1ad280135fada1",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:25:43.290Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "copied_from_body",
+        "length:151"
+      ]
+    },
+    "warning": null
+  }
+}

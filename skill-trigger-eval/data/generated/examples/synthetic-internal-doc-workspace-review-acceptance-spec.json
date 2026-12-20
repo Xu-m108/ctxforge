@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-doc-workspace-review-acceptance-spec",
+  "bodyHash": "sha256:2e5d197a7e627a94276ebcbe0a3b364a493a761bfe84c88e9212ae9da5a7a6ec",
+  "examples": [
+    "文档协作空间项目要评审，目标、范围、方案和测试证据这些材料怎么准备？",
+    "评审会上逐项核对标准后，结论、待办、负责人和截止时间怎么记？",
+    "对待整改项复核通过后，验收单签字确认和归档要怎么走？",
+    "关键待办还没关闭，能不能先进入下一阶段？",
+    "Help me prepare review and acceptance materials for the document collaboration space, including risk notes and sign-off.",
+    "交付后按约定周期复盘实际效果，遗留项要怎么补充记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7dc01b626904707ea11c11a96668a0a5b43c1d045b7b40ced44324e0c015529c",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:23.582Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

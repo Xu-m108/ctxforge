@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-doc-workspace-monitoring-alert-standard",
+  "bodyHash": "sha256:fbd338406b0cac4210f0391e0f365288aee9c807a8ff5bdbbfc325f4f48b9b67",
+  "examples": [
+    "文档协作空间要配监控，成功率、延迟、饱和度这些核心指标和日志字段怎么梳理？",
+    "告警阈值和持续时间怎么设比较合理，分级和抑制规则怎么避免噪声？",
+    "告警配好了但没绑接收人和值班群，这样能直接上线吗？",
+    "帮我用模拟触发验证一下告警是否可达、可读、可处理。",
+    "How do I set alert thresholds and escalation paths for the document collaboration space without false alarms?",
+    "最近误报有点多，复盘误报漏报后告警规则应该怎么调整？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:46782c19771d42ee6060604ee7fcc968e63758ff3fca1aaa9bad08c14a2c5e5f",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:23.581Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

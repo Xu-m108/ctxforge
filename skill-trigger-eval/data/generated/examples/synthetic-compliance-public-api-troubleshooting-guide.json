@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-public-api-troubleshooting-guide",
+  "bodyHash": "sha256:80b726c6320bd805de85ca0e1f81f190f7a9245e9545d9cbd4c4ec7773e45a0c",
+  "examples": [
+    "对外 API 突然大量报错时，影响范围和最近变更要怎么先确认？",
+    "对外 API 的日志和监控指标对不上，我该怎么列排查假设并逐项验证？",
+    "生产环境对外 API 要回滚，双人复核、职责分离和时间线记录怎么做？",
+    "External API incident: what should the RCA write-up cover?",
+    "排查对外 API 故障时，把生产数据复制到测试环境前要做哪些脱敏和审批？",
+    "对外 API 定位根因后，隔离或降级预案和观察周期怎么记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:877fc42b19e85478a2c0c91634f903f7123c7219a8caff242906b93a21547123",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:08.365Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

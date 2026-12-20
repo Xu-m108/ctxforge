@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-mobile-app-access-request",
+  "bodyHash": "sha256:1c0fc4d257c54c4073b089ba6f3bc013286c8b0145be3cb7fde554c423a31b16",
+  "examples": [
+    "我要为移动端 App 申请测试权限，写业务理由和有效期时该注意什么？",
+    "How should I write a defect report for a regression test failure so it includes all required details?",
+    "权限审批通过后配置账号时，不共用账号、到期回收这些安全要求具体怎么做？",
+    "提交权限工单时权限范围、审批人和最小权限原则该怎么填？",
+    "冒烟测试和回归测试的用例优先级、断言预期结果该怎么定？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1ab799dff49cae1022f41f0c9eb72542809dd2d2d55b0e3fd96a08f1bc3ee9d6",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:05.258Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

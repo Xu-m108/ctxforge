@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-design-system-review-acceptance-spec",
+  "bodyHash": "sha256:ac605f4ae234b6023b98fe585b5af7ed0e9ae05049f6155d6bbc7de0758222fe",
+  "examples": [
+    "评审设计系统前端实现之前，按目标、范围、方案、检查项、测试证据和风险说明，帮我整理评审和验收材料",
+    "Need a short review record template: conclusion, owner, due date, sign-off per item?",
+    "键盘焦点和颜色对比度这两项无障碍检查还没过，评审能先通过、进入下一阶段吗？",
+    "组件库的 Props/State 和副作用这块验收，测试证据要准备到什么程度才够？",
+    "待整改项跟踪复核完后，验收单签字确认和评审记录归档怎么弄？上线后多久按约定周期复盘？",
+    "首屏性能、懒加载和 i18n 在验收标准里怎么逐项核对？埋点参数带了敏感信息算不算不通过？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b3022513b2f08f86258e619859c355c8d183ca6c63992571a0e40540ed0b8dcf",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:45.962Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

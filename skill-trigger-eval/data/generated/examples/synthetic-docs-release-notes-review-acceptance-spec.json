@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-release-notes-review-acceptance-spec",
+  "bodyHash": "sha256:435e5a4731f48f9f5cae65dbd5e448d7ee101c4af92f1d450c80a6f28640a0a2",
+  "examples": [
+    "发布说明评审前，帮我把目标、范围、方案、检查项、测试证据和风险说明这些材料准备齐。",
+    "评审会上帮我把每项核对结论、待办、负责人和截止时间都记下来，别只口头确认。",
+    "这几项待整改还没关闭，帮我在验收单上先别签字，等复核通过再确认。",
+    "评审记录和验收单帮我归档一下，上线后按约定周期复盘实际效果并补充遗留项。",
+    "帮我把负责人和相关方拉进评审，逐项对一下验收标准，结论要写进评审记录。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:45ee9b38a95197a751d17ea9c71fd245c459639b025447b0ac9c9ca2a0832fa4",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:22.553Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:140"
+      ]
+    },
+    "warning": null
+  }
+}

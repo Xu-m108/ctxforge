@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-grpc-service-performance-checklist",
+  "bodyHash": "sha256:083772f014f196e640d931562689b9493fc73ab7358b92028d9a4344018eb359",
+  "examples": [
+    "给 gRPC 服务做优化前，先按容量预期采集基线压测数据，延迟、吞吐、资源占用和错误率都别漏。",
+    "gRPC 服务响应慢，能用火焰图和链路追踪定位瓶颈吗？顺便按收益/成本排一下优化项。",
+    "优化 gRPC 服务前，先看 P95/P99 和缓存命中率，再决定要不要改缓存或慢查询。",
+    "Rerun gRPC load tests and compare P95/P99 before vs after?",
+    "gRPC 接口新增字段和错误码时怎么保持向后兼容？破坏性变更必须走版本升级和迁移计划吗？",
+    "gRPC 服务的超时、重试、幂等和限流降级配置，上线前该怎么检查才不会牺牲正确性和可观测性？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5bfb4dead490001c976760b00999875f0616edd4a193bc1efe6b85a65168ccef",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:08.916Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-auth-center-launch-checklist",
+  "bodyHash": "sha256:1d51340231da77233b61bfbcf9e248a83da108aad2e3c2c5bbb09858213738d9",
+  "examples": [
+    "鉴权中心上线前帮我列一份检查清单，版本/配置差异、依赖、容量、权限、监控告警和回滚点都要覆盖。",
+    "Can you review the auth center launch checklist and confirm each item has an owner and a pass/fail conclusion?",
+    "鉴权中心有个检查项没通过，临时豁免要走什么审批记录？这种情况是不是不能带风险上线？",
+    "鉴权中心准备在预发或灰度环境做冒烟验证，怎么确认核心指标、日志和告警都正常工作？",
+    "鉴权中心新增字段或接口，怎么保证向后兼容？遇到破坏性变更是不是必须走版本升级和迁移计划？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d6af2a0250bd888f01dfac170a75cef446046d5fda094805cc8039e9c8f36bd6",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:24.219Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:124"
+      ]
+    },
+    "warning": null
+  }
+}

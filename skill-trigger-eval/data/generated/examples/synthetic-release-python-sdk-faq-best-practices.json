@@ -1,0 +1,36 @@
+{
+  "skillId": "synthetic-release-python-sdk-faq-best-practices",
+  "bodyHash": "sha256:342a10d5d068cf3fba751d8329ab2d780679708db2abfee1a962ac1fbd363337",
+  "examples": [
+    "发布 Python SDK 前，帮我核对语义化版本号、预发布标签和制品签名，再说明 stable/canary 通道怎么选。",
+    "这次发布要提变更单，帮我确认发布窗口、灰度批次和回滚点，并按线上回滚预案模板过一遍。",
+    "Can you update the Python SDK FAQ with semantic versioning, stable/canary channels, and artifact signing notes?",
+    "帮我把 Python SDK 最常见的报错整理成 FAQ，按场景分类，并写清原因和推荐做法。",
+    "给 Python SDK 的常见问题清单补上最佳实践和权限、安全、性能注意事项，再链接到排障手册。",
+    "Please update Python SDK FAQ for major.minor.patch release.",
+    "发布 Python SDK 前，变更单、发布窗口、灰度批次和回滚点都确认了吗？",
+    "Python SDK 发到 canary 通道前，制品签名和预发布标签要怎么检查？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7adbeb1c3bd3022434b01791e4c7d7522a54ea2b81520bebdf9f8a9f8c8ed5ae",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:46.311Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

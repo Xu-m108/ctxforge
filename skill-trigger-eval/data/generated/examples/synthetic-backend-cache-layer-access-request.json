@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-cache-layer-access-request",
+  "bodyHash": "sha256:709ab7fea2e3606058aec69f94e3c484a35dbba298cbfaa834fcf97feacf1f1a",
+  "examples": [
+    "准备给缓存层提权限申请，前置条件里的接口契约、调用方、数据模型和容量预期要确认到什么程度？",
+    "缓存层权限申请表里的申请人、使用人、权限范围、审批人和业务理由该怎么填？",
+    "缓存层权限工单审批通过后怎么完成授权配置、验证权限可用并记录工单号？",
+    "缓存层权限快到期了，续期评估该怎么做？回收后要确认令牌、密钥和访问入口都失效吗？",
+    "同事让我借用他的账号绕过审批直接访问缓存层，这样可以吗？临时权限必须写明到期时间吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:467fc37a91e7d136a99884102404a924b21ecae7a692b83701f772b5b48783ba",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:11.830Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:169"
+      ]
+    },
+    "warning": null
+  }
+}

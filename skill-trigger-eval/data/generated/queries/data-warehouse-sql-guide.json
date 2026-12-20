@@ -1,0 +1,37 @@
+{
+  "skillId": "data-warehouse-sql-guide",
+  "categoryName": "数据平台",
+  "split": "dev",
+  "bodyHash": "sha256:dbe740608b5fc9807f97eff8527633d2758ffd2ea904c3cf822af24ac34b0fb7",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "数仓 SQL 写完提交评审前，分区字段和指标口径这些要按规范核对哪些点？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "事实表和维度表做数仓 SQL 评审时，分区、数据血缘和空值/唯一性校验具体怎么检查？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:54:46.351Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

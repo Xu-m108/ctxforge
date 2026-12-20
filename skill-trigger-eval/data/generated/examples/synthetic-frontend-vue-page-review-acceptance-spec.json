@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-frontend-vue-page-review-acceptance-spec",
+  "bodyHash": "sha256:2d7d5c6ea06db4ff1840a795fc54b1bb5673089db6da4fea669d0da2383e5a13",
+  "examples": [
+    "评审 Vue 页面要准备哪些评审材料（检查项、测试证据、风险说明）？上线交付后怎么复盘实际效果并补充遗留项？",
+    "Vue 页面验收时发现无障碍对比度和键盘焦点不达标，待整改项怎么跟踪复核？全部通过后验收单怎么签字归档？",
+    "Review Vue page Props/State side effects and a11y?",
+    "首屏性能和构建产物验收要交哪些测试证据？评审记录里的结论、责任人和截止时间怎么写？",
+    "评审 Vue 页面时关键待办未关闭能进下一阶段吗？敏感信息写进日志或埋点参数、接口鉴权放服务端，这些边界怎么把关？",
+    "评审 Vue 页面前，目标浏览器/终端和设计稿或交互规范要确认什么？参与评审的相关方名单和验收标准怎么准备？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1f92d5b6469eea32791a51d6bb3064248bac0b76735d9f4bb8b2a4a8881b82d1",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:26.186Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

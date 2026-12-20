@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-ops-load-balancer-review-acceptance-spec",
+  "bodyHash": "sha256:1f5ce4e8d7a2f1c06468431d0aff2dd73aecf0f9f21606f1960bea803b54c284",
+  "examples": [
+    "准备负载均衡器评审验收材料，帮我把目标、范围、方案、检查项、测试证据和风险说明整理齐。",
+    "跟踪负载均衡器评审的整改项并复核，全部通过后在验收单或评审记录里签字确认。",
+    "负载均衡器评审没通过或关键待办还没关闭时，能不能只靠口头确认就进入下一阶段？",
+    "评审负载均衡器方案之前要准备哪些材料？目标、范围、测试证据都得齐吗？",
+    "验收会上逐项核对检查项，结论和待办怎么记才不会漏掉责任人和截止时间？",
+    "关键待办还没关闭，能不能先推进到下一阶段？",
+    "待整改项怎么跟踪复核，全部通过后验收单上该由谁签字确认？",
+    "评审和验收记录归档之后，上线多久要复盘一次实际效果并补充遗留项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:255aac408f8bd8531469b79a213501251bf9e73e35c21318a462786aff3070ed",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:25:43.291Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "copied_from_body",
+        "copied_from_body",
+        "length:153"
+      ]
+    },
+    "warning": null
+  }
+}

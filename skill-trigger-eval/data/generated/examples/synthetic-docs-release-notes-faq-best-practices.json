@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-release-notes-faq-best-practices",
+  "bodyHash": "sha256:4976e3e9120543a8ac3a8f8d73f67bf1ce731e72f5e7a5f1bda6c32ca7e9420d",
+  "examples": [
+    "用发布说明时老被问到同一批报错，帮我把这些常见问题按场景归类，标出原因和推荐做法。",
+    "这条经验不能当成通用规则，帮我写清楚适用范围和不适用场景，再补一个反例。",
+    "常见问题里每个条目都该带示例和可执行的检查步骤，帮我补齐并链到排障手册。",
+    "帮我在最佳实践清单里加几条权限、安全和性能方面的注意事项。",
+    "有几个问答已经过期了，帮我核对版本和链接，标注更新时间与维护人，过期的下线。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e5ed25c6e27d4240bb6107a4f1ee7ee322efcd1dbea22e635803433352359810",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:22.553Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:128"
+      ]
+    },
+    "warning": null
+  }
+}

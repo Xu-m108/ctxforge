@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-product-prd-access-request",
+  "categoryName": "产品与需求",
+  "split": "test",
+  "bodyHash": "sha256:869ab56134919809a14c4f02c176efdc7795ba615ddc1de515eef506ce6f6ae6",
+  "slotBType": "english",
+  "slotBLang": "en",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "PRD 系统权限要申请，审批链路和有效期该怎么定？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "english",
+      "lang": "en",
+      "text": "How do I request access to the PRD system, including approval path, permission scope, and expiry date?",
+      "spec": {
+        "type": "english",
+        "lang": "en",
+        "instruction": "B：一条自然的英文用户请求，用英文询问正文所描述的具体对象或任务（english，纯英文，8–30 个英文单词，不要出现中文，必须带上正文里的具体对象/系统/任务词）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:59:06.647Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

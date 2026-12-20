@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-scheduled-job-backup-recovery",
+  "bodyHash": "sha256:5619112307316a09954709ccb81b986fe13c62a91b3592f51d2f25a1855374a1",
+  "examples": [
+    "定时任务的数据备份想按 RPO/RTO 目标来定保留周期和存储位置，我该怎么确认加密和访问权限？",
+    "全量和增量备份任务都配好了，怎么加成功告警并定期校验备份文件完整性？",
+    "想在隔离环境把恢复流程完整演练一遍，需要记录哪些指标和数据一致性校验结果？",
+    "备份策略变更之后预案要怎么更新、通知哪些相关方，演练的问题项又该怎么归档跟踪？",
+    "用旧备份恢复时怕覆盖生产的新数据，恢复前要怎么确认目标环境和覆盖范围？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:459cc6c10a81d82d5ec9ecf8bdc41977d542f3e9a6c845f769106a343068fbc5",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:08.923Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:136"
+      ]
+    },
+    "warning": null
+  }
+}

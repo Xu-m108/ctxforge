@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-rest-api-launch-checklist",
+  "bodyHash": "sha256:dc9fe954c5aa53c17c4e58f69cbcd93ac2b694db19969d98da95fb1620035569",
+  "examples": [
+    "帮我列 REST API 上线检查清单，涵盖版本配置差异、依赖、容量、权限、监控告警和回滚点，并标明负责人。",
+    "预发环境冒烟验证通过后，确认核心指标、日志和告警都正常，就能按清单发布吗？",
+    "有个上线检查项没通过但业务着急，能不能先临时豁免上线？审批记录怎么留？",
+    "Breaking REST change: version upgrade and migration plan?",
+    "REST API 上线清单里，超时、重试和幂等配置变更要不要单独加检查项？",
+    "上线后核心链路出异常，怎样按回滚点快速恢复，并保留检查清单作变更证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5ae40f0d9c631dc3f030da71e316a07c670d14a265621363eac576099247f8d4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:01.179Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-internal-meeting-room-booking-review-acceptance-spec",
+  "bodyHash": "sha256:37d1acc14f305d8cbff67a565ee9d42de9aeb31597b60faaf9f4861d66e088e7",
+  "examples": [
+    "会议室预定项目评审前，目标、范围、方案和测试证据要准备到什么程度？",
+    "评审会上逐项核对检查项后，结论、待办和截止时间该怎么记才不算口头确认？",
+    "关键待办还没关闭，能不能先让会议室预定进入下一阶段？",
+    "What should go into the meeting-room booking acceptance record before the owner and stakeholders sign off?",
+    "验收单签字前，测试证据和风险说明由谁复核，整改项怎么跟踪闭环？",
+    "上线后按约定周期复盘会议室预定效果时，评审记录和遗留项要怎么归档？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:61ab67d4e175f816ff3aaf556fef316dedf38dc2071ac2577b69b7098effe05c",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:35:30.668Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: "
+      ]
+    },
+    "warning": null
+  }
+}

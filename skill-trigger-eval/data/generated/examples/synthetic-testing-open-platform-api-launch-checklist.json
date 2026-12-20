@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-open-platform-api-launch-checklist",
+  "bodyHash": "sha256:24ca22f233dd9dbf16a087675af29505ab0faab19ea194616e9a097d75d2712a",
+  "examples": [
+    "帮我列一份开放平台 API 上线检查清单，涵盖版本/配置差异、依赖、容量、权限、监控告警和回滚点。",
+    "开放平台 API 上线检查项还没全部通过、负责人也没确认，能先发布吗？临时豁免需要什么审批记录？",
+    "给开放平台 API 上线检查清单里未通过的项建整改跟踪，标清负责人、结论和通过标准。",
+    "Can open API pre-prod smoke cover metrics, logs, alerts?",
+    "开放平台 API 回归测试的缺陷描述要写环境、前置条件、复现步骤、实际结果和预期结果，帮我检查这段描述够不够。",
+    "开放平台 API 上线后核心链路异常时，怎么按清单里的回滚点快速恢复，并保留检查清单作为变更证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:d04ecfc6b3c2def6616ce6a3849084da1c3c5fba853c0a9e52c528e3831799e1",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:05.428Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

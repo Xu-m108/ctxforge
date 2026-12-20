@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-product-roadmap-config-change-spec",
+  "bodyHash": "sha256:97ad1ccdf4f15c8b936c7e9cd9021100af117fdcb6b7c497eab663655c78b04f",
+  "examples": [
+    "改版本路线图生产配置前，怎么记录当前配置基线和字段含义并备份旧配置？",
+    "配置变更在测试或预发环境要验证哪些正常路径、异常分支、权限边界和兼容性？",
+    "提交配置变更评审时差异对比、影响范围和回退步骤怎么准备？",
+    "变更窗口里怎么小步保存灰度生效，出现异常怎么按回退步骤恢复？",
+    "共享配置项修改前怎么确认下游依赖，生效后要核对哪些关键业务流？",
+    "Before changing a production feature flag, what baseline and rollback details should I prepare for approval?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:2cca928ff0c87785282ea3c6628400ad74f0b07e55667cb237ecec738abbf527",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.449Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

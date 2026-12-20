@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-metric-dictionary-monitoring-alert-standard",
+  "bodyHash": "sha256:274e06a84dc38276e49fdb4ab530c05f7782955919fb63e37828d93e1374dd05",
+  "examples": [
+    "接入指标口径字典监控告警前，业务口径、数据来源、更新频率和数据责任人要确认哪些？",
+    "指标口径字典监控告警配置前，核心指标和 log 字段怎么梳理？",
+    "给数据平台的指标口径字典配告警，阈值、持续时间、分级和抑制规则怎么设才不吵？",
+    "指标口径字典的告警接收人、值班群和升级路径怎么绑定，排查手册链接补哪里？",
+    "指标口径变更后，怎么同步更新指标字典并 notify 下游，避免同名指标多种计算方式？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ac54800acaa4b05345abdc664700f0bff15578d8db03ce97c89c79d403211635",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:53.570Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:126"
+      ]
+    },
+    "warning": null
+  }
+}

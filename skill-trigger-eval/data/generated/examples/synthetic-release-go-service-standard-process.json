@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-go-service-standard-process",
+  "bodyHash": "sha256:bd1eaf933ff8d233387cee3549210b88fd7ca8b6131f4be982ed2d186223938a",
+  "examples": [
+    "帮我把这次 Go 微服务发布的语义化版本号和预发布标签核对一下，再确认制品库里的制品签名。",
+    "这次 Go 微服务要走 stable 发布通道，请帮我整理变更单里需要的发布窗口、灰度批次和回滚点。",
+    "Please prepare the SOP checklist for this Go microservice release, covering input/output owners and the escalation path.",
+    "发布时遇到重复提交或权限不足，我该按哪条异常分支处理，什么时候升级给负责人？",
+    "帮我把这次 Go 微服务操作的输入、输出、参与角色和工单留痕整理成标准操作步骤。",
+    "生产变更在发布窗口外，能不能先帮我确认变更审批和回滚点，再决定要不要继续发布？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0d29625be6728c85e3a73768d4e9d006930f529b91eedc5682c69da574c548c5",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:17.209Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

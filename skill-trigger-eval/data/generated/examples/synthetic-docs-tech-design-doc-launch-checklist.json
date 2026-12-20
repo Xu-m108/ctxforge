@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-tech-design-doc-launch-checklist",
+  "bodyHash": "sha256:b9978c7f33781da51578497546a78599e25444b916ed9b8c45a3323f62fdab18",
+  "examples": [
+    "技术设计说明要上线了，发布前检查项里的版本差异、依赖、容量和权限怎么逐项核对？",
+    "上线检查清单里有未通过项，负责人没确认，能不能先带风险发布，豁免怎么审批？",
+    "发布前在预发或灰度环境做冒烟验证，核心指标、日志和告警要确认到什么程度？",
+    "上线窗口内按清单复核后执行发布，完成后还要复查哪些核心链路并留存什么记录？",
+    "上线后出现异常，怎么按回滚点快速恢复，检查清单作为变更证据怎么保留？",
+    "Can I publish the technical design if one checklist item is still open but the owner hasn't signed off?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:14373066b936e27945ad4b90d6717b1d753832387abd483a7d30d60c611f28f4",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:33.785Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

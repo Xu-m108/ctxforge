@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-backend-grpc-service-backup-recovery",
+  "bodyHash": "sha256:d0913253e86099df5f6fa9c7f45387f4dbadcd282623f4b69ace10f0eb6d7adf",
+  "examples": [
+    "How to set gRPC full/incremental backup alerts and integrity checks?",
+    "在隔离环境演练 gRPC 服务恢复流程时，要记录恢复耗时、数据一致性校验和失败处理方式吗？",
+    "恢复 gRPC 服务数据前，怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？",
+    "gRPC 备份或恢复策略变更后，怎么更新预案、通知相关方并归档跟踪演练问题？",
+    "gRPC 接口新增字段时怎么保持向后兼容，破坏性变更要走什么版本升级和迁移计划？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:46cf7281c010a7287c4d8bb32bcf3a583a85d2df62d9d10029e65e2c750b50c4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:08.985Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

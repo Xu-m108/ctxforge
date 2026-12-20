@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-internal-wiki-launch-checklist",
+  "bodyHash": "sha256:7e5ffd8586ea5ce447cf132eeecf5d05b886cb782d2eb61695cc76482f07d42e",
+  "examples": [
+    "帮我列一份内部知识库上线前检查清单，版本差异、依赖、容量、权限、监控告警和回滚点都要有。",
+    "上线检查里版本配置差异这一项没过，负责人也还没确认，能先进发布窗口吗？",
+    "预发环境冒烟验证要确认哪些核心指标、日志和告警？帮我做个核对表。",
+    "灰度发布后核心链路正常，上线检查记录要保留哪些内容作为变更证据？",
+    "有个检查项实在来不及整改，临时豁免要走什么审批，记录怎么留？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:de78bc11325481e64cb7bf11486e5672b6e20a397f092556487a34d1047ec62d",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:19.115Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:159"
+      ]
+    },
+    "warning": null
+  }
+}

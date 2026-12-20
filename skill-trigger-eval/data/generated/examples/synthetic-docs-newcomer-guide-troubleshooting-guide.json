@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-newcomer-guide-troubleshooting-guide",
+  "bodyHash": "sha256:1bd02863fca47607c36f9e3a1af07cc570f6dac8da9584b7a7d87f325a99d1a4",
+  "examples": [
+    "线上出故障了，我第一步该收集哪些现象、报错、发生时间和影响范围？最近变更也要查吗？",
+    "监控指标、日志、链路和配置差异都看了还是没头绪，怎么按症状到可能原因列排查假设？",
+    "定位到根因后，什么情况下做最小化修复、隔离、降级或者回滚？具体按什么预案走？",
+    "生产环境的高风险操作需要双人复核，排查过程中的时间点和每一步结果该怎么记？",
+    "有人建议先重启服务或者清掉现场证据，为什么不能这么做？",
+    "After the fix, how long should we watch the core metrics, and what goes into the root cause and follow-up record?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:53458a87dad04ffd0f38cf2ed7b0e39258f0675cac4eaca0ec04a220964cd2fe",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:51.151Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-docs-api-handbook-performance-checklist",
+  "bodyHash": "sha256:4b5ea9e9c9d4027709b9ac6df7628f14c8bc422a6c7bd838368227e60d3b9636",
+  "examples": [
+    "API 响应延迟涨了，优化前该采集哪些基线指标和压测数据，避免拍脑袋改代码？",
+    "接口吞吐上不去，怎么用火焰图、慢查询和链路追踪定位瓶颈并按收益成本排优化项？",
+    "缓存命中率优化后要怎么做回归压测，确认延迟吞吐改善但正确性没有下降？",
+    "性能优化上线后应持续观察哪些 P95/P99、错误率和资源占用指标？",
+    "优化 API 使用手册前，怎么先定延迟、吞吐和资源占用的基线指标？",
+    "没有压测数据能直接改缓存吗，怎么用火焰图和慢查询先定位瓶颈？",
+    "优化项很多时，按收益和成本排序后还要做哪些回归压测？",
+    "P95/P99 延迟降了但错误率上升，这种优化能上线吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1fd877f72008d0102979969b00962fc03c6c362ad3c7d197d919eb1852a20eca",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:58.478Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "length:124",
+        "length:130"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-react-component-review-acceptance-spec",
+  "bodyHash": "sha256:40abe2ceb980059f02e5900fa90c2369339be06633c4cb8012a9631163b028eb",
+  "examples": [
+    "我们的 React 组件评审要开始了，材料里必须包含哪些检查项和测试证据。",
+    "评审时怎么记录结论和待办，才能保证后面能跟踪复核和签字确认。",
+    "无障碍检查里配色的对比度和键盘焦点这两块，我该怎么逐项验收。",
+    "Props/State 和副作用相关的问题，在组件评审时一般要核对哪些点。",
+    "首页组件的懒加载和埋点参数里有没有可能带敏感信息，代码评审时怎么把关。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a7287663cba08f272776c5c816c2a0c06b5ade70fae228a096b4a6347db264a6",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:13.309Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:147"
+      ]
+    },
+    "warning": null
+  }
+}

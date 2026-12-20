@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-travel-expense-troubleshooting-guide",
+  "bodyHash": "sha256:08063409beda7895675d7b9821e88583bcf9a0f9605f681ad5d17079bc1b351e",
+  "examples": [
+    "差旅报销出故障时，怎么收集故障现象、报错、发生时间和影响范围，确认最近变更？",
+    "差旅报销故障排查时，监控指标、日志、链路和配置差异怎么按症状列假设逐项验证？",
+    "差旅报销定位根因后要做最小化修复或隔离，需要回滚降级时按什么预案记录时间线？",
+    "差旅报销故障验证核心指标恢复并观察一个监控周期后，排查记录和根因怎么写？",
+    "差旅报销生产环境排查能做高风险操作吗，双人复核和现场证据怎么保留？",
+    "How do I troubleshoot a travel reimbursement outage using logs, metrics, and RCA without losing evidence?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8db89cb852bfcbc973a40bb392e59c508c667a2c5a4a98075eb1a2aef8b1cf0a",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.456Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-image-registry-monitoring-alert-standard",
+  "bodyHash": "sha256:23bfe63e23fb5af630b8cf59d42fc0889e2c8380a4f6f68f5ce12d0d22f63a00",
+  "examples": [
+    "容器镜像仓库的监控看板该关注哪些核心指标？成功率、延迟、饱和度和业务量分别怎么设？",
+    "我们镜像仓库的告警阈值老误报，怎么基于基线重新设定阈值并定期评估误报率？",
+    "给容器镜像仓库配告警抑制和分级时，接收人、值班群和升级路径要怎么绑定才不遗漏？",
+    "Before changing registry alert rules, do I need to confirm the change window and on-call handover?",
+    "镜像仓库要配 SLO 告警的话，持续时间和分级按什么原则定比较合理？",
+    "怎么模拟触发镜像仓库告警来验证它可达、可读、可处理，并补上告警说明和排查手册链接？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:17099ba633155d88ef076a24fb02afa7d8bd5bbe04c143cbcee29b603c1d9e8e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:12.595Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

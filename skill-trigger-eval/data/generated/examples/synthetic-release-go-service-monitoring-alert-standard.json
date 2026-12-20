@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-release-go-service-monitoring-alert-standard",
+  "bodyHash": "sha256:eb642a015a47bca533b8cd5f9eaa0af47d8312497236f0b58971c90b3bcde0e5",
+  "examples": [
+    "生产环境在发布窗口外做变更，按发布变更管理规范得提前走什么审批，回滚点怎么确认？",
+    "告警规则配完能不能模拟触发，验证告警可达、可读、可处理，再复盘误报漏报怎么调？",
+    "How do I set alert thresholds, durations, severity, and suppression for Go microservice metrics?",
+    "告警接收人、值班群和升级路径怎么绑定，才能让每条告警带上说明和排查手册链接？",
+    "Canary 通道上线前，怎么用模拟触发确认 Go 微服务告警可达、可读、可处理？",
+    "定期复盘误报和漏报时，Go 微服务的告警规则应该怎么调整？",
+    "发布窗口外涉及生产环境的变更，变更审批、回滚点和灰度批次要怎么提前确认和安排？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:6db51b7ba8110624069f64260c770e7e378afb6e235c8fa5fc5407b7c37a4eaa",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:23.775Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 7,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:157",
+        "contains_skill_name",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

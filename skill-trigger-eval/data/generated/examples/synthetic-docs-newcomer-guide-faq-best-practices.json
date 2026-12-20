@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-newcomer-guide-faq-best-practices",
+  "bodyHash": "sha256:31b52e242aa103d83e24bf0068e63d25780538490a2d3f7c2fe2d19a7b433973",
+  "examples": [
+    "帮我把新人指南使用中最常被问到的问题、报错和踩坑做法收集起来，并按场景分类整理。",
+    "每条新人指南常见问题都要写清原因、推荐做法、示例和检查步骤，我该怎么标出适用与不适用场景？",
+    "新人指南的最佳实践清单还要补哪些权限、安全和性能注意事项，并链接到对应标准流程或排障入口？",
+    "新人指南的问答怎么按反馈和版本定期更新，标注更新时间和维护人，并把过期条目下线？",
+    "我能不能把某个项目里的新人指南经验直接写成通用规则？如果要保留，得补哪些限制条件和替代方案？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a006bd52ee80957286f05210700516d6171dff1f2791c7ac2627683760c8f300",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:43.084Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:125"
+      ]
+    },
+    "warning": null
+  }
+}

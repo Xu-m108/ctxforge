@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-npm-package-faq-best-practices",
+  "bodyHash": "sha256:01349fed3c3ce381779e6ff9b05a688cb90a5837bdaf042b4f4d5a623f6be33b",
+  "examples": [
+    "帮我整理一份 npm 组件包常见问题清单，按使用场景分类并写清原因和推荐做法，可以吗？",
+    "我们准备发布新版本，能不能按语义化版本和预发布标签检查 npm 组件包版本号，再确认 stable/canary 发布通道？",
+    "发布窗口外要推生产环境的 npm 组件包时，变更单审批和回滚点该怎么按发布变更管理规范确认？",
+    "Can you draft an npm package best-practice checklist covering permissions, security, and performance?",
+    "制品库里的 npm 组件包怎么做制品签名和版本标签校验？能给我一个可执行的检查步骤吗？",
+    "灰度批次发布 npm 组件包时，哪些易错点和反例需要写进 FAQ，并标注适用与不适用场景？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:20b5d50ffa61030aab33a3138f38a21026ac75ebcf8f306c2d4e6be2bce2c20b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:06.046Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

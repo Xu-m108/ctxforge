@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-frontend-react-component-troubleshooting-guide",
+  "categoryName": "前端与规范",
+  "split": "test",
+  "bodyHash": "sha256:cfda4f6bd6abe74d302e779c5aafe6c149bd4c3d0b6acf7061f6a5453f83c487",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "帮我梳理一下React组件加载、空态、错误、禁用这些状态怎么拆分和交互",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "React组件排查时，loading、empty、error这些state和props要怎么拆比较合理？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文名词（cross-lingual，中英混合，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:45.746Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

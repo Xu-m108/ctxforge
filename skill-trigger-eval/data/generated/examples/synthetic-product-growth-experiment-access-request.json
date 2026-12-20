@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-growth-experiment-access-request",
+  "bodyHash": "sha256:888b48bcf9d386b1922f3aa9de19e39f51136d68561eb9bda53af9c43a0f952f",
+  "examples": [
+    "增长实验要申请权限，申请人、使用人和有效期在工单里怎么写清楚？",
+    "权限范围怎么按最小权限拆，系统和对象名称、权限级别填到什么粒度？",
+    "审批通过后账号怎么配置，为什么不能共用账号，还要开哪些安全选项？",
+    "临时权限快到期了，是续期还是回收，令牌和密钥怎么确认失效？",
+    "有人让我借用他的账号先跑实验，这样绕过审批会有什么问题？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9b2f6ed307d9db0497690e6fc8368c61667455e4ea2c32e2e62f5a34b0e2d30f",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:31.022Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:125"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-pricing-strategy-review-acceptance-spec",
+  "bodyHash": "sha256:312397f421007a415f1f41dc9e0d01a9e8ce41be858d6ebbc519fee569db2c60",
+  "examples": [
+    "定价策略评审前要准备哪些材料：目标、范围、方案、检查项、测试证据和风险说明？",
+    "评审会要邀请哪些相关方，逐项核对后的结论、待办、负责人和截止时间怎么记录？",
+    "待整改项没关闭前能不能进入下一阶段，复核通过后验收单怎么签字确认？",
+    "评审和验收记录归档后，上线或交付多久复盘实际效果并补充遗留项？",
+    "评审只做了口头确认，没有结论、责任人和时间点，这样验收合规吗？",
+    "What evidence and sign-off should a pricing strategy review packet include before handoff?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1fc25e28c0c9b1bd2edaf837544e1ecd6a57050ab61d5c739736e9a10753385f",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:04.896Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

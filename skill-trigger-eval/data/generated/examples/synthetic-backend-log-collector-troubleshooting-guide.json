@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-log-collector-troubleshooting-guide",
+  "bodyHash": "sha256:fff2e788de59d9e895529e73e5dd097b946130c144ec27fec47f5e572023554b",
+  "examples": [
+    "日志采集服务突然报错，先帮我按故障排查手册确认影响范围和最近变更，别盲目重启。",
+    "帮我查日志采集服务的监控指标、日志、链路和配置差异，把症状到可能原因列成假设逐项验证。",
+    "日志采集服务定位根因后，最小化修复或隔离怎么做？回滚降级时帮我按预案记时间线。",
+    "生产环境日志采集服务要动高风险操作，先帮我确认双人复核、值班联系人和每步结果记录。",
+    "Do RCA for log collection service: timeline and root cause.",
+    "日志采集服务新增字段或接口，怎么保证 REST/gRPC 契约向后兼容？破坏性变更走什么版本升级和迁移计划？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a3e08d58642e4bc08f4f386af4215dd22137866893967ac4a3ef8d588b4243f1",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:40.699Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

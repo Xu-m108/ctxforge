@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-rest-api-performance-checklist",
+  "bodyHash": "sha256:c2a979e284ff5c74099c5a720735ba370698c28f71f9af850dc925be6cd68b95",
+  "examples": [
+    "我们准备优化REST API的响应延迟，上线前要先采集哪些基准指标和压测数据？",
+    "帮我按收益/成本排序REST API的瓶颈项，监控、火焰图和链路追踪该先看哪个？",
+    "给REST接口做限流降级和熔断前，错误码与版本兼容要检查什么？",
+    "Run REST API regression load test and compare P95/P99?",
+    "优化后核心链路的吞吐和延迟改善了，还要记录哪些容量结论和遗留风险？",
+    "新增REST接口字段要保持向后兼容，那破坏性变更的版本升级和迁移计划怎么走？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f60ca0db155e09e5593752300f9c5902956f3094f0cf96022da9572266a73d83",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:01.748Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-meeting-notes-faq-best-practices",
+  "bodyHash": "sha256:da206bb3ca9f821405069ee2f4a58ff3972c8ae00a9335312727b688923397ac",
+  "examples": [
+    "我们团队的会议纪要 FAQ 太散了，能帮我按使用场景把最常被问到的问题和报错分类整理一下吗？",
+    "给每条会议纪要常见问题补上原因、推荐做法和可执行检查步骤时，怎么标清适用和不适用场景？",
+    "会议纪要最佳实践清单里要补权限、安全和性能注意事项，你能给我列全一点吗？",
+    "这条经验只在我们项目里成立，怎么改成带限制条件和替代方案的通用问答，避免别人照搬踩坑？",
+    "会议纪要问答里的标准流程链接和排障手册链接过期了，定期校对时该怎么处理和标注？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ce50d3ff26f357405e949ca0ea50b0b8ba0c877d3db75f24c1bb16dbc0edca8f",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:51.151Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:132"
+      ]
+    },
+    "warning": null
+  }
+}

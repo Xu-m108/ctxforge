@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-message-queue-performance-checklist",
+  "bodyHash": "sha256:6bc09e4e88772cedd250f4afd4ac30261ad8ea794db28e4642bae760bdf67483",
+  "examples": [
+    "消息队列延迟 P99 突然升高，怎么按性能优化步骤先定位瓶颈再排序优化项？",
+    "What message queue baseline and load-test metrics matter?",
+    "消息队列优化后做回归压测，怎么确认吞吐和延迟改善且功能正确？",
+    "调整消息队列的重试和幂等策略时，怎么保证功能正确性和可观测性不下降？",
+    "消息队列接口新增字段要做版本兼容，怎么定版本升级和迁移计划？",
+    "消息队列容量评估时，怎么结合压测结论判断是否需要限流降级？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:42a3b120e29d192f3f298624afff93ac1abee7ee5da5dc744d07ef2a486b4c64",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:10.272Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

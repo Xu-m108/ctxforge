@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-vendor-contract-monitoring-alert-standard",
+  "bodyHash": "sha256:066dfb9ad70b76d4ffb4136dc5866d2c726c79ed03ceeaeac1cbff1f928e72d9",
+  "examples": [
+    "供应商合同监控这块，先帮我梳理核心指标和日志字段，成功率、延迟、饱和度和业务量都别漏。",
+    "供应商合同告警规则里阈值、持续时间和分级怎么设？还要加告警抑制，别让噪声太多。",
+    "给供应商合同监控告警绑定值班群、接收人和升级路径，再把告警说明和排查手册链接补上，行吗？",
+    "Supplier contract: simulate alerts, review false positives?",
+    "供应商合同监控告警配置里，生产数据要复制到测试环境做验证，脱敏、审批留痕、最小权限和职责分离怎么落？",
+    "供应商合同涉及个人信息保护、等保测评和供应商评估时，监控告警配置要重点检查哪些合规项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3049b3d958e37bbc2b32a44aa42d8a3bd8d3165385ac67762446cccb9c5e744d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:17.511Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

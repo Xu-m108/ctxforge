@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-distributed-transaction-config-change-spec",
+  "bodyHash": "sha256:3fa7788ff37558b6b90607e73c4b78820a811551e19ddf5583e798a74a9dd4ff",
+  "examples": [
+    "我要改分布式事务的配置，怎么先记录当前配置基线和字段含义，再备份旧配置快照？",
+    "分布式事务配置变更前，怎么在预发环境验证正常路径、异常分支、权限边界和兼容性？",
+    "提交分布式事务配置变更评审时，差异对比、影响范围、回退步骤和生效时间该怎么准备？",
+    "How do I roll out distributed transaction config changes in small steps and update the config ledger?",
+    "共享配置项修改后，怎么确认下游依赖并核对关键业务流，避免未验证前批量推送？",
+    "新增分布式事务字段或接口时，怎么保持向后兼容？破坏性变更又该怎么走版本升级和迁移计划？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7eebb78b254598c28bb38e5cc4dd3c86262a8b1d3987452956167ea1920e5f85",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:22.596Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-internal-wiki-access-request",
+  "bodyHash": "sha256:0c730a889c2095894239fe87a5686cd1d2c4fa3db8d2ed657bc74892d9615978",
+  "examples": [
+    "我要申请内部知识库的高权限账号，先帮我明确申请人、使用人、权限范围、用途和有效期。",
+    "帮我在权限平台起草一张工单，写清系统对象、权限级别、审批人和业务理由。",
+    "审批通过后配置账号时，为什么不能共用账号？需要开启哪些安全选项？",
+    "临时权限快到期了，续期评估和到期回收分别怎么处理？回收后还要确认哪些访问入口失效？",
+    "同事说直接借他的高权限账号给我用就行，这样省事吧？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:537d7944ae9912d9a807afe865f3d72864670846594af3c483837b9669031b66",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:19.115Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:152"
+      ]
+    },
+    "warning": null
+  }
+}

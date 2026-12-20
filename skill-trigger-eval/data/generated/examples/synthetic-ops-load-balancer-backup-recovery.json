@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-ops-load-balancer-backup-recovery",
+  "bodyHash": "sha256:a6160e9b698e1d5d4576af9d8cad565759dcf984f9b3841af2f25d2b283ce849",
+  "examples": [
+    "先帮我明确负载均衡器备份的数据范围、保留周期、RPO/RTO 目标、存储位置以及加密和访问权限。",
+    "在隔离环境做一次负载均衡器恢复演练，记录恢复耗时、数据一致性校验结果和失败处理方式。",
+    "负载均衡器备份策略变更后，更新预案、通知相关方，并把演练结果和问题项归档跟踪。",
+    "从旧备份恢复负载均衡器前，怎么确认目标环境和覆盖范围，避免旧备份覆盖生产里的新数据？",
+    "我们负载均衡器的备份保留周期和 RPO/RTO 目标该怎么定？现在还没个准数。",
+    "帮我把全量备份和增量备份任务都配上，备份失败的时候要能及时告警。",
+    "备份文件光生成还不够，怎么定期校验它的完整性和可读性？",
+    "我想在隔离环境里完整演练一次负载均衡器的恢复流程，需要记录哪些内容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9826617b268984d131f0e66d97613b0905a41a744a8ca86d15c4dc49709fda79",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:25:43.274Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "copied_from_body",
+        "length:125"
+      ]
+    },
+    "warning": null
+  }
+}

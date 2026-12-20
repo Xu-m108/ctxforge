@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-api-gateway-config-access-request",
+  "bodyHash": "sha256:1849cfa608de4da89ad6404255b953379063bc7de51e4d6815be6c1beec2e8c5",
+  "examples": [
+    "我要申请 API 网关配置权限，申请人、使用人、权限范围、用途和有效期怎么写才符合最小权限原则？",
+    "帮我在权限平台提交 API 网关配置权限申请工单，系统对象名称、权限级别、审批人和业务理由分别怎么填？",
+    "API 网关配置权限审批通过后，授权或账号配置要注意什么？不共用账号和启用安全选项具体怎么落实？",
+    "API 网关配置权限到期前怎么评估续期？不再需要时回收后要确认哪些令牌、密钥和访问入口同步失效？",
+    "发布窗口外要做生产环境的 API 网关配置变更，变更审批和回滚点应该提前怎么确认，避免直接发布？",
+    "Canary API gateway release: artifact sign & rollback?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:286d685c6cd8aae70e1a8ef0f88cd48b47dd92d4904a2042951d94e77f4ff29b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:36.523Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

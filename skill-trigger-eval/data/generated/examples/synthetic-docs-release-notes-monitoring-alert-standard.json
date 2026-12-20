@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-release-notes-monitoring-alert-standard",
+  "bodyHash": "sha256:7100e44fe3bc3e558b13c5dee2a4f5f9fd7bf2916bd11d1d4cbbef393ee6a586",
+  "examples": [
+    "帮我梳理一下这个服务要观测的核心指标，成功率、延迟、饱和度和业务量，还有日志字段。",
+    "新告警规则要配阈值、持续时间和分级了，帮我一起加上抑制规则，避免告警风暴。",
+    "这条告警现在只发到群里没人认领，帮我绑好接收人、值班群和升级路径，再补上排查手册链接。",
+    "帮我模拟触发一次告警，确认接收人能收到、看得懂，也知道该怎么处理。",
+    "最近误报有点多，帮我复盘一下误报和漏报，看看阈值是不是要按基线重新调整。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f9ab0decd5a42f843e5a6b4396cf80dc9064b465741118a846a970c518889566",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:22.553Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:128"
+      ]
+    },
+    "warning": null
+  }
+}

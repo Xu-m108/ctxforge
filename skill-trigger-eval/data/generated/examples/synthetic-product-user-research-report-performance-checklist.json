@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-user-research-report-performance-checklist",
+  "bodyHash": "sha256:d7a575335e6382fffa990af8be185ce114ab210ca9ab8685e352189fd96403fc",
+  "examples": [
+    "用户调研报告接口延迟要优化，先采集哪些基准指标，P95/P99、吞吐和资源占用怎么定目标？",
+    "没有压测数据就直接改代码风险太大，怎么先补优化前基线和压测环境？",
+    "用火焰图、慢查询和链路追踪定位瓶颈后，优化项按收益和成本怎么排序？",
+    "缓存命中率提升了但吞吐没变，回归压测要确认哪些功能正确性和稳定性指标？",
+    "优化上线后要记录哪些前后对比、容量结论和遗留风险，核心指标观察多久？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a305ff8a9d52d4feab10026657f3da645f81ac86fa483a19d61fb78d5fad7c9c",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:18.523Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:135"
+      ]
+    },
+    "warning": null
+  }
+}

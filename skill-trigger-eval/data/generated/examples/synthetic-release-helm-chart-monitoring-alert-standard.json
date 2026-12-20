@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-helm-chart-monitoring-alert-standard",
+  "bodyHash": "sha256:0d4305713551f784b12d8818c3ddcac2141079dd1893e5c0cbd0bb877185bfff",
+  "examples": [
+    "我们新上线一个 Helm Chart，想配置监控告警，核心指标要覆盖成功率、延迟、饱和度和业务量，帮我把看板和告警规则按标准梳理一下。",
+    "给 Helm Chart 配告警时，阈值、持续时间、分级和抑制规则怎么设才不吵？接收人、值班群和升级路径也要一起绑定。",
+    "发布到 canary 通道前，帮我把 Helm Chart 的变更单、发布窗口、灰度批次和回滚点确认一下，别漏了制品签名。",
+    "告警上线前怎么用模拟触发验证可达、可读、可处理？顺便给我一个误报/漏报复盘和阈值调整的检查清单。",
+    "生产环境发布窗口外要改 Helm Chart 监控告警配置，变更审批和回滚点还没确认，能直接发布吗？需要哪些前置条件？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:777bc11690663e14ac333c39527b4ef402c783dde47f46fc0178fe74e7ae8ff2",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:29.388Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:140"
+      ]
+    },
+    "warning": null
+  }
+}

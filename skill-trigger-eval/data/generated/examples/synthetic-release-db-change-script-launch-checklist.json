@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-db-change-script-launch-checklist",
+  "bodyHash": "sha256:5027914b6588d61ef1811c152ab5543e737e83900e78e6807f952e6f16915abe",
+  "examples": [
+    "发布窗口和负责人已经定了，数据库变更脚本上线时怎么按检查清单逐项核对并标注负责人和结论？",
+    "Can you outline the staging or canary smoke check for a database change script, covering metrics, logs, and alerts?",
+    "上线前有个检查项没通过、负责人还没确认，数据库变更脚本能不能走临时豁免？需要补什么审批记录？",
+    "发布窗口外要改生产环境的数据库变更脚本，变更单和回滚点应该怎么提前确认？",
+    "数据库变更脚本上线完成后，检查清单怎么留存作为变更证据？核心链路异常时又怎么按回滚点快速恢复？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4ae53318c182cd6ad067822d9c5de362728b754c17023422284eec89d04b507b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:23.062Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

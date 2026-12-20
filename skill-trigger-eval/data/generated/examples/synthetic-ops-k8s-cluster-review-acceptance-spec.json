@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-k8s-cluster-review-acceptance-spec",
+  "bodyHash": "sha256:f98e5a2399a7332cbcfec0021dfa5841b3d55d51ab8b36e40c8d99af7ed7fbc6",
+  "examples": [
+    "要准备Kubernetes 集群评审与验收的材料，具体该整理哪些内容？目标、范围、方案、检查项、测试证据和风险说明都要吗？",
+    "帮我组织一次Kubernetes 集群的评审，应该邀请哪些相关方，逐项核对标准后结论和待办怎么记、负责人和截止时间怎么写？",
+    "Kubernetes 集群评审有整改项还没关闭，我在什么条件下才能进入下一阶段，复核通过后又该在哪里签字确认？",
+    "评审验收记录归档之后，上线或交付的复盘按什么周期进行，遗留项怎么登记补充？",
+    "Can you draft a Kubernetes 集群评审与验收 checklist covering SLO、告警阈值、监控指标与日志检索，还有容量、副本和备份恢复演练？",
+    "变更窗口和值班交接这些点，在 Kubernetes 集群评审与验收时怎么纳入检查项？生产操作前权限影响范围与备份回滚方案怎么确认？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e223919626b3e01575e9bad8a8f2541a3eeb30ad6fd16fd389fabcfe246c9aa4",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:51.338Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

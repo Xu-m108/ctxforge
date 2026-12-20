@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-data-data-service-api-review-acceptance-spec",
+  "bodyHash": "sha256:b5c25eef03c2721aa47ff862df63ea4247558d2aef33fee8b8df5d5be7929ab9",
+  "examples": [
+    "帮我把这次数据服务 API 评审的评审材料准备一下，目标、范围、方案、检查项、测试证据和风险说明都补齐，可以吗？",
+    "数据服务 API 评审前，麻烦列一下要邀请的负责人和相关方名单，并准备逐项核对的验收标准。",
+    "数据服务 API 评审的待整改项能不能继续跟踪复核，全部通过后在验收单上签字确认？",
+    "数据服务 API 评审记录里只有口头结论，没写责任人和时间点，而且关键待办还没关闭，现在能进入下一阶段吗？",
+    "数据服务API评审材料里的目标、范围、检查项、测试证据和风险说明要怎么准备齐？",
+    "数据服务API评审会上逐项核对验收标准后，结论、待办、负责人和截止时间记在哪里？",
+    "有个指标口径变更了，指标字典更新和下游通知怎么同步，才不会出现同名指标多种算法？",
+    "For the data service API review, what data quality validation and data lineage evidence should we prepare?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:204c027b262ca90bf5e9794002a2d62a9c528f9b7c1d08fe779f832c33cf4584",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:07.322Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "copied_from_body",
+        "length:162"
+      ]
+    },
+    "warning": null
+  }
+}

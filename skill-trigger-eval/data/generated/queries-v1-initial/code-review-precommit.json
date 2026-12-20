@@ -1,0 +1,37 @@
+{
+  "skillId": "code-review-precommit",
+  "categoryName": "内部系统与流程",
+  "split": "dev",
+  "bodyHash": "sha256:b3b0cd2b8febbc038d3a1ebc6f6c60a199d081a32081262aa995a241d1cafd9a",
+  "slotBType": "english",
+  "slotBLang": "en",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "提交代码前我该按什么清单逐项自查？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "english",
+      "lang": "en",
+      "text": "What should I check before submitting code and opening a pull request for review?",
+      "spec": {
+        "type": "english",
+        "lang": "en",
+        "instruction": "B：一条自然的英文用户请求，用英文询问正文所描述的流程/做法（english，纯英文，8–30 个英文单词，不要出现中文）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:36.618Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

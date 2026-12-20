@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-open-platform-api-review-acceptance-spec",
+  "bodyHash": "sha256:6e132852b4bbdd187843e1c676f50fb4453c798870e5c2b693c512f72d6c8bad",
+  "examples": [
+    "下周要评审开放平台 API 的新版本，帮我整理评审材料清单和检查项，并写清结论、待办、负责人和截止时间。",
+    "开放平台 API 验收时，测试证据、风险说明和验收标准要怎么逐项核对？",
+    "评审会上还有关键待办没关闭，能先进入下一阶段吗？应该怎么处理？",
+    "Need an open platform API defect report with environment, steps, actual and expected results.",
+    "开放平台 API 的 smoke test 和 regression test 要怎么安排？缺陷分级和复现步骤要一起准备吗？",
+    "开放平台 API 验收通过后，评审记录和验收单怎么归档？上线后按什么周期复盘实际效果？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c179fa102fbb4488e2aa35a66487f96b6c7a28359baf6fbece6447e7273d1b3a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:04.812Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-internal-wiki-troubleshooting-guide",
+  "bodyHash": "sha256:264c937bd825a71d710a803263e3cb2cb498c1f23808eb3c597ab82de7586fd5",
+  "examples": [
+    "内部知识库突然打不开，先帮我收集故障现象、报错、发生时间和影响范围，再查最近变更。",
+    "排查知识库访问故障时，监控指标、日志、链路和配置差异应该按什么顺序看？",
+    "我想重启知识库服务，操作前需要先确认什么？怎么避免把现场证据清掉？",
+    "定位到根因后要在生产做隔离或回滚，双人复核和时间线记录有什么要求？",
+    "故障恢复后还要观察多久，故障排查记录和根因分析里必须写哪些内容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8f98f2b9f078db3d13b1b18e1234d0637459173d087f7d36d1827842c0cd0771",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:19.115Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:154"
+      ]
+    },
+    "warning": null
+  }
+}

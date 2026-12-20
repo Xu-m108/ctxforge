@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-code-repo-management-performance-checklist",
+  "bodyHash": "sha256:4a461f023a3edb6450646e735822abd6a7cc4e319c5f91574e526d5317ed1c06",
+  "examples": [
+    "代码仓库管理性能优化前，延迟P95和吞吐的基线指标怎么采集？",
+    "用火焰图和慢查询定位瓶颈后，优化项按收益成本怎么排序？",
+    "优化完要做回归压测，怎么确认功能正确性和稳定性没下降？",
+    "缓存命中率低导致的性能问题，容量评估该看哪些指标？",
+    "How should I use flame graphs and slow query analysis to find code repository performance bottlenecks?",
+    "性能优化记录里优化前后对比和遗留风险要写哪些内容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:65a535108c2d679c64441e74c4fad7b5aa0fa18f3f78440735fa0bbc7954f463",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:54:20.053Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

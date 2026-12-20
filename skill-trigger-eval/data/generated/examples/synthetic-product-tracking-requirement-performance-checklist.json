@@ -1,0 +1,28 @@
+{
+  "skillId": "synthetic-product-tracking-requirement-performance-checklist",
+  "bodyHash": "sha256:e7b4de33fd3e70d530fe16bb723713f32f0c74861ab900387fa4d841f6f65d1c",
+  "examples": [
+    "优化前先帮我采集埋点链路的延迟、吞吐、资源占用和错误率基线，没压测数据别急着改。",
+    "用监控、火焰图和链路追踪找出瓶颈，再按收益和成本给优化项排个优先级。",
+    "优化项逐项实施后做回归压测，拿数据确认吞吐或延迟确实改善，且没有引入新的不稳定。",
+    "上线后持续观察核心指标，把优化前后对比、容量结论和遗留风险整理出来。",
+    "有人口头要把埋点缓存命中率指标改掉，先记录变更原因、影响范围和决策人，别影响优化验收口径。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9724d6a146627223ac1b29c1f5065320bc8825c001831da597dd2b021fcba947",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:36:13.774Z",
+    "attempts": 3,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "api_error:CLI chat 失败 exit=1 model=opencode/deepseek-v4.1-flash-free: ",
+        "length:143"
+      ]
+    },
+    "warning": null
+  }
+}

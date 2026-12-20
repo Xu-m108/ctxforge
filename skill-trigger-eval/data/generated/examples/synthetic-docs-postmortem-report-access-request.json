@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-postmortem-report-access-request",
+  "bodyHash": "sha256:df56d04da121c6ad1f626a8fd420f34bf7b867d52147c5eb3a928a842b650599",
+  "examples": [
+    "我要申请故障复盘报告的查看权限，帮我按最小权限原则理清申请人、使用人和有效期。",
+    "帮我在权限平台提交工单，填清系统对象、权限级别、审批人和业务理由。",
+    "申请已经批了，接下来账号授权和安全选项该怎么配置，怎么避免共用账号？",
+    "权限开通后要记录工单号，到期前怎么评估续期，不再需要时又该怎么回收归档？",
+    "同事说借他的账号用一下就行，这样能绕过审批拿高权限吗？临时权限要写到什么程度？",
+    "After revoking access, how do I confirm the related tokens, keys, and entry points are invalid?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:484d4296ff91a4acb7e6e0eabc5a93d10f14794938de923580dd4e23df4a98e8",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:53.001Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

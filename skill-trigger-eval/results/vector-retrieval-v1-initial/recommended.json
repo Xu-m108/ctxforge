@@ -1,0 +1,13 @@
+{
+  "variant": "dual-ai",
+  "backend": "vector",
+  "alpha": 0.4,
+  "topK": 5,
+  "minScore": 0.5305,
+  "aggregation": "max",
+  "embedding": {
+    "model": "qwen3-embedding-8b",
+    "dimensions": 1024,
+    "baseUrl": "https://opencode.ai/inference/go/openai/v1"
+  }
+}

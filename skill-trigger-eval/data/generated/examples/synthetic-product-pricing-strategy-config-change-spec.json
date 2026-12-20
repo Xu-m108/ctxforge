@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-pricing-strategy-config-change-spec",
+  "bodyHash": "sha256:e21f469edbd05015e711e054e28013ad635bc7feaaf36249842e329cf7c99942",
+  "examples": [
+    "改定价策略配置前，怎么记录当前配置基线、字段含义和依赖方，并备份旧配置？",
+    "配置变更在测试或预发环境要验证哪些正常路径、异常分支、权限边界和兼容性？",
+    "提交配置变更评审时，差异对比、影响范围、回退步骤和生效时间该怎么准备？",
+    "生产配置小步保存后要观察哪些关键业务流，异常时怎么按回退步骤恢复？",
+    "共享配置项改动前要确认哪些下游依赖，改完配置台账怎么更新？",
+    "Can you draft a config change review for a pricing strategy field update with rollback steps and rollout timing?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:68581a6385f45ca5be71cb5c03befffa2adc839c18aab9895aecaec2ed705f55",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:34:04.895Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

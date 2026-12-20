@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-backend-log-collector-standard-process",
+  "bodyHash": "sha256:69fb79b825f1e5e0913e3403a34e1c5594dbeb72a75075c7892ed04e84f209e3",
+  "examples": [
+    "REST/gRPC 接口契约和错误码版本兼容这块，日志采集服务新增字段要怎么保证向后兼容？",
+    "Log ingestion SOP steps for timeout/retry and idempotency?",
+    "日志采集服务遇到超时、重复提交、权限不足或数据不一致，兜底步骤和升级路径怎么定？",
+    "日志采集服务遇到超时、重复提交或权限不足时，该按什么兜底步骤处理，什么情况要暂停并升级给负责人？",
+    "执行完日志采集服务的标准操作流程后，操作记录需要归档哪些关键编号、时间和操作人？",
+    "日志采集服务新增字段或接口时怎么保持向后兼容，破坏性变更要走什么版本升级和迁移计划？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9cda7cda99c88858809da63acb4630100687142afc3c1ed81aea1f9dac774147",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:39.780Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "length:132",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

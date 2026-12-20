@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-data-sync-pipeline-troubleshooting-guide",
+  "bodyHash": "sha256:83dbf5ad3fa6e9b6043a5201350bf2cbcbba0f5da1093cb95c4928272d449b94",
+  "examples": [
+    "数据同步管道突然大面积延迟，我该怎么按故障排查手册先收集故障现象和影响范围？",
+    "指标口径刚改过，下游同名指标出现两种算法，我该怎么同步更新指标字典并通知下游？",
+    "任务调度重跑失败后，是走回滚还是隔离降级？按预案要记录哪些时间线？",
+    "数据质量校验没通过，怎么判断是事实表还是维度表的分区出了问题？",
+    "生产环境要重启同步任务前，双人复核和每步时间点记录该怎么做？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5500e20886c844c62d6693240443ad6f3e392f14240302b25045645d000e2c48",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:33.500Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:124"
+      ]
+    },
+    "warning": null
+  }
+}

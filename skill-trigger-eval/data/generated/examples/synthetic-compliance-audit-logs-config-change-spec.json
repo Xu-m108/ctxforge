@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-compliance-audit-logs-config-change-spec",
+  "bodyHash": "sha256:86aa603c3831908b28c4164d565e7bf1717e352b832a09908ee6ec390b21bbda",
+  "examples": [
+    "修改安全审计日志配置前，旧配置基线要备份到哪、依赖方怎么确认？共享配置项会不会影响下游？",
+    "安全审计日志配置在预发环境验证时，正常路径、异常分支和权限边界分别要检查哪些点？",
+    "What diff, impact, rollback, and timing should I attach to the audit log config change review?",
+    "变更窗口里保存安全审计日志配置后，怎么小步观察生效、核对关键业务流并更新配置台账？异常时按什么回退？",
+    "验证安全审计日志配置时，能把生产数据明文复制到测试环境或个人设备吗？需要走什么脱敏和审批？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4d0c25bcd0dcf198644cf135adff9a336dae9df6c536bb1397034c90651b0d31",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:17.750Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

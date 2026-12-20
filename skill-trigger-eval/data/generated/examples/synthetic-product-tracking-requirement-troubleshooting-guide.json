@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-tracking-requirement-troubleshooting-guide",
+  "bodyHash": "sha256:f625d252ee5b9f8b8f01a0d58fa3220afaa521b51a651ca714c0a9fd362f63f6",
+  "examples": [
+    "埋点需求出故障时，先要收集哪些现象、报错信息、发生时间、影响范围和最近变更？",
+    "埋点需求的监控指标、日志、链路和配置差异怎么对照，按症状列出可能原因并逐项验证？",
+    "埋点需求定位根因后，最小化修复、隔离、回滚或降级怎么执行，时间线要记录什么？",
+    "排查埋点需求故障前为什么要先确认影响范围，不能盲目重启或清理现场证据？",
+    "In tracking requirement troubleshooting, when should we roll back or degrade, and how do we document the RCA timeline?",
+    "埋点需求的生产环境高风险操作为什么要双人复核，排查记录、根因和后续改进项怎么输出？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a855e1fd1fc22617c0418fe85988cfd2882df094a5505d36fb386c1e9dd8d079",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.446Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

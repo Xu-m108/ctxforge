@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-chart-visualization-backup-recovery",
+  "bodyHash": "sha256:9f888a9dae1c55f9b5b14278dd602b3e1cd50927993f0de70c90bcba65adcd1e",
+  "examples": [
+    "帮图表可视化的全量/增量备份任务加上成功告警，并定期校验备份文件完整性。",
+    "Chart backup recovery drill: isolation & recovery time?",
+    "备份或恢复策略变更后，更新预案、通知相关方和归档问题项该怎么安排？",
+    "恢复图表可视化备份前，怎么确认目标环境和覆盖范围，避免旧备份覆盖生产新数据？",
+    "图表可视化的前端代码、日志或埋点参数里怎么避免敏感信息，接口鉴权要放服务端吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:682029090157d5087b8244c0dfe629d75439a0499fb917a3e638dd4218cb787b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:42.288Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

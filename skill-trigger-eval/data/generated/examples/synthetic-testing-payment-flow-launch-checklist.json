@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-payment-flow-launch-checklist",
+  "bodyHash": "sha256:e23302d98196f069a3a2cbbceecdd5519c757a63cbcbbb8365d88b21cf6a8cda",
+  "examples": [
+    "请按清单帮我逐项核对支付核心链路上线前的版本/配置差异、依赖、容量、权限、监控告警和回滚点，并标出负责人和结论。",
+    "灰度环境冒烟验证支付核心链路时，要确认哪些核心指标、日志和告警？请给出检查要点。",
+    "有个上线检查项没过但发布窗口到了，支付核心链路还能不能带风险上线？临时豁免需要什么审批记录？",
+    "帮我整理一份支付核心链路上线后的复核清单，要保留检查记录作为变更证据，并说明异常时怎么按回滚点恢复。",
+    "缺陷描述除了写“有问题”，还要包含环境、前置条件、复现步骤、实际结果和预期结果，能按这个规范给我一个回归测试缺陷模板吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:1bfb30a08ce3a1c897911b499804b4f7dfe8419f16a06f8a8a7d679486f1cceb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:24.392Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:186"
+      ]
+    },
+    "warning": null
+  }
+}

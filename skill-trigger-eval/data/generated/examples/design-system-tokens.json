@@ -1,0 +1,24 @@
+{
+  "skillId": "design-system-tokens",
+  "bodyHash": "sha256:47b3aec5434def370bd02197b55e9dff174f934076b0bbe2f6ec6e8856312b11",
+  "examples": [
+    "我们要给设计系统的颜色、间距和字体 token 定命名规则，怎么拆分命名和维护流程？",
+    "公共组件或设计系统改动前，怎么检查下游使用方，避免破坏现有样式和行为？",
+    "How should we test keyboard focus and contrast for tokens?",
+    "组件加载、空态、错误和禁用状态，怎么和 Design Token 一起做视觉走查和验收？",
+    "发布前怎么确认静态资源版本和缓存策略，避免用户长期命中旧资源？",
+    "埋点参数或前端日志里能写敏感信息吗？接口鉴权应该放在哪里？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ab490a49506541ce8f05f79e24cfb801e8110209396091ee57296953eae582d1",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:33.681Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

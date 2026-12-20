@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-backend-microservice-gateway-config-change-spec",
+  "bodyHash": "sha256:be59c26968f39283795e46daec10a7529be29cc9f8a57f7cc3b90c829022f583",
+  "examples": [
+    "微服务网关要改配置了，上线前怎么备份旧配置并记录当前配置基线？",
+    "网关的超时和重试参数要调整，预发环境怎么验证异常分支和权限边界？",
+    "这次网关配置变更评审要准备差异对比、影响范围和回退步骤，具体包含哪些？",
+    "What rollback steps and shared-config dependency checks are needed before a canary microservice gateway change?",
+    "网关配置新增字段怎么保持向后兼容？破坏性变更是不是必须走版本升级和迁移计划？",
+    "网关配置生效后怎么核对关键业务流，配置台账里要更新哪些内容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c6bbe53cfc67d21bc56082601d7decbd81c704d6d8f365198c322239c2d3e4e5",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:55.537Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

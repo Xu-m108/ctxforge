@@ -1,0 +1,24 @@
+{
+  "skillId": "internal-error-codes",
+  "bodyHash": "sha256:ceb7c0dd35307bce593d69d1307ee167144c5d1dcb081595ee83e624d8379e4a",
+  "examples": [
+    "nebula-gateway 返回 E_CONN_POOL 一般是什么原因，按什么步骤排查？",
+    "What should I check first when nebula-gateway returns a 429 error?",
+    "准备在生产环境改 nebula-gateway 配置，操作前要确认哪些权限、影响范围和回滚方案？",
+    "nebula-gateway 的告警已经恢复了，我现在能直接关闭事件吗？还需要观察多久？",
+    "处置 nebula-gateway 故障时每步要看哪些关键指标，出现异常怎么回滚或隔离？",
+    "这次排查的操作记录、时间线和命令输出怎么留存，值班交接和复盘改进项怎么跟踪？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:cc708c7d50a71237823e7a3a67a2d2b52b6deed9fa78a2143409c66f2570706a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:30.688Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

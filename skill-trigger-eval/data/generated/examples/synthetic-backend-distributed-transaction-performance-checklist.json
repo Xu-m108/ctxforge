@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-distributed-transaction-performance-checklist",
+  "bodyHash": "sha256:1a9a89aadd430a81f549377eb0658781071f9787f3a46705e394b08cbb6583c2",
+  "examples": [
+    "帮我按分布式事务的性能优化检查表梳理一遍：先定延迟P95/P99和吞吐的基准指标，再给出压测采集步骤。",
+    "我们分布式事务接口刚改完，帮我看下 REST/gRPC 契约和错误码是否向后兼容，破坏性变更要不要走版本升级迁移计划？",
+    "做分布式事务性能优化时，怎么用火焰图、慢查询和链路追踪定位瓶颈，并按收益/成本给优化项排序？",
+    "优化后吞吐上去了但错误率也涨了，回归压测该重点看哪些指标，怎样确认功能正确性和稳定性没下降？",
+    "分布式事务里超时、重试、幂等、限流降级和熔断这些点，性能优化检查时各自要确认什么？",
+    "上线前没有压测基线和监控数据，能直接改缓存或消息队列配置吗？容量评估结论和遗留风险该怎么记录？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:bf8c37192cbe544e4727acd83c51cec6109b2af5b0e97977c33536008059e6bd",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:17.866Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-postmortem-report-config-change-spec",
+  "bodyHash": "sha256:0d9444a098f2b1d9dac07da030734c16764b1e157513395c6bde86a3ae9a7cf4",
+  "examples": [
+    "准备改配置，先帮我记录当前基线、字段含义、依赖方和变更原因，并导出一份快照。",
+    "帮我在预发环境修改这个配置，验证正常路径、异常分支、权限边界和兼容性。",
+    "配置变更要提交评审，帮我整理差异对比、影响范围、回退步骤和生效时间。",
+    "变更窗口里我准备小步保存并观察，如果异常怎么回退，完成后配置台账要更新什么？",
+    "这个共享配置项要改，帮我确认下游依赖，并确保生产旧值已经备份。",
+    "After the config takes effect, which key business flows should I verify before a batch push?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:0ebad8fbc98e59c407bde51c1022a23ea2bac1a9b7f76113ffb773849493c9ff",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:53.002Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

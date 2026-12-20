@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-cache-cluster-launch-checklist",
+  "bodyHash": "sha256:aa0efebc9a7960e7c4d1d9bd3e3b2564c3baa64e387777fa8a1247839ab92c39",
+  "examples": [
+    "缓存集群上线前检查清单要覆盖哪些项？版本和配置差异、依赖、容量、权限、监控告警还有回滚点。",
+    "上线检查里有几项没通过，能不能先带风险上线？临时豁免需要谁审批留记录？",
+    "缓存集群发布前要在预发或灰度环境做冒烟验证，具体要确认哪些核心指标、日志和告警？",
+    "上线窗口内按Checklist复核后再执行发布，完成后还要检查核心链路并留存检查记录吧？",
+    "What should the cache cluster go-live checklist include for rollback points, and who signs off on each item?",
+    "上线后如果出现异常，怎么按回滚点快速恢复？检查清单要怎么保留作为变更证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dbba106f31c5d80fd61ca65f68a67f230cab35fd3ace418fef1d992c13de8bb5",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:30:26.174Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

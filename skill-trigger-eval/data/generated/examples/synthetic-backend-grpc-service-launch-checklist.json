@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-backend-grpc-service-launch-checklist",
+  "bodyHash": "sha256:38b2e2044a5bbdf044f72ad58cc8b8b5ed7bc528108f70f5e92d5e1ebbe3a10f",
+  "examples": [
+    "帮我拉一份 gRPC 服务上线前的检查清单，逐项核对版本配置差异、依赖、容量、权限、监控告警和回滚点，并标负责人和结论。",
+    "预发环境冒烟验证还没通过，核心指标、日志和告警也没确认，这种情况下能进发布窗口吗？",
+    "新增 gRPC 接口字段前，怎么按接口契约、错误码和版本兼容要求确认不会影响调用方？",
+    "上线窗口内按 Checklist 复核后执行发布，完成后要检查哪些核心链路，检查记录怎么留存？",
+    "Need waiver for failed gRPC checklist item—approval record?",
+    "这次是破坏性变更，gRPC 服务上线前要怎么走版本升级和迁移计划，并确认向后兼容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4d41055fa7a276b0fb919b12ae6a23ae0977ea4c899e3d0c9c6cad745975aa45",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:14.640Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

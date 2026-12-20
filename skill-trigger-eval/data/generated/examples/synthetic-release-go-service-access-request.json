@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-go-service-access-request",
+  "bodyHash": "sha256:d910b8bfe1e708e2d4f9064b7f1041c9fad32870ea61b69a0e634f10b454f4c5",
+  "examples": [
+    "Go 微服务要申请权限，申请人、使用人、权限范围和有效期这几项该怎么确认才符合最小权限原则？",
+    "我在权限平台提交 Go 微服务权限申请时，审批人和业务理由应该怎么填才不会被退回？",
+    "Go 微服务的临时权限快到期了，续期评估和到期回收的流程是什么？",
+    "审批通过并授权后，怎么验证 Go 微服务权限可用，并记录工单号方便后续归档？",
+    "发布窗口外要变更生产环境 Go 微服务，变更审批和回滚点需要提前确认哪些内容？",
+    "After revoking a Go microservice permission, how do I make sure its tokens, keys and access entries are all invalidated?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:5a6b73896bfd0cdfceb418e1d7f424b0d4197971b5f7ba8b7ddf50bccd70b626",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:16.990Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-internal-wiki-config-change-spec",
+  "bodyHash": "sha256:8af636ac525c76b044e915fd3fd1f94734f0af17bd5c194502cb0a59b14a702e",
+  "examples": [
+    "我要改内部知识库的搜索开关，先帮我记录当前配置基线、字段含义、依赖方和变更原因。",
+    "改生产配置前怎么备份旧值并导出快照？变更评审要附哪些差异和回退材料？",
+    "预发环境验证配置时，除了正常路径还要覆盖哪些异常分支、权限边界和兼容性检查？",
+    "这个配置项被好几个下游服务共用，批量推送前要先确认什么？",
+    "灰度生效后关键业务流异常，按回退步骤恢复后配置台账还要更新哪些内容？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a4e0071a7b56b9891898c70a185b8a38ce3553853ab0a8e87722b1c665d424f2",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:19.115Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:159"
+      ]
+    },
+    "warning": null
+  }
+}

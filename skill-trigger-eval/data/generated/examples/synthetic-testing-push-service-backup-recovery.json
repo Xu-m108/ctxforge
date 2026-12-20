@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-testing-push-service-backup-recovery",
+  "bodyHash": "sha256:3d38a2b5f6231932f32695ce1948d45115f2057dd6a77e8abce4d9108c765c69",
+  "examples": [
+    "消息推送服务的备份保留周期和RPO/RTO还没定，帮我梳理下数据范围、备份存储位置和加密权限怎么确认？",
+    "全量备份和增量备份任务怎么配成功告警？备份文件完整性校验多久做一次比较合适？",
+    "我想在隔离环境做一次消息推送服务恢复演练，恢复耗时和数据一致性校验结果该怎么记录归档？",
+    "消息推送服务备份策略变更后，预案更新和通知相关方要做哪些检查项，演练发现的问题怎么跟踪？",
+    "恢复演练发现问题要提缺陷时，环境、前置条件、复现步骤、实际结果和预期结果怎么写才规范？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:95b211f18ca4b2508149548806889f1de8999531602788146eec9165c68eb86c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:43.084Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:146"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-log-platform-performance-checklist",
+  "bodyHash": "sha256:ac8ddb0832e43c3a115bffb1258eb0a62744a8d1591e56647cf57ca90663c7d5",
+  "examples": [
+    "帮我把日志平台性能优化的上线前检查项过一遍，没基线和压测数据就先别上线。",
+    "日志平台延迟P95降不下来，帮我用火焰图、慢查询和链路追踪找瓶颈，再按收益成本排优化项。",
+    "Need log platform check: SLO, P95, rollback, change window?",
+    "压测环境准备好后，帮我按吞吐、资源占用和错误率采集日志平台优化前基线，并记录容量结论。",
+    "生产环境改日志平台配置前，先确认权限和影响范围，破坏性操作要有备份和回滚方案，再回归核心链路。",
+    "值班交接时把日志平台性能优化的遗留风险、升级路径和通知对象同步清楚，再核对告警阈值和监控指标。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:479c8f3b47ac14a0d05c4f5c6d37d470a9bad50fcf3cc533e13c4b638e8c8a21",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:06.702Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

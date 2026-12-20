@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-compliance-user-privacy-data-troubleshooting-guide",
+  "categoryName": "合规与安全",
+  "split": "dev",
+  "bodyHash": "sha256:9420adeae41d76602ca10a8499ba7ad54cd0bff8ec1f02e3c304e55cdf5ca23c",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "帮我理一下隐私数据排查时授权范围和日志复核的步骤",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "第三方SDK接入前，安全与合规评估和供应商评估表要怎么准备？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:45.068Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

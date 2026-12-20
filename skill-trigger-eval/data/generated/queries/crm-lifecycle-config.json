@@ -1,0 +1,37 @@
+{
+  "skillId": "crm-lifecycle-config",
+  "categoryName": "内部系统与流程",
+  "split": "test",
+  "bodyHash": "sha256:baf65580cbb60096bf59121d6cf97496285223d3b05daae221c0ec5f9b11acb1",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "帮我把CRM里客户从lead到qualified的状态流转规则配置一下，注意先验证再上线。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "CRM客户生命周期状态从lead到qualified的流转配置，可以先在预发环境验证权限边界，再提交变更评审吗？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:54:42.742Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

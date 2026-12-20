@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-backend-rest-api-config-change-spec",
+  "categoryName": "后端与架构",
+  "split": "test",
+  "bodyHash": "sha256:a933e4df4340e3c721bc6e7ff44416547cb9c3d66dcf98272731e963e543bd87",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "REST API 配置变更前怎么备份旧配置和准备回退？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "REST API 配置变更前要准备哪些配置基线和差异对比？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:58:58.807Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

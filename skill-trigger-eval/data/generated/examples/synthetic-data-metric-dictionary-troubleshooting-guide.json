@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-metric-dictionary-troubleshooting-guide",
+  "bodyHash": "sha256:bf0b92c2f1b9258a21c21372f3a957a6777fbe06468927049f144a5db4895ab6",
+  "examples": [
+    "数据平台上指标口径字典突然查不到某个指标，我该怎么先圈定影响范围并确认最近变更？",
+    "指标口径字典里同名指标出现两种计算方式，怎么更新字典并通知下游避免口径继续分叉？",
+    "事实表和维度表对不上，我怀疑分区或数据血缘有问题，应该先看日志还是监控指标？",
+    "生产环境要回滚指标口径字典相关任务，双人复核和时间线记录具体怎么做？",
+    "Metric dictionary error on the data platform: how do I use logs, monitoring metrics, and RCA to isolate the root cause?",
+    "数据质量校验任务失败后要重跑相关分区，怎么按数据生命周期和冷热分层确认权限分级？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:96aa5488fabff1daa62e09033841a23e9840ae70bea8a5532201919285ee447d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:49.973Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

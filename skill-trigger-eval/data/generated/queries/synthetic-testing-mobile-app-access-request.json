@@ -1,0 +1,38 @@
+{
+  "skillId": "synthetic-testing-mobile-app-access-request",
+  "categoryName": "测试与质量",
+  "split": "dev",
+  "bodyHash": "sha256:1c0fc4d257c54c4073b089ba6f3bc013286c8b0145be3cb7fde554c423a31b16",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "手机 App 要申请权限，该怎么走审批和到期回收流程？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "移动端 App 权限申请时，临时权限怎么填到期时间，工单要记录哪些信息？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、组件名、表名、术语、版本号或边界细节（specific，中文，12–55 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:57:43.740Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

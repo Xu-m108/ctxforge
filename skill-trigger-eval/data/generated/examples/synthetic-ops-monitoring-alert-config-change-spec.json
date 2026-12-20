@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-ops-monitoring-alert-config-change-spec",
+  "bodyHash": "sha256:0409e17eaec9bc5a352940fe017d9d02d18ff5737125e82a47cc551f9e0b6e84",
+  "examples": [
+    "我要改生产告警阈值，先帮我导出当前监控告警配置基线，并记录字段含义和旧值，可以吗？",
+    "在预发环境验证刚改的SLO告警配置时，帮我检查正常路径、异常分支、权限边界和兼容性。",
+    "提交监控告警配置变更评审，需要附上差异对比、影响范围、回退步骤和生效时间，帮我整理一份。",
+    "变更窗口内要灰度生效这批告警规则，帮我确认小步保存和观察步骤，异常时怎么按回退步骤恢复？",
+    "这个共享配置项改完会影响哪些下游依赖方？按规范要先备份、记录旧值并核对关键业务流，帮我列个检查清单。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:fb17d59a5c10b672f577468dc8e7f160739675ad608198638fb8c4f60c48873e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:07.719Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:126"
+      ]
+    },
+    "warning": null
+  }
+}

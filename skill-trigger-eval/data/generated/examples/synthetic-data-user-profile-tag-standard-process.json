@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-user-profile-tag-standard-process",
+  "bodyHash": "sha256:186e7e50f0a3d170d90457d6de2bd0b214cc32ebcb47b555590431bf42277dc3",
+  "examples": [
+    "帮我按用户画像标签的SOP梳理这次数据平台的输入输出、参与角色和待处理编号。",
+    "用户画像标签的口径要变更，怎么同步更新指标字典并通知下游，避免同名指标算出两种结果？",
+    "How to handle timeout/duplicate in user profile tag SOP?",
+    "数据质量校验发现用户画像标签事实表和维度表数据不一致，异常分支怎么兜底、要不要升级？",
+    "任务调度重跑前，帮我确认用户画像标签的分区、数据血缘和前置校验有没有对齐。",
+    "冷热分层和权限分级调整后，用户画像标签操作记录要留哪些关键编号、时间和操作人？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9b37cedaef51c15a76c485c6ff8d926073b7deb322679d4d5db37f0c4cec6473",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:42.364Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

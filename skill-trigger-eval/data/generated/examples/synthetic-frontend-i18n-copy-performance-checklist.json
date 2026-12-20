@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-frontend-i18n-copy-performance-checklist",
+  "bodyHash": "sha256:55262248813c05ed18f896c8c10879c189cc29e50bb99229e6bafe353ef6e39e",
+  "examples": [
+    "i18n 文案改动后首屏性能变差，能结合火焰图和慢查询帮我定位瓶颈，并按收益/成本排优化项吗？",
+    "How to regression-load-test i18n lazy loading and tracking for latency/throughput?",
+    "上线前如果没采基线和压测数据，国际化文案性能优化能直接上吗？",
+    "埋点参数和前端日志里能不能写用户敏感信息？接口鉴权是不是必须放服务端？",
+    "给国际化文案页面做无障碍检查时，语义化标签、键盘焦点和对比度该怎么逐项验收？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:4fb32d05c6da7e1f0f9c3075862bd2ac6bb8173ba4d59dd5cca3e6958ae0c325",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:51.774Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

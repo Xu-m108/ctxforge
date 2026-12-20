@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-data-report-faq-best-practices",
+  "bodyHash": "sha256:24a0fb79b158b622b42eea34494f0cbce95bd787acb8148183c00f96f84cf403",
+  "examples": [
+    "帮我把数据报表常见问题按场景分类，每个问题补上原因、推荐做法和检查步骤。",
+    "数据报表的最佳实践清单里，权限、安全和性能注意事项各要写哪些内容？",
+    "How to log a data report defect with repro steps & expected?",
+    "请给我一份数据报表FAQ的维护更新规则，说明多久校对版本、链接和淘汰过期问答。",
+    "冒烟测试和回归测试在数据报表质量检查里各覆盖哪些测试点，用例优先级怎么定？",
+    "自动化测试报告里的质量度量指标怎么写，缺陷分级和复现步骤要包含什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:8c89553faf3270a511c1fa979650d79c35f06a07046d27a42410dafebb33b87a",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:39.072Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

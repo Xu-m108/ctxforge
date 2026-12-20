@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-python-sdk-monitoring-alert-standard",
+  "bodyHash": "sha256:8d596f2a4410dcb1b35bc6ff6caaa8fe9705d7bef104e5039eb046850a4fa13c",
+  "examples": [
+    "我们准备给Python SDK做监控告警配置，成功率、延迟、饱和度和业务量这些核心指标及日志字段该怎么梳理？",
+    "Python SDK告警规则的阈值、持续时间和分级怎么设置，抑制规则怎么配才能避免噪声？",
+    "告警接收人、值班群和升级路径怎么绑定，告警说明和排查手册链接要补哪些内容？",
+    "How to test Python SDK alerts with simulated triggers?",
+    "Python SDK发布前，stable/canary发布通道、制品签名、变更单和回滚点要怎么确认？",
+    "发布窗口外涉及生产环境的Python SDK变更，提前做变更审批和确认回滚点要注意什么？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:42da4a736fabe653309cebf3a0cdd14df87cd3851c235142d6c9558ad9502113",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:33.422Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

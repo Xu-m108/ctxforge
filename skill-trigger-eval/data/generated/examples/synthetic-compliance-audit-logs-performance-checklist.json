@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-compliance-audit-logs-performance-checklist",
+  "bodyHash": "sha256:d57feb39a3a044c5ee3b2c8652135286685c4cb2512a06d70bd9a903d980bbc6",
+  "examples": [
+    "安全审计日志要做性能优化检查表，我该先定哪些基准指标？延迟P95/P99、吞吐、资源占用和错误率都得采一遍吗？",
+    "怎么用火焰图、慢查询和链路追踪把安全审计日志的瓶颈定位出来，再按收益/成本排优化项？",
+    "安全审计日志逐项优化后，回归压测还要确认哪些正确性和可观测性指标，避免吞吐上去了稳定性下降？",
+    "Before optimizing security audit log performance, what baseline and load-test data should we capture?",
+    "安全审计日志里涉及个人信息时，怎么在不把生产数据明文复制到测试环境的前提下做脱敏和加密？",
+    "安全审计日志优化完准备上线，优化前后对比、容量结论和遗留风险要怎么记录，审批留痕走哪一步？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:04b9d69e8ab5d8b9b576f57a61e402e84731dd9c0df78700f2d03045a2b28c5c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:25.065Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": [
+        "api_error:chat completion 响应缺少文本 content"
+      ]
+    },
+    "warning": null
+  }
+}

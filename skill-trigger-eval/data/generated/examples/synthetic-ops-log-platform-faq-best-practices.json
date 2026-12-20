@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-ops-log-platform-faq-best-practices",
+  "bodyHash": "sha256:3f7f1a864a765cc59f3efba73d76acfb517e65b50e57b9e1321832804920ff01",
+  "examples": [
+    "日志检索经常查不到目标日志，常见报错和易错点有哪些？请给出反例和适用场景说明。",
+    "Can you draft a best-practice checklist for log platform SLOs, alert thresholds, monitoring metrics, and log search?",
+    "规划日志平台容量和副本时，备份恢复演练要注意什么？请给我可执行的检查项和限制条件。",
+    "值班交接遇到日志平台故障，升级路径和根因分析该按什么流程走？",
+    "帮我把日志平台最常见的报错按场景分类，整理成 FAQ，并标清适用和不适用场景。",
+    "日志平台常见问题的推荐做法里，哪些需要补上权限、安全和性能注意事项？",
+    "Draft log platform FAQ checklist with owner and update date.",
+    "帮我核对日志平台常见问题里的过期问答和链接，标注哪些该下线、哪些要更新维护人。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a59f5b968be194647147905f4a0f619712c24d1a32b76aa1d00626aa7137fc4e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:04:08.813Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-mobile-app-standard-process",
+  "bodyHash": "sha256:cf93f1545e58cfac3ad8c6459a93d2cb2b1b17e8b94262a85b4fb387f3d4fe9e",
+  "examples": [
+    "移动端 App 标准操作流程里，前置校验和权限确认具体该先查哪些项？",
+    "跑回归测试发现缺陷时，复现步骤和环境信息按什么顺序写才规范？",
+    "For the mobile app SOP, what's the fallback path when a submit times out or permission is denied?",
+    "冒烟测试通过后，测试报告里的质量度量主要看哪些断言和预期结果？",
+    "执行关键步骤时遇到数据不一致，是先在异常分支暂停还是直接升级给负责人？",
+    "移动端 App 每次操作留痕归档到工单时，关键编号、时间和操作人怎么记？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:55c481a64b23ca9d8bf18c0fce0ef42c1211af0a7401d8352abb08f3928be7fc",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:04.910Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

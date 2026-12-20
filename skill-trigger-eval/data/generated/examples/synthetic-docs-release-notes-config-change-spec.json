@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-docs-release-notes-config-change-spec",
+  "bodyHash": "sha256:bd7bbe98c86a19c04b6f9430e411c3317656fcab279d170056a1370eca713a7c",
+  "examples": [
+    "发布生产配置前，帮我先把当前配置基线导出快照，并记下字段含义和依赖方，免得旧值没留档。",
+    "这次改的是共享开关，先帮我确认有哪些下游依赖方，再到测试环境把正常路径和异常分支都验一遍。",
+    "我要提配置变更评审，帮我把差异对比、影响范围、回退步骤和生效时间整理成一页附上去。",
+    "在变更窗口里想小步灰度生效，保存完先看哪些关键业务流要核对，再决定是否全量推送。",
+    "变更完成后，麻烦帮我更新配置台账，并把旧配置快照和回退步骤归档好。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3abb1890e9422ac84ba00d3988a520e4aa92293992ea386901f01292aafc7fc8",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:31:22.552Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:126"
+      ]
+    },
+    "warning": null
+  }
+}

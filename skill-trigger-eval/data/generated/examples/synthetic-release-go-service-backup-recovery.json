@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-release-go-service-backup-recovery",
+  "bodyHash": "sha256:f850470c3e693c5fd71bb9b9845cfc1c6c026294aeb21628a77901c90dc2fcb0",
+  "examples": [
+    "帮我梳理下 Go 微服务的数据备份范围、保留周期和 RPO/RTO 目标，还要确认备份存储位置和加密访问权限。",
+    "给 Go 微服务的全量/增量备份任务配上成功告警，并定期校验备份文件的完整性。",
+    "备份策略变更后，帮我更新 Go 微服务的恢复预案并通知相关方，把演练结果和问题项归档跟踪。",
+    "恢复操作前先确认目标环境和覆盖范围，避免拿旧备份把生产的新数据覆盖掉。",
+    "发布窗口外要动生产环境的话，得先走完变更审批，并在 Go 微服务发布前确认好回滚点。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:be36e5cc65c17fdf877c4c2a6a2e2d0315d4ccff4f6b3a70bf38649ed7c00f72",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:18.387Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:124"
+      ]
+    },
+    "warning": null
+  }
+}

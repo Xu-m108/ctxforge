@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-user-research-report-troubleshooting-guide",
+  "bodyHash": "sha256:4278ba2d6a77c4c35ec5f5854690bcf6110fe17db21e578c2a09c55136d0bd8f",
+  "examples": [
+    "用户调研报告这边突然报错，我先要收集哪些故障现象、错误码、发生时间和影响范围？",
+    "最近刚改过配置，排查时怎么对比监控指标、日志和链路，把症状对应到可能原因？",
+    "生产上想先重启服务，但现场日志还没留，按现有流程应该先做什么再动？",
+    "如果定位到根因需要降级或回滚，时间线和双人复核记录要怎么记？",
+    "核心指标恢复了还要观察多久，最后的故障排查记录和 RCA 要包含哪些改进项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:46fe6fed9a4a784527728cf296be773c6a9dc3b4cbe477956f038a25258ae99a",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:18.522Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:136"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "skillId": "synthetic-compliance-prod-database-standard-process",
+  "bodyHash": "sha256:e7e2308aee5056ca2d58b8c8ece9be0ea6dc08512a5558a54df16e7bb88067b9",
+  "examples": [
+    "请按最小权限和职责分离的要求，帮我整理生产数据库操作的审批留痕检查项。",
+    "Can you outline the pre-checks and escalation path for a production database SOP when a permission error occurs?",
+    "生产数据库操作遇到重复提交或数据不一致时，兜底步骤和升级给谁该怎么定？",
+    "把生产数据复制到测试环境前，脱敏审批和审计日志要留哪些记录？",
+    "生产数据库SOP执行前，我要先确认哪些数据范围、系统边界和责任人？",
+    "生产数据库遇到权限不足或数据不一致时，异常分支的兜底步骤和升级路径怎么走？",
+    "生产数据库操作完成后，输出结果怎么和预期核对，还要通知相关方并归档到工单吗？",
+    "Production database SOP: what pre-checks and approval trail should I confirm?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c81e75c903f4099063b8976b439a789299fd9bba49e2595f2520e0355ec163b1",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:52.717Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

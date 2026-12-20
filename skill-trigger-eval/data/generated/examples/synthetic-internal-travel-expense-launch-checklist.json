@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-internal-travel-expense-launch-checklist",
+  "bodyHash": "sha256:3e916d9d91683628a8b4f752f3feefa5a1c473e4434c8a59c5f4798cdf583691",
+  "examples": [
+    "差旅报销上线前要核对哪些内容，比如版本和配置差异、依赖、容量、权限、监控告警以及回滚点？",
+    "差旅报销上线检查项逐项核对时，怎么标注负责人和结论，未通过项怎么建整改跟踪？",
+    "差旅报销发布前在预发或灰度环境做冒烟验证，要确认哪些核心指标、日志和告警？",
+    "差旅报销上线时如果有检查项没通过，临时豁免需要什么审批记录？",
+    "What items belong on the travel reimbursement go-live checklist, and how do I handle failed checks before release?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3c581b1a63dd10909a782bccb8e0f9e4af79444d4424760c03d262d6a578aa21",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.456Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

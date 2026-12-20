@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-bi-report-review-acceptance-spec",
+  "bodyHash": "sha256:9fbf69b7e8966933feb37452be59501aa2515e859e76f93a0c57edbe013367d1",
+  "examples": [
+    "帮我把这次 BI 报表评审的检查项和待办整理成表，标清负责人和截止时间。",
+    "Can you draft the BI report review checklist and test evidence list?",
+    "指标口径改了，帮我核对指标字典要同步更新哪些字段，以及怎么通知下游。",
+    "评审会前帮我过一遍材料，重点看数据质量校验和任务调度重跑的风险说明。",
+    "这些待整改项还没关闭，帮我确认能不能进入下一阶段，签字确认还缺哪些。",
+    "归档评审记录时，数据血缘、冷热分层和权限分级这块要附哪些证据？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a5ddc8a8859caec30b65d3e12b2707f3ae9c38fec11991ed1281890e6d13da5f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:37.415Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-user-profile-tag-monitoring-alert-standard",
+  "bodyHash": "sha256:5ec7abb06e358775c46c83a262cbfb88561f6f3e71aa22b6c497b77082cc83d1",
+  "examples": [
+    "用户画像标签监控告警要观测的成功率、延迟、饱和度和业务量，核心指标和日志字段该怎么梳理？",
+    "配置用户画像标签告警时，阈值、持续时间、分级和抑制规则怎么设才能避免噪声？",
+    "用户画像标签告警的接收人、值班群、升级路径和排查手册链接还没补齐，上线前怎么处理？",
+    "How do I use simulated triggers to verify user profile tag alerts are reachable, readable, and actionable before launch?",
+    "用户画像标签告警上线后，怎么定期 review 误报/漏报并调整阈值和抑制规则？",
+    "用户画像标签的指标口径变更后，指标字典和下游通知怎么同步，避免同名指标计算方式不一致？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3b62a7de69f1130126c1d2022797515f516e7615b8b1fc1619af52c08d02e009",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:42.628Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

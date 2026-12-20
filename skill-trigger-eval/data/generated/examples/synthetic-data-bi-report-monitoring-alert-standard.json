@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-bi-report-monitoring-alert-standard",
+  "bodyHash": "sha256:9af8f0ca65350c332542a440d03c9a8167f75cd0380329dd81e4675567a437eb",
+  "examples": [
+    "BI 报表的告警阈值怎么定？我想基于基线设置持续时间、分级和抑制规则，减少噪声。",
+    "数据平台上的 BI 报表告警要上线，接收人、值班群、升级路径和排查手册链接都没配全，怎么检查？",
+    "Please set BI report metric collection and dashboards.",
+    "口径变更后同名指标有两种算法，怎么更新指标字典并通知下游避免继续出错？",
+    "BI report 告警配好后，怎么用模拟触发验证可达、可读、可处理，并复盘误报漏报？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ec2d1b7dd39c5d11ecd0cf2938d8683b50586f4468c5348f3de3ada4d46b4d33",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:41.191Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

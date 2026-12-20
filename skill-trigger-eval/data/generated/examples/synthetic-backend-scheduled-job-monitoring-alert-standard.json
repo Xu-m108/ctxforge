@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-backend-scheduled-job-monitoring-alert-standard",
+  "bodyHash": "sha256:a81cccae44490ba354253a7a977835c64de09b26e2a85ed3a96020da8198c304",
+  "examples": [
+    "帮我把定时任务的成功率、延迟、饱和度和业务量指标梳理出来，并确定要采集的日志字段。",
+    "给定时任务告警配置指标采集、看板、阈值、持续时间和分级，再加抑制规则避免噪声。",
+    "定时任务告警要绑定接收人、值班群和升级路径，并补充告警说明和排查手册链接。",
+    "模拟触发一次定时任务告警，验证告警可达、可读、可处理，再复盘误报漏报并调整规则。",
+    "有些定时任务告警没配接收人、说明或排查入口，这种是不是不能直接上线？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:9a5e300e1bfbc6d399b4d1f1df95bf26e845de45bbdd59a53aeb8bd769539ab9",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:25:34.966Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:156"
+      ]
+    },
+    "warning": null
+  }
+}

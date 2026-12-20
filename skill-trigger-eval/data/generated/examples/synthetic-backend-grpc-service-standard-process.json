@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-grpc-service-standard-process",
+  "bodyHash": "sha256:d09b3058e0fd018ab9b8ff60098a83395cf4cc90da0da8481053fef31632df28",
+  "examples": [
+    "我们要上线新的 gRPC 服务，按标准操作流程得先确认哪些接口契约、调用方、数据模型和容量预期？",
+    "gRPC 服务加新字段时，怎么确认 REST/gRPC 接口契约还向后兼容、错误码不用改？",
+    "gRPC 服务调用碰到超时、重复提交或权限不足，标准操作流程里的兜底步骤和升级负责人怎么走？",
+    "For gRPC service SOP, what pre-validation and permission checks should I do before key steps?",
+    "gRPC 服务要做破坏性变更时，版本升级和迁移计划按什么步骤走才稳妥？",
+    "gRPC 服务操作完成后，怎么核对输出结果，并把关键编号、时间和操作人归档到工单？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:cba224ecacbda5903dd9c82a9ef2091deb7a5d2bb0ff8be402474ec3279af447",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:02.492Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

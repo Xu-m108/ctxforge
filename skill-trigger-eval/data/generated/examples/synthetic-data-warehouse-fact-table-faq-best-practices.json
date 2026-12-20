@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-warehouse-fact-table-faq-best-practices",
+  "bodyHash": "sha256:a0b438321ca90dc6d74967fae3cb9d8c5aee948cf70548a85de40d8504a4211a",
+  "examples": [
+    "帮我收集数仓事实表使用中最常被问到的报错和踩坑做法，按场景分类整理，并给每个问题补上原因、推荐做法和检查步骤。",
+    "我想整理一份数仓事实表最佳实践清单，要覆盖权限分级和性能注意事项，并链接到数据质量校验清单和排障手册，怎么组织？",
+    "帮我把现有数仓事实表FAQ里过期或链接失效的条目筛出来，标注更新时间与维护人并按流程下线淘汰。",
+    "整理数仓事实表常见问题时，怎么标清适用与不适用场景，并给出限制条件和替代方案，避免把特定经验当通用规则？",
+    "How to sort 数仓事实表 FAQ by scenario with causes and checks?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:46a6cf6dd7457f83f8a7d482344d7170de90da991cb03737f2910199890b27a7",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:26.174Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "copied_from_body"
+      ]
+    },
+    "warning": null
+  }
+}

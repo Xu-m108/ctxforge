@@ -1,0 +1,37 @@
+{
+  "skillId": "synthetic-backend-rest-api-config-change-spec",
+  "categoryName": "后端与架构",
+  "split": "test",
+  "bodyHash": "sha256:9ad70f93e8145f9c9d39caedaae57f49914d6a013eb12d79e74b103ccc6d0924",
+  "slotBType": "specific",
+  "slotBLang": "zh",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "接口上线前补测试，得把超时和依赖失败这些情况都覆盖到吧？",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "specific",
+      "lang": "zh",
+      "text": "REST API 新增字段怎么保持向后兼容，破坏性变更要走什么版本升级流程？",
+      "spec": {
+        "type": "specific",
+        "lang": "zh",
+        "instruction": "B：一条更具体的中文请求，必须包含正文里的某个具体对象、系统名、术语、版本号或边界细节（specific，中文，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:47.933Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

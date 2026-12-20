@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-data-data-service-api-monitoring-alert-standard",
+  "bodyHash": "sha256:af4a9aae7c986c672aeb8a11335d7e1dd0a9ba1d0ded2f8c8dfcde7124abbb31",
+  "examples": [
+    "给数据服务 API 配置监控时，成功率、延迟、饱和度和业务量这四个核心指标该怎么梳理？",
+    "数据服务 API 的告警阈值和持续时间怎么设，才能避免误报噪声？",
+    "告警接收人、值班群和升级路径怎么绑定，排查手册链接放在哪里合适？",
+    "How to test data service API alert reachability pre-launch?",
+    "告警上线后怎么定期复盘误报漏报，并调整数据服务 API 的抑制规则？",
+    "指标口径变更时，数据服务 API 的指标字典和下游通知该怎么同步？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:84ac99c7cab48fd7b7cd54fdff5e987517709b19553dca4114b8cbdcb957487e",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:00.051Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-compliance-prod-database-access-request",
+  "bodyHash": "sha256:95bf03238994716a4681192755179080227a8a71b02780f13f99b87c2432cfe8",
+  "examples": [
+    "我要申请生产数据库的只读权限，在权限平台或工单系统里该填哪些系统/对象名称、权限级别、审批人和业务理由？",
+    "临时生产数据库权限快到期了，怎么在 ticket 里做续期评估，不需要时怎么回收并归档？",
+    "权限回收后，怎么确认相关令牌、密钥和访问入口已经同步失效？",
+    "把生产数据复制到测试环境前，脱敏和审批要走什么流程？个人设备上能用吗？",
+    "How to request production DB access via ticket with least privilege and expiry?",
+    "准备引入第三方供应商访问生产数据库，怎么做供应商评估并满足个人信息保护和等保测评要求？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c623d429eb13431b8d1f4ff9eef16d02db0f2a3a3f768d3998deef302fca42d0",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:52.128Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

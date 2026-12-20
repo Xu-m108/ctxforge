@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-backend-api-faq-best-practices",
+  "bodyHash": "sha256:cbbff9934209302c1cc533e4e89c0df66c3fbba2269b99e53b97f667fd27ef98",
+  "examples": [
+    "帮我整理一份后端接口常见问题的FAQ，按场景分类，每个问题附上原因、推荐做法和检查步骤。",
+    "我们准备做冒烟测试和回归测试，帮我列一下测试点和用例优先级，并写清楚断言与预期结果。",
+    "提交缺陷时除了复现步骤还要写什么？环境、前置条件、实际结果和预期结果怎么填才符合缺陷分级规范？",
+    "Draft a backend API FAQ with security and performance notes.",
+    "把后端接口常见问题按适用场景和不适用场景分开，补上易错点、反例和替代方案。",
+    "更新FAQ时怎么标注维护人和更新时间？过期问答和失效链接怎么处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:7ddaf4f2fa9759fc5bb20acf9f04772832c285d0ff8884aad5e11fe93d706791",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:23.727Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

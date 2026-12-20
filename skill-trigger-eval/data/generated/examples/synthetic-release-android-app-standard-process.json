@@ -1,0 +1,31 @@
+{
+  "skillId": "synthetic-release-android-app-standard-process",
+  "bodyHash": "sha256:eda0ff08b158f5b6e686e498912994fdd19fd460f73b9b2ea7e3bfc62d351a46",
+  "examples": [
+    "Android 应用发布前怎么确认目标版本号、负责人和代码/配置评审结论都齐了？",
+    "Android 应用走 stable 发布通道时，制品库里的制品签名和预发布标签要怎么核对？",
+    "发布窗口外要动生产环境，变更单和回滚点得提前怎么准备才不算跳步骤？",
+    "Please check gray batch ticket archive in Android app SOP.",
+    "这次 Android 应用要走 stable 发布通道，变更单和发布窗口还没确认，前置校验该查哪些？",
+    "Android app canary rollout: how to confirm rollback point and artifact signature per SOP?",
+    "灰度批次发布到一半超时了，按异常分支的兜底步骤我该先暂停还是升级给负责人？",
+    "请把这次 Android 应用发布的操作记录归档到工单，并记下关键编号、时间和操作人。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c1e84d465543d51c915f54b940232ce00b512aec5efd3fba560c5ec99afbcf7b",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:18.606Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name",
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

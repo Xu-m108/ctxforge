@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-static-site-review-acceptance-spec",
+  "bodyHash": "sha256:1db30eb866af55b9de4d517d9ffa70157c2e504e1d18e99b6e05dfb5f670f882",
+  "examples": [
+    "前端静态站点发布前，评审材料里除了目标、范围和方案，还要准备哪些检查项和测试证据？",
+    "评审时逐项核对验收标准后，结论和待办要怎么记录，负责人和截止时间写在哪？",
+    "How do stable/canary channels and artifact signing work?",
+    "变更单和发布窗口怎么配合灰度批次？回滚点还没确认能不能直接发生产？",
+    "待整改项复核通过后，验收单上的签字确认和评审记录归档应该由谁来做？",
+    "上线后复盘实际效果，遗留项要补进哪份记录，回滚预案参考内部知识库的哪个模板？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:598f18f8728fbe961b3fd7452613fe6e4afb2d2fdfb937a0e466b881bc1e765d",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:23.811Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

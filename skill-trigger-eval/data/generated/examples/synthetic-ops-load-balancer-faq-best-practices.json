@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-ops-load-balancer-faq-best-practices",
+  "bodyHash": "sha256:3fd0e419c0f63d8f03089b1066b688b52c16bd67d6d8c4a73d828f31c30d7a0b",
+  "examples": [
+    "把负载均衡器使用中最常被问到的问题、报错和容易踩坑的做法收集起来，按场景分类整理。",
+    "给负载均衡器最佳实践清单补上权限、安全和性能注意事项，并链接到相关标准流程或排障手册。",
+    "根据反馈和版本变化更新负载均衡器常见问答，标注更新时间和维护人，把过期条目下线。",
+    "别把特定场景的负载均衡器经验当成通用规则，帮我补充限制条件和替代方案。",
+    "生产环境改负载均衡器前，需要确认哪些权限和影响范围，破坏性操作又要准备什么备份与回滚方案？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ea18a4b58ea8a1bee32d612a83bcf6c74ecc444564d255c3759ae1aa9312afc8",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:25:34.985Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:149"
+      ]
+    },
+    "warning": null
+  }
+}

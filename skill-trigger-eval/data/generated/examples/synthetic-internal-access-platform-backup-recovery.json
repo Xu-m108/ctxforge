@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-access-platform-backup-recovery",
+  "bodyHash": "sha256:50c45386318304749d6691c51626c975d2bd204ec6e54c9105f54705077968ab",
+  "examples": [
+    "我要给权限申请平台制定数据备份策略，怎么确定数据范围、保留周期、RPO/RTO和备份存储位置？",
+    "权限申请平台的全量和增量备份任务要怎么配置成功告警，并定期校验备份文件完整性？",
+    "权限申请平台的恢复演练要在隔离环境怎么走，需要记录恢复耗时和数据一致性校验结果吗？",
+    "恢复权限申请平台的备份前要确认哪些目标环境和覆盖范围，避免旧备份覆盖生产新数据？",
+    "权限申请平台的备份策略改了之后，预案更新、通知相关方和问题项归档要怎么做？",
+    "How often should we test backup integrity and run restore drills for the permission request platform?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:dbc6861d7696646e97b38e3c734d8019f9676ad9bf0bccdf1da513f2fe762810",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.454Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

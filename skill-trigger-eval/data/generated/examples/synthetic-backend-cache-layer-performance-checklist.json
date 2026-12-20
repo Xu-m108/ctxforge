@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-backend-cache-layer-performance-checklist",
+  "bodyHash": "sha256:2eec17f15a799b429b203ef2fbe590d92b39e1b92f1111286de6d489b8b26177",
+  "examples": [
+    "缓存层优化前，帮我按检查项梳理延迟、吞吐和 P95/P99 的基线采集，压测环境也要准备好。",
+    "慢查询和火焰图结果有了，帮我把缓存层优化项按收益/成本排序，并标出哪些要先回归压测。",
+    "缓存命中率偏低，结合链路追踪和容量评估，给我列一下缓存层排查顺序和要注意的问题。",
+    "优化后 throughput 上来了但 error rate 有波动，帮我检查事务一致性、幂等、限流降级有没有回归风险。",
+    "Draft a cache-layer checklist for P95 latency and load test.",
+    "缓存层接口新增字段时，帮我确认接口契约的 backward compatibility，以及破坏性变更的版本升级和迁移计划。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:b14866e8597053cbf5fbee49f1ce13f7ed52fee611423bb31f7d0b4074ed7e69",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:18.922Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

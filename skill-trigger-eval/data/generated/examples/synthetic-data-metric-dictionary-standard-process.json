@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-data-metric-dictionary-standard-process",
+  "bodyHash": "sha256:5856a311f78bd2ae6850afe2cbc4579df5dbb6e51a31d89e6bcd4cdc888a1015",
+  "examples": [
+    "我要在数据平台更新指标口径字典里“活跃用户数”的计算方式，同步通知下游并留变更记录，按什么步骤走？",
+    "How should I handle duplicate submission when updating the metric definition dictionary on the data platform?",
+    "指标口径字典里事实表和维度表的数据血缘要核对，前置校验和权限确认怎么走？",
+    "任务调度重跑后数据质量校验不通过，指标口径字典口径和输出不一致，该走什么异常分支和升级路径？",
+    "数据生命周期冷热分层和权限分级在指标口径字典流程里要检查哪些项？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:41f34d9824300d3cede3f3d4f8472d80ba671b7f99b26c8223e7f98737c0ff20",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:00:47.537Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "contains_skill_name"
+      ]
+    },
+    "warning": null
+  }
+}

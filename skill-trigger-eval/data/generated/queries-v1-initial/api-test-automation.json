@@ -1,0 +1,37 @@
+{
+  "skillId": "api-test-automation",
+  "categoryName": "测试与质量",
+  "split": "test",
+  "bodyHash": "sha256:34029f8b50edf08e5f565c7f8981661c463bb05b0206e0e8df23be216e17bbb5",
+  "slotBType": "cross-lingual",
+  "slotBLang": "mixed",
+  "queries": [
+    {
+      "slot": "A",
+      "type": "paraphrase",
+      "lang": "zh",
+      "text": "帮我把接口测试用例按正常、边界和异常情况整理一下，并标好预期结果。",
+      "spec": {
+        "lang": "zh"
+      }
+    },
+    {
+      "slot": "B",
+      "type": "cross-lingual",
+      "lang": "mixed",
+      "text": "帮我跑一下 smoke test 和 regression，再把接口自动化测试的 report 输出出来，可以吗？",
+      "spec": {
+        "type": "cross-lingual",
+        "lang": "mixed",
+        "instruction": "B：一条中英混合的自然请求：中文句子里自然夹入英文术语/系统名/命令，或英文句子里夹中文名词（cross-lingual，中英混合，10–50 字）。"
+      }
+    }
+  ],
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:47:41.694Z",
+    "attempts": 1,
+    "rejectedSample": [],
+    "complete": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "skillId": "synthetic-release-api-gateway-config-standard-process",
+  "bodyHash": "sha256:800f536920b3aee302fab8a2485d79bd9bed4945b9e190d506e65c14dc7d3775",
+  "examples": [
+    "API 网关配置要发新版本，版本号用 major.minor.patch 还是加预发布标签，负责人和评审结论怎么确认？",
+    "执行 API 网关配置时遇到超时、重复提交或权限不足这些异常分支，该按什么兜底步骤升级给负责人？",
+    "发布窗口外要改生产环境的 API 网关配置，变更审批和回滚点得提前怎么准备？",
+    "灰度批次跑完后，核对 API 网关配置的输出结果并归档到工单时，关键编号、时间和操作人怎么记录？",
+    "帮我按标准操作流程梳理下这次 API 网关配置的输入、输出和参与角色，要记录哪些对象编号？",
+    "API 网关配置发布前的前置校验具体查哪些？权限确认和代码评审结论怎么才算通过？",
+    "灰度批次里碰到超时和重复提交，按兜底步骤怎么处理，什么情况该暂停并升级给负责人？",
+    "这次 API 网关配置的语义化版本号和预发布标签怎么定，制品库里制品签名确认了吗？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:f49360d3b64cb2b0331550d8af89332caab63062164ba0c117ede89803ceef52",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:33.581Z",
+    "attempts": 2,
+    "qc": {
+      "accepted": 8,
+      "rejectedSample": [
+        "contains_skill_name",
+        "length:126",
+        "length:122"
+      ]
+    },
+    "warning": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-npm-package-review-acceptance-spec",
+  "bodyHash": "sha256:85c2519331cfc127db93860793ee1172144ae81a16d2f7e920cc78a51f3d63b7",
+  "examples": [
+    "准备 npm 组件包评审材料时，语义化版本号、检查项、测试证据和风险说明怎么列？",
+    "评审会上逐项核对 npm 组件包检查项后，结论、待办、负责人和截止时间怎么记录？",
+    "npm 组件包要从 stable 通道切到 canary，制品签名和回滚点需要提前确认哪些？",
+    "What should npm acceptance record include before sign-off?",
+    "评审没通过或关键待办未关闭时，npm 组件包能不能先进入下一个发布阶段？",
+    "发布窗口外要发布涉及生产环境的 npm 组件包，变更单审批和回滚点该怎么提前处理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:a8c66593099e99e21442ca4fa9b00067bfd1fccd70649dfd3d05c537d4daf265",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:07.082Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

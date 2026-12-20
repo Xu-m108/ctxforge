@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-docs-newcomer-guide-access-request",
+  "bodyHash": "sha256:b726cfb883001029365de8c49ac008ca7e9f537cc73dd0b31c46f1dba350f288",
+  "examples": [
+    "新人要申请权限，我该先确认申请人、使用人、权限范围、用途和有效期里的哪些信息？",
+    "在权限平台提交申请时，系统名称、权限级别、审批人和业务理由要怎么填才完整？",
+    "临时权限快到到期时间了，是直接续期还是先评估？不需要了要怎么回收并归档？",
+    "同事想借我的账号查个数据，或者让我帮忙绕过审批开高权限，这样合规吗？",
+    "权限回收之后，除了账号，还要检查哪些令牌、密钥和访问入口是否失效？",
+    "Once my access request is approved, how do I set up the account securely, verify it works, and record the ticket number?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:3d1373b6d24599694714ac613560329bebd394763c25bc5d90ebaffc91567bc9",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:32:51.152Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

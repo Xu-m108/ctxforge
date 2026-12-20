@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-product-prd-monitoring-alert-standard",
+  "bodyHash": "sha256:27ed93551f162363863b081e4b24044287899f0e50cc6bb0384c2cf669ffe705",
+  "examples": [
+    "给 PRD 上线配监控，成功率、延迟、饱和度和业务量这些核心指标和日志字段怎么落到看板上？",
+    "告警阈值和持续时间怎么定才不会被噪声淹没，分级和抑制规则要怎么写？",
+    "这条告警还没绑接收人和值班群，升级路径也空着，能直接上线吗？",
+    "我想模拟触发一次 PRD 告警，验证它可达、可读、可处理，具体要检查哪些点？",
+    "How do I set alert thresholds and duration for PRD success rate and latency without causing noise?",
+    "误报和漏报复盘之后，告警规则和排查手册链接一般怎么调整？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:142c15f164b6edc2a0db593ff685fce5409ce55b49423f0a06d9239c58416a75",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:10.469Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

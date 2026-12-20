@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-release-helm-chart-troubleshooting-guide",
+  "bodyHash": "sha256:885a227f7b29ca15d73fe2abfdc2ff1d0cd72e7bffb46ff987bab973dee96a62",
+  "examples": [
+    "生产环境Helm Chart报错后，怎么按故障排查手册收集现象、报错时间和影响范围，再结合日志监控找根因？",
+    "发布窗口外要紧急变更Helm Chart，变更审批、双人复核和回滚点确认该怎么走？",
+    "Helm Chart走canary发布通道出现异常，怎么按灰度批次做隔离或降级，并记录回滚时间线？",
+    "排查Helm Chart故障时，为什么不能先重启或清理现场？怎么确认最近变更和受影响系统？",
+    "Need an RCA for a Helm Chart incident: how should I check logs, metrics, config diffs and validate a minimal fix?",
+    "发布与部署完成后的Helm Chart故障复盘，时间线、根因和后续改进项应该怎么整理？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:06772d668f7e68ac6481a0e19256666aeb57b3b0528a2679f1c336646e471ed3",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:59:27.227Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

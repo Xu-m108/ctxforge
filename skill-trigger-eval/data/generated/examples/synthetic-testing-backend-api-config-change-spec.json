@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-backend-api-config-change-spec",
+  "bodyHash": "sha256:596a0c3e2a8b39319270a79d37fb734e66bf1397c0caf53be8a05e696bb572f2",
+  "examples": [
+    "改后端接口配置前，怎么梳理当前配置基线、字段含义和依赖方，并说明本次变更原因？",
+    "提交配置变更评审时，差异对比、影响范围、回退步骤和生效时间这些材料怎么准备？",
+    "在测试或预发环境改完配置，正常路径、异常分支、权限边界、兼容性，还有冒烟和回归测试怎么验证？",
+    "How to back up old backend API config and export a snapshot?",
+    "配置在变更窗口灰度生效后，怎么核对关键业务流、更新配置台账，异常时按回退步骤恢复？",
+    "缺陷描述里环境、前置条件、复现步骤、实际结果与预期结果怎么写？缺陷分级又怎么定？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:42f06b9358e8fcf7c98a4c1f51470aa9ecd5fd878598fc5d901df9583015943f",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:01:20.398Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

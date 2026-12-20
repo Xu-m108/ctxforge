@@ -1,0 +1,24 @@
+{
+  "skillId": "production-rollback",
+  "bodyHash": "sha256:9bd1732f5f7281dc3842fa06cde9f4b6601b91fdf7395edd30bb66d160d98d88",
+  "examples": [
+    "生产环境要回滚到上一个稳定版本，动手前得确认哪些检查项和权限？",
+    "回滚过程中关键指标异常了，我应该先停手还是继续观察？",
+    "回滚完成后告警已经恢复，能马上关事件吗？还要看什么？",
+    "Can you walk me through the rollback steps and what to verify after restoring the previous version?",
+    "回滚操作需要双人复核吗？时间线和命令输出要怎么留痕？",
+    "回滚后要通知哪些人，并且至少观察多久才能做值班交接和复盘？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:e46fdfdbfbbce1a6d367a56ea8b75b4074a6b611be302f0f63b2a8672bed8c43",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T10:39:31.271Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

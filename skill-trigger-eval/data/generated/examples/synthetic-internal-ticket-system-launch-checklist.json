@@ -1,0 +1,25 @@
+{
+  "skillId": "synthetic-internal-ticket-system-launch-checklist",
+  "bodyHash": "sha256:75dfb1b6dd3654cf02d7746552f04614dbcf39a7015ff57651b0ae1922991617",
+  "examples": [
+    "工单系统这次上线前，帮我把版本差异、依赖、容量、权限、监控告警和回滚点列成检查清单。",
+    "上线检查里有未通过项，怎么建整改跟踪并标注负责人和结论？",
+    "发布前要在预发环境做冒烟验证，核心指标、日志和告警分别看哪些点？",
+    "这次上线有个检查项想临时豁免，需要走什么审批记录？",
+    "上线后异常要按回滚点恢复，检查清单怎么留存当变更证据？",
+    "What should be on the pre-launch checklist for the ticket system, including rollback points?"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:46d9e6868d45489d2a29076daefce5c2660640846e2871a6dcda48ae4ec13431",
+  "meta": {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "transport": "subagent",
+    "generatedAt": "2026-12-20T11:53:36.451Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

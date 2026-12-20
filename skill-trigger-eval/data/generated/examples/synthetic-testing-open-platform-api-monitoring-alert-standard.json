@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-testing-open-platform-api-monitoring-alert-standard",
+  "bodyHash": "sha256:0febbc49766d44ea0abcd86f6881420f44caa8c11f9b55ef8b2ee9fea504bf48",
+  "examples": [
+    "我想给开放平台 API 配监控告警，成功率、延迟、饱和度和业务量这些核心指标该怎么定阈值和持续时间？",
+    "开放平台 API 的告警规则里，抑制规则、分级和升级路径怎么配置，才能减少噪声？",
+    "帮我把开放平台 API 的指标接到看板，并给告警补上说明和排查手册链接。",
+    "告警上线前怎么模拟触发，验证接收人、值班群和告警可达、可读、可处理？",
+    "Review open platform API false positives and missed alerts?",
+    "开放平台 API 的冒烟测试和回归测试里，缺陷描述要包含环境、前置条件、复现步骤、实际结果和预期结果，帮我检查下。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:c4a469c04cb0d5503e24a59d93995ed662ac72909d883e5d1b73f717721bd5cb",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:02:08.778Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}

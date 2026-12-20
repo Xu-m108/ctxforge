@@ -1,0 +1,26 @@
+{
+  "skillId": "synthetic-product-user-research-report-config-change-spec",
+  "bodyHash": "sha256:c8c11c4fe0c435597510179ddd2f032bd736e33ecb8d7d14e95363694a915847",
+  "examples": [
+    "改用户调研报告的生产配置前，当前基线、字段含义和依赖方要记到什么粒度，旧配置怎么备份？",
+    "这个开关会影响下游，测试环境里除了正常路径还要验证哪些异常分支和权限边界？",
+    "配置变更评审要附差异对比、影响范围、回退步骤和生效时间，帮我列个提交清单。",
+    "变更窗口里想小步保存再观察，出现异常时按什么顺序回退才不会影响共享配置？",
+    "配置生效后要核对哪些关键业务流，配置台账里又该补哪些字段？"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:ef03202b5c121382ec50e01505ef6ec5dcdb925f891f272c8749da06ad513a32",
+  "meta": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "transport": "cli",
+    "generatedAt": "2026-12-20T11:33:18.522Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 5,
+      "rejectedSample": [
+        "length:143"
+      ]
+    },
+    "warning": null
+  }
+}

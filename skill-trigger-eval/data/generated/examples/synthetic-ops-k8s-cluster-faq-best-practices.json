@@ -1,0 +1,24 @@
+{
+  "skillId": "synthetic-ops-k8s-cluster-faq-best-practices",
+  "bodyHash": "sha256:439f20a55e3e288d145af48af4cca95b14e4b06419527d14e7fbe79b7eae5535",
+  "examples": [
+    "帮我整理一份 Kubernetes 集群常见问题的 FAQ，按场景写清原因、推荐做法和检查步骤。",
+    "Make a Kubernetes FAQ best-practice checklist with permission, security, and performance notes.",
+    "我们准备做 Kubernetes 集群备份恢复演练，帮我列一下变更窗口、值班交接和回滚检查项。",
+    "帮我把 Kubernetes 集群的 SLO 和告警阈值条目按最新版本校对，过期问答要标注或下线。",
+    "Kubernetes 集群扩容前怎么确认容量和副本限制，能给个反例和替代方案吗？",
+    "Need a root-cause analysis template for Kubernetes 集群故障，并链接到排障手册和升级路径。"
+  ],
+  "examplesSource": "ai",
+  "examplesHash": "sha256:76743eb624bb069a0b124d0814145c745b5caade0abca0a022a33cb78480049c",
+  "meta": {
+    "model": "deepseek-v4.1-flash-fast",
+    "generatedAt": "2026-12-20T11:03:53.144Z",
+    "attempts": 1,
+    "qc": {
+      "accepted": 6,
+      "rejectedSample": []
+    },
+    "warning": null
+  }
+}
