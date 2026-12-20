@@ -405,3 +405,14 @@ OpenCode V2 插件可以用 `session.hook("context", ...)` 在请求发出前过
 - MCP 探测需要本机可启动对应 server 或可访问 URL，默认 `audit` 不主动探测；探测到的不是 OpenCode 实际注入的全部工具包装开销
 - 瘦身计划目前只自动修改 `SKILL.md` frontmatter（`autoinvoke:false`）；指令文件拆分、冲突清理、MCP 禁用仍需人工确认处理
 - 使用记录默认关闭，需要 `--record` 显式开启，写入项目目录 `.ctxforge/usage.json`
+
+## Skill trigger evaluation
+
+`skill-trigger-eval/` 是独立评估项目，用来验证“模型按需调用检索工具，而不是启动时加载全部技能”的方案：
+
+- 只使用 AI 从技能正文生成的 examples 做向量召回；
+- 固定返回 top-5 候选摘要，由模型看标题/描述选择；
+- 选中后才加载该技能正文；
+- 包含触发准确率评测、examples-only 检索评测、约束审计和复现报告。
+
+详见 [`skill-trigger-eval/README.md`](skill-trigger-eval/README.md) 与 [`skill-trigger-eval/VECTOR_RETRIEVAL_REPORT.md`](skill-trigger-eval/VECTOR_RETRIEVAL_REPORT.md)。
