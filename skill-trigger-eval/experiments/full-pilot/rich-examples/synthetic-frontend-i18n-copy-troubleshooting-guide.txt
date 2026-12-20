@@ -1,0 +1,8 @@
+日本站的结算页文案全变成了 key，错误码是 i18n.missing.translation，昨晚发版之后才出现。影响范围大概三成用户，先看日志还是先回滚？
+英文环境下按钮文字溢出把布局挤坏了，只有 Safari 能复现，设计稿里那行是 14 个字。这算文案问题还是组件问题，怎么定位？
+线上有个语言包加载失败，值班联系人电话打不通。最近变更里只改了埋点参数，链路和配置差异要从哪里开始比对？
+排查时同事直接重启了服务，现场证据没了。涉及生产的高风险操作要怎么双人复核，时间线又该记哪些点？
+We shipped a new locale and the checkout button label is missing only for logged-in users on Android WebView. Monitoring shows no error spike, so how do I build the symptom-to-cause hypothesis list and verify each one?
+埋点参数里不小心带上了用户手机号，日志里也能搜到。这种敏感信息进了前端代码和埋点的情况，要先隔离还是先修？
+RCA 要写根因和后续改进项，但我们只确认到是配置差异，没验证到具体哪一项。核心指标恢复后观察一个监控周期要多久？
+键盘焦点在语言切换弹窗里跳不出去，对比度也不达标，a11y 验收标准没过。这和文案缺失是同一批变更引起的吗，先修哪个？

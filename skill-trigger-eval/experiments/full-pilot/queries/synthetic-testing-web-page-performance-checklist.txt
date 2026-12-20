@@ -1,0 +1,2 @@
+我们的 Web 前端页面首屏要 4 秒多，但没人知道优化前的基线到底是多少。想先补一轮压测数据，把 P95 延迟、资源占用和错误率记下来，再用火焰图定位瓶颈，按收益排优先级。
+We want to speed up the web frontend page, but there is no baseline and no load test evidence yet. Can you help capture P99 latency, throughput and cache hit rate before the change, rank the optimizations by cost and benefit, then rerun the regression load test afterwards?

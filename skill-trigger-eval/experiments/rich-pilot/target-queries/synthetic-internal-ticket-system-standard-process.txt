@@ -1,0 +1,2 @@
+上周有两张资产申请工单卡在待审批状态超过 SLA 时限，审批人休假没人接手，我想确认这种超时到底该走哪条升级路径，顺便把同一个人重复提交的那两张合并掉。
+We have 37 open tickets in the internal service desk and three of them were filed twice by the same requester; before I hand out temporary admin access I need the order of the pre-checks and who to escalate to when the approver rejects or the permission scope is wrong.

@@ -1,0 +1,8 @@
+我们那个订单 Go 微服务上周大促时告警一条没响，事后看图才发现只配了成功率，延迟和饱和度都没配。想把核心指标补齐：成功率、P99 延迟、饱和度和业务量，阈值按最近两周的基线来定。
+现在告警太吵，同一个下游超时会连着弹二十多条，值班同学直接把群静音了。想加抑制规则和分级，关键告警单独走升级路径，普通噪声不要半夜叫人。
+Our canary release of the payment service went out at 2am and nobody received the alert, because the rule had no 接收人 and no 排查手册链接. I want a gate that blocks any alert rule from going live until both are filled in.
+有个告警阈值是拍脑袋写的 500ms，持续 1 分钟就报，结果每天误报十几次。想基于基线重设阈值和持续时间，并且每月复盘一次误报率。
+We tag releases as major.minor.patch and push to the 制品库 with a signature, but the alert rules aren't versioned alongside. How should the monitoring config follow the release channel, stable versus canary, so that rolling back to the previous 回滚点 also reverts the thresholds?
+灰度批次只有一台机器的时候业务量太小，饱和度看着很正常，等全量了才炸。这种小流量下阈值该怎么设，要不要单独给 canary 通道一套规则？
+上次发布窗口外临时改了一个告警的持续时间，没走变更单，第二天漏报了一个真实故障。想确认涉及生产的规则变更需要谁审批、回滚点怎么留。
+The dashboard shows request rate and error ratio, but the log fields don't line up with the metric labels, so when latency spikes we can't pivot from the panel to the logs. Help me define which log fields the service must emit and how they map to the four core metrics.

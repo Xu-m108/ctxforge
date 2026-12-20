@@ -1,0 +1,12 @@
+给架构决策记录 ADR 定一份数据备份与恢复策略，先把备份范围和保留周期明确下来。
+ADR 的 RPO 定 15 分钟、RTO 定 2 小时，全量每天一次、增量每小时一次，这个配置怎么落地？
+恢复演练时发现备份文件损坏或完整性校验不通过，回滚步骤和备份告警该怎么补？
+谁能读取 ADR 的备份文件，加密密钥归谁管，保留 180 天到期后怎么审批销毁？
+We need a backup and restore plan for our architecture decision records with RPO 15 minutes and RTO 2 hours, including encryption and restore drills.
+ADR 的 backup 策略要写清楚 RPO/RTO、全量/增量频率和保留周期，帮我列出来。
+ADR 备份怎么做？
+出一份 ADR 备份恢复清单：备份任务与成功告警、完整性校验、隔离环境演练、演练结果归档，四块都要覆盖。
+ADR 恢复演练比预期慢很多，帮我按备份存储、网络链路、恢复脚本顺序排查原因。
+ADR 用每日全量备份还是全量加增量，存储成本和恢复耗时怎么取舍？
+ADR 备份策略这几版怎么演进的，从最初只做全量到现在加恢复演练，中间改过哪些？
+ADR 草稿还没评审通过、也没进目录索引，这种内容也要纳入备份和 RPO 统计吗？

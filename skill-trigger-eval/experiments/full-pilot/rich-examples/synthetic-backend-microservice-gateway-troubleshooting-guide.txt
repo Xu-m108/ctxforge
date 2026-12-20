@@ -1,0 +1,8 @@
+今天早上 9 点开始网关 502 比例涨到 8%，下单接口受影响，最近一次变更只发了网关的路由配置。先别急着重启，把错误码和链路追踪的调用链拉出来看看。
+上游调网关偶发超时，重试三次以后就出现重复扣款。怀疑是幂等问题，想先确认 gRPC 接口的错误码定义和版本兼容性。
+The gateway started returning 504s after we bumped the timeout to 3s, and only one of the two upstream services is affected. I need the recent config diff, the error rate by route, and whether circuit breaking actually kicked in.
+限流降级预案上个月演练过一次，但没人记录时间线。这次生产要动熔断阈值，得双人复核，每一步操作的时间和结果都留痕。
+缓存和消息队列那边也在报错，但不确定是不是同一个根因。排查之前先确认影响范围，是只有部分用户还是全量请求。
+我们对网关做了破坏性变更，删了一个字段，结果老版本客户端全挂了。以后这种改动是不是必须走版本升级和迁移计划？
+Before we touch production, who is the on-call contact for the gateway, and do I have read access to the logs and dashboards? I don't want to guess at symptoms without the metrics.
+故障恢复以后核心指标看着正常了，但我想再观察一个完整的监控周期，然后出一份 RCA，把根因、时间线和后续改进项都写进去。

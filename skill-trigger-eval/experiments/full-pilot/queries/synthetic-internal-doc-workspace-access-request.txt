@@ -1,0 +1,2 @@
+我要给外包同事申请文档协作空间的编辑权限，只用一个项目，期限两周。申请里得写清楚申请人、审批人和权限范围，走工单留号，到期后记得回收，还要确认共享链接和令牌一起失效。
+Someone shared a high-privilege account to reach the document collaboration space instead of filing a request. I need the proper flow: submit a ticket with requester, approver, scope and expiry, follow the least-privilege rule, and verify tokens and access links are revoked when the temporary permission ends.

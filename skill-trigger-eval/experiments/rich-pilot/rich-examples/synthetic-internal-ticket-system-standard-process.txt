@@ -1,0 +1,8 @@
+我们有 3 个新同事下周入职，需要给他们申请工单系统账号和审批权限。帮我按标准做法确认申请人和审批人，权限范围按最小权限写，并注明有效期到什么时候回收。
+昨天一张资产领用的工单被重复提交了两次，审批人已经批了其中一张，另一张还挂在待办里。这种重复提交的异常分支要先暂停还是直接驳回，该升级给哪个负责人，麻烦帮我理清楚并记录编号。
+我想申请一个临时数据库权限，业务用途是排查线上问题，期限 7 天。需要确认前置校验要交哪些申请材料，成本中心填哪个，以及到期后由谁负责回收账号权限。
+A requester opened a ticket for VPN access but the approver is on leave and it is about to breach SLA — what is the escalation path, and who should own it while the normal approver is unavailable?
+We need to move 12 assets from the old cost center to the new one. Please check the permission scope first and tell me which ticket type to use and which asset numbers must be logged.
+有人图省事直接用同事的账号提工单，被安全审计抓到了。这种情况算不算绕过审批流程，应该怎么处理，操作留痕里要补记哪些关键编号、时间和操作人。
+上周五提交的 5 张工单到今天还没人处理，状态一直卡在待审批。我想先确认是权限不足，还是审批流卡在某个负责人那里，再决定要不要升级。
+Before I run the key step on this ticket I want to verify the pre-checks: the applicant, approver, and upstream system are all confirmed, but the business object still has no asset number. Should I stop and wait?

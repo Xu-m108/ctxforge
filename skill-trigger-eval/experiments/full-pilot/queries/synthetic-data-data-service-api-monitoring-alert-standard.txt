@@ -1,0 +1,2 @@
+数据服务 API 最近延迟抖动很厉害，业务方一直在追问原因。想给成功率、P95 延迟和调用量配看板与告警，阈值按基线来，还要设置抑制规则和升级路径，避免同一个分区故障刷出几百条告警。
+Our data service API alert has no owner listed, so nobody responds when the success rate drops. I want to bind a duty group and escalation path, put a runbook link in the alert body, and keep the metric definitions aligned with the metric dictionary when upstream table partitions change.

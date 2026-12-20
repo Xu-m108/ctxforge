@@ -1,0 +1,8 @@
+早上九点数据服务 API 大面积 504，整个数据平台的下游报表都受影响。想先确认最近变更和值班联系人，再按症状到原因逐项验证，别一上来就重启。
+事实表和维度表的口径对不上，指标字典里同一个指标出现了两种算法。想先把数据血缘和调度重跑记录拉出来，看是口径变更没同步还是分区补数漏了。
+Our data service API started returning error code 5003 right after last night's release, and several downstream systems are affected. I need a timeline-first RCA: check the monitoring metrics and logs, list hypotheses, then decide whether to roll back or degrade.
+生产环境要做降级操作，还牵扯核心链路，得双人复核并记录每一步时间点。想确认按预案降级后，观察一个完整监控周期到底要盯哪些指标。
+数据质量校验任务连着失败三天，怀疑是冷热分层迁移后权限分级没跟上。想先看日志和配置差异，再判断该隔离还是回滚。
+复盘会要输出根因和改进项，但我们连故障现象、发生时间、影响范围都没对齐。想把时间线和错误码整理成排查记录，谁负责哪一步也写清楚。
+下游同事说指标口径变了却一直没收到通知，可能是数据责任人换人后没更新指标字典。想确认口径变更的通知流程和需要同步的下游范围。
+A scheduled job that rebuilds partitions failed and the fact table is now half empty. Walk me through isolating only the bad partition and re-running the task without clearing the raw logs we still need as evidence.

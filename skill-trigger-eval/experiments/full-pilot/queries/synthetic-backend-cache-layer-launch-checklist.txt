@@ -1,0 +1,2 @@
+缓存层这周四要上线，扩容和降级配置都变了，回滚点还没确认。我想按清单逐项核对版本差异、容量、监控告警和负责人，未通过项不允许带风险发布，预发冒烟要覆盖哪些核心链路？
+The cache layer release is blocked because two checklist items have no owner and no rollback point. How do I verify the smoke tests in staging, get sign-off, and keep the completed checklist as change evidence?

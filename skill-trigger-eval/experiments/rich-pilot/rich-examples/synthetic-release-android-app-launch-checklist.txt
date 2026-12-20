@@ -1,0 +1,8 @@
+这次 Android 版本是 3.4.0，灰度批次先放 5%，但检查清单里依赖和配置差异那两项还没人签字。我想在上线窗口前把每一项的负责人和结论都填上，没通过的挂整改跟踪。
+上个版本因为权限没核对，装到线上后相册权限直接被拒，用户投诉一片。这次想在预发环境先跑冒烟检查，确认核心链路、日志和告警都正常再放量。
+We shipped a canary build signed with the wrong artifact key last month, so devices refused the update. Add 制品签名 and 发布通道 verification to the pre-release checklist and tell me who signs off.
+有个检查项一直卡着，产品说临时豁免先上线，但我记得豁免需要审批记录。这种没走审批就带风险上线的情况该怎么拦，回滚点又该在哪一步确认？
+我想把上线检查清单固定下来：版本与配置差异、依赖、容量、权限、监控告警、回滚点这六项，每项写清通过标准和负责人。现在每次都是临时在群里问。
+After the 发布窗口 closed we did one more hotfix without a 变更单, and the rollback point was never recorded. I need the checklist to force a rollback point confirmation before anyone executes the publish step.
+上线完成后核心链路有一部分接口 5xx 升高，但我们没有留存检查记录，复盘时说不清是哪个环节漏了。想加一步上线后复核，并把检查清单归档作为变更证据。
+Our semantic version went from 2.9.3 to 3.0.0 but the 预发布标签 was never applied, so QA picked up the wrong build from the 制品库. Where in the checklist should the version number and tag be re-verified?

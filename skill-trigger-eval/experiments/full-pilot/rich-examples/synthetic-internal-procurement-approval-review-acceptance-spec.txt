@@ -1,0 +1,8 @@
+我要给新同事申请一个采购系统的账号，业务用途是比价，成本中心是 C-2041。工单要填哪些申请材料，审批流走到谁那里，SLA 是几天？
+临时权限写了有效期一个月，结果人离职了账号还没回收。账号安全和到期回收这条在验收检查项里怎么体现？
+采购审批卡在二级审批人那里三天了，升级路径是什么？如果评审没通过，是不是就不能进到验收购置那一步？
+服务目录里查不到这台设备的资产编号，供应商又催着签合同。申请材料不全的情况下能不能先走审批、后面再补？
+The purchase request for the design tool was approved verbally by the team lead, but there is no ticket and no signature on the acceptance form. What record do we need before archiving, and who owns the follow-up items?
+有人为了赶时间拿别人的账号提交工单，绕过了审批流。复核的时候怎么发现这种情况，最小权限和职责分离要怎么补？
+验收单上要签字确认，但参与评审的相关方名单里少了一个财务。测试证据和风险说明都齐了，结论还能生效吗？
+交付后按约定周期复盘，但上次采购的遗留项一直没人跟。评审记录里结论、负责人和截止时间要怎么留痕才追得下去？

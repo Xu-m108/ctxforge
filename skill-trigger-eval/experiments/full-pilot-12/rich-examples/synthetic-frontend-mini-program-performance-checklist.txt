@@ -1,0 +1,12 @@
+我们小程序首屏要压到 1.5 秒以内，现在 P95 是 3.2 秒，还没采过基线，是不是得先把压测环境准备好再动代码？
+火焰图看下来主线程被一个列表组件占满了，Props 传得太深、状态管理也乱，先优化哪个收益最大？
+首页图片太多想上懒加载，但担心影响埋点上报和 i18n 文案加载，这里有什么要注意的？
+压测显示吞吐上去了，错误率也跟着涨了，这种优化到底能不能上线？
+慢查询主要集中在商品详情接口，缓存命中率只有 40%，容量评估该怎么算？
+We need to check keyboard focus and color contrast in the checkout flow before next week's accessibility review, and the dialog traps focus wrong.
+构建产物里好像被打进了密钥，接口鉴权还放在前端做，这个必须先改吧？
+优化前后对比要记录哪些指标？P99 和资源占用都要写进去吗，遗留风险怎么留档？
+小程序首屏太慢了，P95 都 3 秒了，先改哪儿？
+Our tracking calls are logging the user's phone number inside the event payload — does that block the release, and where should the auth check actually live?
+压测环境还没搭、基线也没采，能不能先在线上直接改懒加载？万一错误率涨了怎么回滚？
+上线前帮我按顺序过一遍：先采优化前基线，用火焰图定位主线程瓶颈，改完做回归压测，再观察一个监控周期的错误率和缓存命中率。

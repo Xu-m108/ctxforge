@@ -1,0 +1,8 @@
+缓存层这次要改 key 结构和过期策略，调用方有四个服务。上线前想逐项核对接口契约、容量预期和回滚点，没通过的一律不许带风险上线。
+灰度冒烟时发现超时后重试不幂等，错误码也不统一。想确认这类问题在检查清单里算不算阻塞项，还是可以走豁免。
+We're releasing a new cache layer with a breaking REST contract change. I need the checklist items for version compatibility, rollback point and owner sign-off, plus a migration plan.
+上线窗口定在周四凌晨两点，负责人临时换人了。想确认发布前复核由谁签字、核心链路验证又归谁。
+限流降级和熔断策略还没压测过，容量评估也没做。担心预发验证通过但生产流量根本打不住。
+消息队列和缓存之间的一致性有问题，链路追踪里还看不到缓存命中率。想在上线前把监控告警项补齐。
+上次带风险上线，出事又没有检查记录，复盘时谁都说不清。这次想把检查清单完整留存成变更证据。
+One owner marked a checklist item as temporarily waived without approval. I need to know whether that blocks the release and how the exemption should be recorded.

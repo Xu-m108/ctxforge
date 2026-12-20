@@ -1,0 +1,2 @@
+REST API 的 5xx 告警老是半夜响，但其实是下游超时重试引起的。我想按接口契约分别配成功率、延迟和饱和度的阈值，加上抑制和升级路径，怎么先摸清基线再定规则？
+Our REST API alerts have no owner or runbook, so nobody knows what to check when the error rate spikes. How do I wire up dashboards, thresholds and an escalation path per endpoint without flooding the on-call channel?

@@ -1,0 +1,12 @@
+用户画像标签这块每天都被问重复问题，比如标签为什么没更新、口径为什么和报表不一致。想按场景整理常见问题，每条要写原因、推荐做法和检查步骤，从哪几类开始？
+有人把某个大促场景的标签经验当成通用规则到处套，结果别的业务线全踩坑。FAQ 里是不是要标清适用和不适用场景，再给出限制条件和替代方案？
+我们的标签说明里没写数据来源和更新频率，也没标维护人。定期校对版本和链接时，过期条目应该直接下线还是先标注？
+标签挂在事实表和分区上，血缘一改下游就报错。常见问题里要不要把数据血缘和任务重跑的排查步骤补进去，并链到排障手册？
+Our user profile tag FAQ has stale entries from two years ago and no owner. How should we mark deprecated answers, record update time, and handle feedback that a tag definition changed?
+指标口径变更后，同名标签在不同看板里算法不一样。这种是不是要同步更新指标字典并通知下游，FAQ 里也要写清口径变更的处理方式？
+新同学问标签权限能不能借老账号看，我说不行。最佳实践那部分要不要补上权限分级、安全和性能的注意事项，避免大家绕过申请？
+冷热分层调整后，部分历史标签查询变慢，用户反馈是“标签坏了”。这类问题应该归到性能还是数据生命周期，FAQ 里怎么给可执行的检查步骤？
+标签怎么又不更新了？是分区没跑还是血缘断了，先看哪儿？
+A new analyst asks why the same tag returns different values in two dashboards. Should the FAQ entry point to the metric dictionary and the lineage view, and do we mark the older definition as deprecated along with an update date?
+有人照着 FAQ 里的推荐做法在大促场景直接用了高基数标签，查询直接超时，还被当成标签坏了。这条是不是要补上不适用场景和替代方案，并标清维护人和更新时间？
+季度要把画像标签的问答整理成一份清单：按未及时更新、口径不一致、血缘变更、查询变慢四类分开，每条写原因、推荐做法、示例和可执行的检查步骤并链到排障手册。冷热分层调整过的历史标签单独标出，过期条目先标注再下线，维护人换人后交接给谁？

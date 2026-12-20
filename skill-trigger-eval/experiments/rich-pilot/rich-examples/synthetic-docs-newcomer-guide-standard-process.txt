@@ -1,0 +1,8 @@
+我们组的新人指南每个季度都要改一遍，术语表和目录索引经常对不上，上个月还有新人照着过期内容申请到了不该有的权限。想按标准操作流程走一遍：先做前置校验，再逐条校对，最后把版本记录和归档一起补齐。
+有个新人入职第一天说指南里的链接点进去是 404，我查了下是三个月前那次改版留下的失效链接。能不能给个清理过期内容和失效链接的固定步骤，顺便说清楚谁来维护、多久复核一次。
+Two interns submitted the onboarding checklist twice because the form timed out, and now we have duplicate tickets with different 操作人 recorded. I need the fallback branch for timeout and duplicate submission spelled out, plus who to escalate to.
+我想把新人指南的评审流程定下来：谁校对、谁签字、评审结论记在工单还是知识库。现在只有口头确认，出了问题连操作人和操作时间都查不到。
+We have a 权限不足 case where a new hire couldn't open the shared drive on day one and nobody knew the escalation path. Write the 前置校验 and 升级路径 so the buddy knows exactly when to stop and ask the 维护责任人.
+指南里写着涉及生产环境的步骤不要直接照搬，但没写风险提示该放在哪一节。我想在每个关键步骤后面加前置条件和风险说明，让读者一眼能看到。
+季度归档的时候发现版本记录只记了日期没记操作人，还有两份指南内容互相矛盾，数据对不上。这种数据不一致的分支该怎么兜底，归档前要不要暂停等负责人确认？
+Can you lay out the SOP for maintaining the onboarding guide: the input and output of each step, who owns the 术语表 and the 目录索引, and how we archive operation records so every change is traceable by ticket number?

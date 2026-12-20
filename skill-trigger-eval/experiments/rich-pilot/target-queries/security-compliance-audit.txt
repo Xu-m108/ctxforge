@@ -1,0 +1,2 @@
+等保测评下个月就来了，测试环境里还留着一份没脱敏的用户手机号，第三方短信供应商的评估表也没交，这些材料到底谁负责、要先补哪一项？
+Our security compliance assessment is in three weeks; audit logs are only retained for 30 days and one external vendor SDK went live without an evaluation, so I need to know which evidence to collect and who signs off before production.

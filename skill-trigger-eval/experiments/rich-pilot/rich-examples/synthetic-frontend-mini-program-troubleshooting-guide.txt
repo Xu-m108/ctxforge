@@ -1,0 +1,8 @@
+昨晚 21:40 开始有用户反馈小程序下单流程白屏，iOS 和安卓都有，错误码 1002 在日志里刷了很多，我应该先看监控还是先确认最近变更？
+值班同事想直接重启服务，但现场证据还没留存，这种高风险操作双人复核怎么走，时间线要记到多细？
+分包加载在部分低版本微信上失败，影响范围大概 3% 的用户，是先降级到主包资源还是直接回滚上一版本？
+Our mini program's login callback started failing at 14:05 right after a config push; I have monitoring access but not the gateway logs — who do I ping and what do I capture first?
+I've narrowed it down to a component that re-renders on every state change and drags down first-screen time on older devices; what's the minimal fix and how do I verify it recovered?
+排查记录里只写了已恢复，复盘会上被追问根因和改进项，我需要补齐哪些内容才算一条完整的记录？
+埋点参数里带了用户手机号，现在怀疑是小程序崩溃上报时泄露的，怎么在不破坏现场的前提下确认并隔离？
+After rolling back, what does observing one monitoring cycle actually mean for a mini program — which metrics, and how long before we close the incident?

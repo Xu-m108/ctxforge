@@ -1,0 +1,2 @@
+用户画像标签这块新人总问同一个问题：为什么同一个标签在不同报表里数值不一样。想把常见问题按场景整理，每条写清原因、推荐做法和不适用场景，还要标注维护人和更新时间，过期条目怎么淘汰？
+The user profile tag FAQ is full of answers that only worked for one campaign. How do I restructure it with recommended practices, examples and limits, and keep the metric dictionary in sync when definitions change?

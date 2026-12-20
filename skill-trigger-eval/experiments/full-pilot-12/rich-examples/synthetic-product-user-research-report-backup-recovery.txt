@@ -1,0 +1,12 @@
+用户调研报告的原始访谈记录只存在一台机器上，我很担心。想按 RPO/RTO 目标定一下数据范围、保留周期和备份存储位置，顺便确认备份文件有没有加密、访问权限给到了谁。
+现在全量备份每天跑，但从来没做过恢复演练。我想在隔离环境里按步骤走一遍恢复流程，记录恢复耗时和数据一致性校验结果，看看失败的时候该怎么处理。
+备份任务有时候会静默失败，告警也没配。我想加上成功告警，并定期校验备份文件的完整性，别等真要恢复时才发现文件是坏的。
+有人提议用上周的旧备份直接覆盖生产库来修数据，我坚决不同意。恢复前必须先确认目标环境和覆盖范围，否则会把生产上的新数据冲掉，这个流程得写进预案。
+PRD 里验收标准改了两版但没人记录，导致数据范围对不上。我想把需求变更的原因、影响范围和决策人补进去，同时更新备份策略并通知相关方。
+The user research report backs our Q3 roadmap, so losing it is not an option. Please define the retention period and RPO/RTO per dataset, then set up full and incremental backups with encryption and access control.
+恢复演练的结果和遗留问题现在散在几个人的聊天记录里，没人跟踪。我想把演练耗时、一致性问题项归档，并约定策略变更后多久内更新预案、通知谁。
+埋点数据和用户调研报告放在同一个存储桶里，权限开得很宽。我想先理清成功指标和时间范围对应的数据，再按最小范围收紧访问权限并启用加密。
+调研报告要是丢了咋办？备份放哪、留多久现在都没定。
+The weekly incremental backup finished, but the integrity check on the archive failed twice. Please restore a sample into the isolated environment and report the RTO before we touch the retention policy.
+备份账号的访问权限开给了整个产品组，连实习生都能删归档文件。恢复演练前先把加密密钥和访问名单收紧，只留值班负责人和备份管理员。
+季度复盘要交一份恢复演练报告：全量/增量备份的成功率、最近一次恢复耗时、数据一致性校验结果和失败处理记录。能否把遗留问题列成待办，标出责任人和预案更新时间？

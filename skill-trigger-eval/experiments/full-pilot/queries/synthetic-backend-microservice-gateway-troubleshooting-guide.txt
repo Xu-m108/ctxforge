@@ -1,0 +1,2 @@
+微服务网关从昨晚开始对下游返回大量 502 和 504，影响范围还在扩大，但我看最近没有人发版。排查时能不能先别重启，把链路追踪和错误码日志拉出来按症状列假设？涉及生产的高风险操作需要双人复核并记录时间线。
+After we enabled a new rate-limit and circuit-breaker rule on the microservice gateway, order callers started hitting timeout and 429 errors. I need a symptom-to-cause checklist built from logs and tracing, plus a rollback or degradation plan that keeps the interface backward compatible for old clients.

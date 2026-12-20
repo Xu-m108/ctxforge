@@ -1,0 +1,2 @@
+数据报表这边 RPO 要求 15 分钟、RTO 两小时，现在只有每天一次全量备份，增量任务成功了也没有告警。想先把保留周期和加密方式定下来，再在隔离环境做一次恢复演练，记录耗时并校验数据一致性。
+We have backups for the reporting warehouse but never tested a restore, so I don't trust them at all. Can you add integrity checks on the backup files, alert on failed incremental jobs, and run a restore drill in an isolated environment to confirm we hit the RTO without overwriting newer production data?

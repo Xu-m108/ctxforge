@@ -1,0 +1,2 @@
+数据质量规则那块我想加几条分区级的校验，需要临时改规则的权限，大概两周。最小权限怎么界定，工单里审批人填谁，到期后令牌和访问入口怎么确认失效？
+I need to edit data quality rules on the fact table partitions for a two-week migration, but I only need change access on that one table. How should the request be scoped, and how do I make sure it gets revoked when it expires?

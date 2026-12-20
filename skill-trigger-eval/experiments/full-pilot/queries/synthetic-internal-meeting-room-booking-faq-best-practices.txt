@@ -1,0 +1,2 @@
+会议室预定老是有人问为什么审批卡住、能不能借用同事账号先订。想把这些问题按场景整理成问答，每条写清推荐做法和不适用的情形，还要挂上工单和升级路径的链接，过期的怎么下线？
+People keep booking meeting rooms under someone else's account because the approval flow is slow. How should we document the common errors and best practices, including when the SLA path and escalation actually apply?

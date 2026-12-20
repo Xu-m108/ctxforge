@@ -1,0 +1,2 @@
+采购审批这一单卡在审批人那里三天了，SLA 早就超了。申请人填的权限范围和成本中心也不对，资产编号还是空的，我想先把材料补齐再走评审，最后在验收单上签字归档。
+The procurement request is sitting with the wrong approver and the ticket has no asset number or cost center. What is the escalation path when the SLA is breached, and what acceptance evidence do we need before the reviewer signs off and the record gets archived?

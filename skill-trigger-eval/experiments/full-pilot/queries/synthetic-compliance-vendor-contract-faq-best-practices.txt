@@ -1,0 +1,2 @@
+供应商合同这块，业务同学老问能不能把生产数据直接给第三方做测试。我想整理一批常见问题和易错点，讲清楚数据分级、脱敏和审批留痕的要求，并标注哪些场景其实不适用。
+For the vendor contract review we keep getting the same questions about least privilege and separation of duties, and the answers are already outdated. Can you group them by scenario, add a recommended practice with counter-examples, and mark the maintainer and last-updated date so expired entries get retired?

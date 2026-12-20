@@ -1,0 +1,8 @@
+数据报表的备份现在只有全量，每天凌晨跑一次，但没人确认过能不能恢复。RPO 是 24 小时，RTO 要求 4 小时内，得先在隔离环境演练一遍。
+上次恢复演练用了旧备份，差点把生产的新数据覆盖掉。恢复前必须先确认目标环境和覆盖范围，这条要写进预案。
+We keep seeing backup jobs report success while the files fail an integrity check, so I want a weekly readability verification and an alert when it breaks.
+增量备份的成功告警没配接收人，上周连续三天失败都没人知道。备份存储位置的加密和访问权限也得一起确认。
+报表数据保留周期从 90 天改成 180 天，存储成本涨了不少。冷数据能不能单独放一个存储位置，恢复时按时间点挑选？
+演练记录里只有恢复耗时，没有数据一致性校验的结果，失败处理方式也没写。下次真出事还是不知道该怎么办。
+After we change the retention policy, who needs to be notified, and where do we archive the drill results and the open issues?
+恢复完还要跑冒烟和回归吗？报表关键指标对不上算 P1 还是 P2，缺陷里要写环境、前置条件、复现步骤和预期结果吧。

@@ -1,0 +1,12 @@
+知识库的目录索引和版本记录要调整，涉及共享配置项，下游好几个团队都在用。想先导出当前配置基线和旧值备份，再走变更评审。
+上次改生产配置没记录字段含义，回退时找不到旧值，折腾了两个小时。这次想在预发环境把正常路径、异常分支和权限边界都验一遍。
+We need to flip a feature switch in the internal knowledge base during Saturday's change window. I want a diff, the dependent teams listed, a rollback step and a ledger entry before anything is saved.
+术语表和模板要统一，但评审时总有人问影响范围。想先做差异对比，把生效时间和回退步骤写进评审单。
+灰度生效后关键业务流不对，检索结果少了一半。想按回退步骤恢复，并核对是不是共享配置项连带影响了别的依赖方。
+归档策略和权限分级要改，过期内容清理规则也要调整。担心批量推送出问题，想先小步保存再观察生效情况。
+知识库里失效链接和过期条目一堆，原来的维护责任人离职后没人管。想确认变更台账和发布范围该由谁登记。
+Someone edited the production config directly without a snapshot. I need to reconstruct the baseline from the ledger and confirm which downstream teams depend on those fields.
+共享配置项能直接改吗？
+Someone wants to change the retention and archive fields in the internal knowledge base's production config this afternoon. I need the current baseline exported, the dependent teams named, and the rollback step written down before any save.
+我在预发环境验完了正常路径，但没有生产配置的修改权限，只能提交评审。灰度只放一个批次的话，权限边界和异常分支还要不要重验，回退由谁执行？
+这次要给配置变更交一整套材料：差异对比、字段含义、依赖方、生效时间、回退步骤，外加更新后的配置台账。评审前还得把术语表和目录索引的改动一起附上。

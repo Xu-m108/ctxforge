@@ -1,0 +1,2 @@
+网关那边要把订单接口的超时从 3 秒改成 8 秒，重试次数从 1 次提到 3 次，调用方如果不幂等会不会出现重复下单？旧配置也还没导出快照。
+I need to raise the rate limit and timeout on the payment REST endpoint before the campaign; there's no snapshot of the current config baseline and one downstream partner still reads an old field, so what's the safe small-step rollout and rollback path?

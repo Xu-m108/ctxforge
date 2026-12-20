@@ -1,0 +1,8 @@
+下拉筛选组件用 Tab 键进去之后焦点顺序乱跳，读屏也读不出当前选中项。想按无障碍检查清单核对语义标签、焦点顺序和对比度，浏览器要覆盖 Chrome 和 Safari。
+设计系统里的按钮组件调了颜色，有同事反馈对比度不够。这个组件被 20 多个业务方引用，改之前得确认哪些下游使用方的样式和行为会受影响。
+列表的加载、空态、错误和禁用四种状态读屏表现不一致，错误态只靠红色区分。帮我把这几种状态的可访问性要求和降级展示理一遍。
+We need an accessibility pass on the checkout flow before release, covering keyboard navigation, focus order, and how screen readers announce loading and error states. Please flag anything that fails contrast or lacks a semantic label.
+首屏要 4 秒多才出来，静态资源版本也没更新，用户老是命中旧缓存。想在不破坏无障碍的前提下调整懒加载和缓存策略，发布后还要盯错误率和性能指标。
+埋点参数里有人把用户手机号带进去了。前端哪些地方不能写敏感信息，接口鉴权为什么必须放在服务端，帮我列清楚再提交代码评审。
+文案切成英文后按钮文字溢出把图标挤掉了，禁用态也没有可读的替代文本。这种边界情况和降级展示该怎么处理才不破坏交互规范？
+公共组件要发版，我担心下游使用方被破坏。能不能给一份评审前的自查项：语义化标签、键盘操作、对比度、i18n 文案和构建产物版本。

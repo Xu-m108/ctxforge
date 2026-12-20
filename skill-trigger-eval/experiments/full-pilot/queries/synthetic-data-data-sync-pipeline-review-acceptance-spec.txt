@@ -1,0 +1,2 @@
+我们这条数据同步管道下周要过评审，事实表和维度表的口径还没对齐，分区策略也改过一次。评审材料里除了方案和检查项，测试证据和风险说明要怎么组织才不会被卡？
+Our pipeline review keeps stalling because the metric definitions for the fact table changed after the dimension partitions were rebuilt. What should the review pack contain, and who has to sign off before the next stage starts?

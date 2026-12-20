@@ -1,0 +1,8 @@
+早上九点看板上日活突然掉了 40%，报错信息显示分区没有数据，影响范围是全部渠道。想按排查顺序先确认最近变更和数据血缘，再看是调度失败还是需要重跑。
+同一个支付成功率在两张报表里差了 6 个百分点，一个按订单去重一个按支付流水算。这种同名指标口径不一致要怎么定位，改完要不要同步通知下游？
+Our GMV metric dropped to zero right after a scheduled job ran, error code 5001 in the task log, and yesterday's fact table partition is empty. Walk me through the symptom-to-cause checks before anyone restarts the job.
+值班同学发现维度表更新晚了两个小时，冷热分层把热分区迁走了但权限没跟着调，下游三个系统读不到数据。这种要隔离还是补数，双人复核的时间线怎么留？
+I need to trace why the retention metric changed: the data source was switched last Friday and the data owner wasn't told, so the dictionary still describes the old calculation. How do I run the data quality checks and confirm the impact scope?
+生产上有个高风险操作要清理现场，但我记得排查前不能盲目重启或破坏证据。想先固定故障现象、发生时间、错误码和日志，再列出可能原因逐项验证。
+口径变更后指标字典没更新，下游还在用老算法，结果对账对不上。想确认更新频率和数据责任人，以及变更后多久必须同步一次。
+After a partial outage we isolated one shard and degraded the aggregation, then recovered within one monitoring cycle. I need to write the root cause analysis with a timeline and the follow-up items for the data quality checklist.

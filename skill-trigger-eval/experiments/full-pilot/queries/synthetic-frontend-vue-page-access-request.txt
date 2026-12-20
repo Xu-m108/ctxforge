@@ -1,0 +1,2 @@
+Vue 后台的路由权限要调整，我需要给运营同学开放只读的配置入口，用两周。工单里权限范围和有效期怎么填，回收后前端令牌怎么确认失效，埋点参数里不能带敏感信息吧？
+We need temporary access to a Vue admin screen for a two-week campaign, read-only on one module. How do I file the request with the right approver and scope, and make sure nothing sensitive ends up in analytics parameters?

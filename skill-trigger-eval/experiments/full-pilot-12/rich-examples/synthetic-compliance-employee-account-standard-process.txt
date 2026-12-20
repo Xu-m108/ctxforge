@@ -1,0 +1,12 @@
+新员工入职要开账号，涉及考勤和报销两个上下游系统，参与角色有 HR 和部门负责人，前置校验到底要查什么？
+批量导入员工账号时出现了重复提交，系统里多出三十条记录，这种异常分支该怎么兜底？
+有人反馈权限不足进不去系统，但审批留痕显示已经通过了，这种数据不一致应该先找谁？
+操作超时了，工单一直挂在处理中，是直接重试还是先暂停并升级给负责人？
+我要把生产数据导到测试环境做验证，里面有手机号和身份证号，脱敏和审批各要走哪一步？
+We need to keep separation of duties for account provisioning, so whoever approves can't also execute the change, and every step has to land in the audit log.
+供应商要接入我们的员工账号体系，等保测评和供应商评估表是不是都得先过一遍？
+每次操作完成后归档要记哪些编号？操作人、时间和关键业务对象都要留吗？
+员工账号开错了能直接删吗？还是先停用再走审批？
+When someone moves teams, do we disable the old account and open a new one, or just change the role mapping so the audit log stays intact?
+批量导入时系统提示部分记录数据不一致，出错的是报销系统的成本中心字段，是先停止导入，还是只重跑失败的那三十条？
+帮我写一份操作记录模板：包含工单编号、操作人、时间、涉及的系统（考勤、报销）、关键业务对象和脱敏后的字段清单。

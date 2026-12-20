@@ -1,0 +1,8 @@
+网关上的超时要从 3 秒改到 8 秒，重试次数从 2 改到 3。动生产之前得备份旧值、导出快照，还要确认哪些调用方依赖这几个配置项。
+有个接口要新增返回字段，但老版本客户端还在用。想确认怎么保持向后兼容，破坏性变更是不是必须走版本升级和迁移计划。
+预发环境把限流阈值调低后开始出现 429，但这个错误码没写进接口契约。变更评审要附差异对比、影响范围和回退步骤，帮我理一下该写什么。
+We're changing the circuit breaker and rate limit settings on the order REST API this Friday. I need the baseline snapshot, the diff, the affected downstream services, and a rollback step before we touch production.
+配置改完之后订单创建成功率掉了，我怀疑是共享配置项影响了别的服务。变更窗口里是不是该小步保存、观察生效情况，异常就按回退步骤恢复？
+灰度只放 10% 流量走新配置，结果重试的时候幂等逻辑没兜住，重复扣款了。这种事务一致性和消息队列的问题在评审阶段怎么提前暴露？
+配置台账好久没更新了，我想把开关字段、当前值、变更原因和生效时间补齐，还要能查到每次变更的审批人和回退记录。
+Can you review a REST API config change that touches timeout, retry, and idempotency for the payment endpoint? I need the compatibility risk for existing callers and whether a version bump plus migration plan is required.

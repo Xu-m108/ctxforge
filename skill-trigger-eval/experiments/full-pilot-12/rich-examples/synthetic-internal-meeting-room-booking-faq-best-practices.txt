@@ -1,0 +1,12 @@
+会议室预定里三号会议室总被别人占用，提交后只提示冲突却不说被谁占了。想知道报错原因和推荐做法，别每次都去找行政。
+预定要审批，但审批人出差了，SLA 快到了还没人处理。想确认升级路径，以及能不能指定代理人。
+Booking a room for a 20-person workshop keeps failing with a permission error. I need the FAQ entry on why it happens, the recommended workaround, and which cases it does not apply to.
+给外部访客开了临时门禁权限，忘了写期限。想按最佳实践补上到期回收，也别让人共用账号。
+服务目录里找不到投影和视频会议设备的申请入口，资产编号和成本中心不知道填哪个。想把这类问题整理成常见问题给团队看。
+有人把"会议室越大越好"当通用规则，其实小会议室更适合十人以下的讨论。想补上适用场景和不适用场景，还有替代方案。
+问答内容半年没更新，链接全失效了。想按维护人分工定期校对，过期条目该标注还是下线。
+Recurring weekly booking got rejected because it overlaps a quarterly review. I want the actual rule, the escalation path, and a checklist I can follow next time.
+三号会议室还能订吗？
+I need a room with a projector and video conferencing for a 12-person client visit next Tuesday. Tell me which service catalog entry to use, what asset number and cost center to fill in, and who has to approve it.
+预定直接被拒，提示超出权限范围，因为那间会议室在高管楼层，需要额外审批。审批人又联系不上、SLA 快到了，想确认升级路径和能不能指定代理人。
+想把团队常踩的坑整理成一份材料：投影和视频会议设备的申请入口、访客门禁的到期回收、周期性预定撞上季度评审时的冲突规则，每条都写清推荐做法、不适用场景和维护人。

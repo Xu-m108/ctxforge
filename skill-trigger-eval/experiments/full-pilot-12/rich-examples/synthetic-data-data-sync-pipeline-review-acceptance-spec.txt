@@ -1,0 +1,12 @@
+下周要上新的数据同步管道，事实表和维度表的口径我还没完全理清。评审会前我需要把数据来源、更新频率和每个表的数据责任人都标出来，避免会上被问到分区和血缘关系时答不上来。
+上游改了指标口径但没通知下游，现在同名指标出现了两种计算方式。我想在进入下一阶段之前先按评审与验收规范把指标字典更新、通知下游，并把变更原因和影响范围记进评审记录。
+这次评审有三个待整改项没关闭，负责人说先上线再说，我不太放心。评审记录里我要求写清结论、责任人和截止时间，关键待办没关掉之前不能进下一阶段，还得签字确认。
+任务调度昨天重跑了一次，结果事实表分区数据重复了。验收前我想补一份测试证据和风险说明，把重跑后的校验结果、冷热分层策略和权限分级一起整理进评审材料。
+We are preparing acceptance for the data sync pipeline next Friday. I still need the review pack to cover scope, the fact/dimension table lineage, and the quality check evidence so the data platform reviewers can sign off item by item.
+冷热分层方案是按 90 天分界线做的，但数据生命周期这块评审时被质疑了。我想让数据责任人先确认保留周期，再把权限分级和归档策略写进方案范围里。
+评审材料只写了目标和大方向，检查项太粗，评审方根本没法逐项核对。能不能帮我把方案、测试证据、风险说明这四块补全，并留出记录结论和待办的表格？
+口径变更后下游报表对不上，复盘时发现指标字典没同步。我想定个约定：任何口径调整都要更新字典并通知下游，同时在验收记录里归档变更前后的计算方式。
+明天就评审了，事实表的分区和数据血缘我还没对齐，先看哪几项？
+The acceptance record still has two open items without an owner or deadline. Please update the review log so the data owner signs off only after the quality checks on the dimension table pass.
+评审会开到一半数据责任人没到场，签字确认这步直接卡住了。关键待办没关闭之前我不同意进入下一阶段，能不能先把结论和截止时间补进评审记录，再约一次复核？
+下周交付前我要一份完整的评审包：目标、范围、方案、检查项、测试证据和风险说明，再加一张待办跟踪表和归档清单。能不能按数据平台的上线节奏排出时间表，逐项标出负责人？

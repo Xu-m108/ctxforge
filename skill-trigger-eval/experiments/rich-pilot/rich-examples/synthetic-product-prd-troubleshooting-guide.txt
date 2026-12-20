@@ -1,0 +1,8 @@
+昨天下午开始下单接口一直报 500，影响大概 3% 的用户。想按故障排查手册先确认影响范围、最近变更和错误码，别一上来就重启服务。
+PRD 里的验收标准写得太模糊，开发做完了产品又说不是要的。需求变更要记录原因、影响范围和决策人，这条怎么落到评审记录里？
+灰度验证时核心指标掉了，A/B 实验两组数据还对不上。我想按症状到可能原因列出排查假设逐项验证，定位后至少观察一个监控周期。
+We had a production incident last night and I need a timeline plus a root cause analysis. Please pull the logs, monitoring metrics, and recent config diffs, and note exactly where we rolled back or degraded the service.
+埋点指标口径和产品那边对不上，同一个转化率两边差了 8 个百分点。想先确认指标定义和统计范围，再判断是数据问题还是需求理解偏差。
+值班同事发现异常后直接重启了服务，现场证据全没了。生产环境的高风险操作要双人复核并记录每一步时间点，这种要求该怎么落地？
+这个版本路线图排了 6 个需求，但依赖没理清，风险也没标。优先级和范围边界要怎么跟目标用户、成功指标对齐？
+Can you help me write the user stories and acceptance criteria for the new notification feature, including scope boundaries and success metrics? The last PRD was too vague and QA kept asking what actually counts as done.

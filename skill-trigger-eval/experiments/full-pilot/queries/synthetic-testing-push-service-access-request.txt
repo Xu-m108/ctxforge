@@ -1,0 +1,2 @@
+测试环境要接消息推送服务发验证码，我只想要测试应用的发送权限，不想碰生产通道。工单里的权限级别和有效期怎么写，临时权限到期后访问入口怎么确认已经回收？
+We need the messaging push service in staging to test OTP delivery, but the request keeps getting rejected for over-broad scope. How do I ask for the minimum permission with a clear owner and expiry date?

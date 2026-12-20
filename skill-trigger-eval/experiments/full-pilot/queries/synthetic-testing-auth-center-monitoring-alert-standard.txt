@@ -1,0 +1,2 @@
+权限中心的成功率掉到 97% 都没人发现，因为告警只配了 CPU。我想按成功率、延迟、饱和度和业务量重新配阈值和持续时间，还要加抑制规则和值班群升级路径，怎么避免噪声太多？
+Every alert from the permission center fires straight to the on-call group with no receiver mapping or runbook link. How should I set thresholds, duration and severity levels, and then simulate a trigger to prove the escalation path actually works?

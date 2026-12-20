@@ -1,0 +1,558 @@
+{
+  "summary": [
+    {
+      "name": "old examples + old query",
+      "n": 10,
+      "r1": 0,
+      "r3": 0.9,
+      "r5": 1,
+      "mrr": 0.4533333333333333
+    },
+    {
+      "name": "rich examples + old query",
+      "n": 10,
+      "r1": 0.9,
+      "r3": 1,
+      "r5": 1,
+      "mrr": 0.95
+    },
+    {
+      "name": "old examples + rich queries",
+      "n": 20,
+      "r1": 0.6,
+      "r3": 0.8,
+      "r5": 0.95,
+      "mrr": 0.74125
+    },
+    {
+      "name": "rich examples + rich queries",
+      "n": 20,
+      "r1": 0.85,
+      "r3": 1,
+      "r5": 1,
+      "mrr": 0.925
+    }
+  ],
+  "details": [
+    {
+      "name": "old examples + old query",
+      "n": 10,
+      "r1": 0,
+      "r3": 0.9,
+      "r5": 1,
+      "mrr": 0.4533333333333333,
+      "rows": [
+        {
+          "query": "工单系统按标准流程处理时，前置校验和权限确认该怎么做？",
+          "target": "synthetic-internal-ticket-system-standard-process",
+          "rank": 2,
+          "top1": "synthetic-docs-newcomer-guide-standard-process",
+          "top1Score": 0.8003499938222692,
+          "targetScore": 0.7669939630864341
+        },
+        {
+          "query": "正式发版前怎么按发布规范走变更单、发布窗口和回滚预案？",
+          "target": "release-version-process",
+          "rank": 3,
+          "top1": "synthetic-release-go-service-monitoring-alert-standard",
+          "top1Score": 0.8663639189811201,
+          "targetScore": 0.699459521651784
+        },
+        {
+          "query": "新服务上线走 canary 灰度时，至少观察一个完整监控周期，变更单里需要提前登记回滚点吗？",
+          "target": "deploy-readiness-checklist",
+          "rank": 5,
+          "top1": "synthetic-release-android-app-launch-checklist",
+          "top1Score": 0.8324751377317502,
+          "targetScore": 0.7219148792874003
+        },
+        {
+          "query": "Kubernetes 集群要上线了，帮我把发布前的检查项和负责人过一遍。",
+          "target": "synthetic-ops-k8s-cluster-launch-checklist",
+          "rank": 2,
+          "top1": "synthetic-ops-k8s-cluster-review-acceptance-spec",
+          "top1Score": 0.7994712279743843,
+          "targetScore": 0.7249315711506679
+        },
+        {
+          "query": "数仓事实表某个分区指标异常，帮我按症状排查、做 RCA 并记录时间线。",
+          "target": "synthetic-data-warehouse-fact-table-troubleshooting-guide",
+          "rank": 2,
+          "top1": "synthetic-data-metric-dictionary-troubleshooting-guide",
+          "top1Score": 0.7560572759400346,
+          "targetScore": 0.7107136274675084
+        },
+        {
+          "query": "等保测评提交材料里，第三方云服务供应商评估和审计日志留存周期该怎么准备证据？",
+          "target": "security-compliance-audit",
+          "rank": 2,
+          "top1": "synthetic-compliance-payment-logs-review-acceptance-spec",
+          "top1Score": 0.7769287242572802,
+          "targetScore": 0.680987334348034
+        },
+        {
+          "query": "移动端 App 标准操作流程里，冒烟测试和回归测试的用例优先级、断言与预期结果怎么定？",
+          "target": "synthetic-testing-mobile-app-standard-process",
+          "rank": 2,
+          "top1": "synthetic-testing-web-page-performance-checklist",
+          "top1Score": 0.9090926955786265,
+          "targetScore": 0.6854454639926053
+        },
+        {
+          "query": "前端这边要做 accessibility 自查，帮我按 a11y checklist 过一遍语义化标签和 keyboard 操作",
+          "target": "frontend-accessibility-checklist",
+          "rank": 2,
+          "top1": "synthetic-frontend-design-system-faq-best-practices",
+          "top1Score": 0.8403220006495057,
+          "targetScore": 0.7074648510306153
+        },
+        {
+          "query": "REST API 配置变更前要准备哪些配置基线和差异对比？",
+          "target": "synthetic-backend-rest-api-config-change-spec",
+          "rank": 2,
+          "top1": "synthetic-testing-backend-api-config-change-spec",
+          "top1Score": 0.8137889254198242,
+          "targetScore": 0.7508259759579459
+        },
+        {
+          "query": "线上报错后先确认影响范围和最近变更，再按症状列假设查日志链路，最后做根因分析和时间线记录",
+          "target": "synthetic-product-prd-troubleshooting-guide",
+          "rank": 2,
+          "top1": "synthetic-frontend-mini-program-troubleshooting-guide",
+          "top1Score": 0.7985801494190791,
+          "targetScore": 0.7418477755078249
+        }
+      ]
+    },
+    {
+      "name": "rich examples + old query",
+      "n": 10,
+      "r1": 0.9,
+      "r3": 1,
+      "r5": 1,
+      "mrr": 0.95,
+      "rows": [
+        {
+          "query": "工单系统按标准流程处理时，前置校验和权限确认该怎么做？",
+          "target": "synthetic-internal-ticket-system-standard-process",
+          "rank": 1,
+          "top1": "synthetic-internal-ticket-system-standard-process",
+          "top1Score": 0.6615890076087058,
+          "targetScore": 0.6615890076087058
+        },
+        {
+          "query": "正式发版前怎么按发布规范走变更单、发布窗口和回滚预案？",
+          "target": "release-version-process",
+          "rank": 1,
+          "top1": "release-version-process",
+          "top1Score": 0.7387776156834166,
+          "targetScore": 0.7387776156834166
+        },
+        {
+          "query": "新服务上线走 canary 灰度时，至少观察一个完整监控周期，变更单里需要提前登记回滚点吗？",
+          "target": "deploy-readiness-checklist",
+          "rank": 2,
+          "top1": "release-version-process",
+          "top1Score": 0.7066789842193862,
+          "targetScore": 0.6846890871963179
+        },
+        {
+          "query": "Kubernetes 集群要上线了，帮我把发布前的检查项和负责人过一遍。",
+          "target": "synthetic-ops-k8s-cluster-launch-checklist",
+          "rank": 1,
+          "top1": "synthetic-ops-k8s-cluster-launch-checklist",
+          "top1Score": 0.7938410747129288,
+          "targetScore": 0.7938410747129288
+        },
+        {
+          "query": "数仓事实表某个分区指标异常，帮我按症状排查、做 RCA 并记录时间线。",
+          "target": "synthetic-data-warehouse-fact-table-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-data-warehouse-fact-table-troubleshooting-guide",
+          "top1Score": 0.6790388619835863,
+          "targetScore": 0.6790388619835863
+        },
+        {
+          "query": "等保测评提交材料里，第三方云服务供应商评估和审计日志留存周期该怎么准备证据？",
+          "target": "security-compliance-audit",
+          "rank": 1,
+          "top1": "security-compliance-audit",
+          "top1Score": 0.7410749914073488,
+          "targetScore": 0.7410749914073488
+        },
+        {
+          "query": "移动端 App 标准操作流程里，冒烟测试和回归测试的用例优先级、断言与预期结果怎么定？",
+          "target": "synthetic-testing-mobile-app-standard-process",
+          "rank": 1,
+          "top1": "synthetic-testing-mobile-app-standard-process",
+          "top1Score": 0.779766051215738,
+          "targetScore": 0.779766051215738
+        },
+        {
+          "query": "前端这边要做 accessibility 自查，帮我按 a11y checklist 过一遍语义化标签和 keyboard 操作",
+          "target": "frontend-accessibility-checklist",
+          "rank": 1,
+          "top1": "frontend-accessibility-checklist",
+          "top1Score": 0.7326108296180109,
+          "targetScore": 0.7326108296180109
+        },
+        {
+          "query": "REST API 配置变更前要准备哪些配置基线和差异对比？",
+          "target": "synthetic-backend-rest-api-config-change-spec",
+          "rank": 1,
+          "top1": "synthetic-backend-rest-api-config-change-spec",
+          "top1Score": 0.678035853984655,
+          "targetScore": 0.678035853984655
+        },
+        {
+          "query": "线上报错后先确认影响范围和最近变更，再按症状列假设查日志链路，最后做根因分析和时间线记录",
+          "target": "synthetic-product-prd-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-product-prd-troubleshooting-guide",
+          "top1Score": 0.6642140179135878,
+          "targetScore": 0.6642140179135878
+        }
+      ]
+    },
+    {
+      "name": "old examples + rich queries",
+      "n": 20,
+      "r1": 0.6,
+      "r3": 0.8,
+      "r5": 0.95,
+      "mrr": 0.74125,
+      "rows": [
+        {
+          "query": "上周有两张资产申请工单卡在待审批状态超过 SLA 时限，审批人休假没人接手，我想确认这种超时到底该走哪条升级路径，顺便把同一个人重复提交的那两张合并掉。",
+          "target": "synthetic-internal-ticket-system-standard-process",
+          "rank": 1,
+          "top1": "synthetic-internal-ticket-system-standard-process",
+          "top1Score": 0.8314335246393868,
+          "targetScore": 0.8314335246393868
+        },
+        {
+          "query": "We have 37 open tickets in the internal service desk and three of them were filed twice by the same requester; before I hand out temporary admin access I need the order of the pre-checks and who to escalate to when the approver rejects or the permission scope is wrong.",
+          "target": "synthetic-internal-ticket-system-standard-process",
+          "rank": 1,
+          "top1": "synthetic-internal-ticket-system-standard-process",
+          "top1Score": 0.6801505271989556,
+          "targetScore": 0.6801505271989556
+        },
+        {
+          "query": "v2.3.0 打算周四晚上的发布窗口发出去，但回滚点还没确认，变更单只在群里口头说过，灰度能不能先放 10% 观察一个完整监控周期再全量？",
+          "target": "release-version-process",
+          "rank": 1,
+          "top1": "release-version-process",
+          "top1Score": 0.8248572848837253,
+          "targetScore": 0.8248572848837253
+        },
+        {
+          "query": "Release v3.1.0 is booked for the Friday window but the artifact in the repository has no signature and nobody wrote down a rollback point; what do I have to verify before tagging stable and notifying the teams?",
+          "target": "release-version-process",
+          "rank": 1,
+          "top1": "release-version-process",
+          "top1Score": 0.6643958828938067,
+          "targetScore": 0.6643958828938067
+        },
+        {
+          "query": "新服务第一次上生产，容量是按压测 QPS 估的，可是告警阈值和值班表到现在都没人认领，这种情况能不能直接部署？",
+          "target": "deploy-readiness-checklist",
+          "rank": 2,
+          "top1": "synthetic-release-go-service-monitoring-alert-standard",
+          "top1Score": 0.623856558794093,
+          "targetScore": 0.6213150818924642
+        },
+        {
+          "query": "This is the first production deploy of our notification service; capacity numbers, alert rules and the on-call rotation are all still blank in the readiness review, so what has to be settled before we pick a release window?",
+          "target": "deploy-readiness-checklist",
+          "rank": 1,
+          "top1": "deploy-readiness-checklist",
+          "top1Score": 0.6559880421957394,
+          "targetScore": 0.6559880421957394
+        },
+        {
+          "query": "集群要从 1.27 升到 1.29，副本数和 SLO 阈值都得重新核一遍，有两位负责人一直没在检查项上签字，能不能先上线再补？",
+          "target": "synthetic-ops-k8s-cluster-launch-checklist",
+          "rank": 1,
+          "top1": "synthetic-ops-k8s-cluster-launch-checklist",
+          "top1Score": 0.7211325863402586,
+          "targetScore": 0.7211325863402586
+        },
+        {
+          "query": "We're adding a new node pool to the Kubernetes cluster this weekend; the smoke check in pre-release passed, but the rollback point and alert thresholds were never confirmed, and one owner wants to skip a failing item.",
+          "target": "synthetic-ops-k8s-cluster-launch-checklist",
+          "rank": 1,
+          "top1": "synthetic-ops-k8s-cluster-launch-checklist",
+          "top1Score": 0.6853531651083352,
+          "targetScore": 0.6853531651083352
+        },
+        {
+          "query": "订单事实表昨天的分区比平时少了三成，下游几个报表的口径全对不上，值班同学说先别重跑，我想按症状逐条判断是上游延迟还是调度任务失败。",
+          "target": "synthetic-data-warehouse-fact-table-troubleshooting-guide",
+          "rank": 2,
+          "top1": "synthetic-data-metric-dictionary-troubleshooting-guide",
+          "top1Score": 0.6962827471939033,
+          "targetScore": 0.5895163725774367
+        },
+        {
+          "query": "Yesterday's partition is missing from the payments fact table and the data lineage shows an upstream job finishing hours late; I need to decide whether to rerun the task, roll back, or isolate it, without destroying evidence first.",
+          "target": "synthetic-data-warehouse-fact-table-troubleshooting-guide",
+          "rank": 4,
+          "top1": "synthetic-data-metric-dictionary-troubleshooting-guide",
+          "top1Score": 0.6178004334744751,
+          "targetScore": 0.5731926310669219
+        },
+        {
+          "query": "等保测评下个月就来了，测试环境里还留着一份没脱敏的用户手机号，第三方短信供应商的评估表也没交，这些材料到底谁负责、要先补哪一项？",
+          "target": "security-compliance-audit",
+          "rank": 1,
+          "top1": "security-compliance-audit",
+          "top1Score": 0.7034375402671322,
+          "targetScore": 0.7034375402671322
+        },
+        {
+          "query": "Our security compliance assessment is in three weeks; audit logs are only retained for 30 days and one external vendor SDK went live without an evaluation, so I need to know which evidence to collect and who signs off before production.",
+          "target": "security-compliance-audit",
+          "rank": 2,
+          "top1": "synthetic-compliance-payment-logs-review-acceptance-spec",
+          "top1Score": 0.6650344318715813,
+          "targetScore": 0.6389626122443216
+        },
+        {
+          "query": "App 这个版本下周要发，冒烟是过了，但回归里还挂着 4 个 P1 缺陷，复现步骤和环境都没写清楚，测试数据也没准备好，能不能按用例优先级先挑一部分跑？",
+          "target": "synthetic-testing-mobile-app-standard-process",
+          "rank": 4,
+          "top1": "synthetic-frontend-mini-program-troubleshooting-guide",
+          "top1Score": 0.6591345260529636,
+          "targetScore": 0.6386525136637756
+        },
+        {
+          "query": "For the mobile app release I have to cover both iOS and Android in the regression run, but the bug report only says the screen is broken with no environment or steps to reproduce, so how should I grade it and what counts as a pass?",
+          "target": "synthetic-testing-mobile-app-standard-process",
+          "rank": 1,
+          "top1": "synthetic-testing-mobile-app-standard-process",
+          "top1Score": 0.5698321496995784,
+          "targetScore": 0.5698321496995784
+        },
+        {
+          "query": "我们把下拉选择这个公共组件改了一版，键盘 Tab 之后焦点会跑丢，文字对比度也到不了 4.5:1，下游十几个地方都在用，怎么确认改动的影响面？",
+          "target": "frontend-accessibility-checklist",
+          "rank": 1,
+          "top1": "frontend-accessibility-checklist",
+          "top1Score": 0.6999778175054381,
+          "targetScore": 0.6999778175054381
+        },
+        {
+          "query": "Screen reader testing on the checkout form fails because focus jumps out of the modal and the error state has no accessible name; the design system dropdown is shared by several teams, so I don't want to break their existing styles while fixing contrast.",
+          "target": "frontend-accessibility-checklist",
+          "rank": 2,
+          "top1": "synthetic-frontend-mini-program-troubleshooting-guide",
+          "top1Score": 0.6670305388324768,
+          "targetScore": 0.6557130353027879
+        },
+        {
+          "query": "网关那边要把订单接口的超时从 3 秒改成 8 秒，重试次数从 1 次提到 3 次，调用方如果不幂等会不会出现重复下单？旧配置也还没导出快照。",
+          "target": "synthetic-backend-rest-api-config-change-spec",
+          "rank": 1,
+          "top1": "synthetic-backend-rest-api-config-change-spec",
+          "top1Score": 0.6942109647184862,
+          "targetScore": 0.6942109647184862
+        },
+        {
+          "query": "I need to raise the rate limit and timeout on the payment REST endpoint before the campaign; there's no snapshot of the current config baseline and one downstream partner still reads an old field, so what's the safe small-step rollout and rollback path?",
+          "target": "synthetic-backend-rest-api-config-change-spec",
+          "rank": 1,
+          "top1": "synthetic-backend-rest-api-config-change-spec",
+          "top1Score": 0.6475489912266591,
+          "targetScore": 0.6475489912266591
+        },
+        {
+          "query": "新结算流程灰度上线后转化率掉了 12%，埋点数据和后台订单数对不上，另外上周有人口头改了优惠券叠加规则却没更新验收标准，应该先查哪一头？",
+          "target": "synthetic-product-prd-troubleshooting-guide",
+          "rank": 8,
+          "top1": "synthetic-testing-backend-api-config-change-spec",
+          "top1Score": 0.6799861923315212,
+          "targetScore": 0.5916031097290816
+        },
+        {
+          "query": "After the gray release of the new onboarding flow the success metric dropped and the A/B experiment group shows tracking events that don't match; the requirement change was agreed in a meeting, so nobody touched the acceptance criteria or scope boundary.",
+          "target": "synthetic-product-prd-troubleshooting-guide",
+          "rank": 5,
+          "top1": "synthetic-backend-rest-api-config-change-spec",
+          "top1Score": 0.6373252458499183,
+          "targetScore": 0.5844743232575983
+        }
+      ]
+    },
+    {
+      "name": "rich examples + rich queries",
+      "n": 20,
+      "r1": 0.85,
+      "r3": 1,
+      "r5": 1,
+      "mrr": 0.925,
+      "rows": [
+        {
+          "query": "上周有两张资产申请工单卡在待审批状态超过 SLA 时限，审批人休假没人接手，我想确认这种超时到底该走哪条升级路径，顺便把同一个人重复提交的那两张合并掉。",
+          "target": "synthetic-internal-ticket-system-standard-process",
+          "rank": 1,
+          "top1": "synthetic-internal-ticket-system-standard-process",
+          "top1Score": 0.7990311777360053,
+          "targetScore": 0.7990311777360053
+        },
+        {
+          "query": "We have 37 open tickets in the internal service desk and three of them were filed twice by the same requester; before I hand out temporary admin access I need the order of the pre-checks and who to escalate to when the approver rejects or the permission scope is wrong.",
+          "target": "synthetic-internal-ticket-system-standard-process",
+          "rank": 2,
+          "top1": "synthetic-docs-newcomer-guide-standard-process",
+          "top1Score": 0.620926995416757,
+          "targetScore": 0.5982809531382295
+        },
+        {
+          "query": "v2.3.0 打算周四晚上的发布窗口发出去，但回滚点还没确认，变更单只在群里口头说过，灰度能不能先放 10% 观察一个完整监控周期再全量？",
+          "target": "release-version-process",
+          "rank": 1,
+          "top1": "release-version-process",
+          "top1Score": 0.7694649188815397,
+          "targetScore": 0.7694649188815397
+        },
+        {
+          "query": "Release v3.1.0 is booked for the Friday window but the artifact in the repository has no signature and nobody wrote down a rollback point; what do I have to verify before tagging stable and notifying the teams?",
+          "target": "release-version-process",
+          "rank": 1,
+          "top1": "release-version-process",
+          "top1Score": 0.7309175061922522,
+          "targetScore": 0.7309175061922522
+        },
+        {
+          "query": "新服务第一次上生产，容量是按压测 QPS 估的，可是告警阈值和值班表到现在都没人认领，这种情况能不能直接部署？",
+          "target": "deploy-readiness-checklist",
+          "rank": 1,
+          "top1": "deploy-readiness-checklist",
+          "top1Score": 0.7496926570958572,
+          "targetScore": 0.7496926570958572
+        },
+        {
+          "query": "This is the first production deploy of our notification service; capacity numbers, alert rules and the on-call rotation are all still blank in the readiness review, so what has to be settled before we pick a release window?",
+          "target": "deploy-readiness-checklist",
+          "rank": 1,
+          "top1": "deploy-readiness-checklist",
+          "top1Score": 0.6639651860050799,
+          "targetScore": 0.6639651860050799
+        },
+        {
+          "query": "集群要从 1.27 升到 1.29，副本数和 SLO 阈值都得重新核一遍，有两位负责人一直没在检查项上签字，能不能先上线再补？",
+          "target": "synthetic-ops-k8s-cluster-launch-checklist",
+          "rank": 1,
+          "top1": "synthetic-ops-k8s-cluster-launch-checklist",
+          "top1Score": 0.7483122572654973,
+          "targetScore": 0.7483122572654973
+        },
+        {
+          "query": "We're adding a new node pool to the Kubernetes cluster this weekend; the smoke check in pre-release passed, but the rollback point and alert thresholds were never confirmed, and one owner wants to skip a failing item.",
+          "target": "synthetic-ops-k8s-cluster-launch-checklist",
+          "rank": 1,
+          "top1": "synthetic-ops-k8s-cluster-launch-checklist",
+          "top1Score": 0.6509602739878313,
+          "targetScore": 0.6509602739878313
+        },
+        {
+          "query": "订单事实表昨天的分区比平时少了三成，下游几个报表的口径全对不上，值班同学说先别重跑，我想按症状逐条判断是上游延迟还是调度任务失败。",
+          "target": "synthetic-data-warehouse-fact-table-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-data-warehouse-fact-table-troubleshooting-guide",
+          "top1Score": 0.9092006211600788,
+          "targetScore": 0.9092006211600788
+        },
+        {
+          "query": "Yesterday's partition is missing from the payments fact table and the data lineage shows an upstream job finishing hours late; I need to decide whether to rerun the task, roll back, or isolate it, without destroying evidence first.",
+          "target": "synthetic-data-warehouse-fact-table-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-data-warehouse-fact-table-troubleshooting-guide",
+          "top1Score": 0.8346195635002216,
+          "targetScore": 0.8346195635002216
+        },
+        {
+          "query": "等保测评下个月就来了，测试环境里还留着一份没脱敏的用户手机号，第三方短信供应商的评估表也没交，这些材料到底谁负责、要先补哪一项？",
+          "target": "security-compliance-audit",
+          "rank": 1,
+          "top1": "security-compliance-audit",
+          "top1Score": 0.7190162354477849,
+          "targetScore": 0.7190162354477849
+        },
+        {
+          "query": "Our security compliance assessment is in three weeks; audit logs are only retained for 30 days and one external vendor SDK went live without an evaluation, so I need to know which evidence to collect and who signs off before production.",
+          "target": "security-compliance-audit",
+          "rank": 1,
+          "top1": "security-compliance-audit",
+          "top1Score": 0.6965595375725164,
+          "targetScore": 0.6965595375725164
+        },
+        {
+          "query": "App 这个版本下周要发，冒烟是过了，但回归里还挂着 4 个 P1 缺陷，复现步骤和环境都没写清楚，测试数据也没准备好，能不能按用例优先级先挑一部分跑？",
+          "target": "synthetic-testing-mobile-app-standard-process",
+          "rank": 1,
+          "top1": "synthetic-testing-mobile-app-standard-process",
+          "top1Score": 0.6648686237497954,
+          "targetScore": 0.6648686237497954
+        },
+        {
+          "query": "For the mobile app release I have to cover both iOS and Android in the regression run, but the bug report only says the screen is broken with no environment or steps to reproduce, so how should I grade it and what counts as a pass?",
+          "target": "synthetic-testing-mobile-app-standard-process",
+          "rank": 1,
+          "top1": "synthetic-testing-mobile-app-standard-process",
+          "top1Score": 0.6743300977477652,
+          "targetScore": 0.6743300977477652
+        },
+        {
+          "query": "我们把下拉选择这个公共组件改了一版，键盘 Tab 之后焦点会跑丢，文字对比度也到不了 4.5:1，下游十几个地方都在用，怎么确认改动的影响面？",
+          "target": "frontend-accessibility-checklist",
+          "rank": 1,
+          "top1": "frontend-accessibility-checklist",
+          "top1Score": 0.7737260680955874,
+          "targetScore": 0.7737260680955874
+        },
+        {
+          "query": "Screen reader testing on the checkout form fails because focus jumps out of the modal and the error state has no accessible name; the design system dropdown is shared by several teams, so I don't want to break their existing styles while fixing contrast.",
+          "target": "frontend-accessibility-checklist",
+          "rank": 1,
+          "top1": "frontend-accessibility-checklist",
+          "top1Score": 0.7468635486427018,
+          "targetScore": 0.7468635486427018
+        },
+        {
+          "query": "网关那边要把订单接口的超时从 3 秒改成 8 秒，重试次数从 1 次提到 3 次，调用方如果不幂等会不会出现重复下单？旧配置也还没导出快照。",
+          "target": "synthetic-backend-rest-api-config-change-spec",
+          "rank": 2,
+          "top1": "synthetic-testing-backend-api-config-change-spec",
+          "top1Score": 0.8228809994108771,
+          "targetScore": 0.810944513816978
+        },
+        {
+          "query": "I need to raise the rate limit and timeout on the payment REST endpoint before the campaign; there's no snapshot of the current config baseline and one downstream partner still reads an old field, so what's the safe small-step rollout and rollback path?",
+          "target": "synthetic-backend-rest-api-config-change-spec",
+          "rank": 1,
+          "top1": "synthetic-backend-rest-api-config-change-spec",
+          "top1Score": 0.8203260029367573,
+          "targetScore": 0.8203260029367573
+        },
+        {
+          "query": "新结算流程灰度上线后转化率掉了 12%，埋点数据和后台订单数对不上，另外上周有人口头改了优惠券叠加规则却没更新验收标准，应该先查哪一头？",
+          "target": "synthetic-product-prd-troubleshooting-guide",
+          "rank": 2,
+          "top1": "synthetic-testing-backend-api-config-change-spec",
+          "top1Score": 0.7364418406735738,
+          "targetScore": 0.6982208731107221
+        },
+        {
+          "query": "After the gray release of the new onboarding flow the success metric dropped and the A/B experiment group shows tracking events that don't match; the requirement change was agreed in a meeting, so nobody touched the acceptance criteria or scope boundary.",
+          "target": "synthetic-product-prd-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-product-prd-troubleshooting-guide",
+          "top1Score": 0.6800324048834206,
+          "targetScore": 0.6800324048834206
+        }
+      ]
+    }
+  ]
+}

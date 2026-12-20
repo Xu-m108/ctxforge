@@ -1,0 +1,12 @@
+帮我安排一次 Docker 镜像评审，镜像 v2.4.1 已经推到制品库，需要拉上负责人逐项核对验收标准。
+这次镜像标签按 major.minor.patch 写成 3.2.0-rc.1 行不行？制品库里 stable 和 canary 两个通道要分别做一次制品签名吗。
+评审时发现有一条检查项没过，能不能先推 canary 灰度批次？如果灰度出问题，回滚点怎么定，变更单要不要重新提。
+评审记录里的签字确认必须由负责人本人签吗？变更审批有效期只有 3 天，过期了是补签还是重走变更单。
+Set up a Docker image review for v1.8.0, go through every item on the acceptance checklist, and tell me whether it should ship to the stable or the canary channel first.
+这次 Docker 镜像的 release 想先走 canary 通道，帮我一起过一遍 review 的检查项和 rollback point，别漏掉测试证据。
+镜像 v3 评审还差哪些检查项？
+给我一份验收清单：评审材料目录、每条检查项的结论、未关闭待办的负责人和截止时间，最后补上制品签名和归档位置。
+上次灰度批次上线后连着回滚两次，帮我排一下最可能的原因：是检查项漏了、测试证据不全，还是回滚点根本没确认。
+同一个服务现在有两个镜像，1.9.0 走 stable，1.10.0-rc.2 只能走 canary，这个发布窗口只够发一次，你建议选哪个。
+把这个镜像从 1.6 到 2.0 的评审记录按时间排一下，看看哪几次变更单是事后补的、哪几次签字确认缺了负责人。
+只是把 base image 升了个 patch 版本，也要走完整评审吗？如果制品库里已经有签名，是不是可以跳过验收直接发 stable。

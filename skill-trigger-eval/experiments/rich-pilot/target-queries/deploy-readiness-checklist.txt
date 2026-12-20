@@ -1,0 +1,2 @@
+新服务第一次上生产，容量是按压测 QPS 估的，可是告警阈值和值班表到现在都没人认领，这种情况能不能直接部署？
+This is the first production deploy of our notification service; capacity numbers, alert rules and the on-call rotation are all still blank in the readiness review, so what has to be settled before we pick a release window?

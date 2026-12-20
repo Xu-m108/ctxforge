@@ -1,0 +1,2 @@
+用户调研报告都存在对象存储里，现在只有每周全量备份，RPO 要压到 4 小时、RTO 半天，得加增量。恢复演练必须在隔离环境做，怎么校验备份文件完整性，才不会拿旧备份把生产的新数据覆盖掉？
+We only take weekly full backups of the user research reports, but the RPO target is now four hours. How do I set up incremental jobs with failure alerts and still rehearse a restore without touching production data?

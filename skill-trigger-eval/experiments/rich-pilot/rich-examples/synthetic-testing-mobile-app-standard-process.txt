@@ -1,0 +1,8 @@
+移动端 App 这次要发版，登录模块的冒烟测试我想按标准步骤走一遍：先做前置校验和权限确认，每一步结果都保存。超时和重复提交这两个分支要有兜底处理。
+回归测试里有 12 条用例失败了，开发说环境没问题。帮我整理缺陷该怎么写：环境、前置条件、复现步骤、实际结果和预期结果，再按缺陷分级标一下。
+提工单时我只写了“支付有问题”，直接被退回来了。能不能给我一个带用例优先级和断言预期的描述方式，把订单号、发生时间和操作人也带上。
+We need a smoke test pass on the mobile app covering login and checkout before the regression window opens. Please note the test data, the target environment, and how to escalate when a permission check fails halfway through.
+自动化测试脚本在流水线上老是超时，我分不清是环境问题还是用例本身的问题。想按前置校验和异常分支的思路查一遍，必要时先暂停并升级给负责人。
+生产上有个订单状态一直停在“处理中”，我怀疑是重复提交。移动端 App 的标准操作流程里这种异常分支怎么处理，操作留痕要记哪些编号和时间点？
+这轮测试报告要出质量度量，我想知道冒烟通过率、回归覆盖和缺陷分级怎么汇总，用例优先级怎么标才不会乱。
+Can you walk me through the standard operating steps for a mobile app release, including the input and output for each role and where to archive the operation record on the ticket? I also need the escalation path when the app and the backend show inconsistent data.

@@ -1,0 +1,2 @@
+我们小程序首屏加载要三秒多，主包体积也超了。想在真机上采一轮基线，记录 P95 延迟和内存占用，把图片改成懒加载，再用构建产物分析看哪个包最大，改完做回归压测。
+The mini program's first screen is slow on low-end Android devices and we have no baseline numbers. Can you measure P99 latency and memory usage, check the build output for oversized packages, apply lazy loading, and confirm the error rate doesn't rise after the change?

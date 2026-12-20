@@ -1,0 +1,12 @@
+我们的架构决策记录 ADR 目前只存在群里和几个人本地，想定一套数据备份与恢复策略。数据范围、保留周期还有 RPO/RTO 目标该由谁拍，备份放哪里才算合规？
+全量和增量备份任务都配了，但成功告警一直没人看，也没做过恢复演练。现在要证明备份真的能用，是不是必须在隔离环境跑一遍并记录恢复耗时和数据一致性校验？
+上次演练差点拿旧备份覆盖了生产的新数据，幸好拦住了。恢复前到底要怎么确认目标环境和覆盖范围，预案里要不要写风险提示？
+ADR 文档要写提纲、术语表和示例，还要有目录索引和版本记录。评审时老有人指出失效链接和过期内容，这块清理和权限该谁负责？
+We are revising the ADR backup and recovery strategy after an audit finding. The auditors want evidence of quarterly restore drills, backup file integrity checks, and a named maintenance owner for the document.
+备份文件放了半年从没校验过可读性，我担心真出事时解不开。定期校验完整性具体怎么做，失败处理方式要不要也写进恢复流程？
+架构决策记录里涉及操作步骤的那几节，读者容易直接照搬到生产。是不是要明确前置条件、适用场景和发布范围，避免有人跳过评审就执行？
+备份策略刚改过保留周期和加密方式，相关方还没通知到。变更后预案要更新哪些内容，演练结果和遗留问题又该怎么归档跟踪？
+ADR 的备份到底多久跑一次？全量还是增量，RPO 和 RTO 谁来定？
+Our ADR repository sits on a single node with no offsite copy. If we target an RPO of 24 hours and an RTO of 4 hours, do we need both full and incremental jobs, and where should the encrypted copy be stored?
+在隔离环境做恢复演练时，备份文件解压到一半就校验失败，整体耗时也超过了 RTO 目标。这算备份任务的问题还是存储加密的问题，失败处理方式要不要回写进预案？
+季度评审要交一份证据包：全量/增量任务的截图、备份文件完整性校验记录、恢复耗时和一致性校验结果，还要更新版本记录与目录索引、清掉失效链接。维护责任人刚换人，变更后的通知相关方和遗留问题归档这两步由谁跟？

@@ -1,0 +1,8 @@
+设计系统里的日期选择器，业务方总问能不能直接靠 Props 传个 disablePast，我想把这条高频问题整理成问答，带上原因、推荐做法和一个反例。
+有个输入框的对比度只有 2.6:1，键盘 Tab 过去焦点框完全看不见，这种无障碍问题怎么写清楚适用场景和替代方案，而不是一句都要改？
+新人为了线上好排查，把 access token 塞进埋点参数里，我要怎么说明接口鉴权必须在服务端做，又能给出可执行的检查步骤？
+Our design system FAQ hasn't been touched in eight months and half the links are dead; can you help me set an update cadence, name an owner and mark the stale entries?
+Teams keep asking why the modal component breaks when they mutate props inside a useEffect — I want a canonical answer with the right state pattern and a counterexample.
+i18n 之后按钮文案变长把布局撑破了，业务说这是设计系统的问题，我该怎么区分是组件的限制还是使用方写法不对？
+懒加载组件在低端安卓上首屏反而更慢，构建产物还多了 200KB，这条经验能不能直接当成通用最佳实践写进去？
+How do I spell out which parts of the design system are safe to override versus what should stay locked, without ending up with a wall of rules nobody reads?

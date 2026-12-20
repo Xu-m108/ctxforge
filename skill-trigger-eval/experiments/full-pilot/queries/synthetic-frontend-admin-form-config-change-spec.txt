@@ -1,0 +1,2 @@
+管理后台表单里有个开关字段要改默认值，下游两个依赖方都在用这个共享配置。我想先在预发环境把正常路径和权限边界验一遍，提交前导出旧配置快照做差异对比，回退步骤也一并写上。
+We need to change a few fields on the admin console form for billing settings, but the current config baseline was never recorded. How do we back up the old values, verify the change in staging including permission boundaries, and get the diff approved with a rollback plan before it goes live?

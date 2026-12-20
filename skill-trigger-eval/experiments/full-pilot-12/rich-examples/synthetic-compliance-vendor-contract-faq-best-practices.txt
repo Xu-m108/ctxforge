@@ -1,0 +1,12 @@
+供应商合同这块经常被问能不能把生产数据复制到测试环境给外包做联调。按数据分级和脱敏要求，这种情况到底允不允许？
+等保测评前要交第三方供应商评估表，但合同里没写审计日志保留多久，供应商也不肯改。这种算不算不适用场景，有没有替代方案？
+我在整理一份供应商合同 FAQ，想把最常被问到的报错和踩坑做法按场景分类，每条都写原因、推荐做法和可执行的检查步骤。哪些点必须收进去？
+有个外包同学用的是我们团队的共用账号，权限还超出了实际需要。最小权限和职责分离这两条在合同条款里怎么落地？
+Our vendor onboarding checklist still points to an outdated security handbook link, and the FAQ entry says encryption is optional. Who is the maintainer and how often should it be re-reviewed?
+个人信息保护条款里供应商要处理用户手机号，审批留痕要留到什么程度才算完整，真出了安全事件该走哪个上报流程？
+有人把某个客户的特殊做法直接写成通用规则发给了所有供应商，另一家照着做就违规了。这种经验该怎么写清限制条件和反例？
+合同里约定了每季度更新一次问答内容，但维护人换了两次，过期条目还挂在首页。淘汰旧条目和标注更新时间该按什么标准做？
+合同里脱敏条款空着，审计日志也没约定保留多久，供应商催着这周签，能先过吗？
+A vendor wants to keep raw user phone numbers in their own test environment for debugging. Our data classification requires masking, so do we refuse outright or is there an approved exception with sign-off from the compliance owner?
+外包人员离职后共用账号还留着，新人想直接接着用，说权限反正一样。最小权限和职责分离在这里怎么卡，账号回收该由谁负责？
+这季度要交一份供应商合同问答的更新结果：把过期条目下线、补上更新时间和维护人，再按场景加三条反例和对应的检查步骤，最后说明哪些条目不适用于境外供应商。

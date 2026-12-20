@@ -1,0 +1,8 @@
+我们支付核心链路下周要接大促，成功率、延迟、饱和度和业务量这四个核心指标都得进看板。阈值想按上周的基线来定，持续 5 分钟才触发，超过 20 分钟升级到值班群。
+昨天凌晨支付成功率掉到 92% 但没人收到通知，查下来是告警规则没绑接收人，排查手册链接也是空的。这种告警能不能先别上线？
+现在 P1 和 P2 的告警混在一个群里，噪声太大，值班同学已经开始忽略消息了。想加抑制规则，同一笔订单的重试不要重复触发，分级也要重新定。
+We're about to enable alerting on the payment core path, and I want the thresholds derived from a two-week baseline so we don't page on every latency blip. Every alert also needs an owner, a runbook link, and an escalation path to the on-call group.
+Can we do a simulated trigger of the latency alert in staging and confirm it actually reaches the on-call rotation within five minutes?
+大促前要跑一轮冒烟和回归，支付链路的日志字段得补上订单号和渠道号，不然后面排查对不上。缺陷按 P1/P2 分级提，复现步骤和预期结果都要写清楚。
+上个季度误报率太高，业务量一涨就报警，其实只是正常流量峰。想按基线加个同比判断，并且每月复盘一次漏报的情况。
+告警发出来只有一句‘支付异常’，看不到是哪个渠道、哪个错误码，值班的人根本没法处理。能不能每条告警都带上指标名、当前值和已持续时间？

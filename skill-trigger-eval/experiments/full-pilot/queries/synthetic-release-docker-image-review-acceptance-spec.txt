@@ -1,0 +1,2 @@
+这个 Docker 镜像要发到 stable 通道，版本号是 2.4.0-rc1，但评审材料里只有构建记录，没有测试证据和风险说明。发布窗口在周四晚上，我想先把检查项逐条过一遍，确认回滚点之后再签字。
+Before we push the new Docker image to the stable channel, the review record still has three open action items without owners. Can you help assemble the review package, verify the semantic version and prerelease tag in the artifact registry, and confirm the change ticket and rollback point are ready for the release window?

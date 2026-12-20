@@ -1,0 +1,2 @@
+后端接口的 P99 延迟这周翻了一倍，告警却没响，因为阈值是拍脑袋定的。我想按成功率和延迟重配阈值、持续时间和分级，关键告警还要接值班群和升级路径，怎么验证真的能触达？
+Our backend endpoint alerts all go to one chat room with no severity split, so real incidents get lost. How do I define baselines, suppression rules and an escalation path, then trigger a test alert end to end?

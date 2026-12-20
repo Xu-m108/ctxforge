@@ -1,0 +1,2 @@
+权限申请平台今天审批提交的成功率掉到 92%，工单积压也涨上来了。想给提交接口的成功率和延迟配告警，阈值和持续时间按基线来，通知发到值班群，关键告警必须配升级路径，不然夜里没人处理。
+The permission request platform has no alert owner for its approval submission API, so a two-hour outage went unnoticed. Can we set success-rate and latency thresholds with a proper duration, add suppression for duplicate tickets, and route critical alerts to the on-call group with an escalation path?

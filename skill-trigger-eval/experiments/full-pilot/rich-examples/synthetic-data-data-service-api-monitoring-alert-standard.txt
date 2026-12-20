@@ -1,0 +1,8 @@
+数据服务 API 的成功率和延迟最近波动很大，但告警一直没响。看板上的指标口径和下游报表对不上，得先确认数据责任人和更新频率。
+订单事实表按天分区，任务重跑以后业务量翻了一倍，怀疑是重复写入。告警阈值不能只看绝对值，得加上数据质量校验。
+Our data service API p99 latency alert fires every night during the ETL window, which is pure noise. I want a suppression rule tied to the job schedule and a separate escalation path for real failures.
+改了指标口径但没通知下游，结果同名指标出现了两种算法，报表数字全乱。指标字典到底什么时候同步更新？
+冷热分层以后历史分区的查询权限收紧了，几个分析师直接报 403。权限分级要不要在告警说明里写清楚该找谁开？
+这条告警既没有接收人也没有排查入口，只有一句‘数据异常’。按标准这种应该不能直接上线吧？
+Can we fire a test alert for the data quality check on the dimension table to confirm it reaches the on-call group and the runbook link is valid?
+上游 API 延迟升高时饱和度也接近上限，想问阈值是按基线还是按容量峰值设。持续时间和分级也想一起定下来，别每次都是 P1。

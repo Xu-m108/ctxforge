@@ -1,0 +1,8 @@
+下周要给新业务上一个 Kubernetes 集群，扩容到 12 个节点、双副本，评审材料我手里只有一份方案截图。想按验收规范补齐目标、范围、检查项、测试证据和风险说明，再约相关方过一遍。
+上次集群升级没做备份恢复演练，etcd 出问题时大家手忙脚乱，值班交接也断了。这次评审我想把容量、副本、备份恢复和演练都列成必须通过的检查项。
+The SLO for the search cluster is 99.9%, but the alert threshold is so loose that we only find out after users complain. During the acceptance review I want the SLO, thresholds and log search access checked item by item, with evidence attached.
+评审会上有几项待整改一直没关闭，负责人说先上线后补，但我记得关键待办未关闭就不该进入下一阶段。这种情况结论和截止时间怎么记，签字确认能不能延后？
+We're planning a destructive operation on the production cluster inside the change window, and I need to confirm the impact scope, the on-call owner and the escalation path before anyone touches it. What evidence has to be attached to the review record?
+上次故障复盘只口头说了根因，没有时间线和责任人，验收记录也是空的。想把评审与验收记录统一归档，包含结论、责任人、时间点和遗留项。
+交付后一个月要复盘实际效果，但我们当初评审时没留测试证据，现在没法对比。能不能在验收标准里明确每一项检查要附什么证据？
+Two teams share the same cluster and the notification list for the change window was never agreed on, so the second team's on-call missed the maintenance. How should the review capture notification targets and shift handover?

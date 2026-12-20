@@ -1,0 +1,2 @@
+国际化文案上线后，德语和日语环境里出现了占位符没替换、直接显示 key 的情况，影响范围大概覆盖整个结算流程。最近刚好换过翻译包的加载方式，我想顺着日志和链路先查，别急着回滚。
+Users on the Japanese locale are seeing raw i18n keys and broken placeholders after last night's release. I need to confirm the blast radius, check the recent change to the translation bundle and the logs, then decide whether to roll back or patch forward.

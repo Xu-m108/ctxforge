@@ -1,0 +1,2 @@
+内部知识库的搜索开关要改，涉及共享配置项，下游还有两个系统在依赖。我想先在预发验证正常路径和权限边界，再带差异对比和回退步骤过评审，配置台账要记哪些字段？
+Before I flip the knowledge base config in production I need a snapshot of the old values and a rollback plan. How do I compare the diff, check downstream dependencies, and roll it out gradually in the change window?

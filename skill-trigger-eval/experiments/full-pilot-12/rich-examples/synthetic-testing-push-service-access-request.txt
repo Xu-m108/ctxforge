@@ -1,0 +1,12 @@
+我们组新来的同学要给订单服务接消息推送服务，但不知道权限该找谁批。申请人是他、使用人是我们整个小组，用途只发订单状态通知，有效期先按三个月写，这样按最小权限提工单对吗？
+上周有人图省事借了同事账号去调消息推送服务的生产通道，结果审计直接打回来了。现在要在工单里写清权限范围、审批人和业务理由，还得不共用账号，具体申请单怎么填？
+消息推送服务的临时权限下周到期，我想在到期前评估要不要续期。如果确定不再用，回收之后要怎么确认旧的令牌和访问入口都同步失效了？
+我在梳理消息推送服务权限申请指南里的检查项，想配合测试与质量那部分一起看。验收标准、目标环境和测试数据要在提交申请前就定下来吗，还是审批通过后再补？
+Our team needs read-only access to the message push service so we can verify delivery results in staging. Who should be listed as approver, what permission scope is enough, and how long can the temporary access window be?
+权限平台提交申请时，系统/对象名称那一栏我总填错，把消息推送服务的环境和通道混在一起了。审批链路走到一半被打回，说权限级别和用途不匹配，这种要怎么一次填对？
+推送服务权限批下来以后，我要怎么验证真的可用？验证完是不是必须把工单号记下来，后面到期回收和归档都靠它追溯？
+有人在缺陷里只写“推送有问题”，被要求补环境、前置条件和复现步骤。我们准备提一个消息推送服务的回归缺陷，实际结果和预期结果该怎么写才算合格，优先级又怎么定？
+消息推送服务的权限到底找谁批？申请人写我还是写组长，有效期先填一个月行不行？
+We only need the message push service during a two-week regression window, and the ticket must name an approver who is not the requester. Can the temporary scope be limited to the staging channel, and what proves the access token is revoked once it expires?
+权限平台批下来的消息推送服务权限只有只读，我发一条冒烟推送直接被拒，提示权限级别不足。是该重新提工单改成发送权限，还是在原单上追加用途和到期时间？
+下周做季度审计，要交一份消息推送服务权限清单：每条写申请人、使用人、权限范围、有效期和工单号，临时权限到期的先回收再核对令牌与访问入口失效。验证时顺带跑一轮回归，发现的问题按缺陷分级登记并写清复现步骤，这套流程能一次跑完吗？

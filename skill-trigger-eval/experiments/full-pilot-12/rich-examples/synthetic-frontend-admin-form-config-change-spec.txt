@@ -1,0 +1,12 @@
+管理后台的结算开关今天要改，生产现在是关闭状态，下游有两个服务依赖它。先把当前配置导出快照，差异对比和回退步骤一起放进评审。
+改完表单字段以后用键盘 Tab 走了一遍，发现焦点丢了，对比度也不够。无障碍这关过不了验收，先别推到生产。
+We need to change three fields on the merchant settings form in staging first, verify the permission boundary for read-only roles, then submit the diff for review before the change window.
+这次只是加一个灰度开关，但配置台账里没记旧值，回退的时候根本不知道该恢复成什么。以后共享配置项是不是都得先确认依赖方？
+表单里有个埋点参数把用户手机号带出去了，日志里也能看到。这种敏感信息不能出现在前端埋点和日志里，接口鉴权必须放服务端。
+首屏加载慢，是因为整个表单组件一次性加载了。想改成懒加载，但 i18n 文案和 Props 的默认值要一起确认，别改出新的异常分支。
+After saving the config, which key business flows should I re-check? I don't want to batch push to all tenants until both the normal path and the error branch look right.
+配置变更评审一般要附什么？我准备了差异对比、影响范围、生效时间和回退步骤，但不确定审批人是不是还要找依赖方的负责人。
+结算开关能直接在生产改吗？旧值要不要先备份？
+The read-only role can still submit the merchant settings form, which should be blocked. Before the change window I also need the diff, the rollback steps, and confirmation from the two downstream owners.
+只读角色的同学说保存按钮是灰的，但直接调接口还是能写进去，服务端鉴权没拦住。这种得先补服务端校验，再走变更评审。
+这次变更要交的东西是旧配置快照、字段含义、差异对比、依赖方确认、回退步骤和生效时间；灰度保存之后还要核对关键业务流，再更新配置台账。

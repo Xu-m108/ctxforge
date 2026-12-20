@@ -1,0 +1,2 @@
+埋点需求上线后，加购这个事件的埋点指标在报表里比灰度前少了一半，影响范围是两个实验分组。最近刚调过上报时机，我想先看日志和链路，把症状和可能原因列出来，别急着改代码。
+The A/B experiment numbers look wrong because the checkout tracking event never fires on the new page variant. The PRD acceptance criteria said it should also fire on cancel; I need to check the recent change, the logs and the blast radius before rolling back.

@@ -1,0 +1,2 @@
+架构决策记录 ADR 都放在 Git 仓库里，RPO 要求 1 小时，但现在只有手工导出。全量和增量怎么配、备份成功告警发给谁，恢复演练在隔离环境要记录哪些东西才算通过？
+Our ADRs live in a repo with no restore drill at all, and I am worried a bad cleanup will wipe the history. How do I define RPO/RTO, schedule full and incremental backups, and verify the archive is readable before I need it?

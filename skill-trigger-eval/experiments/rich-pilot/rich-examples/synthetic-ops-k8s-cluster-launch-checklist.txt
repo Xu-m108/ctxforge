@@ -1,0 +1,8 @@
+这次 Kubernetes 集群要升到 1.29，节点 40 台，分在 3 个可用区。上线前检查项里版本差异和容量该怎么逐项核对，负责人和结论怎么标。
+扩容后副本数从 6 调到 12，但监控里 Pod 的 CPU 告警阈值还是老的。阈值要不要一起改，不改会不会持续误报。
+有个检查项是备份恢复演练，我们上次演练失败了，恢复时间超出 SLO。这种未通过的项能不能先上线再补，临时豁免要谁审批。
+During the canary smoke check, one core API started returning 503s right after the rollout. The rollback point is set, but I need to know whether to roll back immediately or dig into logs first.
+The on-call engineer hands over at 22:00 and the change window starts at 23:00. Who owns the checklist sign-off, and what is the escalation path if alerts fire mid-window?
+集群里有几个命名空间的权限配置和预发不一致，生产上多了 2 个只读账号。这种权限差异在上线检查里算不算阻断项。
+上线后核心链路里订单查询变慢，P99 从 200ms 涨到 900ms。要按哪个回滚点恢复，恢复之后检查清单还要不要留档作为变更证据。
+We have 8 checklist items and 2 are still unconfirmed by their owners, but the window closes in an hour. Can we proceed with a documented exception, or does that break the rule?

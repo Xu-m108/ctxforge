@@ -1,0 +1,2 @@
+App 这个版本下周要发，冒烟是过了，但回归里还挂着 4 个 P1 缺陷，复现步骤和环境都没写清楚，测试数据也没准备好，能不能按用例优先级先挑一部分跑？
+For the mobile app release I have to cover both iOS and Android in the regression run, but the bug report only says the screen is broken with no environment or steps to reproduce, so how should I grade it and what counts as a pass?

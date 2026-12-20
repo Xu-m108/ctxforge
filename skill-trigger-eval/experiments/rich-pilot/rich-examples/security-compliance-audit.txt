@@ -1,0 +1,8 @@
+公司下个月要做等保测评，我得把安全合规材料清单拉出来：哪些系统在边界内、每项的责任人是谁、审批记录和审计日志要留存多久。帮我按风险等级排一下提交顺序，供应商评估那部分别漏。
+生产库里有手机号和身份证字段，开发想在测试环境复现一个线上问题。能不能给我一条脱敏加审批的路径，说明谁批、批多久、日志怎么留，别直接明文复制到测试环境。
+我们要接一家第三方云服务商的 SDK，安全和合规评估还没做。请列出接入前必须确认的检查项和需要归档的授权凭据，评估没过之前不能让它上线。
+We're preparing for the annual security compliance review and I need to confirm the system boundary, the data classification, and who signs off as compliance owner. Also list which approval records and audit logs we must keep so we can trace them later.
+上季度权限复核发现三个账号超出了最小权限，还有一个人同时能提审批和触发上线。这种职责分离的问题该怎么记录整改，审计日志的保留周期又是多少？
+合规评审退回了我们的材料，说缺数据分级表和审批链路。帮我把这两块补成可直接提交的清单，每项标上风险等级和责任人。
+新系统马上要上线，但合规审查备案还没走完。我想知道未通过前哪些环节必须卡住，真出现异常按安全事件流程上报时该找谁、要留什么记录。
+Can you check whether copying masked production data onto a personal device is acceptable here? I need the exact constraints: what desensitization is required, which approvals must be on file, and how long the audit trail is kept.

@@ -1,0 +1,12 @@
+我们权限申请平台的审批接口最近老在半夜告警，成功率掉到 92% 就有人被叫起来，能不能帮我把阈值和持续时间重新定一下？
+想给权限申请平台配一套告警，除了成功率还要看延迟和饱和度，业务量也得算进去，分级按 P1、P2 分开，值班群只收 P1。
+上周有张工单卡在审批流里两个小时没人管，我想加一条 SLA 超时告警，升级路径先到负责人再到总监。
+现在告警一响就刷屏，同一个上游抖动能发四十多条，抑制规则怎么配才不会把真正的故障盖掉？
+我要上线新的采集规则，但这条告警没有接收人也没有排查手册链接，这种情况是不是先别上？帮我看看怎么补齐。
+模拟触发的时候 P2 告警能到值班群，P1 反而没收到，帮我查一下接收人和升级路径哪里配错了。
+We need saturation and latency alerts for the permission request platform, with a five-minute duration before firing so on-call stops getting paged for noise.
+月末复盘发现误报率到了 35%，还漏报了一次登录失败激增，阈值要基于基线重设，能给个评估思路吗？
+权限申请平台的告警又半夜响了，能不能把 P1 的持续时间从 2 分钟调到 10 分钟？
+Our dashboard for the permission request platform shows success rate dipping every night around 2am while latency stays flat — which log fields should we add before touching the threshold?
+如果一条 P1 告警只绑了值班群、没配升级路径，触发后十五分钟没人认领会怎样？是不是得先补负责人和排查手册链接才能上线？
+帮我出一份告警配置清单：审批接口要覆盖成功率、延迟、饱和度和业务量四项，每条写清阈值、持续时间、分级、抑制规则和接收人。

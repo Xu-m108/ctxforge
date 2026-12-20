@@ -1,0 +1,2 @@
+v2.3.0 打算周四晚上的发布窗口发出去，但回滚点还没确认，变更单只在群里口头说过，灰度能不能先放 10% 观察一个完整监控周期再全量？
+Release v3.1.0 is booked for the Friday window but the artifact in the repository has no signature and nobody wrote down a rollback point; what do I have to verify before tagging stable and notifying the teams?

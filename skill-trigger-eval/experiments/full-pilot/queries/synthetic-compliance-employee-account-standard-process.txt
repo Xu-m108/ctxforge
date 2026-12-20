@@ -1,0 +1,2 @@
+新员工入职要开员工账号，涉及 HR 系统、邮箱和 VPN，角色分工得先说清楚。流程里前置校验一定要做，遇到重复提交或者权限不足这类异常分支就停下来升级给负责人，每一步结果都记到工单里。
+An employee account operation failed halfway because the employee record was inconsistent in the HR system, and now nobody knows what state it's in. What is the SOP for checking input and output, which exceptions like timeout or duplicate submission should stop the flow, and how do we log every step for audit?

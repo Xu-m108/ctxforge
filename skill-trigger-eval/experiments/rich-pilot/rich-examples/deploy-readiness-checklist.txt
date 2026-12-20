@@ -1,0 +1,8 @@
+我们的推荐服务是第一次上线，还没有历史稳定版本可以回滚。这种情况下回滚方案该怎么定，回滚点是不是只能靠备份。
+上线前要确认容量，预估峰值 QPS 是 8000，但目前只压测到 4000。容量这一项没通过到底能不能上线，需要谁来签字确认。
+新服务还没有值班安排，告警也只配了两条。上线窗口定在周五晚上，我担心出问题没人接，这种情况是不是应该往后推。
+This is the first deploy of the billing service, so there is no previous stable version to fall back to. What does the readiness check require for rollback and on-call before we go live?
+The service has no monitoring dashboards yet and only two alert rules. Do we need to observe a full monitoring cycle before the production window, or is staging validation enough?
+代码评审结论是「有条件通过」，配置在两个环境之间差了 6 个参数。环境配置差异这一项该怎么核对，由谁给出结论。
+新服务上线后冒烟验证只覆盖了健康检查接口，核心链路没测到。发布窗口快结束了，是先发还是先补验证。
+Who needs to sign the change ticket for a brand-new service going to production for the first time, and what should be listed as the impact scope and on-call owner?

@@ -1,0 +1,8 @@
+下周要对支付交易日志做评审，合规负责人要求验收单上必须签字确认，但评审材料里的测试证据和风险说明还没凑齐，能帮我把检查项和待办列清楚吗？
+交易日志里带着用户手机号和卡号后四位，有同事想直接复制一份到测试环境排查问题，这种到底要走脱敏还是走审批，两步能不能一起做？
+这次评审有三项待办没关闭，其中一项是审计日志的保留周期不满足数据分级要求，按现在的状态能不能进入下一阶段？
+We have the payment transaction log review next Tuesday and the compliance owner wants written sign-off; can you turn the test evidence plus open items into an acceptance checklist with owners and due dates?
+A vendor that handles our settlement logs did poorly on the supplier assessment; do we have to redo the review before go-live, and who is supposed to sign off on the exception?
+等保测评前想复盘一次日志访问权限，帮我核对最小权限和职责分离有没有真正落地，审批留痕少了哪几个环节。
+评审记录里只写了一句口头确认通过，没有责任人和时间点，这样归档会不会被判无效？需要补哪些内容才算完整？
+After delivery we're supposed to review the effect of the masking change on a quarterly cycle; what should that retrospective cover and where does the record get archived?

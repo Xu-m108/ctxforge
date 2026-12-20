@@ -1,0 +1,8 @@
+明天要把订单接口的超时时间从 3 秒调到 8 秒，这个开关还被结算和风控两个下游依赖着，我先备份旧值再导出快照，回退步骤要写到什么程度？
+预发环境里正常路径没问题，但权限边界那条分支一直返回 403，我不确定是配置写错还是调用方 token 不对，能帮我列个排查顺序？
+变更评审会上有人问影响范围，我只写了订单接口，被要求补字段含义和依赖方清单，差异对比怎么整理才比较有说服力？
+We need to flip a feature flag on the payment callback endpoint during a 30-minute change window; what's the safe sequence for saving incrementally and what do we check after each step?
+A shared rate-limit config was changed last week and nobody updated the config ledger; how do we reconstruct the old baseline and confirm no downstream service is still pinned to it?
+灰度生效到 5% 流量后错误率从 0.2% 涨到 1.4%，回退大概要多久？回退之后配置台账和评审记录怎么补才不留坑？
+这次变更的兼容性有个坑：老版本客户端还在传旧字段名，新配置会直接拒掉，冒烟测试和回归测试得覆盖哪些用例？
+I want to submit the config diff for approval but I keep getting it bounced; how should I describe the effective time and the rollback plan so reviewers can actually approve it?

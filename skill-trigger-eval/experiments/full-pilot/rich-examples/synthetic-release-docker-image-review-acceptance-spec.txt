@@ -1,0 +1,8 @@
+我们这次要把 order-service 的镜像从 2.3.1 升到 2.4.0，走 stable 通道，负责人是我。评审前需要准备哪些检查项和测试证据，回滚点又要写进哪张变更单？
+canary 批次已经跑到第二批，制品库里签过名的镜像和预发布标签对不上，验收单上这一项还能不能算通过？
+上一次评审有几个待办没关闭就放进了发布窗口，结果生产回滚了一次。现在想改流程：关键待办未关闭时是不是必须先卡住，谁签字才算数？
+帮我理一下镜像验收要归档哪些内容，包括结论、责任人和时间点，还有上线后按什么周期复盘比较合适。
+I need to push image 5.0.0-rc.2 to the canary channel tonight, but the change ticket has no rollback point and the reviewer is on leave. Should I hold the release or can the acceptance sign-off happen after the window?
+制品签名校验失败过一次，镜像被撤回了，这次 minor 版本升级想加一道自动检查。验收标准里这条怎么写才不至于变成走过场？
+发布窗口只有周四晚上两小时，灰度批次分三批。评审会要请哪些相关方，风险说明由谁写，结论和待办记录在哪里留痕？
+有同事说口头确认过就算验收通过，但审计要查记录。验收单上签字确认的字段应该包含什么，评审未通过时下一步怎么走？

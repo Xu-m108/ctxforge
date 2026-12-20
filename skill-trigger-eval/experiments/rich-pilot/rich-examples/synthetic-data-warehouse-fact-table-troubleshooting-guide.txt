@@ -1,0 +1,8 @@
+订单事实表今天凌晨的调度任务失败了，分区 dt=2026-12-19 是空的，下游 3 张报表都取不到数。我先看日志还是先确认最近有没有口径变更。
+支付事实表的 GMV 指标昨天突然涨了 40%，但订单量基本没变。我怀疑是维度表关联重复导致的，怎么用数据血缘和口径验证这个假设。
+指标字典里叫「有效订单数」，但两个团队算出来的值差了 12%。这种同名指标多种计算方式的情况，应该先改字典还是先通知下游。
+The fact table partition for yesterday is missing and the upstream job shows a timeout error. Before I rerun the task, what should I check so I do not wipe out the evidence?
+Revenue in the daily fact table dropped 30% overnight with no code change. I need to walk from symptoms to possible causes — where do I start with logs, lineage, and data quality checks?
+排查到根因是上游一个字段类型变了，从 decimal 改成 string。修复是回滚还是补数重跑，重跑会影响哪些下游系统和报表。
+这张事实表要清理 90 天前的冷数据，生产操作风险比较高。双人复核怎么走，时间线要记到哪一步、由谁确认。
+After the fix the core metric recovered, but I still need to watch one full monitoring cycle. What should go into the RCA write-up — timeline, affected users, and follow-up items?

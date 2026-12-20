@@ -1,0 +1,2208 @@
+{
+  "summary": {
+    "n": 60,
+    "r1": 0.6,
+    "r3": 0.85,
+    "r5": 0.9,
+    "mrr": 0.7338005724320382
+  },
+  "rows": [
+    {
+      "id": "synthetic-data-data-sync-pipeline-review-acceptance-spec#1",
+      "query": "我们这条数据同步管道下周要过评审，事实表和维度表的口径还没对齐，分区策略也改过一次。评审材料里除了方案和检查项，测试证据和风险说明要怎么组织才不会被卡？",
+      "target": "synthetic-data-data-sync-pipeline-review-acceptance-spec",
+      "rank": 1,
+      "top1": "synthetic-data-data-sync-pipeline-review-acceptance-spec",
+      "top1Score": 0.848156409653568,
+      "targetScore": 0.848156409653568
+    },
+    {
+      "id": "synthetic-data-data-sync-pipeline-review-acceptance-spec#2",
+      "query": "Our pipeline review keeps stalling because the metric definitions for the fact table changed after the dimension partitions were rebuilt. What should the review pack contain, and who has to sign off before the next stage starts?",
+      "target": "synthetic-data-data-sync-pipeline-review-acceptance-spec",
+      "rank": 2,
+      "top1": "synthetic-data-data-lake-table-review-acceptance-spec",
+      "top1Score": 0.727741706156259,
+      "targetScore": 0.6827461255316805
+    },
+    {
+      "id": "synthetic-product-user-research-report-backup-recovery#1",
+      "query": "用户调研报告都存在对象存储里，现在只有每周全量备份，RPO 要压到 4 小时、RTO 半天，得加增量。恢复演练必须在隔离环境做，怎么校验备份文件完整性，才不会拿旧备份把生产的新数据覆盖掉？",
+      "target": "synthetic-product-user-research-report-backup-recovery",
+      "rank": 4,
+      "top1": "synthetic-internal-ticket-system-backup-recovery",
+      "top1Score": 0.7940763579656711,
+      "targetScore": 0.7843346539027346
+    },
+    {
+      "id": "synthetic-product-user-research-report-backup-recovery#2",
+      "query": "We only take weekly full backups of the user research reports, but the RPO target is now four hours. How do I set up incremental jobs with failure alerts and still rehearse a restore without touching production data?",
+      "target": "synthetic-product-user-research-report-backup-recovery",
+      "rank": 2,
+      "top1": "synthetic-testing-data-report-backup-recovery",
+      "top1Score": 0.7788522870467188,
+      "targetScore": 0.7782211128764166
+    },
+    {
+      "id": "synthetic-testing-auth-center-monitoring-alert-standard#1",
+      "query": "权限中心的成功率掉到 97% 都没人发现，因为告警只配了 CPU。我想按成功率、延迟、饱和度和业务量重新配阈值和持续时间，还要加抑制规则和值班群升级路径，怎么避免噪声太多？",
+      "target": "synthetic-testing-auth-center-monitoring-alert-standard",
+      "rank": 1,
+      "top1": "synthetic-testing-auth-center-monitoring-alert-standard",
+      "top1Score": 0.8836631653508786,
+      "targetScore": 0.8836631653508786
+    },
+    {
+      "id": "synthetic-testing-auth-center-monitoring-alert-standard#2",
+      "query": "Every alert from the permission center fires straight to the on-call group with no receiver mapping or runbook link. How should I set thresholds, duration and severity levels, and then simulate a trigger to prove the escalation path actually works?",
+      "target": "synthetic-testing-auth-center-monitoring-alert-standard",
+      "rank": 12,
+      "top1": "synthetic-product-pricing-strategy-monitoring-alert-standard",
+      "top1Score": 0.7727112120886668,
+      "targetScore": 0.7272918094437408
+    },
+    {
+      "id": "synthetic-backend-rest-api-monitoring-alert-standard#1",
+      "query": "REST API 的 5xx 告警老是半夜响，但其实是下游超时重试引起的。我想按接口契约分别配成功率、延迟和饱和度的阈值，加上抑制和升级路径，怎么先摸清基线再定规则？",
+      "target": "synthetic-backend-rest-api-monitoring-alert-standard",
+      "rank": 2,
+      "top1": "synthetic-testing-backend-api-monitoring-alert-standard",
+      "top1Score": 0.7932690510460944,
+      "targetScore": 0.7673804166708202
+    },
+    {
+      "id": "synthetic-backend-rest-api-monitoring-alert-standard#2",
+      "query": "Our REST API alerts have no owner or runbook, so nobody knows what to check when the error rate spikes. How do I wire up dashboards, thresholds and an escalation path per endpoint without flooding the on-call channel?",
+      "target": "synthetic-backend-rest-api-monitoring-alert-standard",
+      "rank": 1,
+      "top1": "synthetic-backend-rest-api-monitoring-alert-standard",
+      "top1Score": 0.729669615025284,
+      "targetScore": 0.729669615025284
+    },
+    {
+      "id": "synthetic-compliance-prod-database-access-request#1",
+      "query": "我要临时查一下生产库的订单表，只读就行，用到下周五。工单里申请人、权限范围、审批人和业务理由都要填，临时权限的到期时间怎么算，到期后令牌和密钥怎么确认真的失效了？",
+      "target": "synthetic-compliance-prod-database-access-request",
+      "rank": 32,
+      "top1": "synthetic-compliance-employee-account-access-request",
+      "top1Score": 0.8004392683666814,
+      "targetScore": 0.7246622366153377
+    },
+    {
+      "id": "synthetic-compliance-prod-database-access-request#2",
+      "query": "A teammate asked me to borrow his account to run a query on the production database because the approval chain takes two days. What is the right way to request read-only access with a defined expiry and still keep the audit trail clean?",
+      "target": "synthetic-compliance-prod-database-access-request",
+      "rank": 1,
+      "top1": "synthetic-compliance-prod-database-access-request",
+      "top1Score": 0.7714286167668996,
+      "targetScore": 0.7714286167668996
+    },
+    {
+      "id": "synthetic-testing-push-service-access-request#1",
+      "query": "测试环境要接消息推送服务发验证码，我只想要测试应用的发送权限，不想碰生产通道。工单里的权限级别和有效期怎么写，临时权限到期后访问入口怎么确认已经回收？",
+      "target": "synthetic-testing-push-service-access-request",
+      "rank": 2,
+      "top1": "synthetic-frontend-react-component-access-request",
+      "top1Score": 0.7735325552443104,
+      "targetScore": 0.7672203204328762
+    },
+    {
+      "id": "synthetic-testing-push-service-access-request#2",
+      "query": "We need the messaging push service in staging to test OTP delivery, but the request keeps getting rejected for over-broad scope. How do I ask for the minimum permission with a clear owner and expiry date?",
+      "target": "synthetic-testing-push-service-access-request",
+      "rank": 1,
+      "top1": "synthetic-testing-push-service-access-request",
+      "top1Score": 0.796632923382631,
+      "targetScore": 0.796632923382631
+    },
+    {
+      "id": "synthetic-docs-adr-backup-recovery#1",
+      "query": "架构决策记录 ADR 都放在 Git 仓库里，RPO 要求 1 小时，但现在只有手工导出。全量和增量怎么配、备份成功告警发给谁，恢复演练在隔离环境要记录哪些东西才算通过？",
+      "target": "synthetic-docs-adr-backup-recovery",
+      "rank": 1,
+      "top1": "synthetic-docs-adr-backup-recovery",
+      "top1Score": 0.797549366038084,
+      "targetScore": 0.797549366038084
+    },
+    {
+      "id": "synthetic-docs-adr-backup-recovery#2",
+      "query": "Our ADRs live in a repo with no restore drill at all, and I am worried a bad cleanup will wipe the history. How do I define RPO/RTO, schedule full and incremental backups, and verify the archive is readable before I need it?",
+      "target": "synthetic-docs-adr-backup-recovery",
+      "rank": 1,
+      "top1": "synthetic-docs-adr-backup-recovery",
+      "top1Score": 0.7781864593570682,
+      "targetScore": 0.7781864593570682
+    },
+    {
+      "id": "synthetic-data-data-quality-rule-access-request#1",
+      "query": "数据质量规则那块我想加几条分区级的校验，需要临时改规则的权限，大概两周。最小权限怎么界定，工单里审批人填谁，到期后令牌和访问入口怎么确认失效？",
+      "target": "synthetic-data-data-quality-rule-access-request",
+      "rank": 1,
+      "top1": "synthetic-data-data-quality-rule-access-request",
+      "top1Score": 0.8549104471110025,
+      "targetScore": 0.8549104471110025
+    },
+    {
+      "id": "synthetic-data-data-quality-rule-access-request#2",
+      "query": "I need to edit data quality rules on the fact table partitions for a two-week migration, but I only need change access on that one table. How should the request be scoped, and how do I make sure it gets revoked when it expires?",
+      "target": "synthetic-data-data-quality-rule-access-request",
+      "rank": 1,
+      "top1": "synthetic-data-data-quality-rule-access-request",
+      "top1Score": 0.8055070523096592,
+      "targetScore": 0.8055070523096592
+    },
+    {
+      "id": "synthetic-testing-backend-api-monitoring-alert-standard#1",
+      "query": "后端接口的 P99 延迟这周翻了一倍，告警却没响，因为阈值是拍脑袋定的。我想按成功率和延迟重配阈值、持续时间和分级，关键告警还要接值班群和升级路径，怎么验证真的能触达？",
+      "target": "synthetic-testing-backend-api-monitoring-alert-standard",
+      "rank": 1,
+      "top1": "synthetic-testing-backend-api-monitoring-alert-standard",
+      "top1Score": 0.8402788775331572,
+      "targetScore": 0.8402788775331572
+    },
+    {
+      "id": "synthetic-testing-backend-api-monitoring-alert-standard#2",
+      "query": "Our backend endpoint alerts all go to one chat room with no severity split, so real incidents get lost. How do I define baselines, suppression rules and an escalation path, then trigger a test alert end to end?",
+      "target": "synthetic-testing-backend-api-monitoring-alert-standard",
+      "rank": 36,
+      "top1": "synthetic-product-product-roadmap-monitoring-alert-standard",
+      "top1Score": 0.8030712076794412,
+      "targetScore": 0.6827488542672844
+    },
+    {
+      "id": "synthetic-data-user-profile-tag-faq-best-practices#1",
+      "query": "用户画像标签这块新人总问同一个问题：为什么同一个标签在不同报表里数值不一样。想把常见问题按场景整理，每条写清原因、推荐做法和不适用场景，还要标注维护人和更新时间，过期条目怎么淘汰？",
+      "target": "synthetic-data-user-profile-tag-faq-best-practices",
+      "rank": 1,
+      "top1": "synthetic-data-user-profile-tag-faq-best-practices",
+      "top1Score": 0.8755202205833534,
+      "targetScore": 0.8755202205833534
+    },
+    {
+      "id": "synthetic-data-user-profile-tag-faq-best-practices#2",
+      "query": "The user profile tag FAQ is full of answers that only worked for one campaign. How do I restructure it with recommended practices, examples and limits, and keep the metric dictionary in sync when definitions change?",
+      "target": "synthetic-data-user-profile-tag-faq-best-practices",
+      "rank": 1,
+      "top1": "synthetic-data-user-profile-tag-faq-best-practices",
+      "top1Score": 0.8061140775060804,
+      "targetScore": 0.8061140775060804
+    },
+    {
+      "id": "synthetic-data-data-service-api-troubleshooting-guide#1",
+      "query": "数据服务 API 今天早上开始大面积 504，影响范围还在扩大，最近有人发过配置变更。我先看监控指标、日志和链路，再列症状到原因的假设，回滚和降级按什么顺序来，高风险操作要不要双人复核？",
+      "target": "synthetic-data-data-service-api-troubleshooting-guide",
+      "rank": 8,
+      "top1": "synthetic-data-data-service-api-config-change-spec",
+      "top1Score": 0.7726355642519009,
+      "targetScore": 0.7260323943311341
+    },
+    {
+      "id": "synthetic-data-data-service-api-troubleshooting-guide#2",
+      "query": "The data service API started returning 500s after last night's deploy and we still don't know the blast radius. How do I collect the error codes and timeline, test each hypothesis against logs and traces, and decide between rollback and degrade?",
+      "target": "synthetic-data-data-service-api-troubleshooting-guide",
+      "rank": 1,
+      "top1": "synthetic-data-data-service-api-troubleshooting-guide",
+      "top1Score": 0.7507113732482884,
+      "targetScore": 0.7507113732482884
+    },
+    {
+      "id": "synthetic-frontend-vue-page-access-request#1",
+      "query": "Vue 后台的路由权限要调整，我需要给运营同学开放只读的配置入口，用两周。工单里权限范围和有效期怎么填，回收后前端令牌怎么确认失效，埋点参数里不能带敏感信息吧？",
+      "target": "synthetic-frontend-vue-page-access-request",
+      "rank": 4,
+      "top1": "synthetic-frontend-vue-page-monitoring-alert-standard",
+      "top1Score": 0.7351783015349622,
+      "targetScore": 0.7049381326346874
+    },
+    {
+      "id": "synthetic-frontend-vue-page-access-request#2",
+      "query": "We need temporary access to a Vue admin screen for a two-week campaign, read-only on one module. How do I file the request with the right approver and scope, and make sure nothing sensitive ends up in analytics parameters?",
+      "target": "synthetic-frontend-vue-page-access-request",
+      "rank": 1,
+      "top1": "synthetic-frontend-vue-page-access-request",
+      "top1Score": 0.7937577002455988,
+      "targetScore": 0.7937577002455988
+    },
+    {
+      "id": "synthetic-docs-internal-wiki-config-change-spec#1",
+      "query": "内部知识库的搜索开关要改，涉及共享配置项，下游还有两个系统在依赖。我想先在预发验证正常路径和权限边界，再带差异对比和回退步骤过评审，配置台账要记哪些字段？",
+      "target": "synthetic-docs-internal-wiki-config-change-spec",
+      "rank": 1,
+      "top1": "synthetic-docs-internal-wiki-config-change-spec",
+      "top1Score": 0.8108047356349466,
+      "targetScore": 0.8108047356349466
+    },
+    {
+      "id": "synthetic-docs-internal-wiki-config-change-spec#2",
+      "query": "Before I flip the knowledge base config in production I need a snapshot of the old values and a rollback plan. How do I compare the diff, check downstream dependencies, and roll it out gradually in the change window?",
+      "target": "synthetic-docs-internal-wiki-config-change-spec",
+      "rank": 3,
+      "top1": "synthetic-ops-prod-database-config-change-spec",
+      "top1Score": 0.7629103272166446,
+      "targetScore": 0.73766566049763
+    },
+    {
+      "id": "synthetic-internal-meeting-room-booking-faq-best-practices#1",
+      "query": "会议室预定老是有人问为什么审批卡住、能不能借用同事账号先订。想把这些问题按场景整理成问答，每条写清推荐做法和不适用的情形，还要挂上工单和升级路径的链接，过期的怎么下线？",
+      "target": "synthetic-internal-meeting-room-booking-faq-best-practices",
+      "rank": 1,
+      "top1": "synthetic-internal-meeting-room-booking-faq-best-practices",
+      "top1Score": 0.771544327047559,
+      "targetScore": 0.771544327047559
+    },
+    {
+      "id": "synthetic-internal-meeting-room-booking-faq-best-practices#2",
+      "query": "People keep booking meeting rooms under someone else's account because the approval flow is slow. How should we document the common errors and best practices, including when the SLA path and escalation actually apply?",
+      "target": "synthetic-internal-meeting-room-booking-faq-best-practices",
+      "rank": 2,
+      "top1": "synthetic-internal-meeting-room-booking-standard-process",
+      "top1Score": 0.7596168841034074,
+      "targetScore": 0.7106392316526436
+    },
+    {
+      "id": "synthetic-backend-cache-layer-launch-checklist#1",
+      "query": "缓存层这周四要上线，扩容和降级配置都变了，回滚点还没确认。我想按清单逐项核对版本差异、容量、监控告警和负责人，未通过项不允许带风险发布，预发冒烟要覆盖哪些核心链路？",
+      "target": "synthetic-backend-cache-layer-launch-checklist",
+      "rank": 1,
+      "top1": "synthetic-backend-cache-layer-launch-checklist",
+      "top1Score": 0.8815037680401273,
+      "targetScore": 0.8815037680401273
+    },
+    {
+      "id": "synthetic-backend-cache-layer-launch-checklist#2",
+      "query": "The cache layer release is blocked because two checklist items have no owner and no rollback point. How do I verify the smoke tests in staging, get sign-off, and keep the completed checklist as change evidence?",
+      "target": "synthetic-backend-cache-layer-launch-checklist",
+      "rank": 2,
+      "top1": "synthetic-ops-cache-cluster-launch-checklist",
+      "top1Score": 0.706275525662742,
+      "targetScore": 0.6879826020118633
+    },
+    {
+      "id": "synthetic-testing-payment-flow-monitoring-alert-standard#1",
+      "query": "我们支付核心链路刚上线，成功率、P99 延迟和业务量这几个核心指标想接进看板，阈值和持续时间到底怎么定才不至于天天误报？值班群和升级路径也得一起绑好，不然告警发出去根本没人认领。",
+      "target": "synthetic-testing-payment-flow-monitoring-alert-standard",
+      "rank": 1,
+      "top1": "synthetic-testing-payment-flow-monitoring-alert-standard",
+      "top1Score": 0.9197183669166549,
+      "targetScore": 0.9197183669166549
+    },
+    {
+      "id": "synthetic-testing-payment-flow-monitoring-alert-standard#2",
+      "query": "Our payment critical path alerts fire dozens of times a night because nobody tuned the suppression rules. How should we set success-rate and saturation thresholds with a sensible duration and severity tiering, and make sure every alert has a named owner plus a link to the troubleshooting runbook?",
+      "target": "synthetic-testing-payment-flow-monitoring-alert-standard",
+      "rank": 1,
+      "top1": "synthetic-testing-payment-flow-monitoring-alert-standard",
+      "top1Score": 0.8377571596604456,
+      "targetScore": 0.8377571596604456
+    },
+    {
+      "id": "synthetic-backend-microservice-gateway-troubleshooting-guide#1",
+      "query": "微服务网关从昨晚开始对下游返回大量 502 和 504，影响范围还在扩大，但我看最近没有人发版。排查时能不能先别重启，把链路追踪和错误码日志拉出来按症状列假设？涉及生产的高风险操作需要双人复核并记录时间线。",
+      "target": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+      "rank": 1,
+      "top1": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+      "top1Score": 0.8716975603414495,
+      "targetScore": 0.8716975603414495
+    },
+    {
+      "id": "synthetic-backend-microservice-gateway-troubleshooting-guide#2",
+      "query": "After we enabled a new rate-limit and circuit-breaker rule on the microservice gateway, order callers started hitting timeout and 429 errors. I need a symptom-to-cause checklist built from logs and tracing, plus a rollback or degradation plan that keeps the interface backward compatible for old clients.",
+      "target": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+      "rank": 1,
+      "top1": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+      "top1Score": 0.7016816647161629,
+      "targetScore": 0.7016816647161629
+    },
+    {
+      "id": "synthetic-frontend-admin-form-config-change-spec#1",
+      "query": "管理后台表单里有个开关字段要改默认值，下游两个依赖方都在用这个共享配置。我想先在预发环境把正常路径和权限边界验一遍，提交前导出旧配置快照做差异对比，回退步骤也一并写上。",
+      "target": "synthetic-frontend-admin-form-config-change-spec",
+      "rank": 1,
+      "top1": "synthetic-frontend-admin-form-config-change-spec",
+      "top1Score": 0.807690167114398,
+      "targetScore": 0.807690167114398
+    },
+    {
+      "id": "synthetic-frontend-admin-form-config-change-spec#2",
+      "query": "We need to change a few fields on the admin console form for billing settings, but the current config baseline was never recorded. How do we back up the old values, verify the change in staging including permission boundaries, and get the diff approved with a rollback plan before it goes live?",
+      "target": "synthetic-frontend-admin-form-config-change-spec",
+      "rank": 1,
+      "top1": "synthetic-frontend-admin-form-config-change-spec",
+      "top1Score": 0.7297107665724053,
+      "targetScore": 0.7297107665724053
+    },
+    {
+      "id": "synthetic-data-data-service-api-monitoring-alert-standard#1",
+      "query": "数据服务 API 最近延迟抖动很厉害，业务方一直在追问原因。想给成功率、P95 延迟和调用量配看板与告警，阈值按基线来，还要设置抑制规则和升级路径，避免同一个分区故障刷出几百条告警。",
+      "target": "synthetic-data-data-service-api-monitoring-alert-standard",
+      "rank": 1,
+      "top1": "synthetic-data-data-service-api-monitoring-alert-standard",
+      "top1Score": 0.8729417412993496,
+      "targetScore": 0.8729417412993496
+    },
+    {
+      "id": "synthetic-data-data-service-api-monitoring-alert-standard#2",
+      "query": "Our data service API alert has no owner listed, so nobody responds when the success rate drops. I want to bind a duty group and escalation path, put a runbook link in the alert body, and keep the metric definitions aligned with the metric dictionary when upstream table partitions change.",
+      "target": "synthetic-data-data-service-api-monitoring-alert-standard",
+      "rank": 1,
+      "top1": "synthetic-data-data-service-api-monitoring-alert-standard",
+      "top1Score": 0.7134455222629298,
+      "targetScore": 0.7134455222629298
+    },
+    {
+      "id": "synthetic-testing-data-report-backup-recovery#1",
+      "query": "数据报表这边 RPO 要求 15 分钟、RTO 两小时，现在只有每天一次全量备份，增量任务成功了也没有告警。想先把保留周期和加密方式定下来，再在隔离环境做一次恢复演练，记录耗时并校验数据一致性。",
+      "target": "synthetic-testing-data-report-backup-recovery",
+      "rank": 2,
+      "top1": "synthetic-ops-prod-database-backup-recovery",
+      "top1Score": 0.866876296838206,
+      "targetScore": 0.8573060200224054
+    },
+    {
+      "id": "synthetic-testing-data-report-backup-recovery#2",
+      "query": "We have backups for the reporting warehouse but never tested a restore, so I don't trust them at all. Can you add integrity checks on the backup files, alert on failed incremental jobs, and run a restore drill in an isolated environment to confirm we hit the RTO without overwriting newer production data?",
+      "target": "synthetic-testing-data-report-backup-recovery",
+      "rank": 2,
+      "top1": "synthetic-product-launch-announcement-backup-recovery",
+      "top1Score": 0.7721771403621444,
+      "targetScore": 0.7669183846624165
+    },
+    {
+      "id": "synthetic-release-docker-image-review-acceptance-spec#1",
+      "query": "这个 Docker 镜像要发到 stable 通道，版本号是 2.4.0-rc1，但评审材料里只有构建记录，没有测试证据和风险说明。发布窗口在周四晚上，我想先把检查项逐条过一遍，确认回滚点之后再签字。",
+      "target": "synthetic-release-docker-image-review-acceptance-spec",
+      "rank": 2,
+      "top1": "synthetic-release-docker-image-faq-best-practices",
+      "top1Score": 0.8355714330755614,
+      "targetScore": 0.8230603333503566
+    },
+    {
+      "id": "synthetic-release-docker-image-review-acceptance-spec#2",
+      "query": "Before we push the new Docker image to the stable channel, the review record still has three open action items without owners. Can you help assemble the review package, verify the semantic version and prerelease tag in the artifact registry, and confirm the change ticket and rollback point are ready for the release window?",
+      "target": "synthetic-release-docker-image-review-acceptance-spec",
+      "rank": 1,
+      "top1": "synthetic-release-docker-image-review-acceptance-spec",
+      "top1Score": 0.8153910117292525,
+      "targetScore": 0.8153910117292525
+    },
+    {
+      "id": "synthetic-compliance-vendor-contract-faq-best-practices#1",
+      "query": "供应商合同这块，业务同学老问能不能把生产数据直接给第三方做测试。我想整理一批常见问题和易错点，讲清楚数据分级、脱敏和审批留痕的要求，并标注哪些场景其实不适用。",
+      "target": "synthetic-compliance-vendor-contract-faq-best-practices",
+      "rank": 29,
+      "top1": "synthetic-compliance-vendor-contract-troubleshooting-guide",
+      "top1Score": 0.8863612907067897,
+      "targetScore": 0.7569627928744735
+    },
+    {
+      "id": "synthetic-compliance-vendor-contract-faq-best-practices#2",
+      "query": "For the vendor contract review we keep getting the same questions about least privilege and separation of duties, and the answers are already outdated. Can you group them by scenario, add a recommended practice with counter-examples, and mark the maintainer and last-updated date so expired entries get retired?",
+      "target": "synthetic-compliance-vendor-contract-faq-best-practices",
+      "rank": 2,
+      "top1": "synthetic-compliance-vendor-contract-review-acceptance-spec",
+      "top1Score": 0.7711839413918988,
+      "targetScore": 0.6796488538439077
+    },
+    {
+      "id": "synthetic-testing-web-page-performance-checklist#1",
+      "query": "我们的 Web 前端页面首屏要 4 秒多，但没人知道优化前的基线到底是多少。想先补一轮压测数据，把 P95 延迟、资源占用和错误率记下来，再用火焰图定位瓶颈，按收益排优先级。",
+      "target": "synthetic-testing-web-page-performance-checklist",
+      "rank": 4,
+      "top1": "synthetic-frontend-vue-page-performance-checklist",
+      "top1Score": 0.7608443915981342,
+      "targetScore": 0.7453855900694031
+    },
+    {
+      "id": "synthetic-testing-web-page-performance-checklist#2",
+      "query": "We want to speed up the web frontend page, but there is no baseline and no load test evidence yet. Can you help capture P99 latency, throughput and cache hit rate before the change, rank the optimizations by cost and benefit, then rerun the regression load test afterwards?",
+      "target": "synthetic-testing-web-page-performance-checklist",
+      "rank": 3,
+      "top1": "synthetic-frontend-micro-frontend-performance-checklist",
+      "top1Score": 0.7710150275698905,
+      "targetScore": 0.7551723089185189
+    },
+    {
+      "id": "synthetic-internal-procurement-approval-review-acceptance-spec#1",
+      "query": "采购审批这一单卡在审批人那里三天了，SLA 早就超了。申请人填的权限范围和成本中心也不对，资产编号还是空的，我想先把材料补齐再走评审，最后在验收单上签字归档。",
+      "target": "synthetic-internal-procurement-approval-review-acceptance-spec",
+      "rank": 1,
+      "top1": "synthetic-internal-procurement-approval-review-acceptance-spec",
+      "top1Score": 0.8028993201619434,
+      "targetScore": 0.8028993201619434
+    },
+    {
+      "id": "synthetic-internal-procurement-approval-review-acceptance-spec#2",
+      "query": "The procurement request is sitting with the wrong approver and the ticket has no asset number or cost center. What is the escalation path when the SLA is breached, and what acceptance evidence do we need before the reviewer signs off and the record gets archived?",
+      "target": "synthetic-internal-procurement-approval-review-acceptance-spec",
+      "rank": 1,
+      "top1": "synthetic-internal-procurement-approval-review-acceptance-spec",
+      "top1Score": 0.738451689048363,
+      "targetScore": 0.738451689048363
+    },
+    {
+      "id": "synthetic-frontend-i18n-copy-troubleshooting-guide#1",
+      "query": "国际化文案上线后，德语和日语环境里出现了占位符没替换、直接显示 key 的情况，影响范围大概覆盖整个结算流程。最近刚好换过翻译包的加载方式，我想顺着日志和链路先查，别急着回滚。",
+      "target": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+      "rank": 1,
+      "top1": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+      "top1Score": 0.7534041220228777,
+      "targetScore": 0.7534041220228777
+    },
+    {
+      "id": "synthetic-frontend-i18n-copy-troubleshooting-guide#2",
+      "query": "Users on the Japanese locale are seeing raw i18n keys and broken placeholders after last night's release. I need to confirm the blast radius, check the recent change to the translation bundle and the logs, then decide whether to roll back or patch forward.",
+      "target": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+      "rank": 1,
+      "top1": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+      "top1Score": 0.8577101261053643,
+      "targetScore": 0.8577101261053643
+    },
+    {
+      "id": "synthetic-internal-access-platform-monitoring-alert-standard#1",
+      "query": "权限申请平台今天审批提交的成功率掉到 92%，工单积压也涨上来了。想给提交接口的成功率和延迟配告警，阈值和持续时间按基线来，通知发到值班群，关键告警必须配升级路径，不然夜里没人处理。",
+      "target": "synthetic-internal-access-platform-monitoring-alert-standard",
+      "rank": 3,
+      "top1": "synthetic-testing-auth-center-monitoring-alert-standard",
+      "top1Score": 0.8361304599978414,
+      "targetScore": 0.7862872512315557
+    },
+    {
+      "id": "synthetic-internal-access-platform-monitoring-alert-standard#2",
+      "query": "The permission request platform has no alert owner for its approval submission API, so a two-hour outage went unnoticed. Can we set success-rate and latency thresholds with a proper duration, add suppression for duplicate tickets, and route critical alerts to the on-call group with an escalation path?",
+      "target": "synthetic-internal-access-platform-monitoring-alert-standard",
+      "rank": 7,
+      "top1": "synthetic-docs-help-center-monitoring-alert-standard",
+      "top1Score": 0.8061488253434045,
+      "targetScore": 0.7320162826670433
+    },
+    {
+      "id": "synthetic-internal-doc-workspace-access-request#1",
+      "query": "我要给外包同事申请文档协作空间的编辑权限，只用一个项目，期限两周。申请里得写清楚申请人、审批人和权限范围，走工单留号，到期后记得回收，还要确认共享链接和令牌一起失效。",
+      "target": "synthetic-internal-doc-workspace-access-request",
+      "rank": 1,
+      "top1": "synthetic-internal-doc-workspace-access-request",
+      "top1Score": 0.8021583896871738,
+      "targetScore": 0.8021583896871738
+    },
+    {
+      "id": "synthetic-internal-doc-workspace-access-request#2",
+      "query": "Someone shared a high-privilege account to reach the document collaboration space instead of filing a request. I need the proper flow: submit a ticket with requester, approver, scope and expiry, follow the least-privilege rule, and verify tokens and access links are revoked when the temporary permission ends.",
+      "target": "synthetic-internal-doc-workspace-access-request",
+      "rank": 3,
+      "top1": "synthetic-internal-onboarding-offboarding-access-request",
+      "top1Score": 0.711011030220929,
+      "targetScore": 0.6621152365554503
+    },
+    {
+      "id": "synthetic-product-tracking-requirement-troubleshooting-guide#1",
+      "query": "埋点需求上线后，加购这个事件的埋点指标在报表里比灰度前少了一半，影响范围是两个实验分组。最近刚调过上报时机，我想先看日志和链路，把症状和可能原因列出来，别急着改代码。",
+      "target": "synthetic-product-tracking-requirement-troubleshooting-guide",
+      "rank": 1,
+      "top1": "synthetic-product-tracking-requirement-troubleshooting-guide",
+      "top1Score": 0.7765349909376962,
+      "targetScore": 0.7765349909376962
+    },
+    {
+      "id": "synthetic-product-tracking-requirement-troubleshooting-guide#2",
+      "query": "The A/B experiment numbers look wrong because the checkout tracking event never fires on the new page variant. The PRD acceptance criteria said it should also fire on cancel; I need to check the recent change, the logs and the blast radius before rolling back.",
+      "target": "synthetic-product-tracking-requirement-troubleshooting-guide",
+      "rank": 2,
+      "top1": "synthetic-product-launch-announcement-standard-process",
+      "top1Score": 0.6772290175576998,
+      "targetScore": 0.6670168605800374
+    },
+    {
+      "id": "synthetic-frontend-mini-program-performance-checklist#1",
+      "query": "我们小程序首屏加载要三秒多，主包体积也超了。想在真机上采一轮基线，记录 P95 延迟和内存占用，把图片改成懒加载，再用构建产物分析看哪个包最大，改完做回归压测。",
+      "target": "synthetic-frontend-mini-program-performance-checklist",
+      "rank": 1,
+      "top1": "synthetic-frontend-mini-program-performance-checklist",
+      "top1Score": 0.8071517561886122,
+      "targetScore": 0.8071517561886122
+    },
+    {
+      "id": "synthetic-frontend-mini-program-performance-checklist#2",
+      "query": "The mini program's first screen is slow on low-end Android devices and we have no baseline numbers. Can you measure P99 latency and memory usage, check the build output for oversized packages, apply lazy loading, and confirm the error rate doesn't rise after the change?",
+      "target": "synthetic-frontend-mini-program-performance-checklist",
+      "rank": 1,
+      "top1": "synthetic-frontend-mini-program-performance-checklist",
+      "top1Score": 0.8205878799732165,
+      "targetScore": 0.8205878799732165
+    },
+    {
+      "id": "synthetic-compliance-employee-account-standard-process#1",
+      "query": "新员工入职要开员工账号，涉及 HR 系统、邮箱和 VPN，角色分工得先说清楚。流程里前置校验一定要做，遇到重复提交或者权限不足这类异常分支就停下来升级给负责人，每一步结果都记到工单里。",
+      "target": "synthetic-compliance-employee-account-standard-process",
+      "rank": 1,
+      "top1": "synthetic-compliance-employee-account-standard-process",
+      "top1Score": 0.8301165661061846,
+      "targetScore": 0.8301165661061846
+    },
+    {
+      "id": "synthetic-compliance-employee-account-standard-process#2",
+      "query": "An employee account operation failed halfway because the employee record was inconsistent in the HR system, and now nobody knows what state it's in. What is the SOP for checking input and output, which exceptions like timeout or duplicate submission should stop the flow, and how do we log every step for audit?",
+      "target": "synthetic-compliance-employee-account-standard-process",
+      "rank": 1,
+      "top1": "synthetic-compliance-employee-account-standard-process",
+      "top1Score": 0.6963724761378287,
+      "targetScore": 0.6963724761378287
+    }
+  ],
+  "prevSummary": {
+    "old": {
+      "name": "old-examples",
+      "n": 60,
+      "r1": 0.4166666666666667,
+      "r3": 0.6666666666666666,
+      "r5": 0.7333333333333333,
+      "mrr": 0.5623834089406411,
+      "rows": [
+        {
+          "id": "synthetic-data-data-sync-pipeline-review-acceptance-spec#1",
+          "query": "我们这条数据同步管道下周要过评审，事实表和维度表的口径还没对齐，分区策略也改过一次。评审材料里除了方案和检查项，测试证据和风险说明要怎么组织才不会被卡？",
+          "target": "synthetic-data-data-sync-pipeline-review-acceptance-spec",
+          "rank": 1,
+          "top1": "synthetic-data-data-sync-pipeline-review-acceptance-spec",
+          "top1Score": 0.8415062976450225,
+          "targetScore": 0.8415062976450225
+        },
+        {
+          "id": "synthetic-data-data-sync-pipeline-review-acceptance-spec#2",
+          "query": "Our pipeline review keeps stalling because the metric definitions for the fact table changed after the dimension partitions were rebuilt. What should the review pack contain, and who has to sign off before the next stage starts?",
+          "target": "synthetic-data-data-sync-pipeline-review-acceptance-spec",
+          "rank": 3,
+          "top1": "synthetic-data-data-lake-table-review-acceptance-spec",
+          "top1Score": 0.727741706156259,
+          "targetScore": 0.6714355430436048
+        },
+        {
+          "id": "synthetic-product-user-research-report-backup-recovery#1",
+          "query": "用户调研报告都存在对象存储里，现在只有每周全量备份，RPO 要压到 4 小时、RTO 半天，得加增量。恢复演练必须在隔离环境做，怎么校验备份文件完整性，才不会拿旧备份把生产的新数据覆盖掉？",
+          "target": "synthetic-product-user-research-report-backup-recovery",
+          "rank": 41,
+          "top1": "synthetic-internal-ticket-system-backup-recovery",
+          "top1Score": 0.7940763579656711,
+          "targetScore": 0.7312052289836016
+        },
+        {
+          "id": "synthetic-product-user-research-report-backup-recovery#2",
+          "query": "We only take weekly full backups of the user research reports, but the RPO target is now four hours. How do I set up incremental jobs with failure alerts and still rehearse a restore without touching production data?",
+          "target": "synthetic-product-user-research-report-backup-recovery",
+          "rank": 27,
+          "top1": "synthetic-product-user-journey-map-backup-recovery",
+          "top1Score": 0.7343741514303169,
+          "targetScore": 0.6763087467405023
+        },
+        {
+          "id": "synthetic-testing-auth-center-monitoring-alert-standard#1",
+          "query": "权限中心的成功率掉到 97% 都没人发现，因为告警只配了 CPU。我想按成功率、延迟、饱和度和业务量重新配阈值和持续时间，还要加抑制规则和值班群升级路径，怎么避免噪声太多？",
+          "target": "synthetic-testing-auth-center-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-testing-auth-center-monitoring-alert-standard",
+          "top1Score": 0.8611287089279861,
+          "targetScore": 0.8611287089279861
+        },
+        {
+          "id": "synthetic-testing-auth-center-monitoring-alert-standard#2",
+          "query": "Every alert from the permission center fires straight to the on-call group with no receiver mapping or runbook link. How should I set thresholds, duration and severity levels, and then simulate a trigger to prove the escalation path actually works?",
+          "target": "synthetic-testing-auth-center-monitoring-alert-standard",
+          "rank": 46,
+          "top1": "synthetic-internal-access-platform-monitoring-alert-standard",
+          "top1Score": 0.8170626612194527,
+          "targetScore": 0.6935747926868768
+        },
+        {
+          "id": "synthetic-backend-rest-api-monitoring-alert-standard#1",
+          "query": "REST API 的 5xx 告警老是半夜响，但其实是下游超时重试引起的。我想按接口契约分别配成功率、延迟和饱和度的阈值，加上抑制和升级路径，怎么先摸清基线再定规则？",
+          "target": "synthetic-backend-rest-api-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-backend-rest-api-monitoring-alert-standard",
+          "top1Score": 0.7493350715416183,
+          "targetScore": 0.7493350715416183
+        },
+        {
+          "id": "synthetic-backend-rest-api-monitoring-alert-standard#2",
+          "query": "Our REST API alerts have no owner or runbook, so nobody knows what to check when the error rate spikes. How do I wire up dashboards, thresholds and an escalation path per endpoint without flooding the on-call channel?",
+          "target": "synthetic-backend-rest-api-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-backend-rest-api-monitoring-alert-standard",
+          "top1Score": 0.7267433286711175,
+          "targetScore": 0.7267433286711175
+        },
+        {
+          "id": "synthetic-compliance-prod-database-access-request#1",
+          "query": "我要临时查一下生产库的订单表，只读就行，用到下周五。工单里申请人、权限范围、审批人和业务理由都要填，临时权限的到期时间怎么算，到期后令牌和密钥怎么确认真的失效了？",
+          "target": "synthetic-compliance-prod-database-access-request",
+          "rank": 61,
+          "top1": "synthetic-compliance-employee-account-access-request",
+          "top1Score": 0.8004392683666814,
+          "targetScore": 0.6886829128872021
+        },
+        {
+          "id": "synthetic-compliance-prod-database-access-request#2",
+          "query": "A teammate asked me to borrow his account to run a query on the production database because the approval chain takes two days. What is the right way to request read-only access with a defined expiry and still keep the audit trail clean?",
+          "target": "synthetic-compliance-prod-database-access-request",
+          "rank": 1,
+          "top1": "synthetic-compliance-prod-database-access-request",
+          "top1Score": 0.7534487334918604,
+          "targetScore": 0.7534487334918604
+        },
+        {
+          "id": "synthetic-testing-push-service-access-request#1",
+          "query": "测试环境要接消息推送服务发验证码，我只想要测试应用的发送权限，不想碰生产通道。工单里的权限级别和有效期怎么写，临时权限到期后访问入口怎么确认已经回收？",
+          "target": "synthetic-testing-push-service-access-request",
+          "rank": 2,
+          "top1": "synthetic-frontend-react-component-access-request",
+          "top1Score": 0.7735325552443104,
+          "targetScore": 0.7615139349680695
+        },
+        {
+          "id": "synthetic-testing-push-service-access-request#2",
+          "query": "We need the messaging push service in staging to test OTP delivery, but the request keeps getting rejected for over-broad scope. How do I ask for the minimum permission with a clear owner and expiry date?",
+          "target": "synthetic-testing-push-service-access-request",
+          "rank": 2,
+          "top1": "synthetic-testing-auth-center-access-request",
+          "top1Score": 0.7598947503566535,
+          "targetScore": 0.7595175462731609
+        },
+        {
+          "id": "synthetic-docs-adr-backup-recovery#1",
+          "query": "架构决策记录 ADR 都放在 Git 仓库里，RPO 要求 1 小时，但现在只有手工导出。全量和增量怎么配、备份成功告警发给谁，恢复演练在隔离环境要记录哪些东西才算通过？",
+          "target": "synthetic-docs-adr-backup-recovery",
+          "rank": 1,
+          "top1": "synthetic-docs-adr-backup-recovery",
+          "top1Score": 0.7999216345742122,
+          "targetScore": 0.7999216345742122
+        },
+        {
+          "id": "synthetic-docs-adr-backup-recovery#2",
+          "query": "Our ADRs live in a repo with no restore drill at all, and I am worried a bad cleanup will wipe the history. How do I define RPO/RTO, schedule full and incremental backups, and verify the archive is readable before I need it?",
+          "target": "synthetic-docs-adr-backup-recovery",
+          "rank": 1,
+          "top1": "synthetic-docs-adr-backup-recovery",
+          "top1Score": 0.8101325838744362,
+          "targetScore": 0.8101325838744362
+        },
+        {
+          "id": "synthetic-data-data-quality-rule-access-request#1",
+          "query": "数据质量规则那块我想加几条分区级的校验，需要临时改规则的权限，大概两周。最小权限怎么界定，工单里审批人填谁，到期后令牌和访问入口怎么确认失效？",
+          "target": "synthetic-data-data-quality-rule-access-request",
+          "rank": 2,
+          "top1": "synthetic-data-metric-dictionary-troubleshooting-guide",
+          "top1Score": 0.8026671781754475,
+          "targetScore": 0.7919266302744903
+        },
+        {
+          "id": "synthetic-data-data-quality-rule-access-request#2",
+          "query": "I need to edit data quality rules on the fact table partitions for a two-week migration, but I only need change access on that one table. How should the request be scoped, and how do I make sure it gets revoked when it expires?",
+          "target": "synthetic-data-data-quality-rule-access-request",
+          "rank": 1,
+          "top1": "synthetic-data-data-quality-rule-access-request",
+          "top1Score": 0.7695158103463909,
+          "targetScore": 0.7695158103463909
+        },
+        {
+          "id": "synthetic-testing-backend-api-monitoring-alert-standard#1",
+          "query": "后端接口的 P99 延迟这周翻了一倍，告警却没响，因为阈值是拍脑袋定的。我想按成功率和延迟重配阈值、持续时间和分级，关键告警还要接值班群和升级路径，怎么验证真的能触达？",
+          "target": "synthetic-testing-backend-api-monitoring-alert-standard",
+          "rank": 20,
+          "top1": "synthetic-compliance-public-api-monitoring-alert-standard",
+          "top1Score": 0.7378480689827205,
+          "targetScore": 0.6960536401531139
+        },
+        {
+          "id": "synthetic-testing-backend-api-monitoring-alert-standard#2",
+          "query": "Our backend endpoint alerts all go to one chat room with no severity split, so real incidents get lost. How do I define baselines, suppression rules and an escalation path, then trigger a test alert end to end?",
+          "target": "synthetic-testing-backend-api-monitoring-alert-standard",
+          "rank": 17,
+          "top1": "synthetic-product-product-roadmap-monitoring-alert-standard",
+          "top1Score": 0.8030712076794412,
+          "targetScore": 0.7113311352034046
+        },
+        {
+          "id": "synthetic-data-user-profile-tag-faq-best-practices#1",
+          "query": "用户画像标签这块新人总问同一个问题：为什么同一个标签在不同报表里数值不一样。想把常见问题按场景整理，每条写清原因、推荐做法和不适用场景，还要标注维护人和更新时间，过期条目怎么淘汰？",
+          "target": "synthetic-data-user-profile-tag-faq-best-practices",
+          "rank": 5,
+          "top1": "synthetic-data-user-profile-tag-monitoring-alert-standard",
+          "top1Score": 0.8068675377329079,
+          "targetScore": 0.7681933980107227
+        },
+        {
+          "id": "synthetic-data-user-profile-tag-faq-best-practices#2",
+          "query": "The user profile tag FAQ is full of answers that only worked for one campaign. How do I restructure it with recommended practices, examples and limits, and keep the metric dictionary in sync when definitions change?",
+          "target": "synthetic-data-user-profile-tag-faq-best-practices",
+          "rank": 7,
+          "top1": "synthetic-data-user-profile-tag-launch-checklist",
+          "top1Score": 0.7607574209713648,
+          "targetScore": 0.7092245614977983
+        },
+        {
+          "id": "synthetic-data-data-service-api-troubleshooting-guide#1",
+          "query": "数据服务 API 今天早上开始大面积 504，影响范围还在扩大，最近有人发过配置变更。我先看监控指标、日志和链路，再列症状到原因的假设，回滚和降级按什么顺序来，高风险操作要不要双人复核？",
+          "target": "synthetic-data-data-service-api-troubleshooting-guide",
+          "rank": 2,
+          "top1": "synthetic-data-data-service-api-config-change-spec",
+          "top1Score": 0.7726355642519009,
+          "targetScore": 0.7711662478995903
+        },
+        {
+          "id": "synthetic-data-data-service-api-troubleshooting-guide#2",
+          "query": "The data service API started returning 500s after last night's deploy and we still don't know the blast radius. How do I collect the error codes and timeline, test each hypothesis against logs and traces, and decide between rollback and degrade?",
+          "target": "synthetic-data-data-service-api-troubleshooting-guide",
+          "rank": 2,
+          "top1": "synthetic-docs-api-handbook-troubleshooting-guide",
+          "top1Score": 0.7475154755806995,
+          "targetScore": 0.7267003899222975
+        },
+        {
+          "id": "synthetic-frontend-vue-page-access-request#1",
+          "query": "Vue 后台的路由权限要调整，我需要给运营同学开放只读的配置入口，用两周。工单里权限范围和有效期怎么填，回收后前端令牌怎么确认失效，埋点参数里不能带敏感信息吧？",
+          "target": "synthetic-frontend-vue-page-access-request",
+          "rank": 1,
+          "top1": "synthetic-frontend-vue-page-access-request",
+          "top1Score": 0.7498709060574344,
+          "targetScore": 0.7498709060574344
+        },
+        {
+          "id": "synthetic-frontend-vue-page-access-request#2",
+          "query": "We need temporary access to a Vue admin screen for a two-week campaign, read-only on one module. How do I file the request with the right approver and scope, and make sure nothing sensitive ends up in analytics parameters?",
+          "target": "synthetic-frontend-vue-page-access-request",
+          "rank": 1,
+          "top1": "synthetic-frontend-vue-page-access-request",
+          "top1Score": 0.7468090006052178,
+          "targetScore": 0.7468090006052178
+        },
+        {
+          "id": "synthetic-docs-internal-wiki-config-change-spec#1",
+          "query": "内部知识库的搜索开关要改，涉及共享配置项，下游还有两个系统在依赖。我想先在预发验证正常路径和权限边界，再带差异对比和回退步骤过评审，配置台账要记哪些字段？",
+          "target": "synthetic-docs-internal-wiki-config-change-spec",
+          "rank": 1,
+          "top1": "synthetic-docs-internal-wiki-config-change-spec",
+          "top1Score": 0.8474134521181799,
+          "targetScore": 0.8474134521181799
+        },
+        {
+          "id": "synthetic-docs-internal-wiki-config-change-spec#2",
+          "query": "Before I flip the knowledge base config in production I need a snapshot of the old values and a rollback plan. How do I compare the diff, check downstream dependencies, and roll it out gradually in the change window?",
+          "target": "synthetic-docs-internal-wiki-config-change-spec",
+          "rank": 8,
+          "top1": "synthetic-ops-prod-database-config-change-spec",
+          "top1Score": 0.7629103272166446,
+          "targetScore": 0.7101471282472158
+        },
+        {
+          "id": "synthetic-internal-meeting-room-booking-faq-best-practices#1",
+          "query": "会议室预定老是有人问为什么审批卡住、能不能借用同事账号先订。想把这些问题按场景整理成问答，每条写清推荐做法和不适用的情形，还要挂上工单和升级路径的链接，过期的怎么下线？",
+          "target": "synthetic-internal-meeting-room-booking-faq-best-practices",
+          "rank": 17,
+          "top1": "synthetic-internal-meeting-room-booking-access-request",
+          "top1Score": 0.7698535499799751,
+          "targetScore": 0.6639081612636523
+        },
+        {
+          "id": "synthetic-internal-meeting-room-booking-faq-best-practices#2",
+          "query": "People keep booking meeting rooms under someone else's account because the approval flow is slow. How should we document the common errors and best practices, including when the SLA path and escalation actually apply?",
+          "target": "synthetic-internal-meeting-room-booking-faq-best-practices",
+          "rank": 5,
+          "top1": "synthetic-internal-meeting-room-booking-standard-process",
+          "top1Score": 0.7596168841034074,
+          "targetScore": 0.6773244872395922
+        },
+        {
+          "id": "synthetic-backend-cache-layer-launch-checklist#1",
+          "query": "缓存层这周四要上线，扩容和降级配置都变了，回滚点还没确认。我想按清单逐项核对版本差异、容量、监控告警和负责人，未通过项不允许带风险发布，预发冒烟要覆盖哪些核心链路？",
+          "target": "synthetic-backend-cache-layer-launch-checklist",
+          "rank": 3,
+          "top1": "synthetic-ops-cache-cluster-launch-checklist",
+          "top1Score": 0.7633870421157408,
+          "targetScore": 0.7598150331555508
+        },
+        {
+          "id": "synthetic-backend-cache-layer-launch-checklist#2",
+          "query": "The cache layer release is blocked because two checklist items have no owner and no rollback point. How do I verify the smoke tests in staging, get sign-off, and keep the completed checklist as change evidence?",
+          "target": "synthetic-backend-cache-layer-launch-checklist",
+          "rank": 2,
+          "top1": "synthetic-ops-cache-cluster-launch-checklist",
+          "top1Score": 0.706275525662742,
+          "targetScore": 0.6789520087820742
+        },
+        {
+          "id": "synthetic-testing-payment-flow-monitoring-alert-standard#1",
+          "query": "我们支付核心链路刚上线，成功率、P99 延迟和业务量这几个核心指标想接进看板，阈值和持续时间到底怎么定才不至于天天误报？值班群和升级路径也得一起绑好，不然告警发出去根本没人认领。",
+          "target": "synthetic-testing-payment-flow-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-testing-payment-flow-monitoring-alert-standard",
+          "top1Score": 0.856598885464118,
+          "targetScore": 0.856598885464118
+        },
+        {
+          "id": "synthetic-testing-payment-flow-monitoring-alert-standard#2",
+          "query": "Our payment critical path alerts fire dozens of times a night because nobody tuned the suppression rules. How should we set success-rate and saturation thresholds with a sensible duration and severity tiering, and make sure every alert has a named owner plus a link to the troubleshooting runbook?",
+          "target": "synthetic-testing-payment-flow-monitoring-alert-standard",
+          "rank": 15,
+          "top1": "synthetic-internal-ticket-system-monitoring-alert-standard",
+          "top1Score": 0.7941730511060513,
+          "targetScore": 0.7189989890520541
+        },
+        {
+          "id": "synthetic-backend-microservice-gateway-troubleshooting-guide#1",
+          "query": "微服务网关从昨晚开始对下游返回大量 502 和 504，影响范围还在扩大，但我看最近没有人发版。排查时能不能先别重启，把链路追踪和错误码日志拉出来按症状列假设？涉及生产的高风险操作需要双人复核并记录时间线。",
+          "target": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+          "top1Score": 0.8672908059245685,
+          "targetScore": 0.8672908059245685
+        },
+        {
+          "id": "synthetic-backend-microservice-gateway-troubleshooting-guide#2",
+          "query": "After we enabled a new rate-limit and circuit-breaker rule on the microservice gateway, order callers started hitting timeout and 429 errors. I need a symptom-to-cause checklist built from logs and tracing, plus a rollback or degradation plan that keeps the interface backward compatible for old clients.",
+          "target": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+          "rank": 3,
+          "top1": "synthetic-backend-microservice-gateway-performance-checklist",
+          "top1Score": 0.6922174289287656,
+          "targetScore": 0.6701440680079219
+        },
+        {
+          "id": "synthetic-frontend-admin-form-config-change-spec#1",
+          "query": "管理后台表单里有个开关字段要改默认值，下游两个依赖方都在用这个共享配置。我想先在预发环境把正常路径和权限边界验一遍，提交前导出旧配置快照做差异对比，回退步骤也一并写上。",
+          "target": "synthetic-frontend-admin-form-config-change-spec",
+          "rank": 1,
+          "top1": "synthetic-frontend-admin-form-config-change-spec",
+          "top1Score": 0.8308667173313605,
+          "targetScore": 0.8308667173313605
+        },
+        {
+          "id": "synthetic-frontend-admin-form-config-change-spec#2",
+          "query": "We need to change a few fields on the admin console form for billing settings, but the current config baseline was never recorded. How do we back up the old values, verify the change in staging including permission boundaries, and get the diff approved with a rollback plan before it goes live?",
+          "target": "synthetic-frontend-admin-form-config-change-spec",
+          "rank": 23,
+          "top1": "synthetic-product-pricing-strategy-config-change-spec",
+          "top1Score": 0.7034816948943979,
+          "targetScore": 0.6340332725228576
+        },
+        {
+          "id": "synthetic-data-data-service-api-monitoring-alert-standard#1",
+          "query": "数据服务 API 最近延迟抖动很厉害，业务方一直在追问原因。想给成功率、P95 延迟和调用量配看板与告警，阈值按基线来，还要设置抑制规则和升级路径，避免同一个分区故障刷出几百条告警。",
+          "target": "synthetic-data-data-service-api-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-data-data-service-api-monitoring-alert-standard",
+          "top1Score": 0.804351448075207,
+          "targetScore": 0.804351448075207
+        },
+        {
+          "id": "synthetic-data-data-service-api-monitoring-alert-standard#2",
+          "query": "Our data service API alert has no owner listed, so nobody responds when the success rate drops. I want to bind a duty group and escalation path, put a runbook link in the alert body, and keep the metric definitions aligned with the metric dictionary when upstream table partitions change.",
+          "target": "synthetic-data-data-service-api-monitoring-alert-standard",
+          "rank": 45,
+          "top1": "synthetic-testing-push-service-monitoring-alert-standard",
+          "top1Score": 0.6917635424694182,
+          "targetScore": 0.6421792480778032
+        },
+        {
+          "id": "synthetic-testing-data-report-backup-recovery#1",
+          "query": "数据报表这边 RPO 要求 15 分钟、RTO 两小时，现在只有每天一次全量备份，增量任务成功了也没有告警。想先把保留周期和加密方式定下来，再在隔离环境做一次恢复演练，记录耗时并校验数据一致性。",
+          "target": "synthetic-testing-data-report-backup-recovery",
+          "rank": 2,
+          "top1": "synthetic-ops-prod-database-backup-recovery",
+          "top1Score": 0.866876296838206,
+          "targetScore": 0.8558762482010989
+        },
+        {
+          "id": "synthetic-testing-data-report-backup-recovery#2",
+          "query": "We have backups for the reporting warehouse but never tested a restore, so I don't trust them at all. Can you add integrity checks on the backup files, alert on failed incremental jobs, and run a restore drill in an isolated environment to confirm we hit the RTO without overwriting newer production data?",
+          "target": "synthetic-testing-data-report-backup-recovery",
+          "rank": 31,
+          "top1": "synthetic-product-launch-announcement-backup-recovery",
+          "top1Score": 0.7721771403621444,
+          "targetScore": 0.6899344619277911
+        },
+        {
+          "id": "synthetic-release-docker-image-review-acceptance-spec#1",
+          "query": "这个 Docker 镜像要发到 stable 通道，版本号是 2.4.0-rc1，但评审材料里只有构建记录，没有测试证据和风险说明。发布窗口在周四晚上，我想先把检查项逐条过一遍，确认回滚点之后再签字。",
+          "target": "synthetic-release-docker-image-review-acceptance-spec",
+          "rank": 5,
+          "top1": "synthetic-release-docker-image-faq-best-practices",
+          "top1Score": 0.8355714330755614,
+          "targetScore": 0.8055585965956391
+        },
+        {
+          "id": "synthetic-release-docker-image-review-acceptance-spec#2",
+          "query": "Before we push the new Docker image to the stable channel, the review record still has three open action items without owners. Can you help assemble the review package, verify the semantic version and prerelease tag in the artifact registry, and confirm the change ticket and rollback point are ready for the release window?",
+          "target": "synthetic-release-docker-image-review-acceptance-spec",
+          "rank": 6,
+          "top1": "synthetic-release-docker-image-faq-best-practices",
+          "top1Score": 0.7842678026721308,
+          "targetScore": 0.7092905042147544
+        },
+        {
+          "id": "synthetic-compliance-vendor-contract-faq-best-practices#1",
+          "query": "供应商合同这块，业务同学老问能不能把生产数据直接给第三方做测试。我想整理一批常见问题和易错点，讲清楚数据分级、脱敏和审批留痕的要求，并标注哪些场景其实不适用。",
+          "target": "synthetic-compliance-vendor-contract-faq-best-practices",
+          "rank": 54,
+          "top1": "synthetic-compliance-vendor-contract-troubleshooting-guide",
+          "top1Score": 0.8863612907067897,
+          "targetScore": 0.7153170332410347
+        },
+        {
+          "id": "synthetic-compliance-vendor-contract-faq-best-practices#2",
+          "query": "For the vendor contract review we keep getting the same questions about least privilege and separation of duties, and the answers are already outdated. Can you group them by scenario, add a recommended practice with counter-examples, and mark the maintainer and last-updated date so expired entries get retired?",
+          "target": "synthetic-compliance-vendor-contract-faq-best-practices",
+          "rank": 2,
+          "top1": "synthetic-compliance-vendor-contract-review-acceptance-spec",
+          "top1Score": 0.7711839413918988,
+          "targetScore": 0.7323626611114944
+        },
+        {
+          "id": "synthetic-testing-web-page-performance-checklist#1",
+          "query": "我们的 Web 前端页面首屏要 4 秒多，但没人知道优化前的基线到底是多少。想先补一轮压测数据，把 P95 延迟、资源占用和错误率记下来，再用火焰图定位瓶颈，按收益排优先级。",
+          "target": "synthetic-testing-web-page-performance-checklist",
+          "rank": 1,
+          "top1": "synthetic-testing-web-page-performance-checklist",
+          "top1Score": 0.8138348536587352,
+          "targetScore": 0.8138348536587352
+        },
+        {
+          "id": "synthetic-testing-web-page-performance-checklist#2",
+          "query": "We want to speed up the web frontend page, but there is no baseline and no load test evidence yet. Can you help capture P99 latency, throughput and cache hit rate before the change, rank the optimizations by cost and benefit, then rerun the regression load test afterwards?",
+          "target": "synthetic-testing-web-page-performance-checklist",
+          "rank": 4,
+          "top1": "synthetic-frontend-micro-frontend-performance-checklist",
+          "top1Score": 0.7710150275698905,
+          "targetScore": 0.7510445623494575
+        },
+        {
+          "id": "synthetic-internal-procurement-approval-review-acceptance-spec#1",
+          "query": "采购审批这一单卡在审批人那里三天了，SLA 早就超了。申请人填的权限范围和成本中心也不对，资产编号还是空的，我想先把材料补齐再走评审，最后在验收单上签字归档。",
+          "target": "synthetic-internal-procurement-approval-review-acceptance-spec",
+          "rank": 2,
+          "top1": "synthetic-internal-procurement-approval-access-request",
+          "top1Score": 0.7707205827195845,
+          "targetScore": 0.7630611202986504
+        },
+        {
+          "id": "synthetic-internal-procurement-approval-review-acceptance-spec#2",
+          "query": "The procurement request is sitting with the wrong approver and the ticket has no asset number or cost center. What is the escalation path when the SLA is breached, and what acceptance evidence do we need before the reviewer signs off and the record gets archived?",
+          "target": "synthetic-internal-procurement-approval-review-acceptance-spec",
+          "rank": 1,
+          "top1": "synthetic-internal-procurement-approval-review-acceptance-spec",
+          "top1Score": 0.6661066714223028,
+          "targetScore": 0.6661066714223028
+        },
+        {
+          "id": "synthetic-frontend-i18n-copy-troubleshooting-guide#1",
+          "query": "国际化文案上线后，德语和日语环境里出现了占位符没替换、直接显示 key 的情况，影响范围大概覆盖整个结算流程。最近刚好换过翻译包的加载方式，我想顺着日志和链路先查，别急着回滚。",
+          "target": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+          "rank": 2,
+          "top1": "synthetic-frontend-i18n-copy-standard-process",
+          "top1Score": 0.7232567034630347,
+          "targetScore": 0.6667737656279943
+        },
+        {
+          "id": "synthetic-frontend-i18n-copy-troubleshooting-guide#2",
+          "query": "Users on the Japanese locale are seeing raw i18n keys and broken placeholders after last night's release. I need to confirm the blast radius, check the recent change to the translation bundle and the logs, then decide whether to roll back or patch forward.",
+          "target": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+          "top1Score": 0.6952621217613354,
+          "targetScore": 0.6952621217613354
+        },
+        {
+          "id": "synthetic-internal-access-platform-monitoring-alert-standard#1",
+          "query": "权限申请平台今天审批提交的成功率掉到 92%，工单积压也涨上来了。想给提交接口的成功率和延迟配告警，阈值和持续时间按基线来，通知发到值班群，关键告警必须配升级路径，不然夜里没人处理。",
+          "target": "synthetic-internal-access-platform-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-internal-access-platform-monitoring-alert-standard",
+          "top1Score": 0.8197880347389093,
+          "targetScore": 0.8197880347389093
+        },
+        {
+          "id": "synthetic-internal-access-platform-monitoring-alert-standard#2",
+          "query": "The permission request platform has no alert owner for its approval submission API, so a two-hour outage went unnoticed. Can we set success-rate and latency thresholds with a proper duration, add suppression for duplicate tickets, and route critical alerts to the on-call group with an escalation path?",
+          "target": "synthetic-internal-access-platform-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-internal-access-platform-monitoring-alert-standard",
+          "top1Score": 0.8253433515996712,
+          "targetScore": 0.8253433515996712
+        },
+        {
+          "id": "synthetic-internal-doc-workspace-access-request#1",
+          "query": "我要给外包同事申请文档协作空间的编辑权限，只用一个项目，期限两周。申请里得写清楚申请人、审批人和权限范围，走工单留号，到期后记得回收，还要确认共享链接和令牌一起失效。",
+          "target": "synthetic-internal-doc-workspace-access-request",
+          "rank": 1,
+          "top1": "synthetic-internal-doc-workspace-access-request",
+          "top1Score": 0.9104879541740579,
+          "targetScore": 0.9104879541740579
+        },
+        {
+          "id": "synthetic-internal-doc-workspace-access-request#2",
+          "query": "Someone shared a high-privilege account to reach the document collaboration space instead of filing a request. I need the proper flow: submit a ticket with requester, approver, scope and expiry, follow the least-privilege rule, and verify tokens and access links are revoked when the temporary permission ends.",
+          "target": "synthetic-internal-doc-workspace-access-request",
+          "rank": 2,
+          "top1": "synthetic-internal-onboarding-offboarding-access-request",
+          "top1Score": 0.711011030220929,
+          "targetScore": 0.708066415112756
+        },
+        {
+          "id": "synthetic-product-tracking-requirement-troubleshooting-guide#1",
+          "query": "埋点需求上线后，加购这个事件的埋点指标在报表里比灰度前少了一半，影响范围是两个实验分组。最近刚调过上报时机，我想先看日志和链路，把症状和可能原因列出来，别急着改代码。",
+          "target": "synthetic-product-tracking-requirement-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-product-tracking-requirement-troubleshooting-guide",
+          "top1Score": 0.7677334533053538,
+          "targetScore": 0.7677334533053538
+        },
+        {
+          "id": "synthetic-product-tracking-requirement-troubleshooting-guide#2",
+          "query": "The A/B experiment numbers look wrong because the checkout tracking event never fires on the new page variant. The PRD acceptance criteria said it should also fire on cancel; I need to check the recent change, the logs and the blast radius before rolling back.",
+          "target": "synthetic-product-tracking-requirement-troubleshooting-guide",
+          "rank": 123,
+          "top1": "synthetic-product-launch-announcement-standard-process",
+          "top1Score": 0.6772290175576998,
+          "targetScore": 0.5327277708047701
+        },
+        {
+          "id": "synthetic-frontend-mini-program-performance-checklist#1",
+          "query": "我们小程序首屏加载要三秒多，主包体积也超了。想在真机上采一轮基线，记录 P95 延迟和内存占用，把图片改成懒加载，再用构建产物分析看哪个包最大，改完做回归压测。",
+          "target": "synthetic-frontend-mini-program-performance-checklist",
+          "rank": 1,
+          "top1": "synthetic-frontend-mini-program-performance-checklist",
+          "top1Score": 0.8741974171826947,
+          "targetScore": 0.8741974171826947
+        },
+        {
+          "id": "synthetic-frontend-mini-program-performance-checklist#2",
+          "query": "The mini program's first screen is slow on low-end Android devices and we have no baseline numbers. Can you measure P99 latency and memory usage, check the build output for oversized packages, apply lazy loading, and confirm the error rate doesn't rise after the change?",
+          "target": "synthetic-frontend-mini-program-performance-checklist",
+          "rank": 1,
+          "top1": "synthetic-frontend-mini-program-performance-checklist",
+          "top1Score": 0.7496379406626189,
+          "targetScore": 0.7496379406626189
+        },
+        {
+          "id": "synthetic-compliance-employee-account-standard-process#1",
+          "query": "新员工入职要开员工账号，涉及 HR 系统、邮箱和 VPN，角色分工得先说清楚。流程里前置校验一定要做，遇到重复提交或者权限不足这类异常分支就停下来升级给负责人，每一步结果都记到工单里。",
+          "target": "synthetic-compliance-employee-account-standard-process",
+          "rank": 2,
+          "top1": "synthetic-compliance-employee-account-faq-best-practices",
+          "top1Score": 0.7660227595562326,
+          "targetScore": 0.754348163681566
+        },
+        {
+          "id": "synthetic-compliance-employee-account-standard-process#2",
+          "query": "An employee account operation failed halfway because the employee record was inconsistent in the HR system, and now nobody knows what state it's in. What is the SOP for checking input and output, which exceptions like timeout or duplicate submission should stop the flow, and how do we log every step for audit?",
+          "target": "synthetic-compliance-employee-account-standard-process",
+          "rank": 1,
+          "top1": "synthetic-compliance-employee-account-standard-process",
+          "top1Score": 0.69415369656805,
+          "targetScore": 0.69415369656805
+        }
+      ]
+    },
+    "rich8": {
+      "name": "rich8",
+      "n": 60,
+      "r1": 0.5166666666666667,
+      "r3": 0.6833333333333333,
+      "r5": 0.7666666666666667,
+      "mrr": 0.635953125567542,
+      "rows": [
+        {
+          "id": "synthetic-data-data-sync-pipeline-review-acceptance-spec#1",
+          "query": "我们这条数据同步管道下周要过评审，事实表和维度表的口径还没对齐，分区策略也改过一次。评审材料里除了方案和检查项，测试证据和风险说明要怎么组织才不会被卡？",
+          "target": "synthetic-data-data-sync-pipeline-review-acceptance-spec",
+          "rank": 1,
+          "top1": "synthetic-data-data-sync-pipeline-review-acceptance-spec",
+          "top1Score": 0.8715820733701658,
+          "targetScore": 0.8715820733701658
+        },
+        {
+          "id": "synthetic-data-data-sync-pipeline-review-acceptance-spec#2",
+          "query": "Our pipeline review keeps stalling because the metric definitions for the fact table changed after the dimension partitions were rebuilt. What should the review pack contain, and who has to sign off before the next stage starts?",
+          "target": "synthetic-data-data-sync-pipeline-review-acceptance-spec",
+          "rank": 2,
+          "top1": "synthetic-data-data-lake-table-review-acceptance-spec",
+          "top1Score": 0.727741706156259,
+          "targetScore": 0.6944056191626096
+        },
+        {
+          "id": "synthetic-product-user-research-report-backup-recovery#1",
+          "query": "用户调研报告都存在对象存储里，现在只有每周全量备份，RPO 要压到 4 小时、RTO 半天，得加增量。恢复演练必须在隔离环境做，怎么校验备份文件完整性，才不会拿旧备份把生产的新数据覆盖掉？",
+          "target": "synthetic-product-user-research-report-backup-recovery",
+          "rank": 5,
+          "top1": "synthetic-testing-data-report-backup-recovery",
+          "top1Score": 0.806661070035243,
+          "targetScore": 0.7674758088192244
+        },
+        {
+          "id": "synthetic-product-user-research-report-backup-recovery#2",
+          "query": "We only take weekly full backups of the user research reports, but the RPO target is now four hours. How do I set up incremental jobs with failure alerts and still rehearse a restore without touching production data?",
+          "target": "synthetic-product-user-research-report-backup-recovery",
+          "rank": 2,
+          "top1": "synthetic-testing-data-report-backup-recovery",
+          "top1Score": 0.7555584819419694,
+          "targetScore": 0.7457745637585558
+        },
+        {
+          "id": "synthetic-testing-auth-center-monitoring-alert-standard#1",
+          "query": "权限中心的成功率掉到 97% 都没人发现，因为告警只配了 CPU。我想按成功率、延迟、饱和度和业务量重新配阈值和持续时间，还要加抑制规则和值班群升级路径，怎么避免噪声太多？",
+          "target": "synthetic-testing-auth-center-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-testing-auth-center-monitoring-alert-standard",
+          "top1Score": 0.9095210726968143,
+          "targetScore": 0.9095210726968143
+        },
+        {
+          "id": "synthetic-testing-auth-center-monitoring-alert-standard#2",
+          "query": "Every alert from the permission center fires straight to the on-call group with no receiver mapping or runbook link. How should I set thresholds, duration and severity levels, and then simulate a trigger to prove the escalation path actually works?",
+          "target": "synthetic-testing-auth-center-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-testing-auth-center-monitoring-alert-standard",
+          "top1Score": 0.7807886287091107,
+          "targetScore": 0.7807886287091107
+        },
+        {
+          "id": "synthetic-backend-rest-api-monitoring-alert-standard#1",
+          "query": "REST API 的 5xx 告警老是半夜响，但其实是下游超时重试引起的。我想按接口契约分别配成功率、延迟和饱和度的阈值，加上抑制和升级路径，怎么先摸清基线再定规则？",
+          "target": "synthetic-backend-rest-api-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-backend-rest-api-monitoring-alert-standard",
+          "top1Score": 0.7668859609686135,
+          "targetScore": 0.7668859609686135
+        },
+        {
+          "id": "synthetic-backend-rest-api-monitoring-alert-standard#2",
+          "query": "Our REST API alerts have no owner or runbook, so nobody knows what to check when the error rate spikes. How do I wire up dashboards, thresholds and an escalation path per endpoint without flooding the on-call channel?",
+          "target": "synthetic-backend-rest-api-monitoring-alert-standard",
+          "rank": 75,
+          "top1": "synthetic-testing-backend-api-monitoring-alert-standard",
+          "top1Score": 0.7970497108764556,
+          "targetScore": 0.6185308299423125
+        },
+        {
+          "id": "synthetic-compliance-prod-database-access-request#1",
+          "query": "我要临时查一下生产库的订单表，只读就行，用到下周五。工单里申请人、权限范围、审批人和业务理由都要填，临时权限的到期时间怎么算，到期后令牌和密钥怎么确认真的失效了？",
+          "target": "synthetic-compliance-prod-database-access-request",
+          "rank": 18,
+          "top1": "synthetic-compliance-employee-account-access-request",
+          "top1Score": 0.8004392683666814,
+          "targetScore": 0.7474824041753859
+        },
+        {
+          "id": "synthetic-compliance-prod-database-access-request#2",
+          "query": "A teammate asked me to borrow his account to run a query on the production database because the approval chain takes two days. What is the right way to request read-only access with a defined expiry and still keep the audit trail clean?",
+          "target": "synthetic-compliance-prod-database-access-request",
+          "rank": 1,
+          "top1": "synthetic-compliance-prod-database-access-request",
+          "top1Score": 0.8123770633488046,
+          "targetScore": 0.8123770633488046
+        },
+        {
+          "id": "synthetic-testing-push-service-access-request#1",
+          "query": "测试环境要接消息推送服务发验证码，我只想要测试应用的发送权限，不想碰生产通道。工单里的权限级别和有效期怎么写，临时权限到期后访问入口怎么确认已经回收？",
+          "target": "synthetic-testing-push-service-access-request",
+          "rank": 4,
+          "top1": "synthetic-frontend-react-component-access-request",
+          "top1Score": 0.7735325552443104,
+          "targetScore": 0.7477329335550588
+        },
+        {
+          "id": "synthetic-testing-push-service-access-request#2",
+          "query": "We need the messaging push service in staging to test OTP delivery, but the request keeps getting rejected for over-broad scope. How do I ask for the minimum permission with a clear owner and expiry date?",
+          "target": "synthetic-testing-push-service-access-request",
+          "rank": 1,
+          "top1": "synthetic-testing-push-service-access-request",
+          "top1Score": 0.8109985489095011,
+          "targetScore": 0.8109985489095011
+        },
+        {
+          "id": "synthetic-docs-adr-backup-recovery#1",
+          "query": "架构决策记录 ADR 都放在 Git 仓库里，RPO 要求 1 小时，但现在只有手工导出。全量和增量怎么配、备份成功告警发给谁，恢复演练在隔离环境要记录哪些东西才算通过？",
+          "target": "synthetic-docs-adr-backup-recovery",
+          "rank": 1,
+          "top1": "synthetic-docs-adr-backup-recovery",
+          "top1Score": 0.8399472541011316,
+          "targetScore": 0.8399472541011316
+        },
+        {
+          "id": "synthetic-docs-adr-backup-recovery#2",
+          "query": "Our ADRs live in a repo with no restore drill at all, and I am worried a bad cleanup will wipe the history. How do I define RPO/RTO, schedule full and incremental backups, and verify the archive is readable before I need it?",
+          "target": "synthetic-docs-adr-backup-recovery",
+          "rank": 1,
+          "top1": "synthetic-docs-adr-backup-recovery",
+          "top1Score": 0.8045389783402436,
+          "targetScore": 0.8045389783402436
+        },
+        {
+          "id": "synthetic-data-data-quality-rule-access-request#1",
+          "query": "数据质量规则那块我想加几条分区级的校验，需要临时改规则的权限，大概两周。最小权限怎么界定，工单里审批人填谁，到期后令牌和访问入口怎么确认失效？",
+          "target": "synthetic-data-data-quality-rule-access-request",
+          "rank": 1,
+          "top1": "synthetic-data-data-quality-rule-access-request",
+          "top1Score": 0.824380099097063,
+          "targetScore": 0.824380099097063
+        },
+        {
+          "id": "synthetic-data-data-quality-rule-access-request#2",
+          "query": "I need to edit data quality rules on the fact table partitions for a two-week migration, but I only need change access on that one table. How should the request be scoped, and how do I make sure it gets revoked when it expires?",
+          "target": "synthetic-data-data-quality-rule-access-request",
+          "rank": 1,
+          "top1": "synthetic-data-data-quality-rule-access-request",
+          "top1Score": 0.7704237036844668,
+          "targetScore": 0.7704237036844668
+        },
+        {
+          "id": "synthetic-testing-backend-api-monitoring-alert-standard#1",
+          "query": "后端接口的 P99 延迟这周翻了一倍，告警却没响，因为阈值是拍脑袋定的。我想按成功率和延迟重配阈值、持续时间和分级，关键告警还要接值班群和升级路径，怎么验证真的能触达？",
+          "target": "synthetic-testing-backend-api-monitoring-alert-standard",
+          "rank": 2,
+          "top1": "synthetic-backend-rest-api-monitoring-alert-standard",
+          "top1Score": 0.7801387221818322,
+          "targetScore": 0.7641200405289521
+        },
+        {
+          "id": "synthetic-testing-backend-api-monitoring-alert-standard#2",
+          "query": "Our backend endpoint alerts all go to one chat room with no severity split, so real incidents get lost. How do I define baselines, suppression rules and an escalation path, then trigger a test alert end to end?",
+          "target": "synthetic-testing-backend-api-monitoring-alert-standard",
+          "rank": 38,
+          "top1": "synthetic-product-product-roadmap-monitoring-alert-standard",
+          "top1Score": 0.8030712076794412,
+          "targetScore": 0.6791424747042113
+        },
+        {
+          "id": "synthetic-data-user-profile-tag-faq-best-practices#1",
+          "query": "用户画像标签这块新人总问同一个问题：为什么同一个标签在不同报表里数值不一样。想把常见问题按场景整理，每条写清原因、推荐做法和不适用场景，还要标注维护人和更新时间，过期条目怎么淘汰？",
+          "target": "synthetic-data-user-profile-tag-faq-best-practices",
+          "rank": 1,
+          "top1": "synthetic-data-user-profile-tag-faq-best-practices",
+          "top1Score": 0.8942775505148599,
+          "targetScore": 0.8942775505148599
+        },
+        {
+          "id": "synthetic-data-user-profile-tag-faq-best-practices#2",
+          "query": "The user profile tag FAQ is full of answers that only worked for one campaign. How do I restructure it with recommended practices, examples and limits, and keep the metric dictionary in sync when definitions change?",
+          "target": "synthetic-data-user-profile-tag-faq-best-practices",
+          "rank": 7,
+          "top1": "synthetic-data-user-profile-tag-launch-checklist",
+          "top1Score": 0.7607574209713648,
+          "targetScore": 0.7088351206822662
+        },
+        {
+          "id": "synthetic-data-data-service-api-troubleshooting-guide#1",
+          "query": "数据服务 API 今天早上开始大面积 504，影响范围还在扩大，最近有人发过配置变更。我先看监控指标、日志和链路，再列症状到原因的假设，回滚和降级按什么顺序来，高风险操作要不要双人复核？",
+          "target": "synthetic-data-data-service-api-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-data-data-service-api-troubleshooting-guide",
+          "top1Score": 0.8555358669122729,
+          "targetScore": 0.8555358669122729
+        },
+        {
+          "id": "synthetic-data-data-service-api-troubleshooting-guide#2",
+          "query": "The data service API started returning 500s after last night's deploy and we still don't know the blast radius. How do I collect the error codes and timeline, test each hypothesis against logs and traces, and decide between rollback and degrade?",
+          "target": "synthetic-data-data-service-api-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-data-data-service-api-troubleshooting-guide",
+          "top1Score": 0.8615621480144995,
+          "targetScore": 0.8615621480144995
+        },
+        {
+          "id": "synthetic-frontend-vue-page-access-request#1",
+          "query": "Vue 后台的路由权限要调整，我需要给运营同学开放只读的配置入口，用两周。工单里权限范围和有效期怎么填，回收后前端令牌怎么确认失效，埋点参数里不能带敏感信息吧？",
+          "target": "synthetic-frontend-vue-page-access-request",
+          "rank": 20,
+          "top1": "synthetic-frontend-vue-page-monitoring-alert-standard",
+          "top1Score": 0.7351783015349622,
+          "targetScore": 0.6841979010751914
+        },
+        {
+          "id": "synthetic-frontend-vue-page-access-request#2",
+          "query": "We need temporary access to a Vue admin screen for a two-week campaign, read-only on one module. How do I file the request with the right approver and scope, and make sure nothing sensitive ends up in analytics parameters?",
+          "target": "synthetic-frontend-vue-page-access-request",
+          "rank": 1,
+          "top1": "synthetic-frontend-vue-page-access-request",
+          "top1Score": 0.7053101538898894,
+          "targetScore": 0.7053101538898894
+        },
+        {
+          "id": "synthetic-docs-internal-wiki-config-change-spec#1",
+          "query": "内部知识库的搜索开关要改，涉及共享配置项，下游还有两个系统在依赖。我想先在预发验证正常路径和权限边界，再带差异对比和回退步骤过评审，配置台账要记哪些字段？",
+          "target": "synthetic-docs-internal-wiki-config-change-spec",
+          "rank": 3,
+          "top1": "synthetic-testing-search-service-config-change-spec",
+          "top1Score": 0.7726240647537385,
+          "targetScore": 0.7602830359427063
+        },
+        {
+          "id": "synthetic-docs-internal-wiki-config-change-spec#2",
+          "query": "Before I flip the knowledge base config in production I need a snapshot of the old values and a rollback plan. How do I compare the diff, check downstream dependencies, and roll it out gradually in the change window?",
+          "target": "synthetic-docs-internal-wiki-config-change-spec",
+          "rank": 1,
+          "top1": "synthetic-docs-internal-wiki-config-change-spec",
+          "top1Score": 0.7673104407812669,
+          "targetScore": 0.7673104407812669
+        },
+        {
+          "id": "synthetic-internal-meeting-room-booking-faq-best-practices#1",
+          "query": "会议室预定老是有人问为什么审批卡住、能不能借用同事账号先订。想把这些问题按场景整理成问答，每条写清推荐做法和不适用的情形，还要挂上工单和升级路径的链接，过期的怎么下线？",
+          "target": "synthetic-internal-meeting-room-booking-faq-best-practices",
+          "rank": 19,
+          "top1": "synthetic-internal-meeting-room-booking-access-request",
+          "top1Score": 0.7698535499799751,
+          "targetScore": 0.6728970074852106
+        },
+        {
+          "id": "synthetic-internal-meeting-room-booking-faq-best-practices#2",
+          "query": "People keep booking meeting rooms under someone else's account because the approval flow is slow. How should we document the common errors and best practices, including when the SLA path and escalation actually apply?",
+          "target": "synthetic-internal-meeting-room-booking-faq-best-practices",
+          "rank": 4,
+          "top1": "synthetic-internal-meeting-room-booking-standard-process",
+          "top1Score": 0.7596168841034074,
+          "targetScore": 0.6914060005387401
+        },
+        {
+          "id": "synthetic-backend-cache-layer-launch-checklist#1",
+          "query": "缓存层这周四要上线，扩容和降级配置都变了，回滚点还没确认。我想按清单逐项核对版本差异、容量、监控告警和负责人，未通过项不允许带风险发布，预发冒烟要覆盖哪些核心链路？",
+          "target": "synthetic-backend-cache-layer-launch-checklist",
+          "rank": 3,
+          "top1": "synthetic-ops-cache-cluster-launch-checklist",
+          "top1Score": 0.7633870421157408,
+          "targetScore": 0.7580752330785251
+        },
+        {
+          "id": "synthetic-backend-cache-layer-launch-checklist#2",
+          "query": "The cache layer release is blocked because two checklist items have no owner and no rollback point. How do I verify the smoke tests in staging, get sign-off, and keep the completed checklist as change evidence?",
+          "target": "synthetic-backend-cache-layer-launch-checklist",
+          "rank": 1,
+          "top1": "synthetic-backend-cache-layer-launch-checklist",
+          "top1Score": 0.7392518799006571,
+          "targetScore": 0.7392518799006571
+        },
+        {
+          "id": "synthetic-testing-payment-flow-monitoring-alert-standard#1",
+          "query": "我们支付核心链路刚上线，成功率、P99 延迟和业务量这几个核心指标想接进看板，阈值和持续时间到底怎么定才不至于天天误报？值班群和升级路径也得一起绑好，不然告警发出去根本没人认领。",
+          "target": "synthetic-testing-payment-flow-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-testing-payment-flow-monitoring-alert-standard",
+          "top1Score": 0.916575205180481,
+          "targetScore": 0.916575205180481
+        },
+        {
+          "id": "synthetic-testing-payment-flow-monitoring-alert-standard#2",
+          "query": "Our payment critical path alerts fire dozens of times a night because nobody tuned the suppression rules. How should we set success-rate and saturation thresholds with a sensible duration and severity tiering, and make sure every alert has a named owner plus a link to the troubleshooting runbook?",
+          "target": "synthetic-testing-payment-flow-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-testing-payment-flow-monitoring-alert-standard",
+          "top1Score": 0.8230901721162981,
+          "targetScore": 0.8230901721162981
+        },
+        {
+          "id": "synthetic-backend-microservice-gateway-troubleshooting-guide#1",
+          "query": "微服务网关从昨晚开始对下游返回大量 502 和 504，影响范围还在扩大，但我看最近没有人发版。排查时能不能先别重启，把链路追踪和错误码日志拉出来按症状列假设？涉及生产的高风险操作需要双人复核并记录时间线。",
+          "target": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+          "top1Score": 0.7621230394455599,
+          "targetScore": 0.7621230394455599
+        },
+        {
+          "id": "synthetic-backend-microservice-gateway-troubleshooting-guide#2",
+          "query": "After we enabled a new rate-limit and circuit-breaker rule on the microservice gateway, order callers started hitting timeout and 429 errors. I need a symptom-to-cause checklist built from logs and tracing, plus a rollback or degradation plan that keeps the interface backward compatible for old clients.",
+          "target": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+          "top1Score": 0.7453774826318267,
+          "targetScore": 0.7453774826318267
+        },
+        {
+          "id": "synthetic-frontend-admin-form-config-change-spec#1",
+          "query": "管理后台表单里有个开关字段要改默认值，下游两个依赖方都在用这个共享配置。我想先在预发环境把正常路径和权限边界验一遍，提交前导出旧配置快照做差异对比，回退步骤也一并写上。",
+          "target": "synthetic-frontend-admin-form-config-change-spec",
+          "rank": 8,
+          "top1": "synthetic-testing-auth-center-config-change-spec",
+          "top1Score": 0.8037049532667935,
+          "targetScore": 0.7732197970805816
+        },
+        {
+          "id": "synthetic-frontend-admin-form-config-change-spec#2",
+          "query": "We need to change a few fields on the admin console form for billing settings, but the current config baseline was never recorded. How do we back up the old values, verify the change in staging including permission boundaries, and get the diff approved with a rollback plan before it goes live?",
+          "target": "synthetic-frontend-admin-form-config-change-spec",
+          "rank": 2,
+          "top1": "synthetic-product-pricing-strategy-config-change-spec",
+          "top1Score": 0.7034816948943979,
+          "targetScore": 0.6965910279398049
+        },
+        {
+          "id": "synthetic-data-data-service-api-monitoring-alert-standard#1",
+          "query": "数据服务 API 最近延迟抖动很厉害，业务方一直在追问原因。想给成功率、P95 延迟和调用量配看板与告警，阈值按基线来，还要设置抑制规则和升级路径，避免同一个分区故障刷出几百条告警。",
+          "target": "synthetic-data-data-service-api-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-data-data-service-api-monitoring-alert-standard",
+          "top1Score": 0.8788904924292162,
+          "targetScore": 0.8788904924292162
+        },
+        {
+          "id": "synthetic-data-data-service-api-monitoring-alert-standard#2",
+          "query": "Our data service API alert has no owner listed, so nobody responds when the success rate drops. I want to bind a duty group and escalation path, put a runbook link in the alert body, and keep the metric definitions aligned with the metric dictionary when upstream table partitions change.",
+          "target": "synthetic-data-data-service-api-monitoring-alert-standard",
+          "rank": 9,
+          "top1": "synthetic-testing-payment-flow-monitoring-alert-standard",
+          "top1Score": 0.7342521727355815,
+          "targetScore": 0.6744112910457104
+        },
+        {
+          "id": "synthetic-testing-data-report-backup-recovery#1",
+          "query": "数据报表这边 RPO 要求 15 分钟、RTO 两小时，现在只有每天一次全量备份，增量任务成功了也没有告警。想先把保留周期和加密方式定下来，再在隔离环境做一次恢复演练，记录耗时并校验数据一致性。",
+          "target": "synthetic-testing-data-report-backup-recovery",
+          "rank": 1,
+          "top1": "synthetic-testing-data-report-backup-recovery",
+          "top1Score": 0.922130989889443,
+          "targetScore": 0.922130989889443
+        },
+        {
+          "id": "synthetic-testing-data-report-backup-recovery#2",
+          "query": "We have backups for the reporting warehouse but never tested a restore, so I don't trust them at all. Can you add integrity checks on the backup files, alert on failed incremental jobs, and run a restore drill in an isolated environment to confirm we hit the RTO without overwriting newer production data?",
+          "target": "synthetic-testing-data-report-backup-recovery",
+          "rank": 5,
+          "top1": "synthetic-product-launch-announcement-backup-recovery",
+          "top1Score": 0.7721771403621444,
+          "targetScore": 0.7249627469584357
+        },
+        {
+          "id": "synthetic-release-docker-image-review-acceptance-spec#1",
+          "query": "这个 Docker 镜像要发到 stable 通道，版本号是 2.4.0-rc1，但评审材料里只有构建记录，没有测试证据和风险说明。发布窗口在周四晚上，我想先把检查项逐条过一遍，确认回滚点之后再签字。",
+          "target": "synthetic-release-docker-image-review-acceptance-spec",
+          "rank": 8,
+          "top1": "synthetic-release-docker-image-faq-best-practices",
+          "top1Score": 0.8355714330755614,
+          "targetScore": 0.7487956924659906
+        },
+        {
+          "id": "synthetic-release-docker-image-review-acceptance-spec#2",
+          "query": "Before we push the new Docker image to the stable channel, the review record still has three open action items without owners. Can you help assemble the review package, verify the semantic version and prerelease tag in the artifact registry, and confirm the change ticket and rollback point are ready for the release window?",
+          "target": "synthetic-release-docker-image-review-acceptance-spec",
+          "rank": 7,
+          "top1": "synthetic-release-docker-image-faq-best-practices",
+          "top1Score": 0.7842678026721308,
+          "targetScore": 0.6979186441756997
+        },
+        {
+          "id": "synthetic-compliance-vendor-contract-faq-best-practices#1",
+          "query": "供应商合同这块，业务同学老问能不能把生产数据直接给第三方做测试。我想整理一批常见问题和易错点，讲清楚数据分级、脱敏和审批留痕的要求，并标注哪些场景其实不适用。",
+          "target": "synthetic-compliance-vendor-contract-faq-best-practices",
+          "rank": 2,
+          "top1": "synthetic-compliance-vendor-contract-troubleshooting-guide",
+          "top1Score": 0.8863612907067897,
+          "targetScore": 0.8463292061944956
+        },
+        {
+          "id": "synthetic-compliance-vendor-contract-faq-best-practices#2",
+          "query": "For the vendor contract review we keep getting the same questions about least privilege and separation of duties, and the answers are already outdated. Can you group them by scenario, add a recommended practice with counter-examples, and mark the maintainer and last-updated date so expired entries get retired?",
+          "target": "synthetic-compliance-vendor-contract-faq-best-practices",
+          "rank": 7,
+          "top1": "synthetic-compliance-vendor-contract-review-acceptance-spec",
+          "top1Score": 0.7711839413918988,
+          "targetScore": 0.6156997721460218
+        },
+        {
+          "id": "synthetic-testing-web-page-performance-checklist#1",
+          "query": "我们的 Web 前端页面首屏要 4 秒多，但没人知道优化前的基线到底是多少。想先补一轮压测数据，把 P95 延迟、资源占用和错误率记下来，再用火焰图定位瓶颈，按收益排优先级。",
+          "target": "synthetic-testing-web-page-performance-checklist",
+          "rank": 1,
+          "top1": "synthetic-testing-web-page-performance-checklist",
+          "top1Score": 0.7767864872114132,
+          "targetScore": 0.7767864872114132
+        },
+        {
+          "id": "synthetic-testing-web-page-performance-checklist#2",
+          "query": "We want to speed up the web frontend page, but there is no baseline and no load test evidence yet. Can you help capture P99 latency, throughput and cache hit rate before the change, rank the optimizations by cost and benefit, then rerun the regression load test afterwards?",
+          "target": "synthetic-testing-web-page-performance-checklist",
+          "rank": 4,
+          "top1": "synthetic-frontend-micro-frontend-performance-checklist",
+          "top1Score": 0.7710150275698905,
+          "targetScore": 0.7456648078010707
+        },
+        {
+          "id": "synthetic-internal-procurement-approval-review-acceptance-spec#1",
+          "query": "采购审批这一单卡在审批人那里三天了，SLA 早就超了。申请人填的权限范围和成本中心也不对，资产编号还是空的，我想先把材料补齐再走评审，最后在验收单上签字归档。",
+          "target": "synthetic-internal-procurement-approval-review-acceptance-spec",
+          "rank": 2,
+          "top1": "synthetic-internal-doc-workspace-access-request",
+          "top1Score": 0.8023390939874447,
+          "targetScore": 0.792213937392265
+        },
+        {
+          "id": "synthetic-internal-procurement-approval-review-acceptance-spec#2",
+          "query": "The procurement request is sitting with the wrong approver and the ticket has no asset number or cost center. What is the escalation path when the SLA is breached, and what acceptance evidence do we need before the reviewer signs off and the record gets archived?",
+          "target": "synthetic-internal-procurement-approval-review-acceptance-spec",
+          "rank": 1,
+          "top1": "synthetic-internal-procurement-approval-review-acceptance-spec",
+          "top1Score": 0.6699911940382669,
+          "targetScore": 0.6699911940382669
+        },
+        {
+          "id": "synthetic-frontend-i18n-copy-troubleshooting-guide#1",
+          "query": "国际化文案上线后，德语和日语环境里出现了占位符没替换、直接显示 key 的情况，影响范围大概覆盖整个结算流程。最近刚好换过翻译包的加载方式，我想顺着日志和链路先查，别急着回滚。",
+          "target": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+          "top1Score": 0.8090425369254973,
+          "targetScore": 0.8090425369254973
+        },
+        {
+          "id": "synthetic-frontend-i18n-copy-troubleshooting-guide#2",
+          "query": "Users on the Japanese locale are seeing raw i18n keys and broken placeholders after last night's release. I need to confirm the blast radius, check the recent change to the translation bundle and the logs, then decide whether to roll back or patch forward.",
+          "target": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+          "top1Score": 0.7158986867035985,
+          "targetScore": 0.7158986867035985
+        },
+        {
+          "id": "synthetic-internal-access-platform-monitoring-alert-standard#1",
+          "query": "权限申请平台今天审批提交的成功率掉到 92%，工单积压也涨上来了。想给提交接口的成功率和延迟配告警，阈值和持续时间按基线来，通知发到值班群，关键告警必须配升级路径，不然夜里没人处理。",
+          "target": "synthetic-internal-access-platform-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-internal-access-platform-monitoring-alert-standard",
+          "top1Score": 0.8756741823648999,
+          "targetScore": 0.8756741823648999
+        },
+        {
+          "id": "synthetic-internal-access-platform-monitoring-alert-standard#2",
+          "query": "The permission request platform has no alert owner for its approval submission API, so a two-hour outage went unnoticed. Can we set success-rate and latency thresholds with a proper duration, add suppression for duplicate tickets, and route critical alerts to the on-call group with an escalation path?",
+          "target": "synthetic-internal-access-platform-monitoring-alert-standard",
+          "rank": 2,
+          "top1": "synthetic-docs-help-center-monitoring-alert-standard",
+          "top1Score": 0.8061488253434045,
+          "targetScore": 0.7875058521056743
+        },
+        {
+          "id": "synthetic-internal-doc-workspace-access-request#1",
+          "query": "我要给外包同事申请文档协作空间的编辑权限，只用一个项目，期限两周。申请里得写清楚申请人、审批人和权限范围，走工单留号，到期后记得回收，还要确认共享链接和令牌一起失效。",
+          "target": "synthetic-internal-doc-workspace-access-request",
+          "rank": 1,
+          "top1": "synthetic-internal-doc-workspace-access-request",
+          "top1Score": 0.9178980598484978,
+          "targetScore": 0.9178980598484978
+        },
+        {
+          "id": "synthetic-internal-doc-workspace-access-request#2",
+          "query": "Someone shared a high-privilege account to reach the document collaboration space instead of filing a request. I need the proper flow: submit a ticket with requester, approver, scope and expiry, follow the least-privilege rule, and verify tokens and access links are revoked when the temporary permission ends.",
+          "target": "synthetic-internal-doc-workspace-access-request",
+          "rank": 23,
+          "top1": "synthetic-internal-onboarding-offboarding-access-request",
+          "top1Score": 0.711011030220929,
+          "targetScore": 0.6106608816952019
+        },
+        {
+          "id": "synthetic-product-tracking-requirement-troubleshooting-guide#1",
+          "query": "埋点需求上线后，加购这个事件的埋点指标在报表里比灰度前少了一半，影响范围是两个实验分组。最近刚调过上报时机，我想先看日志和链路，把症状和可能原因列出来，别急着改代码。",
+          "target": "synthetic-product-tracking-requirement-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-product-tracking-requirement-troubleshooting-guide",
+          "top1Score": 0.7733924289614034,
+          "targetScore": 0.7733924289614034
+        },
+        {
+          "id": "synthetic-product-tracking-requirement-troubleshooting-guide#2",
+          "query": "The A/B experiment numbers look wrong because the checkout tracking event never fires on the new page variant. The PRD acceptance criteria said it should also fire on cancel; I need to check the recent change, the logs and the blast radius before rolling back.",
+          "target": "synthetic-product-tracking-requirement-troubleshooting-guide",
+          "rank": 2,
+          "top1": "synthetic-product-launch-announcement-standard-process",
+          "top1Score": 0.6772290175576998,
+          "targetScore": 0.6602743487459198
+        },
+        {
+          "id": "synthetic-frontend-mini-program-performance-checklist#1",
+          "query": "我们小程序首屏加载要三秒多，主包体积也超了。想在真机上采一轮基线，记录 P95 延迟和内存占用，把图片改成懒加载，再用构建产物分析看哪个包最大，改完做回归压测。",
+          "target": "synthetic-frontend-mini-program-performance-checklist",
+          "rank": 1,
+          "top1": "synthetic-frontend-mini-program-performance-checklist",
+          "top1Score": 0.8058700263081988,
+          "targetScore": 0.8058700263081988
+        },
+        {
+          "id": "synthetic-frontend-mini-program-performance-checklist#2",
+          "query": "The mini program's first screen is slow on low-end Android devices and we have no baseline numbers. Can you measure P99 latency and memory usage, check the build output for oversized packages, apply lazy loading, and confirm the error rate doesn't rise after the change?",
+          "target": "synthetic-frontend-mini-program-performance-checklist",
+          "rank": 7,
+          "top1": "synthetic-frontend-mini-program-review-acceptance-spec",
+          "top1Score": 0.7189037683259301,
+          "targetScore": 0.6742344416533392
+        },
+        {
+          "id": "synthetic-compliance-employee-account-standard-process#1",
+          "query": "新员工入职要开员工账号，涉及 HR 系统、邮箱和 VPN，角色分工得先说清楚。流程里前置校验一定要做，遇到重复提交或者权限不足这类异常分支就停下来升级给负责人，每一步结果都记到工单里。",
+          "target": "synthetic-compliance-employee-account-standard-process",
+          "rank": 1,
+          "top1": "synthetic-compliance-employee-account-standard-process",
+          "top1Score": 0.842890199852302,
+          "targetScore": 0.842890199852302
+        },
+        {
+          "id": "synthetic-compliance-employee-account-standard-process#2",
+          "query": "An employee account operation failed halfway because the employee record was inconsistent in the HR system, and now nobody knows what state it's in. What is the SOP for checking input and output, which exceptions like timeout or duplicate submission should stop the flow, and how do we log every step for audit?",
+          "target": "synthetic-compliance-employee-account-standard-process",
+          "rank": 6,
+          "top1": "synthetic-backend-rest-api-standard-process",
+          "top1Score": 0.6475405566398746,
+          "targetScore": 0.6279939294980112
+        }
+      ]
+    },
+    "rich12": {
+      "name": "rich12",
+      "n": 60,
+      "r1": 0.5166666666666667,
+      "r3": 0.75,
+      "r5": 0.7833333333333333,
+      "mrr": 0.6608928571428571,
+      "rows": [
+        {
+          "id": "synthetic-data-data-sync-pipeline-review-acceptance-spec#1",
+          "query": "我们这条数据同步管道下周要过评审，事实表和维度表的口径还没对齐，分区策略也改过一次。评审材料里除了方案和检查项，测试证据和风险说明要怎么组织才不会被卡？",
+          "target": "synthetic-data-data-sync-pipeline-review-acceptance-spec",
+          "rank": 1,
+          "top1": "synthetic-data-data-sync-pipeline-review-acceptance-spec",
+          "top1Score": 0.8716738339093765,
+          "targetScore": 0.8716738339093765
+        },
+        {
+          "id": "synthetic-data-data-sync-pipeline-review-acceptance-spec#2",
+          "query": "Our pipeline review keeps stalling because the metric definitions for the fact table changed after the dimension partitions were rebuilt. What should the review pack contain, and who has to sign off before the next stage starts?",
+          "target": "synthetic-data-data-sync-pipeline-review-acceptance-spec",
+          "rank": 2,
+          "top1": "synthetic-data-data-lake-table-review-acceptance-spec",
+          "top1Score": 0.727741706156259,
+          "targetScore": 0.6944627120727951
+        },
+        {
+          "id": "synthetic-product-user-research-report-backup-recovery#1",
+          "query": "用户调研报告都存在对象存储里，现在只有每周全量备份，RPO 要压到 4 小时、RTO 半天，得加增量。恢复演练必须在隔离环境做，怎么校验备份文件完整性，才不会拿旧备份把生产的新数据覆盖掉？",
+          "target": "synthetic-product-user-research-report-backup-recovery",
+          "rank": 5,
+          "top1": "synthetic-testing-data-report-backup-recovery",
+          "top1Score": 0.806661070035243,
+          "targetScore": 0.7674903362536581
+        },
+        {
+          "id": "synthetic-product-user-research-report-backup-recovery#2",
+          "query": "We only take weekly full backups of the user research reports, but the RPO target is now four hours. How do I set up incremental jobs with failure alerts and still rehearse a restore without touching production data?",
+          "target": "synthetic-product-user-research-report-backup-recovery",
+          "rank": 2,
+          "top1": "synthetic-testing-data-report-backup-recovery",
+          "top1Score": 0.7555584819419694,
+          "targetScore": 0.7456163174161945
+        },
+        {
+          "id": "synthetic-testing-auth-center-monitoring-alert-standard#1",
+          "query": "权限中心的成功率掉到 97% 都没人发现，因为告警只配了 CPU。我想按成功率、延迟、饱和度和业务量重新配阈值和持续时间，还要加抑制规则和值班群升级路径，怎么避免噪声太多？",
+          "target": "synthetic-testing-auth-center-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-testing-auth-center-monitoring-alert-standard",
+          "top1Score": 0.9094189695340815,
+          "targetScore": 0.9094189695340815
+        },
+        {
+          "id": "synthetic-testing-auth-center-monitoring-alert-standard#2",
+          "query": "Every alert from the permission center fires straight to the on-call group with no receiver mapping or runbook link. How should I set thresholds, duration and severity levels, and then simulate a trigger to prove the escalation path actually works?",
+          "target": "synthetic-testing-auth-center-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-testing-auth-center-monitoring-alert-standard",
+          "top1Score": 0.7806317646996795,
+          "targetScore": 0.7806317646996795
+        },
+        {
+          "id": "synthetic-backend-rest-api-monitoring-alert-standard#1",
+          "query": "REST API 的 5xx 告警老是半夜响，但其实是下游超时重试引起的。我想按接口契约分别配成功率、延迟和饱和度的阈值，加上抑制和升级路径，怎么先摸清基线再定规则？",
+          "target": "synthetic-backend-rest-api-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-backend-rest-api-monitoring-alert-standard",
+          "top1Score": 0.7668470831104988,
+          "targetScore": 0.7668470831104988
+        },
+        {
+          "id": "synthetic-backend-rest-api-monitoring-alert-standard#2",
+          "query": "Our REST API alerts have no owner or runbook, so nobody knows what to check when the error rate spikes. How do I wire up dashboards, thresholds and an escalation path per endpoint without flooding the on-call channel?",
+          "target": "synthetic-backend-rest-api-monitoring-alert-standard",
+          "rank": 15,
+          "top1": "synthetic-testing-backend-api-monitoring-alert-standard",
+          "top1Score": 0.7970950738137845,
+          "targetScore": 0.6872139485726521
+        },
+        {
+          "id": "synthetic-compliance-prod-database-access-request#1",
+          "query": "我要临时查一下生产库的订单表，只读就行，用到下周五。工单里申请人、权限范围、审批人和业务理由都要填，临时权限的到期时间怎么算，到期后令牌和密钥怎么确认真的失效了？",
+          "target": "synthetic-compliance-prod-database-access-request",
+          "rank": 18,
+          "top1": "synthetic-compliance-employee-account-access-request",
+          "top1Score": 0.8004392683666814,
+          "targetScore": 0.7474787221186634
+        },
+        {
+          "id": "synthetic-compliance-prod-database-access-request#2",
+          "query": "A teammate asked me to borrow his account to run a query on the production database because the approval chain takes two days. What is the right way to request read-only access with a defined expiry and still keep the audit trail clean?",
+          "target": "synthetic-compliance-prod-database-access-request",
+          "rank": 1,
+          "top1": "synthetic-compliance-prod-database-access-request",
+          "top1Score": 0.8123003114199916,
+          "targetScore": 0.8123003114199916
+        },
+        {
+          "id": "synthetic-testing-push-service-access-request#1",
+          "query": "测试环境要接消息推送服务发验证码，我只想要测试应用的发送权限，不想碰生产通道。工单里的权限级别和有效期怎么写，临时权限到期后访问入口怎么确认已经回收？",
+          "target": "synthetic-testing-push-service-access-request",
+          "rank": 2,
+          "top1": "synthetic-frontend-react-component-access-request",
+          "top1Score": 0.7735325552443104,
+          "targetScore": 0.7599461495138568
+        },
+        {
+          "id": "synthetic-testing-push-service-access-request#2",
+          "query": "We need the messaging push service in staging to test OTP delivery, but the request keeps getting rejected for over-broad scope. How do I ask for the minimum permission with a clear owner and expiry date?",
+          "target": "synthetic-testing-push-service-access-request",
+          "rank": 1,
+          "top1": "synthetic-testing-push-service-access-request",
+          "top1Score": 0.8111571296728702,
+          "targetScore": 0.8111571296728702
+        },
+        {
+          "id": "synthetic-docs-adr-backup-recovery#1",
+          "query": "架构决策记录 ADR 都放在 Git 仓库里，RPO 要求 1 小时，但现在只有手工导出。全量和增量怎么配、备份成功告警发给谁，恢复演练在隔离环境要记录哪些东西才算通过？",
+          "target": "synthetic-docs-adr-backup-recovery",
+          "rank": 1,
+          "top1": "synthetic-docs-adr-backup-recovery",
+          "top1Score": 0.8397982276279898,
+          "targetScore": 0.8397982276279898
+        },
+        {
+          "id": "synthetic-docs-adr-backup-recovery#2",
+          "query": "Our ADRs live in a repo with no restore drill at all, and I am worried a bad cleanup will wipe the history. How do I define RPO/RTO, schedule full and incremental backups, and verify the archive is readable before I need it?",
+          "target": "synthetic-docs-adr-backup-recovery",
+          "rank": 1,
+          "top1": "synthetic-docs-adr-backup-recovery",
+          "top1Score": 0.8270283712375818,
+          "targetScore": 0.8270283712375818
+        },
+        {
+          "id": "synthetic-data-data-quality-rule-access-request#1",
+          "query": "数据质量规则那块我想加几条分区级的校验，需要临时改规则的权限，大概两周。最小权限怎么界定，工单里审批人填谁，到期后令牌和访问入口怎么确认失效？",
+          "target": "synthetic-data-data-quality-rule-access-request",
+          "rank": 1,
+          "top1": "synthetic-data-data-quality-rule-access-request",
+          "top1Score": 0.82441785381418,
+          "targetScore": 0.82441785381418
+        },
+        {
+          "id": "synthetic-data-data-quality-rule-access-request#2",
+          "query": "I need to edit data quality rules on the fact table partitions for a two-week migration, but I only need change access on that one table. How should the request be scoped, and how do I make sure it gets revoked when it expires?",
+          "target": "synthetic-data-data-quality-rule-access-request",
+          "rank": 1,
+          "top1": "synthetic-data-data-quality-rule-access-request",
+          "top1Score": 0.7843690360180151,
+          "targetScore": 0.7843690360180151
+        },
+        {
+          "id": "synthetic-testing-backend-api-monitoring-alert-standard#1",
+          "query": "后端接口的 P99 延迟这周翻了一倍，告警却没响，因为阈值是拍脑袋定的。我想按成功率和延迟重配阈值、持续时间和分级，关键告警还要接值班群和升级路径，怎么验证真的能触达？",
+          "target": "synthetic-testing-backend-api-monitoring-alert-standard",
+          "rank": 2,
+          "top1": "synthetic-backend-rest-api-monitoring-alert-standard",
+          "top1Score": 0.7802877857605903,
+          "targetScore": 0.7721192519282922
+        },
+        {
+          "id": "synthetic-testing-backend-api-monitoring-alert-standard#2",
+          "query": "Our backend endpoint alerts all go to one chat room with no severity split, so real incidents get lost. How do I define baselines, suppression rules and an escalation path, then trigger a test alert end to end?",
+          "target": "synthetic-testing-backend-api-monitoring-alert-standard",
+          "rank": 16,
+          "top1": "synthetic-product-product-roadmap-monitoring-alert-standard",
+          "top1Score": 0.8030712076794412,
+          "targetScore": 0.7152048147386106
+        },
+        {
+          "id": "synthetic-data-user-profile-tag-faq-best-practices#1",
+          "query": "用户画像标签这块新人总问同一个问题：为什么同一个标签在不同报表里数值不一样。想把常见问题按场景整理，每条写清原因、推荐做法和不适用场景，还要标注维护人和更新时间，过期条目怎么淘汰？",
+          "target": "synthetic-data-user-profile-tag-faq-best-practices",
+          "rank": 1,
+          "top1": "synthetic-data-user-profile-tag-faq-best-practices",
+          "top1Score": 0.8943493840318297,
+          "targetScore": 0.8943493840318297
+        },
+        {
+          "id": "synthetic-data-user-profile-tag-faq-best-practices#2",
+          "query": "The user profile tag FAQ is full of answers that only worked for one campaign. How do I restructure it with recommended practices, examples and limits, and keep the metric dictionary in sync when definitions change?",
+          "target": "synthetic-data-user-profile-tag-faq-best-practices",
+          "rank": 7,
+          "top1": "synthetic-data-user-profile-tag-launch-checklist",
+          "top1Score": 0.7607574209713648,
+          "targetScore": 0.7181639155385368
+        },
+        {
+          "id": "synthetic-data-data-service-api-troubleshooting-guide#1",
+          "query": "数据服务 API 今天早上开始大面积 504，影响范围还在扩大，最近有人发过配置变更。我先看监控指标、日志和链路，再列症状到原因的假设，回滚和降级按什么顺序来，高风险操作要不要双人复核？",
+          "target": "synthetic-data-data-service-api-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-data-data-service-api-troubleshooting-guide",
+          "top1Score": 0.8555974788726564,
+          "targetScore": 0.8555974788726564
+        },
+        {
+          "id": "synthetic-data-data-service-api-troubleshooting-guide#2",
+          "query": "The data service API started returning 500s after last night's deploy and we still don't know the blast radius. How do I collect the error codes and timeline, test each hypothesis against logs and traces, and decide between rollback and degrade?",
+          "target": "synthetic-data-data-service-api-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-data-data-service-api-troubleshooting-guide",
+          "top1Score": 0.8617194069238102,
+          "targetScore": 0.8617194069238102
+        },
+        {
+          "id": "synthetic-frontend-vue-page-access-request#1",
+          "query": "Vue 后台的路由权限要调整，我需要给运营同学开放只读的配置入口，用两周。工单里权限范围和有效期怎么填，回收后前端令牌怎么确认失效，埋点参数里不能带敏感信息吧？",
+          "target": "synthetic-frontend-vue-page-access-request",
+          "rank": 2,
+          "top1": "synthetic-frontend-vue-page-monitoring-alert-standard",
+          "top1Score": 0.7351783015349622,
+          "targetScore": 0.7266353222468058
+        },
+        {
+          "id": "synthetic-frontend-vue-page-access-request#2",
+          "query": "We need temporary access to a Vue admin screen for a two-week campaign, read-only on one module. How do I file the request with the right approver and scope, and make sure nothing sensitive ends up in analytics parameters?",
+          "target": "synthetic-frontend-vue-page-access-request",
+          "rank": 1,
+          "top1": "synthetic-frontend-vue-page-access-request",
+          "top1Score": 0.7730946302432611,
+          "targetScore": 0.7730946302432611
+        },
+        {
+          "id": "synthetic-docs-internal-wiki-config-change-spec#1",
+          "query": "内部知识库的搜索开关要改，涉及共享配置项，下游还有两个系统在依赖。我想先在预发验证正常路径和权限边界，再带差异对比和回退步骤过评审，配置台账要记哪些字段？",
+          "target": "synthetic-docs-internal-wiki-config-change-spec",
+          "rank": 3,
+          "top1": "synthetic-testing-search-service-config-change-spec",
+          "top1Score": 0.7726240647537385,
+          "targetScore": 0.7610449249188678
+        },
+        {
+          "id": "synthetic-docs-internal-wiki-config-change-spec#2",
+          "query": "Before I flip the knowledge base config in production I need a snapshot of the old values and a rollback plan. How do I compare the diff, check downstream dependencies, and roll it out gradually in the change window?",
+          "target": "synthetic-docs-internal-wiki-config-change-spec",
+          "rank": 1,
+          "top1": "synthetic-docs-internal-wiki-config-change-spec",
+          "top1Score": 0.7826898569182479,
+          "targetScore": 0.7826898569182479
+        },
+        {
+          "id": "synthetic-internal-meeting-room-booking-faq-best-practices#1",
+          "query": "会议室预定老是有人问为什么审批卡住、能不能借用同事账号先订。想把这些问题按场景整理成问答，每条写清推荐做法和不适用的情形，还要挂上工单和升级路径的链接，过期的怎么下线？",
+          "target": "synthetic-internal-meeting-room-booking-faq-best-practices",
+          "rank": 2,
+          "top1": "synthetic-internal-meeting-room-booking-access-request",
+          "top1Score": 0.7698535499799751,
+          "targetScore": 0.7495483076013065
+        },
+        {
+          "id": "synthetic-internal-meeting-room-booking-faq-best-practices#2",
+          "query": "People keep booking meeting rooms under someone else's account because the approval flow is slow. How should we document the common errors and best practices, including when the SLA path and escalation actually apply?",
+          "target": "synthetic-internal-meeting-room-booking-faq-best-practices",
+          "rank": 2,
+          "top1": "synthetic-internal-meeting-room-booking-standard-process",
+          "top1Score": 0.7596168841034074,
+          "targetScore": 0.711811735654392
+        },
+        {
+          "id": "synthetic-backend-cache-layer-launch-checklist#1",
+          "query": "缓存层这周四要上线，扩容和降级配置都变了，回滚点还没确认。我想按清单逐项核对版本差异、容量、监控告警和负责人，未通过项不允许带风险发布，预发冒烟要覆盖哪些核心链路？",
+          "target": "synthetic-backend-cache-layer-launch-checklist",
+          "rank": 3,
+          "top1": "synthetic-ops-cache-cluster-launch-checklist",
+          "top1Score": 0.7633870421157408,
+          "targetScore": 0.7578675677620822
+        },
+        {
+          "id": "synthetic-backend-cache-layer-launch-checklist#2",
+          "query": "The cache layer release is blocked because two checklist items have no owner and no rollback point. How do I verify the smoke tests in staging, get sign-off, and keep the completed checklist as change evidence?",
+          "target": "synthetic-backend-cache-layer-launch-checklist",
+          "rank": 1,
+          "top1": "synthetic-backend-cache-layer-launch-checklist",
+          "top1Score": 0.7394856237033098,
+          "targetScore": 0.7394856237033098
+        },
+        {
+          "id": "synthetic-testing-payment-flow-monitoring-alert-standard#1",
+          "query": "我们支付核心链路刚上线，成功率、P99 延迟和业务量这几个核心指标想接进看板，阈值和持续时间到底怎么定才不至于天天误报？值班群和升级路径也得一起绑好，不然告警发出去根本没人认领。",
+          "target": "synthetic-testing-payment-flow-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-testing-payment-flow-monitoring-alert-standard",
+          "top1Score": 0.9165750967183682,
+          "targetScore": 0.9165750967183682
+        },
+        {
+          "id": "synthetic-testing-payment-flow-monitoring-alert-standard#2",
+          "query": "Our payment critical path alerts fire dozens of times a night because nobody tuned the suppression rules. How should we set success-rate and saturation thresholds with a sensible duration and severity tiering, and make sure every alert has a named owner plus a link to the troubleshooting runbook?",
+          "target": "synthetic-testing-payment-flow-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-testing-payment-flow-monitoring-alert-standard",
+          "top1Score": 0.8231355505534419,
+          "targetScore": 0.8231355505534419
+        },
+        {
+          "id": "synthetic-backend-microservice-gateway-troubleshooting-guide#1",
+          "query": "微服务网关从昨晚开始对下游返回大量 502 和 504，影响范围还在扩大，但我看最近没有人发版。排查时能不能先别重启，把链路追踪和错误码日志拉出来按症状列假设？涉及生产的高风险操作需要双人复核并记录时间线。",
+          "target": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+          "top1Score": 0.8344912093109816,
+          "targetScore": 0.8344912093109816
+        },
+        {
+          "id": "synthetic-backend-microservice-gateway-troubleshooting-guide#2",
+          "query": "After we enabled a new rate-limit and circuit-breaker rule on the microservice gateway, order callers started hitting timeout and 429 errors. I need a symptom-to-cause checklist built from logs and tracing, plus a rollback or degradation plan that keeps the interface backward compatible for old clients.",
+          "target": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-backend-microservice-gateway-troubleshooting-guide",
+          "top1Score": 0.7453774826318267,
+          "targetScore": 0.7453774826318267
+        },
+        {
+          "id": "synthetic-frontend-admin-form-config-change-spec#1",
+          "query": "管理后台表单里有个开关字段要改默认值，下游两个依赖方都在用这个共享配置。我想先在预发环境把正常路径和权限边界验一遍，提交前导出旧配置快照做差异对比，回退步骤也一并写上。",
+          "target": "synthetic-frontend-admin-form-config-change-spec",
+          "rank": 8,
+          "top1": "synthetic-testing-auth-center-config-change-spec",
+          "top1Score": 0.8037049532667935,
+          "targetScore": 0.7732197970805816
+        },
+        {
+          "id": "synthetic-frontend-admin-form-config-change-spec#2",
+          "query": "We need to change a few fields on the admin console form for billing settings, but the current config baseline was never recorded. How do we back up the old values, verify the change in staging including permission boundaries, and get the diff approved with a rollback plan before it goes live?",
+          "target": "synthetic-frontend-admin-form-config-change-spec",
+          "rank": 2,
+          "top1": "synthetic-product-pricing-strategy-config-change-spec",
+          "top1Score": 0.7034816948943979,
+          "targetScore": 0.6965910279398049
+        },
+        {
+          "id": "synthetic-data-data-service-api-monitoring-alert-standard#1",
+          "query": "数据服务 API 最近延迟抖动很厉害，业务方一直在追问原因。想给成功率、P95 延迟和调用量配看板与告警，阈值按基线来，还要设置抑制规则和升级路径，避免同一个分区故障刷出几百条告警。",
+          "target": "synthetic-data-data-service-api-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-data-data-service-api-monitoring-alert-standard",
+          "top1Score": 0.8788904924292162,
+          "targetScore": 0.8788904924292162
+        },
+        {
+          "id": "synthetic-data-data-service-api-monitoring-alert-standard#2",
+          "query": "Our data service API alert has no owner listed, so nobody responds when the success rate drops. I want to bind a duty group and escalation path, put a runbook link in the alert body, and keep the metric definitions aligned with the metric dictionary when upstream table partitions change.",
+          "target": "synthetic-data-data-service-api-monitoring-alert-standard",
+          "rank": 9,
+          "top1": "synthetic-testing-payment-flow-monitoring-alert-standard",
+          "top1Score": 0.7341972369659227,
+          "targetScore": 0.6744112910457104
+        },
+        {
+          "id": "synthetic-testing-data-report-backup-recovery#1",
+          "query": "数据报表这边 RPO 要求 15 分钟、RTO 两小时，现在只有每天一次全量备份，增量任务成功了也没有告警。想先把保留周期和加密方式定下来，再在隔离环境做一次恢复演练，记录耗时并校验数据一致性。",
+          "target": "synthetic-testing-data-report-backup-recovery",
+          "rank": 1,
+          "top1": "synthetic-testing-data-report-backup-recovery",
+          "top1Score": 0.922130989889443,
+          "targetScore": 0.922130989889443
+        },
+        {
+          "id": "synthetic-testing-data-report-backup-recovery#2",
+          "query": "We have backups for the reporting warehouse but never tested a restore, so I don't trust them at all. Can you add integrity checks on the backup files, alert on failed incremental jobs, and run a restore drill in an isolated environment to confirm we hit the RTO without overwriting newer production data?",
+          "target": "synthetic-testing-data-report-backup-recovery",
+          "rank": 6,
+          "top1": "synthetic-product-user-research-report-backup-recovery",
+          "top1Score": 0.7882142408855519,
+          "targetScore": 0.7249627469584357
+        },
+        {
+          "id": "synthetic-release-docker-image-review-acceptance-spec#1",
+          "query": "这个 Docker 镜像要发到 stable 通道，版本号是 2.4.0-rc1，但评审材料里只有构建记录，没有测试证据和风险说明。发布窗口在周四晚上，我想先把检查项逐条过一遍，确认回滚点之后再签字。",
+          "target": "synthetic-release-docker-image-review-acceptance-spec",
+          "rank": 8,
+          "top1": "synthetic-release-docker-image-faq-best-practices",
+          "top1Score": 0.8355714330755614,
+          "targetScore": 0.7487956924659906
+        },
+        {
+          "id": "synthetic-release-docker-image-review-acceptance-spec#2",
+          "query": "Before we push the new Docker image to the stable channel, the review record still has three open action items without owners. Can you help assemble the review package, verify the semantic version and prerelease tag in the artifact registry, and confirm the change ticket and rollback point are ready for the release window?",
+          "target": "synthetic-release-docker-image-review-acceptance-spec",
+          "rank": 7,
+          "top1": "synthetic-release-docker-image-faq-best-practices",
+          "top1Score": 0.7842678026721308,
+          "targetScore": 0.6979186441756997
+        },
+        {
+          "id": "synthetic-compliance-vendor-contract-faq-best-practices#1",
+          "query": "供应商合同这块，业务同学老问能不能把生产数据直接给第三方做测试。我想整理一批常见问题和易错点，讲清楚数据分级、脱敏和审批留痕的要求，并标注哪些场景其实不适用。",
+          "target": "synthetic-compliance-vendor-contract-faq-best-practices",
+          "rank": 2,
+          "top1": "synthetic-compliance-vendor-contract-troubleshooting-guide",
+          "top1Score": 0.8863612907067897,
+          "targetScore": 0.8463292061944956
+        },
+        {
+          "id": "synthetic-compliance-vendor-contract-faq-best-practices#2",
+          "query": "For the vendor contract review we keep getting the same questions about least privilege and separation of duties, and the answers are already outdated. Can you group them by scenario, add a recommended practice with counter-examples, and mark the maintainer and last-updated date so expired entries get retired?",
+          "target": "synthetic-compliance-vendor-contract-faq-best-practices",
+          "rank": 7,
+          "top1": "synthetic-compliance-vendor-contract-review-acceptance-spec",
+          "top1Score": 0.7711839413918988,
+          "targetScore": 0.6156997721460218
+        },
+        {
+          "id": "synthetic-testing-web-page-performance-checklist#1",
+          "query": "我们的 Web 前端页面首屏要 4 秒多，但没人知道优化前的基线到底是多少。想先补一轮压测数据，把 P95 延迟、资源占用和错误率记下来，再用火焰图定位瓶颈，按收益排优先级。",
+          "target": "synthetic-testing-web-page-performance-checklist",
+          "rank": 1,
+          "top1": "synthetic-testing-web-page-performance-checklist",
+          "top1Score": 0.7769908313047669,
+          "targetScore": 0.7769908313047669
+        },
+        {
+          "id": "synthetic-testing-web-page-performance-checklist#2",
+          "query": "We want to speed up the web frontend page, but there is no baseline and no load test evidence yet. Can you help capture P99 latency, throughput and cache hit rate before the change, rank the optimizations by cost and benefit, then rerun the regression load test afterwards?",
+          "target": "synthetic-testing-web-page-performance-checklist",
+          "rank": 4,
+          "top1": "synthetic-frontend-micro-frontend-performance-checklist",
+          "top1Score": 0.7710150275698905,
+          "targetScore": 0.7457639206402704
+        },
+        {
+          "id": "synthetic-internal-procurement-approval-review-acceptance-spec#1",
+          "query": "采购审批这一单卡在审批人那里三天了，SLA 早就超了。申请人填的权限范围和成本中心也不对，资产编号还是空的，我想先把材料补齐再走评审，最后在验收单上签字归档。",
+          "target": "synthetic-internal-procurement-approval-review-acceptance-spec",
+          "rank": 2,
+          "top1": "synthetic-internal-doc-workspace-access-request",
+          "top1Score": 0.8023363897118958,
+          "targetScore": 0.7924513788252575
+        },
+        {
+          "id": "synthetic-internal-procurement-approval-review-acceptance-spec#2",
+          "query": "The procurement request is sitting with the wrong approver and the ticket has no asset number or cost center. What is the escalation path when the SLA is breached, and what acceptance evidence do we need before the reviewer signs off and the record gets archived?",
+          "target": "synthetic-internal-procurement-approval-review-acceptance-spec",
+          "rank": 1,
+          "top1": "synthetic-internal-procurement-approval-review-acceptance-spec",
+          "top1Score": 0.6699945322187018,
+          "targetScore": 0.6699945322187018
+        },
+        {
+          "id": "synthetic-frontend-i18n-copy-troubleshooting-guide#1",
+          "query": "国际化文案上线后，德语和日语环境里出现了占位符没替换、直接显示 key 的情况，影响范围大概覆盖整个结算流程。最近刚好换过翻译包的加载方式，我想顺着日志和链路先查，别急着回滚。",
+          "target": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+          "top1Score": 0.8091096945623372,
+          "targetScore": 0.8091096945623372
+        },
+        {
+          "id": "synthetic-frontend-i18n-copy-troubleshooting-guide#2",
+          "query": "Users on the Japanese locale are seeing raw i18n keys and broken placeholders after last night's release. I need to confirm the blast radius, check the recent change to the translation bundle and the logs, then decide whether to roll back or patch forward.",
+          "target": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-frontend-i18n-copy-troubleshooting-guide",
+          "top1Score": 0.7160155999282094,
+          "targetScore": 0.7160155999282094
+        },
+        {
+          "id": "synthetic-internal-access-platform-monitoring-alert-standard#1",
+          "query": "权限申请平台今天审批提交的成功率掉到 92%，工单积压也涨上来了。想给提交接口的成功率和延迟配告警，阈值和持续时间按基线来，通知发到值班群，关键告警必须配升级路径，不然夜里没人处理。",
+          "target": "synthetic-internal-access-platform-monitoring-alert-standard",
+          "rank": 1,
+          "top1": "synthetic-internal-access-platform-monitoring-alert-standard",
+          "top1Score": 0.8756528929531613,
+          "targetScore": 0.8756528929531613
+        },
+        {
+          "id": "synthetic-internal-access-platform-monitoring-alert-standard#2",
+          "query": "The permission request platform has no alert owner for its approval submission API, so a two-hour outage went unnoticed. Can we set success-rate and latency thresholds with a proper duration, add suppression for duplicate tickets, and route critical alerts to the on-call group with an escalation path?",
+          "target": "synthetic-internal-access-platform-monitoring-alert-standard",
+          "rank": 2,
+          "top1": "synthetic-docs-help-center-monitoring-alert-standard",
+          "top1Score": 0.8061488253434045,
+          "targetScore": 0.7874890951202849
+        },
+        {
+          "id": "synthetic-internal-doc-workspace-access-request#1",
+          "query": "我要给外包同事申请文档协作空间的编辑权限，只用一个项目，期限两周。申请里得写清楚申请人、审批人和权限范围，走工单留号，到期后记得回收，还要确认共享链接和令牌一起失效。",
+          "target": "synthetic-internal-doc-workspace-access-request",
+          "rank": 1,
+          "top1": "synthetic-internal-doc-workspace-access-request",
+          "top1Score": 0.9179697199022495,
+          "targetScore": 0.9179697199022495
+        },
+        {
+          "id": "synthetic-internal-doc-workspace-access-request#2",
+          "query": "Someone shared a high-privilege account to reach the document collaboration space instead of filing a request. I need the proper flow: submit a ticket with requester, approver, scope and expiry, follow the least-privilege rule, and verify tokens and access links are revoked when the temporary permission ends.",
+          "target": "synthetic-internal-doc-workspace-access-request",
+          "rank": 16,
+          "top1": "synthetic-internal-onboarding-offboarding-access-request",
+          "top1Score": 0.711011030220929,
+          "targetScore": 0.6208426137886669
+        },
+        {
+          "id": "synthetic-product-tracking-requirement-troubleshooting-guide#1",
+          "query": "埋点需求上线后，加购这个事件的埋点指标在报表里比灰度前少了一半，影响范围是两个实验分组。最近刚调过上报时机，我想先看日志和链路，把症状和可能原因列出来，别急着改代码。",
+          "target": "synthetic-product-tracking-requirement-troubleshooting-guide",
+          "rank": 1,
+          "top1": "synthetic-product-tracking-requirement-troubleshooting-guide",
+          "top1Score": 0.7733924289614034,
+          "targetScore": 0.7733924289614034
+        },
+        {
+          "id": "synthetic-product-tracking-requirement-troubleshooting-guide#2",
+          "query": "The A/B experiment numbers look wrong because the checkout tracking event never fires on the new page variant. The PRD acceptance criteria said it should also fire on cancel; I need to check the recent change, the logs and the blast radius before rolling back.",
+          "target": "synthetic-product-tracking-requirement-troubleshooting-guide",
+          "rank": 2,
+          "top1": "synthetic-product-launch-announcement-standard-process",
+          "top1Score": 0.6772290175576998,
+          "targetScore": 0.6602743487459198
+        },
+        {
+          "id": "synthetic-frontend-mini-program-performance-checklist#1",
+          "query": "我们小程序首屏加载要三秒多，主包体积也超了。想在真机上采一轮基线，记录 P95 延迟和内存占用，把图片改成懒加载，再用构建产物分析看哪个包最大，改完做回归压测。",
+          "target": "synthetic-frontend-mini-program-performance-checklist",
+          "rank": 1,
+          "top1": "synthetic-frontend-mini-program-performance-checklist",
+          "top1Score": 0.8058700263081988,
+          "targetScore": 0.8058700263081988
+        },
+        {
+          "id": "synthetic-frontend-mini-program-performance-checklist#2",
+          "query": "The mini program's first screen is slow on low-end Android devices and we have no baseline numbers. Can you measure P99 latency and memory usage, check the build output for oversized packages, apply lazy loading, and confirm the error rate doesn't rise after the change?",
+          "target": "synthetic-frontend-mini-program-performance-checklist",
+          "rank": 6,
+          "top1": "synthetic-frontend-mini-program-review-acceptance-spec",
+          "top1Score": 0.7189037683259301,
+          "targetScore": 0.6782731506136391
+        },
+        {
+          "id": "synthetic-compliance-employee-account-standard-process#1",
+          "query": "新员工入职要开员工账号，涉及 HR 系统、邮箱和 VPN，角色分工得先说清楚。流程里前置校验一定要做，遇到重复提交或者权限不足这类异常分支就停下来升级给负责人，每一步结果都记到工单里。",
+          "target": "synthetic-compliance-employee-account-standard-process",
+          "rank": 1,
+          "top1": "synthetic-compliance-employee-account-standard-process",
+          "top1Score": 0.842890199852302,
+          "targetScore": 0.842890199852302
+        },
+        {
+          "id": "synthetic-compliance-employee-account-standard-process#2",
+          "query": "An employee account operation failed halfway because the employee record was inconsistent in the HR system, and now nobody knows what state it's in. What is the SOP for checking input and output, which exceptions like timeout or duplicate submission should stop the flow, and how do we log every step for audit?",
+          "target": "synthetic-compliance-employee-account-standard-process",
+          "rank": 6,
+          "top1": "synthetic-backend-rest-api-standard-process",
+          "top1Score": 0.6475405566398746,
+          "targetScore": 0.6279939294980112
+        }
+      ]
+    }
+  },
+  "compare": {
+    "improved": 19,
+    "worse": 13,
+    "same": 28
+  }
+}

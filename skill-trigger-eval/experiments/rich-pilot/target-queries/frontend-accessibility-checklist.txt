@@ -1,0 +1,2 @@
+我们把下拉选择这个公共组件改了一版，键盘 Tab 之后焦点会跑丢，文字对比度也到不了 4.5:1，下游十几个地方都在用，怎么确认改动的影响面？
+Screen reader testing on the checkout form fails because focus jumps out of the modal and the error state has no accessible name; the design system dropdown is shared by several teams, so I don't want to break their existing styles while fixing contrast.

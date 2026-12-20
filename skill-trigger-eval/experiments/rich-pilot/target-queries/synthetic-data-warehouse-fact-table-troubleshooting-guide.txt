@@ -1,0 +1,2 @@
+订单事实表昨天的分区比平时少了三成，下游几个报表的口径全对不上，值班同学说先别重跑，我想按症状逐条判断是上游延迟还是调度任务失败。
+Yesterday's partition is missing from the payments fact table and the data lineage shows an upstream job finishing hours late; I need to decide whether to rerun the task, roll back, or isolate it, without destroying evidence first.

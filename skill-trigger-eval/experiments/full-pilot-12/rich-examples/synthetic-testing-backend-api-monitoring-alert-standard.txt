@@ -1,0 +1,12 @@
+订单接口最近偶发超时，但我们的监控只看了成功率。想按标准补上延迟、饱和度和业务量，日志字段也要对齐，接入方式该从哪儿开始梳理？
+上周告警凌晨响了十几次，全是同一批噪声数据。阈值和持续时间要怎么基于基线设，分级和抑制规则又该怎么配才不掩盖真问题？
+有条关键告警发到了没人看的群，也没有排查手册链接。上线前是不是必须绑定接收人、值班群和升级路径，否则不允许发布？
+我们准备做一次模拟触发，验证告警可达、可读、可处理。这个算冒烟还是回归，验证完要不要把误报和漏报一起复盘并调整规则？
+The payment API alert has no owner and no runbook link, and the on-call rotation changed last month. Before we enable it in production, what receiver, escalation path, and dashboard should be attached?
+看板上核心指标都有，但告警阈值明显是拍脑袋定的，误报率很高。定期评估误报率时参考什么基线，关键告警的升级路径怎么落地？
+接口延迟告警的持续时间设成 1 分钟太敏感，改成 10 分钟又怕漏报。分级标准里 P1 和 P2 的持续时间、抑制规则一般怎么区分？
+提缺陷时只写“告警有问题”被打回了。我想按规范补环境、前置条件、复现步骤、实际结果和预期结果，顺便把用例优先级和断言也写清楚。
+接口告警阈值到底定多少合适？延迟超过 500 毫秒就报，还是先看基线再说？
+The checkout endpoint's saturation alert fires every night during the batch job, and the on-call group has stopped trusting it. Should we raise the threshold, add a suppression window, or keep the alert and attach an escalation path?
+模拟触发时告警确实发出来了，但接收人打不开排查手册链接，也没有看板上延迟指标的查看权限。这算告警未通过验收吗，要不要先补齐日志字段的访问授权再上线？
+要把订单、支付、库存三个接口一次补齐：成功率、延迟、饱和度、业务量都要有看板与告警，P1 走值班群加升级路径，P2 只进日报。配完跑一轮模拟触发，把误报漏报复盘成缺陷按分级登记，这个顺序可以吗？

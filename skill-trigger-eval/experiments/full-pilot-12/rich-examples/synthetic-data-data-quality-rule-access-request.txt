@@ -1,0 +1,12 @@
+我要给数据质量规则配权限，但规则挂在事实表和维度表上，还涉及分区和数据血缘。申请人、使用人和权限范围怎么写才不会一次开到全库？
+业务方说某个指标口径变了，可同名指标在两张报表里算法不一样。这种情况是先更新指标字典再通知下游，还是先改数据质量校验规则？
+临时权限当时图快没写到期时间，现在审计要求补。工单里要不要注明审批人和业务理由，到期后令牌、密钥和访问入口怎么确认同步失效？
+数据质量校验任务昨天失败后重跑了三次，分区数据还是对不上。我想确认是调度问题还是规则本身写错，排查前需要哪些业务口径和数据来源信息？
+Our analyst needs access to the data quality rules for three fact tables, read-only, for a two-week investigation. What permission level should we request, and do we need a separate approval for the partition-level lineage view?
+有人想直接借用数据平台管理员账号改规则，我拦下来了。按最小权限原则，是不是应该走工单申请、单独指定审批人，而不是共用账号？
+数据质量规则权限批下来后，我怎么验证能真的看到校验结果？验证通过后工单号记在哪里，后续续期和回收归档有统一入口吗？
+生命周期和冷热分层调整后，老分区的规则好像还在跑。权限分级和任务调度要不要一起改，重跑历史分区会不会影响下游指标？
+质量规则的权限能不能直接给我开全库？我就看两张维度表，有效期一周，别走那么长的审批链路行不行？
+Our team needs to correct one data quality rule on the orders fact table after the metric definition changed. Should the ticket request edit on that rule only or on the whole partition, and who has to sign off as the data owner?
+临时权限到期被自动回收，可调度任务还在用旧令牌跑数据质量校验，连续几次都报鉴权失败。是先停掉任务再重新提工单，还是直接在原单上申请续期并补写到日期？
+月底要给数据平台交一份权限盘点：逐张列出事实表和维度表的规则权限、申请人、有效期和工单号，冷热分层调整过的分区单独标注。回收后要确认令牌和访问入口同步失效，口径变更的还要同步更新指标字典并通知下游，这些能排进同一条流程吗？

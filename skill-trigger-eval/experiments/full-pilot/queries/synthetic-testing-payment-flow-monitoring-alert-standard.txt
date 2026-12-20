@@ -1,0 +1,2 @@
+我们支付核心链路刚上线，成功率、P99 延迟和业务量这几个核心指标想接进看板，阈值和持续时间到底怎么定才不至于天天误报？值班群和升级路径也得一起绑好，不然告警发出去根本没人认领。
+Our payment critical path alerts fire dozens of times a night because nobody tuned the suppression rules. How should we set success-rate and saturation thresholds with a sensible duration and severity tiering, and make sure every alert has a named owner plus a link to the troubleshooting runbook?

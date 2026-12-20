@@ -1,0 +1,2 @@
+新结算流程灰度上线后转化率掉了 12%，埋点数据和后台订单数对不上，另外上周有人口头改了优惠券叠加规则却没更新验收标准，应该先查哪一头？
+After the gray release of the new onboarding flow the success metric dropped and the A/B experiment group shows tracking events that don't match; the requirement change was agreed in a meeting, so nobody touched the acceptance criteria or scope boundary.

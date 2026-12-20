@@ -1,0 +1,8 @@
+商城首屏在 4G 下 P95 是 3.2 秒，老板要求压到 1.5 秒以内，我手上只有上周的基线截图，没有压测数据，能帮我排一下优化项的先后顺序吗？
+火焰图里大量时间花在一个同步的 JSON 解析上，但我不确定改完会不会影响下单链路，回归测试该覆盖哪几条核心流程？
+有人没采基线就把首页图片全改成懒加载直接上线了，结果错误率涨了一截，这种情况验收标准还能怎么补？
+Our checkout flow's P99 latency jumped from 800ms to 2.4s after we enabled a new cache layer; can you help me write the investigation steps and the regression scope?
+I need to file a defect for a slow product list under 3G throttling, including environment, preconditions, repro steps and actual versus expected. What severity fits?
+压测环境和生产配置差一档，同样脚本跑出来的吞吐只有生产的三分之一，这样的容量评估结论还能用吗？遗留风险怎么说才不被追问？
+缓存命中率从 92% 掉到 61%，慢查询里多了一条按时间范围扫全表的语句，帮我把定位步骤和验证方法列出来。
+Before we ship the bundle-splitting change, what should the smoke test and the post-release observation cover, and which metrics do we watch for a full monitoring cycle?

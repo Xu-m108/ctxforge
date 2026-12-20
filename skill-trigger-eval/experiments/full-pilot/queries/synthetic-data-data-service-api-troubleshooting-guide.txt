@@ -1,0 +1,2 @@
+数据服务 API 今天早上开始大面积 504，影响范围还在扩大，最近有人发过配置变更。我先看监控指标、日志和链路，再列症状到原因的假设，回滚和降级按什么顺序来，高风险操作要不要双人复核？
+The data service API started returning 500s after last night's deploy and we still don't know the blast radius. How do I collect the error codes and timeline, test each hypothesis against logs and traces, and decide between rollback and degrade?

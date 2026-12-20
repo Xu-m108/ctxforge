@@ -1,0 +1,2 @@
+集群要从 1.27 升到 1.29，副本数和 SLO 阈值都得重新核一遍，有两位负责人一直没在检查项上签字，能不能先上线再补？
+We're adding a new node pool to the Kubernetes cluster this weekend; the smoke check in pre-release passed, but the rollback point and alert thresholds were never confirmed, and one owner wants to skip a failing item.

@@ -1,0 +1,12 @@
+权限中心的告警现在特别吵，登录失败率一抖就发一堆。我想按成功率和延迟重新定阈值和持续时间，再加抑制规则，把分级做清楚，别把值班的人熬垮。
+有个告警只发到一个没人看的邮箱，说明和排查手册链接都没有。这种我不允许直接上线，得先绑定接收人、值班群和升级路径。
+权限中心的饱和度指标一直没配，业务量突增时我们完全没感知。想补上指标采集和看板，阈值基于基线来设，关键告警要有升级路径。
+上周误报和漏报都出现了，复盘时发现规则半年没调过。我想定期评估误报率并调整阈值，同时把排查手册更新到最新。
+提缺陷时有人只写“权限中心有问题”，根本没法复现。我要求缺陷描述包含环境、前置条件、复现步骤、实际结果和预期结果，并按缺陷分级处理。
+We need to validate the permission center alerts before go-live. Please do a simulated trigger for each rule and confirm the alert reaches the on-call group, is readable, and has a linked runbook.
+回归测试里权限中心的测试点太少，用例优先级也没标。冒烟过了不代表没问题，我想补一批覆盖成功率和延迟场景的用例，断言写明确。
+日志字段和监控平台接入方式还没对齐，看板上只有 QPS。我想先把核心业务指标和日志字段梳理出来，再接采集，不然告警规则没法落地。
+权限中心告警又响了，成功率的阈值是不是定太低，持续时间也没设？
+The login latency alert fires every night at the same time, but the on-call group says it is pure noise. Please review the threshold and duration against the baseline and add a suppression rule for the nightly batch window.
+告警只发到值班群，没有升级路径，夜里没人处理就一直挂着。关键告警必须配升级路径和排查手册链接，接收人休假时也要有人接手。
+上线前我要一份告警验收清单：每条规则对应的成功率、延迟、饱和度和业务量指标，阈值与持续时间，接收人和值班群，再加模拟触发的验证结果。能不能按分级整理成表，把误报率和漏报的复盘结论一起附上？

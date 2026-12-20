@@ -1,0 +1,12 @@
+我要给外包同事开文档协作空间的编辑权限，使用人和申请人不是同一个人，有效期先给一个月，工单里这几个字段该怎么填？
+上次申请高权限被审批人打回了，说业务理由太笼统、没体现最小权限，重新提交要补哪些内容？
+有个同事离职了，他手上的文档协作空间权限要回收，怎么确认相关令牌和访问入口都同步失效？
+临时权限快到期了我想续期，但原来的工单已经关闭，是走新工单还是复用原来的审批链路？
+申请提交三天了还卡在审批中，SLA 是多久？如果超时应该升级给谁？
+Can you help me draft a request for read-only access to the document collaboration space for 12 people, with a three-month expiry and a clear business reason?
+我们组有人图省事借用别人的账号进协作空间，这个风险我该怎么跟负责人说清楚？
+权限验证通过之后工单号要记在哪里？到期回收完了还需要归档吗？
+协作空间的只读权限找谁批？有效期写三个月行不行？
+Our request for the document collaboration space bounced back because the scope covered the whole space instead of two folders — what should the resubmission include?
+申请人已经离职但工单还卡在审批中，权限范围是整个协作空间，是不是先撤回再让新负责人重新提交？
+帮我整理一份权限台账：列出协作空间里每个人的权限级别、有效期和对应工单号，到期前一周提醒回收，回收后确认令牌失效。

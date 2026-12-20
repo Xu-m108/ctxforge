@@ -1,0 +1,12 @@
+REST API 的成功率和 P99 延迟都没有看板，出问题只能靠调用方投诉。我想先把接口契约、调用方和容量预期理清，再配指标采集和告警阈值。
+新增字段时有人直接改了响应结构，老客户端全挂了。新增字段和接口要优先保持向后兼容，破坏性变更必须走版本升级和迁移计划。
+超时和重试策略没统一，下游幂等也没保证，重试一次就多一条脏数据。我想在告警之外把限流降级和熔断的规则一起定下来。
+告警发出去没人认领，说明里也没有排查手册。没有接收人、说明或排查入口的告警不要上线，升级路径和值班群必须先绑定好。
+有段时间误报特别多，阈值是拍脑袋定的。我想基于基线重设阈值和持续时间，定期评估误报率，关键告警分级并配升级路径。
+The payment REST API has no tracing across the message queue and cache layer. Before we add alerts, please map the key metrics and log fields so a failing request can be followed end to end.
+错误码定义很乱，同一个 500 有五种含义。我想结合链路追踪把错误码规范起来，让告警能直接指向具体故障点，而不是只报成功率下跌。
+通过模拟触发验证的时候发现告警内容不可读，值班的人根本不知道要做什么。我想补上告警说明和排查手册链接，再跑一轮验证确认可达可处理。
+REST API 的 P99 延迟又飙了，看板上有吗？还是只有成功率？
+We are adding a new response field to the order API, and the old mobile client must keep working. Please confirm the contract stays backward compatible and that error codes and versioning are settled before release.
+限流规则配错了，重试风暴把下游打挂，熔断也没生效。我想先按容量预期核对限流降级参数，再把重试和幂等的要求写进接口契约。
+这轮要交付一份 REST API 的可观测性方案：成功率、延迟、饱和度和业务量的指标定义，日志字段，看板，告警阈值与分级，以及模拟触发的验证记录。能否按接口分组，把排查手册链接和升级路径逐条挂上？

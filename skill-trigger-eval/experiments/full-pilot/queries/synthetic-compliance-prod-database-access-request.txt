@@ -1,0 +1,2 @@
+我要临时查一下生产库的订单表，只读就行，用到下周五。工单里申请人、权限范围、审批人和业务理由都要填，临时权限的到期时间怎么算，到期后令牌和密钥怎么确认真的失效了？
+A teammate asked me to borrow his account to run a query on the production database because the approval chain takes two days. What is the right way to request read-only access with a defined expiry and still keep the audit trail clean?

@@ -1,0 +1,8 @@
+我们计划下周三发 v2.3.0，涉及订单和支付两个服务。想确认变更单里要登记哪些关键时间点，以及生产环境的发布窗口是几点到几点。
+发布前检查清单里有一项依赖版本不一致，网关那边还是 1.8，制品库里已经是 1.9 了。这种情况能带风险发吗，还是必须先整改完再走正式发布。
+灰度批次我打算一次放到 50%，值班同学说这样太快。放量节奏到底怎么要求，至少要看几个完整监控周期才能继续。
+Our canary metrics look bad — error rate doubled in the first batch. I want to roll back to the previous stable version, but I am not sure the rollback point was signed off in the change ticket.
+The release window closes at 18:00 and it is already 17:20. The artifact is signed and tagged but the smoke test has not run yet. Should we still ship or postpone to the next window?
+上个月回滚过一次，变更单里只写了「指标异常」，复盘的时候被问住了。这次回滚后要补哪些内容，回滚原因和验证记录具体怎么写。
+预发布通道验证都通过了，但正式发布后线上 5xx 开始上升。回滚预案里第一步是什么，制品和版本标签要不要保留，后续复盘项记在哪里。
+We have three release channels — stable, canary, and prerelease. Which one should a patch release like 2.3.1 go through first, and do we need a separate change ticket for it?
