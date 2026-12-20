@@ -1,5 +1,7 @@
 # 技能检索向量匹配对比评测报告
 
+> 本文是历史对比，当前生产方向是 examples-only。
+
 > 结论：在同一 embedding 模型（`Qwen3-Embedding-0.6B`，1024 维）与同一查询集上，主方案 `dual-ai`（α=0.05）的 test recall@5 为 91.7%，**低于**符合硬约束的最佳单路 `body-chunks` 的 **95.8%**；按计划的决策规则，生产配置改用单路 `body-chunks`（等价参数 α=0，topK=5，recall@1=90.3%、recall@3=91.7%、MRR=0.922）。针对生产方案校准 floor=0.4504 后 OOD 误匹配率 4.0%（≤5%，达成），匹配查询被 floor 拦截 0/120（0.0%）。
 
 - 生成时间：2026-12-20T12:13:45.518Z
@@ -151,7 +153,7 @@
 ## 8. 复现命令与产物
 
 ```bash
-cd /Users/min/workspace/skill-trigger-eval
+cd ctxforge/skill-trigger-eval
 node scripts/build-vector-corpus.mjs
 # 可选：若使用本机 embedding 服务，先启动 scripts/local-embedding-server.py 并设置 EMBEDDING_BASE_URL / EMBEDDING_MODEL / EMBEDDING_DIMENSIONS
 LLM_TRANSPORT=cli LLM_MODEL=opencode-go/deepseek-v4.1-flash-fast node scripts/synth-examples.mjs --batch-size 8 --concurrency 3  # 仅用 DeepSeek V4.1 Flash 全自动生成 examples
@@ -181,4 +183,3 @@ node --test "tests/**/*.test.js"
 
 - 模型（全部为 DeepSeek V4.1 Flash 通道）：`deepseek-v4.1-flash-fast` × 673、`opencode/deepseek-v4.1-flash-free` × 215、`deepseek/deepseek-v4.1-flash` × 112；总目标：1000；缓存命中：1000；本次新生成：0；历史生成尝试：1150；警告/失败：0
 - 合格（≥5 条）的技能数：1000；本次汇总命令全部命中缓存，未产生新 token
-

@@ -233,4 +233,3 @@ node eval/report.mjs --variant v1-desc-only
 ```
 
 参数 schema：`query?: string`（任务意图，与 `id` 互斥）、`id?: string`（来自上一次候选或用户显式 `@id`，与 `query` 互斥），`additionalProperties: false`。
-

@@ -107,7 +107,7 @@ skill-trigger-eval/
 ### 触发评测
 
 ```bash
-cd /Users/min/workspace/skill-trigger-eval
+cd ctxforge/skill-trigger-eval
 node scripts/build-catalog.mjs
 node eval/run-eval.mjs --variant v1-desc-only --model opencode-go/deepseek-v4.1-flash-fast --timeout 90000
 node eval/report.mjs --variant v1-desc-only --out REPORT.md
