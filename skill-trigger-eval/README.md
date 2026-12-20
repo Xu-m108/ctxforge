@@ -1,3 +1,5 @@
+> 当前方向（2026-12-20 更新）：在线检索只使用 examples，固定返回 top-5 摘要，由模型看标题/描述选择后再加载正文。下文早期的 body-chunks / dual-ai 结果与推荐仅保留为历史对比，不代表当前生产方案。
+
 # skill-trigger-eval
 
 验证“让模型知道什么时候该调用技能检索工具”：用一个**单工具三模式**的 `skills(query?, id?)` 工具 + 仅常驻工具 description，跑真实模型、真实 OpenCode 进程，统计「该调用时调用、不该调用时不调用」的工具调用准确率；并评估**只使用正文与 AI 自动生成 examples** 的向量检索方案（`name` / `description` / `triggers` / `tags` / `category` 不参与匹配）。
