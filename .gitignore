@@ -6,3 +6,8 @@ node_modules/
 !.env.example
 coverage/
 dist/
+
+# 向量索引与构建缓存不进入 git；从 Release 下载或本地重建
+skill-trigger-eval/data/index/vectors.f32
+skill-trigger-eval/data/index/meta.json
+skill-trigger-eval/data/index/embed-cache.json

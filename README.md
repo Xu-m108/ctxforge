@@ -62,6 +62,15 @@ node --test "tests/**/*.test.js"
 
 向量索引、examples、查询集和复现命令见 [`skill-trigger-eval/README.md`](skill-trigger-eval/README.md)。
 
+## 向量索引文件
+
+`vectors.f32`、`meta.json` 和 `embed-cache.json` 不进入 git：
+
+- 从 GitHub Release 下载 `ctxforge-index-20261220.zip`，解压到 `skill-trigger-eval/data/index/`；
+- `embed-cache.json` 可以不要，重建索引时会自动生成；
+- examples 和 `data/vector-corpus.json` 保留在仓库中，因此可以在不重新生成 examples 的前提下重建相同索引。
+
+
 ## 评测结果
 
 - 40 条触发用例：`v1-desc-only` 和向量后端回归均为 **100%（40/40）**。
