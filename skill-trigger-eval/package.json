@@ -1,0 +1,22 @@
+{
+  "name": "skill-trigger-eval",
+  "version": "0.1.0",
+  "private": true,
+  "description": "单工具三模式技能检索：工具调用触发准确率评测（目标 >= 80%）",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "catalog": "node scripts/build-catalog.mjs",
+    "corpus": "node scripts/build-vector-corpus.mjs",
+    "examples": "node scripts/synth-examples.mjs",
+    "queries": "node scripts/build-vector-queries.mjs",
+    "index": "node scripts/synth-examples.mjs --concurrency 12 && node scripts/build-vector-index.mjs",
+    "retrieval-eval": "node eval/run-retrieval-eval.mjs",
+    "vector-report": "node eval/vector-report.mjs",
+    "eval": "node eval/run-eval.mjs",
+    "report": "node eval/report.mjs",
+    "test": "node --test \"tests/**/*.test.js\""
+  }
+}
