@@ -1,0 +1,12 @@
+给我们的 Vue 前端应用配一套监控告警，成功率、延迟、饱和度、业务量这四个核心指标都要有看板。
+日志字段要包含路由名、traceId 和脱敏后的用户标识，延迟阈值先按 P95 800ms、持续 5 分钟来定。
+新规则上线后值班群被误报刷屏，怎么加抑制规则和分级，改坏了阈值怎么回滚？
+谁有权限改告警阈值和接收人？临时把外部同学加进值班群要不要审批、有效期写多久？
+Set up alerting for our Vue app with success rate, latency, saturation and traffic, including thresholds, duration, severity tiers and an escalation path to the on-call group.
+把 Vue 应用的 latency P95 threshold 调到 600ms，duration 设 10 分钟，error rate 超过 2% 自动 escalate 到值班群。
+首屏告警阈值怎么定？
+上线前给我一份检查清单：指标采集、看板、分级规则、接收人、排查手册链接、模拟触发验证，逐项打勾。
+昨晚一条告警都没进值班群，先查接收人绑定、抑制规则还是升级路径配错？按可能性排个序。
+按业务量分级和按延迟分级怎么选？噪声太多和漏报关键故障，哪个代价更大？
+从最早只有一条成功率告警，到现在四级分级加抑制规则，中间几次误报复盘分别动了哪些阈值？
+哪些指标不适合配告警？埋点参数里带手机号这类敏感信息能不能写进日志？

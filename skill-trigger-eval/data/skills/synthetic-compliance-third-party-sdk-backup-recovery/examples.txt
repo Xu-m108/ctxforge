@@ -1,0 +1,12 @@
+给第三方 SDK 的数据做备份与恢复，先明确数据范围、保留周期和 RPO/RTO。
+全量备份每周一次、增量每天一次，保留 30 天，RPO 15 分钟、RTO 2 小时，这些参数怎么落到任务配置里？
+恢复演练时发现备份文件损坏，是切到上一份全量还是先修增量链？怎么避免覆盖生产新数据？
+备份文件加密密钥由谁保管？恢复生产数据要谁审批，隔离环境的访问权限有效期写多久？
+We need a backup and restore plan for third-party SDK data with a 15-minute RPO and 2-hour RTO. How should we schedule full and incremental backups, validate integrity, and test recovery without overwriting production?
+第三方 SDK 的 backup 任务昨天失败了，full backup 还在但 incremental 断了，先补哪一段？
+第三方 SDK 多久备份一次？
+给我一份恢复演练交付物：备份范围、保留周期、RPO/RTO、恢复耗时、一致性校验结果和失败处理记录。
+备份任务显示成功但恢复失败，可能是文件损坏、密钥不对或权限不足，帮我按原因排序。
+第三方 SDK 数据用全量备份还是全量加增量？数据量不大但恢复窗口只有 2 小时，怎么取舍？
+第三方 SDK 备份策略从上线到演练复盘，时间线怎么排？保留周期 30 天到期后怎么处理？
+哪些第三方 SDK 数据不适合放进常规备份？比如临时缓存或个人信息字段，应该排除还是先脱敏？

@@ -1,0 +1,12 @@
+上线前把埋点需求的检查项逐条过一遍，每项都标上负责人和结论。
+这次上线涉及 2 个版本、8 个埋点事件和 3 处配置差异，容量和依赖都要核对。
+有检查项没通过还想上线，临时豁免要谁审批？出问题按哪个回滚点恢复？
+发布窗口定在周六凌晨 2 点，负责人是值班同学和发布经理，豁免审批记录必须留档。
+Go through the pre-release checklist for the tracking events: version diff, dependencies, capacity, permissions, alerts and rollback point, each with an owner.
+帮我 run 一遍上线 checklist：先看 config diff，再做灰度 smoke test，最后确认 rollback point。
+埋点上线要检查哪些项？
+给我一份上线检查记录：检查项、负责人、结论、未通过项的整改跟踪和冒烟验证结果。
+灰度后核心指标没起来，帮我排一下是埋点没生效、告警没配，还是权限没开。
+预发冒烟和灰度验证只能选一个，这次 8 个埋点事件该选哪个？
+把这次上线的检查记录按时间线整理，标出每项通过时间、负责人和豁免审批。
+哪些变更可以不走完整清单，比如只改埋点描述或者回滚到上个版本？

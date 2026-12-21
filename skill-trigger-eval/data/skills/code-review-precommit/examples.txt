@@ -1,0 +1,12 @@
+我准备提交一个 PR，合入前要做哪些代码评审和自检项？
+PR 的变更说明里，背景、方案、影响面、测试结果和回滚方式这五项都要写全吗？
+CI 在静态检查这步失败了，PR 还能继续评审吗，回滚方式要写在变更说明里还是等合入后再补？
+分支保护要求必需审批，紧急修复能不能先合入再补评审人签字？
+What should I include in a pull request description before asking for code review, and which CI checks must pass before merge?
+这个 PR 的 code review 还没过，能不能先 merge 到目标分支再补测试证据？
+PR 合入前要过哪些检查？
+给我一份提交前的 PR 自检清单，按变更范围、单元测试、格式化、静态检查和评审意见逐项列出。
+PR 一直卡在 CI 和必需审批，应该先看静态检查失败、分支保护规则，还是评审人没回复？
+大改动是拆成多个小 PR 分别评审，还是一个 PR 一次过，哪种更容易通过分支保护？
+从开 Draft PR 到 Code Review 通过、CI 跑完再合入，正常流程的时间线应该怎么排？
+只改了一行配置也要走完整 PR 和必需审批吗，紧急修复能不能省略单元测试？

@@ -1,0 +1,12 @@
+第三方 SDK 要改配置，先导出当前配置基线并记录字段含义、依赖方和变更原因。
+这次要改 3 个开关和 1 个超时字段，目标值、影响范围、生效时间和回退步骤分别怎么写？
+预发验证发现异常分支不兼容，是回退旧配置还是只关掉新增开关？生产已经灰度了一半怎么办？
+生产配置变更谁审批？共享配置项要不要通知下游依赖方，变更窗口的有效期怎么定？
+I need to change three feature flags and one timeout value in the third-party SDK config. Please compare the current baseline with the target, list downstream dependencies, and give me a rollback plan before approval.
+第三方 SDK 的 config change 先别批量推，灰度到 10% 看下 error rate，再决定要不要全量。
+第三方 SDK 配置怎么回退？
+给我一份配置变更交付物：基线快照、差异对比、测试结果、影响范围、回退步骤和配置台账更新。
+改完第三方 SDK 配置后业务流报错，可能是字段拼错、下游不兼容或缓存没刷新，帮我排一下原因。
+第三方 SDK 配置变更走灰度发布还是直接全量？只有 2 个依赖方，想比较风险和生效速度。
+第三方 SDK 配置从基线记录到台账更新，变更窗口里先做什么后做什么？观察多久算生效稳定？
+哪些第三方 SDK 配置不能热更新？比如涉及密钥或签名算法的字段，必须重启还是走完整评审？

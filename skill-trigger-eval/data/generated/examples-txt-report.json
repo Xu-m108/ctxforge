@@ -1,0 +1,7 @@
+{
+  "model": "commandcode/deepseek/deepseek-v4.1-flash",
+  "skills": 1000,
+  "targets": 948,
+  "done": 948,
+  "failures": []
+}

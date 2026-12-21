@@ -1,0 +1,12 @@
+我要在权限平台提个申请，先确认申请人、使用人和权限范围。
+申请导出功能，只读级别，有效期 30 天，业务理由是季度对账。
+审批被驳回说用途写得太宽，重新提交会不会冲掉原来的工单号？
+临时高权限最多批多久？审批人是谁，超时没批走哪条升级路径？
+Submit a least-privilege request on the permission platform: read-only export, 30-day validity, approver and business justification filled in.
+帮我提个 request：role 只给 read-only，validity 30 天，approver 填我 leader。
+权限平台咋提申请？
+给我一份申请清单：系统名称、权限级别、审批人、用途、有效期、工单号，通过后验证再归档。
+审批通过了系统还提示无权限，先查账号配置、令牌同步还是审批范围没覆盖？
+团队 5 个人都要用同一个后台，共用账号和一人一号怎么取舍？
+权限从最早谁都能自助开通，到现在审批加到期回收，中间经历了几次收紧？
+哪些权限不用走审批？查自己的工单记录算不算要单独申请？

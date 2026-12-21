@@ -1,0 +1,12 @@
+在 starforge 新建的服务仓库要接入公司 CI 流水线，怎么发起申请？
+仓库是 billing-api，要接两条流水线，工单里填用途、范围、负责人和成本中心。
+流水线跑起来一直报告权限不足，先把工单号和报错记下来，再找 starforge 支持人。
+接入 CI 的权限按最小权限授予，只给这个仓库的构建权限，有效期三个月，到期前评估是否续期。
+Request CI pipeline access for the new starforge service repository and route it to my manager for approval.
+starforge 上新建的 repo 要接 CI，帮我提个 ticket 走 approval。
+starforge 仓库怎么接 CI？
+接入前给我一份清单：仓库名、流水线数量、审批人、成本中心、资产编号、权限范围、有效期。
+流水线接上了但构建一直排队，帮我排一下：权限没开通、并发配额不够，还是审批还没走完。
+同一个仓库，是接入公司统一 CI 流水线，还是自己在 starforge 里配一套更合适？
+starforge 上这个仓库从创建到接入 CI 花了多久？中间审批改过几轮？
+只是 fork 一个仓库做实验，也要走 CI 接入审批吗？

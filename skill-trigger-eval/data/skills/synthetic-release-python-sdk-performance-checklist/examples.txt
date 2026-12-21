@@ -1,0 +1,12 @@
+Python SDK 调用延迟有点高，帮我按检查表做一轮性能优化，先采基线再压测。
+目标是 P99 从 800ms 降到 300ms，吞吐提到 2000 QPS，资源占用不能涨，这个目标合理吗？
+压测时吞吐上去了，但错误率也涨了，这种情况是不是该把这次优化回退掉？
+生产环境跑压测要变更审批吗？灰度批次只放 5% 流量能不能先试？
+Profile the Python SDK for latency and throughput, use flame graphs and slow-query traces to find the bottleneck, then rank the optimizations by gain versus cost.
+SDK 的 P95 latency 优化了一版，cache 命中率从 60% 提到 85%，帮我做 regression 压测，确认 error rate 没有退。
+火焰图能看出 SDK 慢在哪吗？
+给我一份优化前后的对比：基线指标、瓶颈定位、改动项、回归压测结果、容量结论和遗留风险。
+同一个 SDK 接口 P99 抖得厉害，帮我按收益排一下：连接池、缓存命中率，还是慢查询。
+加缓存和改批量调用，哪个对吞吐提升更划算？成本也要一起算。
+把 SDK 这几个版本的延迟基线拉出来，看优化是从哪一版开始见效的。
+只改了日志格式，没动调用逻辑，还要跑压测和回归吗？性能目标是硬性要求吗？

@@ -1,0 +1,12 @@
+CDN 节点上线前帮我把检查清单逐项过一遍，确认版本、配置差异和回滚点。
+这次要上线 12 个 CDN 节点、版本 v4.1，清单里容量、权限和监控告警项怎么填？
+CDN 节点上线冒烟发现核心指标异常，按回滚点恢复的步骤是什么？
+CDN 节点上线窗口和负责人怎么确认，检查项临时豁免需要谁审批？
+Run a pre-launch checklist for CDN nodes covering version diff, dependencies, capacity, permissions, alerts, smoke tests, and rollback points.
+CDN 节点这次 go-live 的 checklist 还差哪几项，预发 smoke 没过能上线吗？
+CDN 上线清单过完了吗？
+给我一份 CDN 节点上线交付清单：预发冒烟、核心链路复核、负责人签字、检查记录留存。
+CDN 节点上线后日志里告警增多，帮诊断是配置差异、容量不足还是依赖没就绪。
+CDN 节点上线选全量发布还是灰度发布，检查项和回滚点要怎么取舍？
+CDN 节点上线检查清单从最早 5 项扩到现在的版本、容量、权限、监控，演变过程是怎样的？
+CDN 节点哪些变更可以不走上线检查清单，紧急修复能不能先上线后补记录？

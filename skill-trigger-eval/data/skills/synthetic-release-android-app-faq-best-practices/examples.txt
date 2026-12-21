@@ -1,0 +1,12 @@
+帮我整理 Android 应用最常见的报错和踩坑问题，按使用场景分类，每条给原因和推荐做法。
+Android 应用有 20 条高频问答，其中 5 条是旧版本遗留，帮我标出适用版本、维护人和更新时间。
+用户反馈按最佳实践配置后还是报错，帮我判断是场景不适用还是步骤漏了，并给替代方案。
+这些 Android 应用问答谁能改？过期条目下线需要谁确认，更新周期定多久？
+Turn the Android app's common errors and user feedback into a categorized FAQ with causes, recommended practices, examples, and applicability limits.
+帮我 maintain 一份 Android 应用 FAQ，给每个 error 补 root cause、best practice 和适用场景，过期的要下线。
+Android 常见报错怎么归类？
+给我一份 Android 应用最佳实践清单，包含易错点、反例、权限安全性能注意事项和相关流程入口。
+同一个 Android 应用问题，有人说是权限、有人说是性能，帮我按发生场景、报错信息、版本和维护人排原因优先级。
+FAQ 里两种推荐做法冲突，一个偏性能一个偏稳定，Android 应用该选哪个，限制条件是什么？
+Android 应用问答从收集反馈到标注维护人、定期更新和淘汰过期条目，一般怎么排周期？
+哪些经验不能当成 Android 应用的通用规则？特定机型或旧版本的做法该怎么标注不适用？

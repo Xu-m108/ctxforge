@@ -1,0 +1,12 @@
+Python SDK 的数据备份要先定数据范围和保留周期，再配全量/增量任务和成功告警。
+Python SDK 备份保留 30 天、RPO 15 分钟、RTO 2 小时，备份存储位置和加密方式怎么填？
+Python SDK 恢复演练失败，完整性校验不通过，是先重跑增量备份还是用旧备份覆盖生产数据？
+生产环境 Python SDK 备份要改保留周期，访问权限和加密密钥审批没完成，能不能先扩存储？
+Define the Python SDK backup scope, retention period, RPO/RTO, encryption, and restore drill in an isolated environment.
+Python SDK 先做 full backup，再配 incremental 和告警；restore drill 要在隔离环境跑，RTO 按 2 小时验收，OK？
+Python SDK 备份咋恢复？
+给我一份 Python SDK 备份恢复清单：数据范围、保留周期、RPO/RTO、全量/增量、完整性校验、隔离环境演练和问题归档。
+Python SDK 备份任务成功但恢复很慢，是增量链太长、存储位置带宽不够还是完整性校验拖慢？按 RTO 排个排查顺序。
+Python SDK 用全量备份还是全量加增量？保留周期和 RPO/RTO 怎么取舍，恢复演练频率定多少？
+Python SDK 备份策略从每日全量到增量加密的演进里，RPO/RTO 和保留周期在哪次调整过？
+Python SDK 只备份本地测试数据、没有生产数据时，加密、访问权限和恢复演练能不能不做？

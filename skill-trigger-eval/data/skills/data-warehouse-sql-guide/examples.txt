@@ -1,0 +1,12 @@
+帮我按规范写一段数仓 SQL，从事实表关联维度表算日活，分区字段统一用 dt。
+分区用 dt 还是 pt？这张表一天两亿行，按天分区够不够，需不需要再做冷热分层？
+SQL 上线后数据量比昨天少了一半，是不是空值没过滤？回滚和补数该按什么顺序走？
+改这个指标口径需要谁评审？生产库表权限和调度资源找谁开通？
+Please review this warehouse SQL for the fact-table join — check partition pruning, null handling, and whether the metric definition matches the dictionary.
+这个 dwd 表的 SQL 想加 uniqueness 校验，dev 环境自测完再提 review 行吗？
+dt 分区写错了咋整？
+给我一份 SQL 评审清单：输入输出表、分区字段、数据血缘、空值唯一性波动校验、调度依赖、告警接收人。
+报表延迟两小时，帮我排一下原因：是上游任务失败、调度依赖没登记，还是重跑策略没生效？
+大表全量重算和按 dt 分区增量补数，选哪个？这张事实表有三年历史数据。
+这个指标的算法这两年改过几次？从按订单数到按去重用户，指标字典里有留记录吗？
+临时探索用的 SQL 也要走评审吗？只查测试库、不落生产表的那种。

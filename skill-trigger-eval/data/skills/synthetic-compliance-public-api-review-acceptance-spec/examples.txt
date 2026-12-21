@@ -1,0 +1,12 @@
+帮我组织一次对外 API 评审，把验收标准、测试证据和待办逐项过一遍。
+验收单里要写清楚 API 版本、覆盖的 12 个接口、测试证据放在哪、风险说明由谁补。
+评审会上有个关键待办没关闭，能不能先上线？如果强行上线出问题怎么回退？
+评审记录签字要哪些角色？合规负责人不在，能不能让数据负责人代签，结论有效期写到上线后多久？
+Please prepare the public API acceptance review package with test evidence, open action items, and a sign-off record. We should not move to launch until every critical item is closed.
+对外 API 的 review 结论先别写通过，还有两个 critical action items 没关，签字确认等周五再说。
+对外 API 验收要合规负责人签字吗？
+给我一份验收材料清单：目标、范围、方案、检查项、测试证据、风险说明，再加评审结论和责任人。
+上次对外 API 评审没通过，主要卡在测试证据不全和风险说明缺失，帮我排一下先补哪个。
+对外 API 验收是先做安全评审还是先做性能验收？时间只够一轮，怎么取舍？
+对外 API 评审从材料准备到归档复盘，正常要经过哪几个时间点？签字确认放在哪一步？
+哪些对外 API 变更可以走简化验收，不用全员评审？比如只改文案或内部字段，边界怎么定？

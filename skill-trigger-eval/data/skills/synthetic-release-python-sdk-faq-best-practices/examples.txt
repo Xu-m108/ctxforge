@@ -1,0 +1,12 @@
+我们 Python SDK 最近报错挺多的，帮我按场景把常见问题整理成问答，每条写清原因和推荐做法。
+这一版按语义化版本标成 2.3.0，把预发布标签 beta 阶段的常见问题单列出来，stable 和 canary 两个通道的差异也要写到。
+SDK 升级后连接超时不断刷屏，问答里要给出怎么判断回滚点，以及退回上一个 patch 版本的步骤。
+涉及制品库签名校验的那几条，要写清必须走生产变更审批、只能在发布窗口内操作，帮我把这些前置条件放进注意事项。
+Turn our Python SDK FAQ into a best-practices guide: for each error, give the cause, the recommended approach, and one concrete check step.
+Python SDK 的 FAQ 里 canary 通道那几个报错，帮我补上 recommended practice 和示例，并标出不适用场景。
+SDK 装不上还报签名错咋办
+给我一份最佳实践清单：问题分类、原因、推荐做法、示例、检查步骤，最后标上维护人和更新时间。
+用户反馈 SDK 调用偶发失败，帮我按可能性排一下原因：版本不匹配、预发布标签误用，还是示例里漏了重试。
+这个坑到底该写进通用问答，还是标注成不适用场景？推荐做法和替代方案怎么取舍？
+把这半年 Python SDK 从 1.x 到 2.x 的过期问答挑出来，按更新时间和维护人列个下线计划。
+哪些经验不能当成通用规则？比如只在 canary 通道成立的做法，要写清限制条件和替代方案。

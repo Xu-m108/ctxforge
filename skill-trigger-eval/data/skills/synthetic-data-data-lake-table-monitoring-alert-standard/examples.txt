@@ -1,0 +1,12 @@
+给这张数据湖表配监控告警，把成功率、延迟、饱和度和业务量四项核心指标以及日志字段都接进看板。
+告警阈值按最近 30 天基线设，延迟 P95 超过 2 秒持续 5 分钟再触发，分级先分 P1 和 P2。
+告警没有接收人或排查入口就先别上线；如果误报太多，先加抑制规则再调整阈值。
+告警规则变更需要值班负责人审批，接收人和升级路径要在值班群里确认后才生效。
+Set up monitoring for the data lake table with success rate, latency, saturation, and volume metrics, plus alert thresholds and an escalation path.
+给这张 data lake table 配 alert，success rate、latency、saturation、volume 四个指标都要进 dashboard，threshold 按 30 天基线。
+湖表成功率和延迟告警咋配？
+按步骤交付监控配置：先梳理核心指标和日志字段，再配看板和阈值，最后绑接收人并模拟触发验证。
+这个告警一直误报，帮我排查是阈值太低、持续时间太短，还是抑制规则和接收人配置有问题。
+告警阈值是按最近 7 天还是 30 天基线设？关键告警要不要直接升级到值班负责人？
+复盘一下过去一个月告警规则的变化：阈值、持续时间、分级和升级路径分别改过几次？
+纯离线表没有实时延迟指标，告警只配成功率和业务量够不够？阈值能不能不按在线基线？

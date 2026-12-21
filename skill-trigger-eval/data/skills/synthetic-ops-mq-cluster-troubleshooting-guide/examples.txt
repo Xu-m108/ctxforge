@@ -1,0 +1,12 @@
+消息队列集群出故障了，先收集故障现象、报错信息、发生时间和影响范围。
+把错误码、日志关键字和监控指标时间点对齐，确认最近变更和受影响系统。
+定位不到根因、重启也没恢复，是不是该回滚或降级？隔离措施怎么记录时间线？
+查看生产日志和监控需要什么权限？高风险操作要不要双人复核？
+Triage the message queue cluster incident: gather symptoms and error codes, check logs and metrics, list hypotheses, then apply the minimal fix or roll back.
+先看 error code 和 log，再对 metrics 时间点，按 symptom 到 root cause 列 hypothesis 逐项验证。
+队列积压怎么查？
+给我一份故障排查交付物：现象、影响范围、排查假设、根因、时间线、修复动作和复盘改进项。
+消费延迟暴涨，帮我按可能性排序：broker 负载、副本同步、下游消费慢，还是最近配置变更？
+先回滚还是先降级？两种止损方式在消息队列场景怎么取舍？
+把故障时间线整理出来：告警时间、发现时间、根因定位、恢复时间和复盘日期。
+哪些故障不需要走完整 RCA？演练环境的报错算不算例外？

@@ -1,0 +1,12 @@
+权限平台要改一批配置，先导出当前基线并记录字段含义和依赖方。
+这次要动 6 个开关和 3 个审批流节点，差异对比和影响范围都要附在评审里。
+灰度生效后关键业务流报错，回退步骤怎么走？旧配置快照还在不在？
+生产配置变更谁审批？变更窗口和生效时间要提前多久报备？
+Change the approval routing config on the permission platform: export the baseline, verify in staging, submit the diff with rollback steps, then roll out gradually in the change window.
+先在 staging 验证 permission boundary，diff 附上 impact scope，approved 之后再小步 save。
+生产配置改前要备份吗？
+出个变更包：配置基线快照、差异对比、回退步骤、生效时间、配置台账更新记录。
+改了一个共享开关导致下游审批流全卡住，先查依赖方还是先回退？
+6 个开关里有 2 个是共享配置项，一次性批量推送和分批灰度怎么选？
+配置管理从最早直接改生产，到现在基线快照加评审加台账，中间补了哪些环节？
+哪些配置改动不用走评审？只改提示文案或者超时秒数算低风险吗？

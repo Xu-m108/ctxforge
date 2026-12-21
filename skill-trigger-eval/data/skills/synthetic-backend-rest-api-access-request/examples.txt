@@ -1,0 +1,12 @@
+我要申请 REST API 的订单查询权限，先明确申请人、使用人、权限范围和用途，再提交最小权限工单。
+这次只申请 GET /orders 的只读权限，有效期 30 天，权限级别到环境级，审批人填订单系统负责人。
+申请被驳回说权限范围过大，改成只读后还要不要重新走审批？如果令牌已发但用途变了怎么回收？
+临时权限的到期时间怎么写？审批通过后账号配置要开哪些安全选项，能不能共用同事账号？
+I need to request read-only access to the orders REST API for 30 days; what requester, approver, scope, and expiry details go in the ticket?
+帮我提一个 REST API 权限申请：scope 只给 GET /orders，period 30 天，走 approval 后不要共用 account。
+订单 API 只读权限找谁批？
+给我一份 REST API 权限申请清单：申请人、使用人、对象名称、权限级别、业务理由、审批人、有效期和到期回收步骤。
+调用订单 REST API 返回 403，是权限范围不够、令牌过期还是账号没启用安全选项？帮我排下原因。
+同一套订单 API，申请只读权限还是读写权限？考虑最小权限和后续续期成本怎么选？
+把订单 API 权限从申请到回收的时间线列出来：提交工单、审批、授权、验证、到期回收各在什么时候。
+只读公开的 REST API 健康检查接口，也需要工单审批和有效期吗？哪些情况可以例外？

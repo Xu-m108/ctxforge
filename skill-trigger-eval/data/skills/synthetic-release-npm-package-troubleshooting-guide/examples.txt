@@ -1,0 +1,12 @@
+npm 组件包线上故障，先收集报错信息、发生时间和影响范围，再确认最近变更和受影响系统。
+npm 组件包 2.8.0 发布后错误码 502 增多，延迟 P99 从 300ms 涨到 1.2s，先查哪几个监控指标和日志字段？
+npm 组件包故障定位不到根因，降级后指标没恢复，是按回滚点回到 stable 还是先隔离异常实例？
+生产环境 npm 组件包要重启节点，双人复核和变更单还没完成，发布窗口外能先清理现场吗？
+Investigate the npm package outage: capture the error code, impact scope, recent changes, and logs, then rank likely root causes before rolling back.
+npm 组件包先看 monitor 和 log，列 symptom → possible cause，再做 minimal fix；要 rollback 就按预案走，对吧？
+npm 包 502 先查日志？
+给我一份 npm 组件包故障排查记录：现象、影响范围、错误码、监控指标、排查假设、根因、时间线和改进项，按顺序写。
+npm 组件包 502 暴增，最近改过配置也发过 canary，按配置差异、日志、链路、监控指标排个原因优先级。
+npm 组件包故障先回滚还是先降级？双人复核和最小化修复怎么取舍，哪种对影响范围更小？
+npm 组件包过去三次故障的时间线里，根因分别落在配置差异、慢查询还是回滚点缺失？
+npm 组件包只是测试环境报错、没有生产用户受影响时，双人复核、变更单和 RCA 还要不要走？

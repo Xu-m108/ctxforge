@@ -1,0 +1,12 @@
+按现有操作流程处理这次故障复盘报告工单，先确认输入、输出、参与角色和报告编号。
+工单号 FR-2026-031，涉及 3 个上下游系统和 2 个审批角色，逐步保存每一步结果。
+提交时超时又重复提交，按异常分支兜底步骤暂停并升级给负责人，别继续操作。
+关键步骤需要操作权限和负责人确认，权限有效期到本周五，过期要重新申请。
+Follow the standard operating procedure for the incident postmortem report: verify inputs, outputs, roles, permissions, save each step, and handle timeout or duplicate submission branches.
+这个 SOP 里先做 pre-check 和权限确认，再走关键步骤，异常分支要留 operation log。
+SOP 超时该找谁
+给我一份操作交付记录：前置校验、角色分工、每步结果、异常处理、升级路径和工单归档。
+流程卡在数据不一致，按超时、重复提交、权限不足和数据不一致排原因并给兜底步骤。
+遇到权限不足是先升级还是先跳过？比较流程合规风险和工单时效。
+把这次故障复盘报告工单从创建到归档的操作时间线整理出来，标出每步操作人和状态。
+哪些情况不适用这套流程？比如未定义状态或跨团队紧急故障，说明停止条件和升级路径。

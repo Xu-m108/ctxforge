@@ -1,0 +1,12 @@
+给生产数据库配数据备份与恢复策略，先明确数据范围、保留周期、RPO/RTO 目标和备份存储位置。
+全量备份和增量备份的保留周期分别设多少天？备份文件加密和访问权限怎么配？
+备份任务失败没告警、恢复演练校验不一致，这种失败分支怎么处理？
+恢复生产数据要谁审批？备份文件的访问权限和加密密钥由谁管？
+Set up full and incremental backups for the production database with retention, RPO/RTO targets, encryption, and restore drills in an isolated environment.
+backup 任务要配 success alert，retention 按 30 天，RPO 15 分钟，恢复演练在 isolated 环境做 integrity check。
+备份能恢复吗？
+给我一份备份恢复交付清单：数据范围、保留周期、备份任务、完整性校验、恢复演练记录和归档。
+恢复演练耗时超标，帮我排查：备份文件损坏、增量链断了，还是目标环境资源不够？
+全量备份和增量备份怎么取舍？保留周期长一点还是省存储？
+把备份策略的演进讲一下：最初只做全量、后来加增量、再到定期演练的时间线。
+哪些数据可以不备份？日志表或者临时表算例外吗？

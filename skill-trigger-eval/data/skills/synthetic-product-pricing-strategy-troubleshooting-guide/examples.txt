@@ -1,0 +1,12 @@
+定价策略出故障了，价格显示不对，帮我看影响范围和最近变更。
+错误码、发生时间、影响多少用户、日志里哪些字段，先收集齐再动手。
+重启之前要不要先保留现场，回滚和降级哪个先做，双人复核找谁？
+生产环境查看日志和监控的权限谁给，值班联系人是谁，高风险操作谁复核？
+The pricing strategy is returning wrong prices; collect the error code, time window and blast radius, then check recent changes, logs and traces before restarting anything.
+先别 restart，把 recent change 和 config diff 看一下，按 symptom 到 root cause 列假设再逐项验证。
+价格不对先查什么？
+给我一份故障记录：现象、影响范围、排查假设与验证结果、根因、隔离或回滚动作、恢复验证和后续改进项。
+定价策略报错，帮我按可能性排序：最近配置变更、下游依赖超时、缓存脏数据，哪个最该先查？
+现在这个情况，是先回滚上一版还是先降级限流，哪个对用户影响更小？
+把这次故障的时间线梳出来：首次报错、发现、定位根因、回滚、指标恢复各是什么时候。
+只是测试环境的定价策略报错，也要按生产那套双人复核和保留现场来做吗？

@@ -1,0 +1,12 @@
+按标准流程处理这批 Vue 应用的操作请求，先梳理输入、输出和相关角色。
+这次要处理 37 条带编号的记录，前置校验需要核对哪几个字段？
+提交时提示重复提交，或者接口超时没返回，兜底是先查状态还是直接重试？
+权限不足时找谁升级？临时授权要不要写明有效期和审批人？
+Walk me through the standard flow for a Vue app change: inputs, outputs, roles, pre-checks, and what to do when a step times out or throws a permission error.
+这单 pre-check 过了，但 save 的时候 data 不一致，按 SOP 是先 pause 还是 escalate 给 owner？
+提交超时了能重试吗？
+把这次操作整理成交付物：操作记录、关键编号、每步时间点、操作人，最后归档到工单。
+同一批操作有的成功有的失败，先怀疑权限不足、超时还是重复提交？给个排查顺序。
+200 条记录，手工逐步执行和脚本批量执行怎么取舍？哪个更可控？
+这套流程从最早一个人手工点，到现在有前置校验和操作留痕，中间补了哪些步骤？
+哪些情况不用走完整流程？只读查询或者改自己的个人设置算不算？

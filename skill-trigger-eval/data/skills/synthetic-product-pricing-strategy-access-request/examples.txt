@@ -1,0 +1,12 @@
+给定价策略申请权限，先写清申请人、使用人、权限范围、用途和有效期，按最小权限提工单。
+工单里要填系统/对象名称、权限级别、审批人和业务理由，只申请定价策略里需要的那部分。
+审批被驳回或者权限验证不通过，就别共用他人账号；先补业务理由，再走临时权限并写到期时间。
+临时权限能开多久？到期前谁负责续期或回收，令牌和密钥要不要同步失效？
+Apply for pricing strategy access with the requester, user, scope, purpose, and expiry; submit a ticket with the system/object, access level, approver, and business justification, then verify access and arrange renewal or revocation.
+定价策略的 pricing access 工单被卡在审批人那，scope 只给了只读，能不能先共用账号顶一下？
+权限多久到期？
+交付一份权限申请包：申请人及使用人、系统对象、权限级别、业务理由、审批人、有效期、工单号和到期回收检查项。
+权限申请一直没通过，按审批人缺失、业务理由不清、权限范围过大、账号安全选项未开排原因，先补哪项？
+给定价策略开只读还是编辑权限？如果使用人只做价格核对，按最小权限和审批成本怎么选？
+从提交工单到权限回收，这套定价策略权限流程加过有效期和令牌失效检查，还缺哪一步？
+只查看一两个定价策略、不改价格，也需要走完整审批吗？哪些权限级别可以走简化流程？

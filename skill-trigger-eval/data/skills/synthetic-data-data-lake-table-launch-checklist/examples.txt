@@ -1,0 +1,12 @@
+帮我把这次数据湖表的上线检查项过一遍，版本差异、依赖、容量、权限、监控告警和回滚点都要逐项标负责人和结论。
+上线前把数据湖表的配置版本差异、分区容量和依赖任务数量列出来，容量按最近 7 天峰值估。
+如果上线检查项里有容量或权限没通过，就先建整改跟踪单，不允许带风险发布；真出问题按回滚点恢复。
+这次上线范围里有临时豁免项，帮我把审批记录和负责人确认补齐，再安排发布窗口。
+Run the pre-launch checklist for this data lake table, covering version drift, dependencies, capacity, permissions, alerts, and rollback points, and assign an owner for each item.
+帮我把 data lake table 的 launch checklist 过一遍，version/config diff、依赖、容量、权限、告警和 rollback point 都要有 owner。
+湖表上线查版本、容量和回滚点？
+给我出一份上线前的核对清单：先核对版本差异和依赖，再查容量、权限、告警，最后确认回滚点并留检查记录。
+上线后核心指标不对，帮我把原因排个序：先看版本/配置差异，再查依赖和权限，最后看容量和回滚记录。
+上线窗口只有两小时，版本差异和容量检查都想做，先保哪个？还是拆成灰度发布更稳？
+把这张表最近三次上线的检查记录拉出来，看看版本差异、回滚点和负责人确认是怎么演变的。
+如果只是改指标口径、不动表结构，还要不要走完整上线检查？临时豁免又该找谁审批？

@@ -1,0 +1,12 @@
+Python SDK 这个版本要过评审，帮我把材料准备齐：目标、范围、方案和测试证据都要。
+验收标准一共 12 项检查项，其中 3 项待整改，签字确认之前还要谁复核？
+评审会上有 2 个关键待办没有关闭，能不能先进下一阶段？还是必须等复核通过？
+评审的相关方里要不要包含审批人？验收单签字有没有有效期要求？
+Prepare the review and acceptance package for the Python SDK: goals, scope, design, checklist, test evidence and risk notes, then record conclusions and action items with owners and due dates.
+SDK 的 review 材料我发到群里了，测试证据还缺，acceptance 签字能不能下周补？
+评审没过能上线吗？
+整理一份评审记录：结论、待办、负责人、截止时间，全部关闭后归档，再约一次复盘。
+验收时发现测试证据和风险说明对不上，帮我排一下是范围变了，还是检查项漏了。
+先开评审会还是先补测试证据？相关方的时间不好凑，只能选一个。
+把 Python SDK 前几次评审的待办关闭时间列出来，看平均要拖多久才签字。
+只改了个注释的补丁版本，还要走完整评审和验收吗？哪些情况可以不适用？

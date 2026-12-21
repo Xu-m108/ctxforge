@@ -1,0 +1,12 @@
+React 组件操作前先把输入、输出、参与角色和当前状态梳理清楚。
+这次要处理 6 个组件、2 个业务对象编号和 3 个参与角色，前置校验和权限确认怎么记录？
+关键步骤超时又出现重复提交，先暂停还是走兜底步骤升级给负责人？
+操作权限由谁授予，临时权限的有效期和审批记录怎么留？
+Walk through the standard operating procedure for the React component: confirm inputs, outputs, roles, permissions, and current state, then save each step and handle timeout or duplicate submission.
+这个 React 组件的 SOP 要先做前置校验和权限确认，遇到 timeout 或重复 submit 就按兜底步骤升级，操作记录归档到工单。
+组件操作先校验权限吗？
+给我一份操作清单：输入输出、角色分工、前置校验、关键步骤结果、异常兜底和归档编号。
+操作后数据不一致，先查重复提交、权限不足还是前置校验漏项？帮我按原因排序。
+异常时先暂停等负责人还是直接走兜底步骤，时效和风险怎么选？
+从没有固定步骤到有前置校验、异常分支和操作留痕，React 组件操作流程是怎么演进的？
+只读查询或临时调试也要走完整步骤和归档吗，哪些情况算未定义状态要先停下来确认？

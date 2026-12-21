@@ -1,0 +1,12 @@
+按标准操作流程处理一批用户隐私数据请求，先确认输入、输出和参与角色，再记录要处理的对象编号。
+这批有 12 个对象编号要处理，每一步结果都要保存，完成后把操作记录归档到工单。
+操作时遇到超时和重复提交，按兜底步骤处理，必要时暂停并升级给负责人。
+执行前先做权限确认，没有对应操作权限的人不能跳过前置校验直接改数据。
+Walk me through the standard operating procedure for a user privacy data request: confirm the inputs, outputs and roles, run the pre-checks and permission check, save each step, then archive the record to the ticket.
+先做 pre-check 和权限确认，timeout、重复提交、权限不足这些异常分支按兜底步骤走，最后把操作记录 archive 到工单。
+没权限能跳过校验吗？
+给我一份流程执行清单：输入输出、角色分工、前置校验、关键步骤结果、异常处理路径和归档位置。
+流程卡住了，帮我按原因排序：权限不足、上游系统数据不一致，还是重复提交导致状态没更新？
+同样的隐私数据请求，走标准流程逐步留痕，还是先手工处理事后再补记录，哪个更稳妥？
+把这次操作的时间线整理出来：前置校验、关键步骤、异常处理、结果核对、归档时间。
+遇到流程里没定义的状态，是继续往下走还是先停下来找负责人确认？

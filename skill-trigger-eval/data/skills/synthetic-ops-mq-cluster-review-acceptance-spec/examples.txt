@@ -1,0 +1,12 @@
+帮我组织消息队列集群的评审与验收，材料要包含目标、范围、方案、检查项、测试证据和风险说明。
+评审记录里结论、待办、负责人和截止时间四个字段必须填全，验收单还要签字确认。
+评审没通过、关键待办还没关闭，是不是不能进入下一阶段？这种卡住的情况怎么处理？
+谁有权限在验收单上签字？评审参与方名单和审批人怎么确定？
+Prepare the review and acceptance package for the message queue cluster: scope, checklist, test evidence, risk notes, and a sign-off record.
+评审 material 里 checklist 和 test evidence 要齐，结论和 action item 都要有 owner 和 deadline。
+验收单谁来签字？
+给我一份评审交付清单：评审材料、参与方名单、逐项核对结论、待整改项、复核记录和归档。
+验收一直被退回，帮我分析原因：测试证据不全、检查项没逐条核对，还是风险说明缺失？
+先评审再验收，还是合并成一次会议？两种方式怎么取舍？
+把上次评审到验收的时间线理一下：评审日期、待办关闭时间、签字确认和上线复盘。
+哪些变更可以不经过完整评审？小改动或者回滚操作算例外吗？

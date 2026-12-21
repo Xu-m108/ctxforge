@@ -1,0 +1,12 @@
+帮我按办公网络性能优化检查表先采集延迟、吞吐和资源占用的基线，再定位瓶颈。
+这次压测目标是 P95 延迟低于 300ms、吞吐提升到 2000 QPS，错误率不超过 0.1%，基准数据还缺哪几项？
+优化后回归压测吞吐上去了但错误率从 0.1% 升到 0.8%，要不要回滚这次缓存配置？
+压测环境要用生产脱敏数据，谁审批，账号权限和有效期怎么设？
+Can you capture the baseline for latency, throughput and resource usage, then rank office network optimizations by benefit and cost?
+先用 flame graph 和 slow query 找 office network 的瓶颈，再做 regression load test 对比 P95 和 throughput。
+P95 和吞吐的基线有吗？
+输出一份优化交付物：优化前后 P95/P99、吞吐、资源占用和错误率对比，附容量结论与遗留风险，并完成回归压测。
+办公网络访问慢，按火焰图、慢查询和链路追踪排原因，先怀疑缓存命中率还是数据库？
+先加缓存还是先扩容量，办公网络这次资源占用高但吞吐没降，收益和成本怎么权衡？
+办公网络性能优化从采集基线、定位瓶颈到回归压测，通常按什么时间线推进？
+只改办公网络非核心链路的日志级别，没有压测数据，也要走性能优化检查表吗？

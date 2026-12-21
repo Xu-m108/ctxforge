@@ -1,0 +1,12 @@
+鉴权中心这次权限模型改造要组织评审，材料里放目标、范围、方案、检查项、测试证据和风险说明。
+验收单上要有 6 个检查项，其中测试证据和风险说明必须由负责人签字；评审待办要写负责人和截止时间。
+鉴权中心评审时发现令牌兼容性测试证据缺失，关键待办还没关闭；这种情况能不能先进入上线阶段，还是必须整改后重审？
+鉴权中心的验收评审需要哪些相关方参加？负责人、后端、安全和运维都要签字吗，评审记录保留多久？
+We need a review and acceptance session for the auth center permission model change. Prepare the scope, solution, checklist, test evidence, and risks, then record conclusions, owners, and deadlines.
+帮我看下 auth center 的 review package，scope、test evidence 和 risk 都有了，但 key todo 没有 owner 和 deadline，能进 acceptance 吗？
+鉴权中心评审要准备什么？
+给我一份鉴权中心评审验收清单，按材料准备、相关方邀请、逐项核对、待办跟踪、签字确认和归档六步走，附测试证据清单。
+鉴权中心验收后上线还是出现权限错配，评审记录里却写着全部通过；帮我按测试证据、检查项覆盖、待办关闭和签字确认排原因。
+鉴权中心的改造是走正式评审加验收签字，还是只做一次方案宣讲？前者周期长但责任清楚，后者快但关键待办容易漏。
+从鉴权中心上次只做口头评审，到现在要求测试证据、待办跟踪和签字归档，帮我梳理评审验收流程的演进。
+只改鉴权中心的一个配置默认值、不涉及接口和数据模型，也要走完整评审验收吗？如果评审通过但关键待办未关闭，能否先上线后补？

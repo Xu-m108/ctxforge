@@ -1,0 +1,12 @@
+给 Helm Chart 的 release 元数据做一次全量备份，保留周期设成 30 天，存到异地对象存储。
+这次要备份的 Chart 版本是 1.4.2，values 和历史 release 各留 5 个版本，帮我确认保留周期和加密方式。
+上次备份任务跑到一半报存储配额不足，增量链断了，现在要回到前一天的备份点该怎么处理？
+生产集群的备份存储桶只给值班 SRE 开了 90 天临时读权限，恢复演练要提权的话走谁的审批？
+We need to verify the integrity of the nightly Helm release backups and confirm the 15-minute RPO still holds after the storage move.
+Helm Chart 的 backup job 昨天失败了，帮我看下 retention policy 设的是 7 天还是 30 天？
+Chart 备份还能恢复吗？
+给我一份恢复演练清单：隔离环境、完整性校验、耗时记录、数据一致性核对，最后出报告给负责人签字。
+恢复后业务数据比生产少了两天的订单，帮我按备份失败、增量链断裂、覆盖范围错误排个排查顺序。
+全量每天一次和增量每小时一次，在 RTO 两小时的目标下选哪个更合适？
+把过去三个季度这套备份策略的变更理一下，包括保留周期从 14 天调到 30 天那次。
+单机开发环境的临时 Chart 要不要纳入备份范围，加密和保留周期要求也适用吗？

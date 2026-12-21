@@ -1,0 +1,12 @@
+React 组件里的状态数据和 Props 快照要做全量备份，帮我先把备份范围定下来。
+状态管理的保留周期设 30 天、RPO 15 分钟、RTO 2 小时，备份文件要加密，这些参数怎么落到备份任务里？
+增量备份失败触发备份告警后，恢复演练要不要回滚到上一份全量备份？
+备份数据的访问权限给谁，90 天保留周期到期后权限会自动收回吗？
+Set up full and incremental backups for React component state, with RPO 15 minutes and RTO 2 hours, and verify restore in an isolated environment.
+React 组件的 state 备份任务每天凌晨跑，增量失败就发 backup alert，保留周期先按 30 天可以吗？
+React 组件状态怎么备份恢复？
+给我一份 React 组件数据备份交付清单：全量/增量任务、完整性校验、恢复演练记录和备份告警接收人，按顺序列出来。
+恢复演练耗时比上次多了两倍，先查备份文件完整性、隔离环境资源还是增量链断裂？帮我按原因排个序。
+React 组件状态用全量备份还是增量备份更合适，RPO 15 分钟和存储成本怎么取舍？
+从最早每天全量备份，到后来加增量备份和恢复演练，这套 React 组件数据策略是怎么一步步演进的？
+哪些 React 组件数据不该进备份，比如只存在内存里的 Props/State 或埋点参数？敏感字段加密后还能恢复吗？

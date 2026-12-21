@@ -1,0 +1,12 @@
+会员权益方案下周评审，帮我把目标、范围、检查项和测试证据整理成一页结论。
+这次会员权益方案验收要覆盖 3 个权益包、2 类会员等级，验收标准里写清埋点口径和灰度范围。
+会员权益方案评审不通过或关键待办没关闭就退回整改，不能进入上线；这种情况需要谁签字确认关闭？
+会员权益方案的评审记录要谁签字？验收单的有效期和归档周期怎么定？
+For the membership benefits plan review, collect the acceptance criteria, test evidence, open actions, and risk notes, then get sign-off from the product owner.
+会员权益方案 review 先把 checklist 和 test evidence 对齐，pending item 没 close 就不要 sign off。
+会员权益方案验收签字了吗？
+把会员权益方案的验收交付物列全：评审材料、逐项检查结论、待办负责人和截止时间、测试证据、签字归档。
+会员权益方案评审被卡住了，是测试证据不足还是待办没关闭？帮我按影响程度排一下原因。
+会员权益方案验收是用评审会签字还是邮件确认？两种方式在留痕和时效上怎么选？
+会员权益方案从需求评审到验收归档，历史上一般几个节点、每轮隔多久？
+会员权益方案只改了一个权益描述、不涉及系统配置，还需要走完整评审和验收签字吗？

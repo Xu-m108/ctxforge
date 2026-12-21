@@ -1,0 +1,12 @@
+帮我对用户隐私数据的读写做性能优化，先把延迟、吞吐、资源占用和错误率的基准指标定下来。
+目标是 P99 从 1.2s 降到 500ms、吞吐提升 30%，先采一轮优化前的压测基线。
+优化后回归压测发现错误率上升，先回退这次改动，确认功能正确性和稳定性都没下降。
+压测如果要用生产数据，得先脱敏并走审批，这个审批归谁签？
+Help me optimize the performance of user privacy data access: capture baseline latency P95/P99, throughput and resource usage, locate the bottleneck with flame graphs or slow query logs, then run a regression load test.
+先看 slow query 和 flame graph 定位瓶颈，再按收益成本排优化项，改完必须做一轮 regression 压测。
+没基线能直接优化吗？
+给我一份优化交付清单：优化前基线、瓶颈定位证据、优化项排序、回归压测结果、容量结论和遗留风险。
+延迟 P99 突然翻倍，帮我按收益排序排查：慢查询、缓存命中率下降，还是链路某一段资源饱和？
+同样要把 P95 降下来，加缓存和改慢查询哪个收益更大、回归风险更小？
+把这轮性能优化的前后对比整理成时间线：基线采集、瓶颈定位、逐项实施、回归压测、上线后观察。
+只加了索引、没动用户隐私数据字段和权限的优化，也要做完整压测和容量评估吗？

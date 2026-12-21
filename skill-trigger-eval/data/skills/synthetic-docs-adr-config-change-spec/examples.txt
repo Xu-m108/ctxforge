@@ -1,0 +1,12 @@
+改架构决策记录 ADR 的配置前，先记录当前基线、字段含义和依赖方。
+这次要改 3 个开关字段，生效时间定在周六 02:00，差异对比和回退步骤要附在评审里吗？
+预发验证时权限边界报错，配置保存了一半，是按回退步骤恢复还是继续小步推送？
+ADR 配置变更评审谁审批？共享配置项要不要下游负责人确认，变更窗口和生效时间怎么定？
+I need to change an ADR configuration flag in production; show me the baseline diff, test evidence, approver list, and rollback steps.
+ADR 的 config change 要先在 staging 验证，diff 和 rollback plan 谁来 review？
+ADR 配置能热改吗？
+给我一份 ADR 配置变更清单：基线快照、字段差异、依赖方、预发验证、审批、灰度生效、回退和台账更新。
+ADR 配置生效后核心链路异常，可能是字段含义理解错、共享项影响下游还是批量推送太快？帮我排原因。
+ADR 配置变更走一次性批量推送还是灰度小步生效？下游有 4 个系统时怎么选？
+ADR 配置从手工改文件到现在的评审加台账，变更窗口和回退机制经历了哪些版本？
+只改 ADR 的注释文字、不动开关，也要走配置变更评审和回退步骤吗？

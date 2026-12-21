@@ -1,0 +1,12 @@
+把第三方 SDK 使用中最常被问到的报错和踩坑做法按场景整理一下。
+FAQ 条目要写清 SDK 版本、适用场景、原因、推荐做法和检查步骤，先覆盖最近 10 个高频问题。
+遇到 SDK 初始化失败但示例代码能跑，是版本不兼容还是权限没配？这种问题怎么给出反例和替代方案？
+涉及权限和安全注意事项的条目发布前要谁审批？内容有效期和复核周期怎么定？
+Please turn the most common third-party SDK errors into an FAQ with causes, recommended fixes, examples, and a list of cases where the advice does not apply. Mark the SDK version and last-reviewed date for each entry.
+第三方 SDK 的 FAQ 里这条 best practice 有点过时了，版本还是 2.x，要不要标成 not applicable 再补个新例子？
+第三方 SDK 初始化失败咋办？
+给我一份 SDK 最佳实践清单：高频问题、原因说明、推荐做法、示例、适用边界和维护人。
+第三方 SDK 偶发崩溃，可能是版本不兼容、权限缺失或线程调用错误，帮我按排查优先级排一下。
+第三方 SDK 出问题先查 FAQ 还是直接找供应商支持？内部已有 20 条常见问题，想比较响应速度。
+第三方 SDK 的常见问题内容多久更新一次？从收集反馈到下线过期条目，流程怎么排？
+哪些第三方 SDK 经验不能写成通用最佳实践？比如只对某个版本或某个业务场景有效的做法，边界怎么标？

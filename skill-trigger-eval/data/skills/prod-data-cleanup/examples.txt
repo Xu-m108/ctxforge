@@ -1,0 +1,12 @@
+生产库里那张 order_log 历史表要清掉，先按流程走审批和备份，再执行 drop table，不要直接开始操作。
+这次要清理的日志表大约 800GB，得先确认两个副本都在、备份可以恢复，并且只保留最近 30 天的数据。
+drop table 执行到一半报告锁等待超时，要马上停止操作，按回滚方案从备份恢复，并把报错和命令输出一起记录到操作记录里。
+值班负责人和 DBA 两个人都要有 drop 权限，变更窗口只到今晚 23:00，临时授权在用完当天就回收。
+Before dropping the history table in production, confirm the backup and replica status, then get the change approved.
+清理 production 的 log 表之前，先 check 一下 replica 和 backup，再走 approval。
+线上日志表能直接 drop 吗？
+给我一份删表前的检查清单：容量、副本、备份、双人复核时间线、回滚方案，逐项打勾。
+清理完容量不降反而告警变多，帮我按可能性排一下：副本同步延迟、备份锁，还是清理条件写错了。
+同样要缩减占用，是直接 drop 整张历史表，还是分批 delete 老数据更稳妥？
+把这张日志表从上线、涨到 800GB 到这次清理的时间线拉一下，附上历次变更记录。
+只读备库上的历史表清理算不算这类变更？还是说非生产库可以跳过双人复核？

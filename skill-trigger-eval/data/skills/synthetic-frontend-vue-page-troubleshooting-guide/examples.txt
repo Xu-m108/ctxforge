@@ -1,0 +1,12 @@
+Vue 应用大面积白屏，先收集报错信息、发生时间和影响范围。
+错误码 502 集中在 3 个路由上，影响约 12% 的用户，日志里的 traceId 怎么串起来？
+定位不到根因，是先降级还是直接回滚上一个版本？回滚后现场证据怎么保留？
+生产环境重启和清缓存要谁双人复核？复核记录写在哪里？
+Our Vue app is failing on checkout: gather the error codes, time window and blast radius, rank the likely causes, and only then decide between rollback and a minimal fix.
+先看 trace 和 log，确认是不是最近一次 deploy 引入的，再决定 rollback 还是 hotfix。
+白屏先查日志还是链路？
+出一份故障记录：时间线、根因、影响范围、改进项，核心指标恢复后再观察一个监控周期。
+首屏加载失败同时 CDN 返回 403，先怀疑配置差异、构建产物还是接口鉴权？按可能性排序。
+隔离故障模块和整体回滚怎么选？已经影响 12% 用户的情况下哪个恢复更快？
+这类故障历史上出现过几次？从第一次的盲目重启，到现在先看链路再动手，中间改了什么？
+什么情况不该自己修？涉及数据不一致或要改数据库的时候是不是必须升级给负责人？

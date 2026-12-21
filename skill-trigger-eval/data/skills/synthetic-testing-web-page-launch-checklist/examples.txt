@@ -1,0 +1,12 @@
+上线前把版本差异、依赖、容量、权限、监控告警、回滚点逐项过一遍，标负责人和结论。
+这次发布涉及 12 个前端模块，回滚点定在上一版 tag，检查项一共 18 条。
+有 2 项没通过就先建整改跟踪，不允许带风险上线；已经发了的话按回滚点恢复。
+临时豁免需要审批记录，负责人没签字确认的检查项不能算通过。
+Run the pre-release checklist: version and config diff, dependencies, capacity, permissions, monitoring and rollback point, with an owner for each item.
+先过一遍 pre-release checklist，smoke 测试在 staging 做完，rollback point 记到 tag 上。
+检查项没过能上线吗？
+给我一份上线清单模板：检查项、负责人、通过标准、冒烟结论、回滚点、检查记录。
+上线后核心链路 502，先看监控告警还是先回滚？给个判断顺序。
+灰度发布和一次性全量发布，这次 12 个模块该选哪个？
+上个月那次带风险上线后来出了什么问题？检查清单里补了哪几条？
+只改一个静态文案的发布，也要走完整 18 条检查吗？

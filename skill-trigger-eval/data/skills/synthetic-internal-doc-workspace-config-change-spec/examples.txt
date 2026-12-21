@@ -1,0 +1,12 @@
+我要改协作空间的共享开关和默认权限，先记录配置基线再提交变更评审，对吗？
+这次变更涉及 3 个配置项：外链分享、默认只读、附件大小上限；差异对比和生效时间要填在哪？
+预发验证正常，生产灰度后核心业务流报错；按回退步骤恢复旧配置时，下游依赖要不要一起回滚？
+生产配置变更需要谁审批？变更窗口只开 1 小时，临时权限到期后怎么确认配置台账和账号都回收？
+I need to change the default sharing permission in the collaboration space. Can you review the config diff, rollback steps, and proposed maintenance window before I apply it?
+帮我把 collaboration space 的 share 开关从关闭改成开启，先做 config baseline 和 diff，再走 change review。
+协作空间配置怎么回退？
+给我一份配置变更交付清单：当前基线、目标配置、字段含义、依赖方、测试验证、差异对比、回退步骤、配置台账。
+改完共享配置后部分用户看不到入口；按配置生效时间、字段含义、权限边界、下游依赖、缓存排排查顺序。
+共享配置直接在后台改，还是走工单加评审？从生效速度、回退难度和审计要求比较一下。
+协作空间配置变更从提交评审到生效一般分几个阶段？灰度观察多久、什么时候更新配置台账？
+只改一个无依赖的显示字段，也要完整评审和回退方案吗？哪些配置变更可以不进变更窗口？

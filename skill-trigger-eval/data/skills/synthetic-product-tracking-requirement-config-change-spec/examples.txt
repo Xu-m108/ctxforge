@@ -1,0 +1,12 @@
+改埋点配置前先导出当前基线快照，再提交变更评审。
+这次要改 6 个字段和 2 个开关，影响 3 个下游依赖方，生效时间定在周四凌晨的变更窗口。
+配置保存后关键业务流报错，回退步骤怎么走？共享配置项改了会不会连累下游？
+生产配置的修改权限只给配置管理员，变更评审要产品和技术负责人双签，审批有效期 48 小时。
+Before changing the tracking config, export a baseline snapshot, verify the new fields and switches in staging, and attach a diff with rollback steps to the review.
+帮我做一次 config change：先 backup 旧配置，再在 staging 验证 field 和 switch 的兼容性。
+改埋点配置要评审吗？
+给我一份配置变更清单：基线快照、差异对比、影响范围、回退步骤、生效时间、台账更新。
+灰度后埋点数据少了，帮我排一下：是字段含义理解错、开关没生效，还是下游依赖没同步？
+小步推送还是一次性全量生效，这次 6 个字段的变更怎么选？
+把这个埋点配置的变更历史按时间线拉出来，包括每次改的字段、审批人和回退记录。
+哪些配置改动可以不进评审，比如只改描述文案或测试环境里的开关？

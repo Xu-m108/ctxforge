@@ -1,0 +1,12 @@
+内部知识库搜索最近变慢，先采集延迟、吞吐、资源占用和错误率的基线，再做压测定位瓶颈。
+优化目标是 P95 延迟降到 300ms 以内、吞吐提升 30%，先跑一轮压测拿到优化前数据。
+改完缓存后压测报错率上升，先回退这次优化，确认功能正确性和稳定性再重新排队列。
+性能优化上线前要知识库负责人确认压测环境和基准指标，不能牺牲可观测性，变更后必须回归核心链路。
+Profile the internal knowledge base search performance: capture baseline latency, throughput, resource usage, and error rate, find bottlenecks with flame graphs or slow query logs, then regression test each optimization.
+search 的 P95 latency 太高，先看 flame graph 和 slow query，按收益/成本排序优化项，改完做 regression load test。
+搜索为啥这么慢？
+给我一份性能优化检查表：性能目标、基准指标、压测数据、火焰图/慢查询定位、优化项排序、回归压测、前后对比和容量结论。
+知识库搜索延迟高但 CPU 不高，帮我按慢查询、缓存命中率、链路追踪和资源占用排一下原因。
+先加缓存还是先改慢查询？我要比较延迟收益、实现成本和回归风险。
+这次搜索优化从采集基线到回归压测用了多久？P95 延迟和吞吐前后变化有没有历史记录？
+只改前端展示、不动搜索链路，也要做压测和回归吗？没有基线的优化是不是不应该上线？

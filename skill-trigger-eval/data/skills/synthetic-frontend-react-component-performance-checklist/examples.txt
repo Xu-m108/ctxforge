@@ -1,0 +1,12 @@
+React 组件首屏性能优化前先采基线，再用火焰图定位瓶颈。
+目标把 P95 延迟从 1.2s 降到 800ms、吞吐提升 20%，资源占用不能超过 15%，压测环境怎么准备？
+优化后回归压测发现错误率上升，先回滚代码还是恢复缓存配置，功能正确性怎么确认？
+性能目标的临时放宽由谁审批，豁免有效期到什么时候？
+Measure the baseline for the React component, use flame graphs and tracing to find bottlenecks, rank fixes by benefit and cost, then rerun load tests and compare P95 and throughput.
+这个 React 组件的 first paint 太慢，先看 lazy loading 和 bundle 大小，再做 regression test 对比 P95 和 throughput。
+组件首屏太慢怎么优化？
+给我一份性能优化交付清单：基线数据、火焰图、优化项排序、回归压测、容量结论和遗留风险。
+P99 延迟高但吞吐正常，先查慢查询、缓存命中率还是链路追踪里的副作用？帮我按收益排序。
+先优化懒加载还是先减构建产物，收益和成本怎么取舍？
+从只看首屏时间到建立 P95/P99、吞吐和容量评估，这套 React 组件性能优化方法是怎么演进的？
+哪些性能优化不适用，比如很小的组件做懒加载反而增加请求？没有基线数据的改动能上线吗？

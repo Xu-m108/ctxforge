@@ -1,0 +1,12 @@
+数据质量规则跑得太慢，帮我采集优化前的延迟、吞吐和资源占用基线，再定位瓶颈。
+事实表分区扫描量到了 2TB，P95 延迟 18 分钟，压测环境只有 4 个节点，先优化哪一项？
+优化后吞吐上去了但校验结果不一致，是不是缓存命中率的问题？要不要先回滚这次配置变更？
+没有基线和压测数据能不能先上线？性能优化变更的审批人和上线后观察期怎么定？
+Create a performance optimization checklist for data quality rules, with baseline latency, throughput, resource usage, flame graphs, slow queries, and regression load tests.
+先抓 P95/P99 latency 和 throughput baseline，再用 flame graph 找 bottleneck，最后做 regression load test，别牺牲 correctness。
+慢查询和火焰图先看哪个？
+给我一份性能优化交付清单：基线采集、瓶颈定位、优化项排序、回归压测、容量结论和遗留风险，每项写验收标准。
+慢查询和火焰图都看了，还是找不到瓶颈，帮我按延迟、吞吐、资源占用和错误率排个诊断顺序。
+加缓存和拆分区两种优化怎么选？延迟 P99 高但资源占用已经到 80%，哪个收益更大、风险更低？
+帮我整理这轮性能优化的时间线：优化前基线、压测、逐项实施、回归验证、上线观察，各阶段的关键指标怎么变？
+哪些性能优化不能做？比如为了降延迟牺牲数据质量校验的准确性，或者没有基线就直接改配置，算不算越界？

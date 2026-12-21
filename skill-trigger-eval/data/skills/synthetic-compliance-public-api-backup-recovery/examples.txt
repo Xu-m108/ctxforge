@@ -1,0 +1,12 @@
+对外 API 的数据备份要先定数据范围、保留周期和 RPO/RTO，再配置全量和增量任务。
+对外 API 备份保留 90 天、RPO 15 分钟、RTO 2 小时，全量和增量备份怎么排期？
+对外 API 增量备份连续两次失败，成功告警也没发出来，是先补全量还是先查存储权限？
+恢复演练要用隔离环境，备份加密密钥和访问权限由谁审批，临时权限有效期多长？
+Our external API backup has a 15-minute RPO and 2-hour RTO; how often should we run full and incremental backups, and how do we verify integrity?
+对外 API 的 backup 保留 90 天，RPO 15 分钟，restore drill 在隔离环境怎么做一致性校验？
+API 备份失败，先查告警？
+出一份对外 API 恢复演练清单：备份完整性、隔离环境、恢复耗时、数据一致性校验和失败处理都要覆盖。
+对外 API 恢复后数据对不上，按原因排序是备份过期、增量链断裂还是用旧备份覆盖了生产新数据？
+对外 API 备份选全量还是增量，RPO 15 分钟和存储成本怎么取舍？
+一次对外 API 恢复从选备份点到一致性校验，时间线要记录哪些耗时和失败处理节点？
+对外 API 只读查询数据也要备份吗，日志类数据能不能不进 RPO/RTO 范围？

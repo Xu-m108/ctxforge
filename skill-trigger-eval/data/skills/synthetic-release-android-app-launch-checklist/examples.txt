@@ -1,0 +1,12 @@
+帮我把这个 Android 应用的上线检查清单过一遍，逐项标负责人和结论，没过的建整改跟踪。
+Android 应用这次上线涉及版本 3.2.1、配置差异 4 项、依赖 2 个，检查项里还要加容量、权限和监控告警。
+灰度冒烟发现核心接口报错，清单里的回滚点还没确认，帮我判断是先回滚还是继续排查。
+上线检查有 2 项没过，能不能申请临时豁免？需要谁审批，豁免记录归到哪里？
+Review the Android app launch checklist covering version and config diffs, dependencies, capacity, permissions, monitoring, and the rollback point.
+Android 应用上线前把 checklist 走完，version 3.2.1 的 config diff、依赖和 rollback point 都要有人确认。
+Android 上线清单谁确认？
+给我一份上线交付清单，包含检查项、负责人、通过标准、预发冒烟结果、监控告警状态和回滚点。
+上线后核心链路异常，帮我按版本差异、配置差异、依赖、容量、监控告警排排查顺序。
+这次 Android 应用是直接全量上线还是先灰度？清单通过标准和回滚点怎么取舍？
+从预发冒烟到上线窗口执行再到上线后复核，Android 应用的检查记录应该按什么顺序留档？
+哪些 Android 应用改动可以简化上线检查？只改文案或只动测试环境是否也要回滚点和负责人确认？

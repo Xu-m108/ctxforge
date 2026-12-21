@@ -1,0 +1,12 @@
+帮我把这个 Android 应用的配置变更走一遍，先导出现有基线，再改测试环境的开关。
+Android 应用的推送开关要从关闭改成开启，涉及 3 个下游依赖，生效时间定在今晚 22 点的变更窗口。
+配置保存后核心下单流程报错，帮我按回退步骤恢复旧配置，并确认下游依赖有没有被影响。
+生产配置变更要谁审批？灰度批次和生效时间怎么填，临时开关要不要写有效期？
+Prepare a config change for the Android app with a baseline snapshot, the diff, dependency impact, rollback steps, and production approval.
+Android 应用的配置变更先做 baseline 导出，改完在 preprod 验证，diff 和 rollback 步骤一起提评审。
+Android 配置改前要备份吗？
+给我一份配置变更交付清单，包含当前基线、目标配置、差异对比、依赖方、回退步骤和配置台账更新。
+配置生效后只有部分用户异常，帮我按字段含义、灰度批次、依赖方、回退点排排查顺序。
+这个 Android 配置开关是直接改生产还是先灰度？小步保存和一次性批量推送怎么取舍？
+回顾一下 Android 应用配置从基线记录、测试验证、评审、生效到台账更新的流程顺序。
+哪些 Android 配置变更可以不进变更窗口？只改注释或测试环境配置是否也要备份和审批？

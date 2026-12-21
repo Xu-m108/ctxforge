@@ -1,0 +1,12 @@
+帮我给这个 Android 应用配监控告警，核心指标先覆盖成功率、延迟、饱和度和业务量。
+Android 应用支付接口延迟告警阈值设 P95 超过 800ms 持续 5 分钟，分 P1/P2 两级，值班群要收到。
+告警触发了但值班群没人收到，帮我查接收人、抑制规则和升级路径，确认是不是被静默了。
+生产告警规则谁能改？P1 告警要绑哪些接收人和升级路径？
+Configure monitoring and alerts for the Android app with success rate, latency, saturation, traffic, severity levels, and an escalation path.
+Android 应用的 monitoring 要加 success rate、latency P95 和饱和度，alert 阈值按 baseline 设，还要绑 on-call 群。
+Android 告警阈值怎么定？
+给我一份告警上线清单，包含指标采集、看板、阈值、持续时间、分级、接收人、升级路径和排查手册链接。
+最近误报特别多，帮我按阈值太低、持续时间太短、抑制规则缺失、接收人不准确排一下原因优先级。
+Android 应用告警用固定阈值还是基于基线动态阈值？P1 和 P2 的分级怎么选更合适？
+从梳理核心指标到模拟触发验证，再到定期复盘误报漏报，Android 应用告警配置的演进顺序是什么？
+哪些 Android 应用指标不需要配告警？纯展示看板、非核心业务量是否可以不设接收人和升级路径？

@@ -1,0 +1,12 @@
+数据质量规则突然大面积报错，帮我收集故障现象、错误码、发生时间和影响范围，再列排查假设。
+昨晚 23:10 开始，3 个分区校验失败，影响 2 个下游系统，最近一次变更改了调度配置，先查哪里？
+定位到是分区数据不一致，最小化修复和回滚预案怎么选？回滚后核心指标要观察多久？
+生产环境要执行隔离和降级，需要双人复核吗？值班联系人和日志查看权限找谁确认？
+Troubleshoot the data quality rule failure: collect symptoms, error codes, impact scope, recent changes, logs, metrics, and produce an RCA with a timeline.
+先确认 impact scope 和 recent change，再看 log、metric 和 config diff；如果是 data inconsistency，就做 isolation 或 rollback。
+校验失败先查日志吗？
+给我一份故障排查交付清单：现象和影响范围、最近变更、监控日志链路、原因假设验证、根因、修复回滚、复盘改进项。
+核心指标恢复了但告警还在响，帮我按症状、日志、链路和配置差异排一下剩余原因，优先看哪个？
+先回滚还是先隔离？这次影响 2 个下游系统，但回滚会丢一批分区数据，哪个风险更低？
+帮我按时间线还原这次故障：发生时间、发现时间、影响范围扩大、定位根因、回滚降级、指标恢复，各节点写证据。
+哪些故障不该直接重启？没有确认影响范围和最近变更，或者生产高风险操作没人复核时，是不是先别动？

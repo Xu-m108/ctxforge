@@ -1,0 +1,12 @@
+帮我给用户隐私数据配一套监控告警，先梳理成功率、延迟、饱和度和业务量这些核心指标。
+延迟阈值想按 P95 设成 800ms、持续 5 分钟触发，分级和抑制规则一并配好。
+模拟触发后发现告警没送达值班群，先补上接收人和升级路径，再验证一遍是否可达可处理。
+告警接收人和值班群的调整要谁审批？配置变更要留痕并写清生效时间吗？
+Set up monitoring and alerting for user privacy data: cover success rate, latency, saturation and business volume, then add thresholds, duration, severity and inhibition rules, and bind receivers and an escalation path.
+帮我把告警的 threshold 和 duration 按基线调一下，重点压误报率，critical 级别一定要配 escalation path。
+告警没接收人怎么办？
+交付一份告警配置清单：核心指标、看板、阈值、持续时间、分级、抑制规则、接收人、值班群和排查手册链接。
+最近告警噪声很大，帮我按原因排序：阈值太低、持续时间太短，还是抑制规则没覆盖重复事件？
+关键告警是直接打到值班群，还是先走升级路径再通知？哪种误报和漏报更可控？
+帮我梳理这套告警规则的演进：基线怎么定的、阈值调过几次、误报复盘后具体改了什么。
+内部测试环境的隐私数据指标，也要按这套阈值、分级和升级路径配告警吗？

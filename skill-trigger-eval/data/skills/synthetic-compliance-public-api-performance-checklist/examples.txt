@@ -1,0 +1,12 @@
+帮我把对外 API 的性能优化项按收益和成本排一下，先定位瓶颈，再决定改代码还是改缓存配置。
+对外 API 的延迟基线要采集 P95 和 P99，吞吐和资源占用也一起记录，压测环境用和生产同规格的两台实例。
+压测发现吞吐没提升、错误率反而上去了，是先回滚这次优化，还是保留现场查日志？
+生产数据脱敏后才能带到压测环境，这个审批找合规负责人还是数据负责人？有效期一般写几天？
+Our public API P95 is 800 ms and the target is 300 ms, but the last cache change did not improve throughput. Can you outline the baseline, bottleneck analysis, regression load test, and rollback criteria before we ship?
+对外 API 的 P99 有点高，先看 flame graph 还是 slow query？我担心 cache 命中率低只是表象。
+对外 API 压测基线怎么定？
+给我一份对外 API 性能优化检查项：先采集基线，再看火焰图和慢查询，最后回归压测并记录优化前后对比。
+对外 API 延迟突然升高，监控显示缓存命中率下降、慢查询变多，帮我按可能性排一下原因。
+这次对外 API 优化是先把 P99 压下来，还是先提升吞吐？资源只有两台机器，想听取舍。
+从最初的基线采集到上线后观察，对外 API 这轮优化各阶段的先后顺序怎么排？中间要不要安排一次回归压测？
+哪些对外 API 场景不适合先做缓存优化？比如写多读少或强一致要求的接口，应该怎么判断？

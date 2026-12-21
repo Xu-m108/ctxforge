@@ -1,0 +1,12 @@
+把 gRPC 服务最常被问到的问题整理成问答，每个都要写原因说明、推荐做法和检查步骤。
+错误码这块要覆盖 UNAVAILABLE、DEADLINE_EXCEEDED 和 RESOURCE_EXHAUSTED 三类，每类配一个反例。
+有人照抄别人的重试配置把下游打挂了，这种坑怎么在问答里标注不适用场景和替代方案？
+问答的维护人和更新周期怎么定？过期条目谁来下线，涉及权限和安全的答案要不要审批？
+Collect the top gRPC pitfalls our team hits, and for each one give the cause, the recommended pattern, and when it does not apply.
+帮我把 gRPC 常见问题里关于 timeout 和 retry 的条目 update 一下，顺便标上 maintainer 和更新时间。
+gRPC 超时怎么设才合理？
+整理一份最佳实践清单：接口契约、错误码、幂等、限流降级、链路追踪，每条配一个易错点。
+同一个报错有人说是超时有人说是限流，怎么按发生频率和影响面把原因排序，再写进问答？
+FAQ 里同一个问题是给一个通用推荐做法，还是分场景给多个方案？我们调用方差异很大。
+这些问答从最初的手写清单，到按场景分类，再到现在的版本化维护，中间淘汰了哪些过期条目？
+灰度期间临时调大超时这种一次性经验，适合写进通用最佳实践吗？边界在哪？

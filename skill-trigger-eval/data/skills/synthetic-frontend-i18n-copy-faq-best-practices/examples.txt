@@ -1,0 +1,12 @@
+国际化文案最常见的问题先帮我按场景分类，给出原因、推荐做法和示例，优先覆盖 Button 和表单校验提示。
+en-US 里 Button 的复数形式和占位符顺序总出错，这类问题在 i18n 文案里算高频吗？需要补几条示例？
+有人把某个场景的经验当成通用规则，结果 ja-JP 文案长度溢出，这种反例应该怎么标注适用和不适用？
+国际化文案问答的维护人和更新周期怎么定？涉及权限、安全和性能的条目要不要指定审批人？
+What are the most common i18n copy mistakes for en-US and ja-JP, and what is the recommended practice for placeholders, pluralization, and text expansion? Include examples and cases where the advice does not apply.
+国际化文案 FAQ 里 Button 和表单校验提示的高频问题怎么整理？要给出推荐做法、反例和适用场景。
+国际化文案有啥坑？
+给我一份国际化文案最佳实践清单，按报错、占位符、复数、文案长度和 a11y 分类，每条带原因、示例和检查步骤。
+国际化文案在 ja-JP 显示截断，可能是翻译太长、容器宽度固定还是 i18n 占位符顺序错？帮我按常见程度排一下。
+国际化文案的常见问题该写成通用规则还是分场景说明？比如 en-US 的复数规则和 ja-JP 的敬语，两者能共用一条最佳实践吗？
+国际化文案 FAQ 从最早的手写清单到现在按版本维护，更新周期和维护人是怎么演进的？
+哪些国际化文案经验不能套用到所有语言？比如 en-US 的缩写、ja-JP 的敬语和 RTL 语言的标点，哪些场景要单独说明？

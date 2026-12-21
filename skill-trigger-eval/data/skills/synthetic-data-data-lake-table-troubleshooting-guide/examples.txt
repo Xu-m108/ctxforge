@@ -1,0 +1,12 @@
+这张数据湖表刚出了故障，先帮我收集报错信息、发生时间、影响范围和最近变更。
+故障从 14:05 开始，影响 3 个下游系统和 12 张事实表，错误码是 TABLE_NOT_FOUND。
+先别盲目重启，保留日志和现场证据；需要回滚或降级时按预案执行并记录时间线。
+生产环境的高风险操作要双人复核，查看日志和监控也得先确认值班联系人和权限。
+Triage the data lake table incident by collecting the error code, start time, affected downstream systems, and recent changes before restarting anything.
+这张 data lake table 出 incident 了，先收集 error code、发生时间、影响范围和 recent change，别急着 restart。
+湖表报错先查日志还是监控？
+输出故障排查记录：故障现象、影响范围、监控和日志证据、根因、回滚时间线，以及后续改进项。
+故障影响 3 个下游系统，帮我按症状排原因：先查最近变更和配置差异，再看日志、链路和监控指标。
+故障先回滚还是先降级？回滚恢复快但可能丢新数据，降级影响小但根因还在。
+按时间线还原故障：14:05 报错、何时发现影响范围、何时回滚、核心指标何时恢复？
+如果故障只影响一个分区、没动生产配置，还要双人复核和完整 RCA 吗？

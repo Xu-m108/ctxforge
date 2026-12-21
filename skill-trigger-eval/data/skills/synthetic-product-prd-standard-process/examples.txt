@@ -1,0 +1,12 @@
+按 PRD 标准流程处理这个需求：先理清输入、输出、参与角色和当前状态，把对象编号记下来再动手。
+每一步都要保存结果，关键编号、时间和操作人不能缺；前置校验和权限确认做完再进关键步骤。
+遇到超时、重复提交、权限不足或数据不一致，先暂停并按兜底步骤处理，必要时升级给负责人。
+这个流程节点需要什么权限？临时授权要写有效期，申请人和使用人不能共用账号。
+Run the PRD standard operating process: identify inputs, outputs, roles, and current state, confirm prerequisites and permissions, save each step's result, handle timeout, duplicate submission, insufficient permission, and data inconsistency, then archive the operation record.
+PRD SOP 走到权限确认这步卡住了，operator 没权限但工单已经提交，是暂停等负责人还是走临时授权？
+PRD 流程谁审批？
+给我一份操作结果：输入输出说明、角色分工、前置校验记录、每步结果、异常分支处理记录和最终归档工单号。
+流程卡在数据不一致，按超时重试、重复提交、权限不足、上游状态未同步排原因，先查哪一项？
+异常时是先暂停升级还是先按兜底步骤继续？如果工单有时效要求，权限不足和超时哪个优先处理？
+这套 PRD 流程从最初只做前置校验，到现在补了异常分支、升级路径和操作留痕，下轮该先改哪段？
+一次性临时需求也要走完整 PRD 标准流程吗？如果只涉及查询、不写数据，哪些前置校验和审批可以省略？

@@ -1,0 +1,145 @@
+{"id":"Q001","query":"我准备提 PR，帮我列出提交代码前的自检项、PR 评审流程和合入前检查清单。","expectedSkillIds":["code-review-precommit"],"type":"paraphrase","category":"内部系统与流程","lang":"zh","split":"dev"}
+{"id":"Q002","query":"Can you list the pre-commit self-check items, PR review process, and merge checklist for code changes?","expectedSkillIds":["code-review-precommit"],"type":"english","category":"内部系统与流程","lang":"en","split":"dev"}
+{"id":"Q003","query":"我们 nebula-gateway 一直在报 E_CONN_POOL，429 也冒出来了，该按什么步骤查？","expectedSkillIds":["internal-error-codes"],"type":"paraphrase","category":"内部系统与流程","lang":"zh","split":"test"}
+{"id":"Q004","query":"nebula-gateway 出现 E_CONN_POOL error，能给我一份 429 troubleshooting checklist 吗？","expectedSkillIds":["internal-error-codes"],"type":"cross-lingual","category":"内部系统与流程","lang":"mixed","split":"test"}
+{"id":"Q005","query":"帮我把CRM里客户从lead到qualified的状态流转规则配置一下，注意先验证再上线。","expectedSkillIds":["crm-lifecycle-config"],"type":"paraphrase","category":"内部系统与流程","lang":"zh","split":"test"}
+{"id":"Q006","query":"CRM客户生命周期状态从lead到qualified的流转配置，可以先在预发环境验证权限边界，再提交变更评审吗？","expectedSkillIds":["crm-lifecycle-config"],"type":"specific","category":"内部系统与流程","lang":"zh","split":"test"}
+{"id":"Q007","query":"工单系统按标准流程处理时，前置校验和权限确认该怎么做？","expectedSkillIds":["synthetic-internal-ticket-system-standard-process"],"type":"paraphrase","category":"内部系统与流程","lang":"zh","split":"test"}
+{"id":"Q008","query":"Walk me through the standard operating procedure for handling a request in our ticket system, step by step.","expectedSkillIds":["synthetic-internal-ticket-system-standard-process"],"type":"english","category":"内部系统与流程","lang":"en","split":"test"}
+{"id":"Q009","query":"工单系统要上线了，发布前该逐项核对哪些检查项？","expectedSkillIds":["synthetic-internal-ticket-system-launch-checklist"],"type":"paraphrase","category":"内部系统与流程","lang":"zh","split":"dev"}
+{"id":"Q010","query":"工单系统上线前帮我把 launch checklist 过一遍，重点看回滚点。","expectedSkillIds":["synthetic-internal-ticket-system-launch-checklist"],"type":"cross-lingual","category":"内部系统与流程","lang":"mixed","split":"dev"}
+{"id":"Q011","query":"工单系统出故障了，怎么按步骤定位根因并做修复？","expectedSkillIds":["synthetic-internal-ticket-system-troubleshooting-guide"],"type":"paraphrase","category":"内部系统与流程","lang":"zh","split":"dev"}
+{"id":"Q012","query":"工单系统报错影响面大时，怎么按症状到可能原因列假设并输出 RCA？","expectedSkillIds":["synthetic-internal-ticket-system-troubleshooting-guide"],"type":"specific","category":"内部系统与流程","lang":"zh","split":"dev"}
+{"id":"Q013","query":"正式发版前怎么按发布规范走变更单、发布窗口和回滚预案？","expectedSkillIds":["release-version-process"],"type":"paraphrase","category":"发布与部署","lang":"zh","split":"test"}
+{"id":"Q014","query":"What does our formal version release process require for change requests, release windows, and rollback plans?","expectedSkillIds":["release-version-process"],"type":"english","category":"发布与部署","lang":"en","split":"test"}
+{"id":"Q015","query":"要把 design-system 发到公司内网 npm 仓库，标准流程怎么走？","expectedSkillIds":["release-internal-npm"],"type":"paraphrase","category":"发布与部署","lang":"zh","split":"test"}
+{"id":"Q016","query":"design-system 包 publish 到 internal npm registry，token 申请和审批怎么弄？","expectedSkillIds":["release-internal-npm"],"type":"cross-lingual","category":"发布与部署","lang":"mixed","split":"test"}
+{"id":"Q017","query":"新服务第一次上线前，得按检查清单把容量、监控告警和回滚安排都确认一遍吧？","expectedSkillIds":["deploy-readiness-checklist"],"type":"paraphrase","category":"发布与部署","lang":"zh","split":"test"}
+{"id":"Q018","query":"新服务上线走 canary 灰度时，至少观察一个完整监控周期，变更单里需要提前登记回滚点吗？","expectedSkillIds":["deploy-readiness-checklist"],"type":"specific","category":"发布与部署","lang":"zh","split":"test"}
+{"id":"Q019","query":"npm 组件包发布时按标准流程走，版本号和评审结论要先确认吗？","expectedSkillIds":["synthetic-release-npm-package-standard-process"],"type":"paraphrase","category":"发布与部署","lang":"zh","split":"dev"}
+{"id":"Q020","query":"What is the standard procedure for publishing an npm package, including version number and review sign-off?","expectedSkillIds":["synthetic-release-npm-package-standard-process"],"type":"english","category":"发布与部署","lang":"en","split":"dev"}
+{"id":"Q021","query":"npm 组件包上线前，检查清单里版本差异和回滚点怎么核对？","expectedSkillIds":["synthetic-release-npm-package-launch-checklist"],"type":"paraphrase","category":"发布与部署","lang":"zh","split":"dev"}
+{"id":"Q022","query":"npm package 上线前帮我跑一遍 checklist，确认 canary 和回滚点。","expectedSkillIds":["synthetic-release-npm-package-launch-checklist"],"type":"cross-lingual","category":"发布与部署","lang":"mixed","split":"dev"}
+{"id":"Q023","query":"npm 组件包出问题了，怎么排查影响范围并回滚？","expectedSkillIds":["synthetic-release-npm-package-troubleshooting-guide"],"type":"paraphrase","category":"发布与部署","lang":"zh","split":"test"}
+{"id":"Q024","query":"npm 组件包发版后报错，怎么结合制品库版本和监控日志定位根因？","expectedSkillIds":["synthetic-release-npm-package-troubleshooting-guide"],"type":"specific","category":"发布与部署","lang":"zh","split":"test"}
+{"id":"Q025","query":"帮我按团队SOP整理一份线上事故复盘报告，包含时间线和根因分析。","expectedSkillIds":["incident-postmortem"],"type":"paraphrase","category":"运维与故障","lang":"zh","split":"test"}
+{"id":"Q026","query":"Can you help me write an online incident postmortem report following our team SOP, including timeline and root cause analysis?","expectedSkillIds":["incident-postmortem"],"type":"english","category":"运维与故障","lang":"en","split":"test"}
+{"id":"Q027","query":"生产环境要回滚到上一个稳定版本，帮我理一下前置检查和回滚后验证步骤。","expectedSkillIds":["production-rollback"],"type":"paraphrase","category":"运维与故障","lang":"zh","split":"test"}
+{"id":"Q028","query":"生产环境服务要 rollback 到上一个稳定版本，帮我确认 pre-check 和回滚后监控验证怎么做。","expectedSkillIds":["production-rollback"],"type":"cross-lingual","category":"运维与故障","lang":"mixed","split":"test"}
+{"id":"Q029","query":"On-call 值班时告警响应、交接和升级路径该按什么流程走？","expectedSkillIds":["oncall-handbook"],"type":"paraphrase","category":"运维与故障","lang":"zh","split":"dev"}
+{"id":"Q030","query":"On-call 值班遇到告警后，响应时限和升级路径怎么定？请结合 SLO 与告警阈值说明。","expectedSkillIds":["oncall-handbook"],"type":"specific","category":"运维与故障","lang":"zh","split":"dev"}
+{"id":"Q031","query":"Kubernetes 集群做变更想按标准流程走，步骤和留痕怎么安排？","expectedSkillIds":["synthetic-ops-k8s-cluster-standard-process"],"type":"paraphrase","category":"运维与故障","lang":"zh","split":"dev"}
+{"id":"Q032","query":"What is the standard operating procedure for a Kubernetes cluster change, and how should each step be recorded?","expectedSkillIds":["synthetic-ops-k8s-cluster-standard-process"],"type":"english","category":"运维与故障","lang":"en","split":"dev"}
+{"id":"Q033","query":"Kubernetes 集群要上线了，帮我把发布前的检查项和负责人过一遍。","expectedSkillIds":["synthetic-ops-k8s-cluster-launch-checklist"],"type":"paraphrase","category":"运维与故障","lang":"zh","split":"test"}
+{"id":"Q034","query":"上线前帮我按 Kubernetes 集群的 checklist 逐项核对，rollback point 也要确认。","expectedSkillIds":["synthetic-ops-k8s-cluster-launch-checklist"],"type":"cross-lingual","category":"运维与故障","lang":"mixed","split":"test"}
+{"id":"Q035","query":"Kubernetes 集群出故障，想按故障排查的思路理清现象和根因。","expectedSkillIds":["synthetic-ops-k8s-cluster-troubleshooting-guide"],"type":"paraphrase","category":"运维与故障","lang":"zh","split":"test"}
+{"id":"Q036","query":"Kubernetes 集群告警后，帮我按症状列可能原因，做 RCA 并记录时间线。","expectedSkillIds":["synthetic-ops-k8s-cluster-troubleshooting-guide"],"type":"specific","category":"运维与故障","lang":"zh","split":"test"}
+{"id":"Q037","query":"生产数据库要清理日志表、删表，审批备份和回滚该怎么做？","expectedSkillIds":["prod-data-cleanup"],"type":"paraphrase","category":"数据平台","lang":"zh","split":"test"}
+{"id":"Q038","query":"What is the approved procedure for backing up and dropping log tables during production database cleanup?","expectedSkillIds":["prod-data-cleanup"],"type":"english","category":"数据平台","lang":"en","split":"test"}
+{"id":"Q039","query":"我想在 Aurora 平台申请 dataspace 的写入凭证，入口在哪、审批和配置该怎么走？","expectedSkillIds":["aurora-platform-credentials"],"type":"paraphrase","category":"数据平台","lang":"zh","split":"dev"}
+{"id":"Q040","query":"Aurora 平台的 dataspace 需要申请 write 凭证，能说下 ticket 入口和 approval 流程吗？","expectedSkillIds":["aurora-platform-credentials"],"type":"cross-lingual","category":"数据平台","lang":"mixed","split":"dev"}
+{"id":"Q041","query":"数仓 SQL 写完提交评审前，分区字段和指标口径这些要按规范核对哪些点？","expectedSkillIds":["data-warehouse-sql-guide"],"type":"paraphrase","category":"数据平台","lang":"zh","split":"dev"}
+{"id":"Q042","query":"事实表和维度表做数仓 SQL 评审时，分区、数据血缘和空值/唯一性校验具体怎么检查？","expectedSkillIds":["data-warehouse-sql-guide"],"type":"specific","category":"数据平台","lang":"zh","split":"dev"}
+{"id":"Q043","query":"数仓事实表要按标准流程处理，输入输出和异常分支该怎么走？","expectedSkillIds":["synthetic-data-warehouse-fact-table-standard-process"],"type":"paraphrase","category":"数据平台","lang":"zh","split":"test"}
+{"id":"Q044","query":"How should I run the standard operating procedure for a data warehouse fact table, covering input, output and exception handling?","expectedSkillIds":["synthetic-data-warehouse-fact-table-standard-process"],"type":"english","category":"数据平台","lang":"en","split":"test"}
+{"id":"Q045","query":"数仓事实表上线前，帮我列一份检查清单逐项确认负责人。","expectedSkillIds":["synthetic-data-warehouse-fact-table-launch-checklist"],"type":"paraphrase","category":"数据平台","lang":"zh","split":"test"}
+{"id":"Q046","query":"数仓事实表上线前帮我过一遍 checklist，rollback point 和监控告警都要确认。","expectedSkillIds":["synthetic-data-warehouse-fact-table-launch-checklist"],"type":"cross-lingual","category":"数据平台","lang":"mixed","split":"test"}
+{"id":"Q047","query":"数仓事实表数据有问题，想按排查思路找根因并记录时间线。","expectedSkillIds":["synthetic-data-warehouse-fact-table-troubleshooting-guide"],"type":"paraphrase","category":"数据平台","lang":"zh","split":"test"}
+{"id":"Q048","query":"数仓事实表某个分区指标异常，帮我按症状排查、做 RCA 并记录时间线。","expectedSkillIds":["synthetic-data-warehouse-fact-table-troubleshooting-guide"],"type":"specific","category":"数据平台","lang":"zh","split":"test"}
+{"id":"Q049","query":"采购云服务器前，云服务供应商的合规审查要怎么走流程、准备哪些材料和评估表？","expectedSkillIds":["vendor-compliance-review"],"type":"paraphrase","category":"合规与安全","lang":"zh","split":"dev"}
+{"id":"Q050","query":"What are the steps and materials for a vendor compliance review before purchasing cloud servers?","expectedSkillIds":["vendor-compliance-review"],"type":"english","category":"合规与安全","lang":"en","split":"dev"}
+{"id":"Q051","query":"往测试环境导用户手机号前得先做脱敏，审批和合规这块有什么要求？","expectedSkillIds":["pii-masking-compliance"],"type":"paraphrase","category":"合规与安全","lang":"zh","split":"dev"}
+{"id":"Q052","query":"把用户表手机号做 PII 脱敏后导入 test 环境，approval 流程和合规要求怎么走？","expectedSkillIds":["pii-masking-compliance"],"type":"cross-lingual","category":"合规与安全","lang":"mixed","split":"dev"}
+{"id":"Q053","query":"公司马上做等保测评，安全合规这块的材料、责任分工和提交清单该怎么准备？","expectedSkillIds":["security-compliance-audit"],"type":"paraphrase","category":"合规与安全","lang":"zh","split":"test"}
+{"id":"Q054","query":"等保测评提交材料里，第三方云服务供应商评估和审计日志留存周期该怎么准备证据？","expectedSkillIds":["security-compliance-audit"],"type":"specific","category":"合规与安全","lang":"zh","split":"test"}
+{"id":"Q055","query":"想按公司规范走一遍用户隐私数据的标准处理流程，涉及哪些检查项和注意事项？","expectedSkillIds":["synthetic-compliance-user-privacy-data-standard-process"],"type":"paraphrase","category":"合规与安全","lang":"zh","split":"test"}
+{"id":"Q056","query":"What are the standard operating steps and checks for handling user privacy data under our team's compliance process?","expectedSkillIds":["synthetic-compliance-user-privacy-data-standard-process"],"type":"english","category":"合规与安全","lang":"en","split":"test"}
+{"id":"Q057","query":"用户隐私数据上线前要逐项核对哪些检查项，谁来确认通过结论？","expectedSkillIds":["synthetic-compliance-user-privacy-data-launch-checklist"],"type":"paraphrase","category":"合规与安全","lang":"zh","split":"test"}
+{"id":"Q058","query":"发布前帮我把用户隐私数据上线检查清单过一遍 checklist，确认 rollback point 和监控告警都 OK。","expectedSkillIds":["synthetic-compliance-user-privacy-data-launch-checklist"],"type":"cross-lingual","category":"合规与安全","lang":"mixed","split":"test"}
+{"id":"Q059","query":"用户隐私数据出故障时该怎么排查，先看日志还是先确认影响范围？","expectedSkillIds":["synthetic-compliance-user-privacy-data-troubleshooting-guide"],"type":"paraphrase","category":"合规与安全","lang":"zh","split":"dev"}
+{"id":"Q060","query":"用户隐私数据故障排查手册里，遇到错误码和监控指标异常时，怎么按症状到根因做 RCA 并记录时间线？","expectedSkillIds":["synthetic-compliance-user-privacy-data-troubleshooting-guide"],"type":"specific","category":"合规与安全","lang":"zh","split":"dev"}
+{"id":"Q061","query":"帮我根据这份PRD梳理测试点，评审确认后再生成测试用例并导出Xmind。","expectedSkillIds":["test-case-design-xmind"],"type":"paraphrase","category":"测试与质量","lang":"zh","split":"dev"}
+{"id":"Q062","query":"Can you extract test points from this PRD, review them with me, and then generate test cases and an Xmind file?","expectedSkillIds":["test-case-design-xmind"],"type":"english","category":"测试与质量","lang":"en","split":"dev"}
+{"id":"Q063","query":"帮我把后端接口的自动化测试流程理一遍，最后出一份测试报告？","expectedSkillIds":["api-test-automation"],"type":"paraphrase","category":"测试与质量","lang":"zh","split":"test"}
+{"id":"Q064","query":"后端 API 自动化测试想按团队规范来，先 smoke test 再 regression，最后出 test report，怎么安排？","expectedSkillIds":["api-test-automation"],"type":"cross-lingual","category":"测试与质量","lang":"mixed","split":"test"}
+{"id":"Q065","query":"移动端 App 的标准操作流程怎么走，前置校验和异常分支该记录哪些内容？","expectedSkillIds":["synthetic-testing-mobile-app-standard-process"],"type":"paraphrase","category":"测试与质量","lang":"zh","split":"test"}
+{"id":"Q066","query":"移动端 App 标准操作流程里，冒烟测试和回归测试的用例优先级、断言与预期结果怎么定？","expectedSkillIds":["synthetic-testing-mobile-app-standard-process"],"type":"specific","category":"测试与质量","lang":"zh","split":"test"}
+{"id":"Q067","query":"移动端 App 上线前，版本差异、权限和回滚点这些检查项要怎么逐项确认？","expectedSkillIds":["synthetic-testing-mobile-app-launch-checklist"],"type":"paraphrase","category":"测试与质量","lang":"zh","split":"test"}
+{"id":"Q068","query":"What should I verify in the mobile app release checklist before launch, including version differences, permissions, and rollback points?","expectedSkillIds":["synthetic-testing-mobile-app-launch-checklist"],"type":"english","category":"测试与质量","lang":"en","split":"test"}
+{"id":"Q069","query":"移动端 App 线上出问题，怎么根据故障现象和日志定位根因并做复盘？","expectedSkillIds":["synthetic-testing-mobile-app-troubleshooting-guide"],"type":"paraphrase","category":"测试与质量","lang":"zh","split":"dev"}
+{"id":"Q070","query":"移动端 App 故障排查手册里，遇到 crash 先看 monitoring 和日志，再按 RCA 记录 timeline 吗？","expectedSkillIds":["synthetic-testing-mobile-app-troubleshooting-guide"],"type":"cross-lingual","category":"测试与质量","lang":"mixed","split":"dev"}
+{"id":"Q071","query":"手机 App 要申请权限，该怎么走审批和到期回收流程？","expectedSkillIds":["synthetic-testing-mobile-app-access-request"],"type":"paraphrase","category":"测试与质量","lang":"zh","split":"dev"}
+{"id":"Q072","query":"移动端 App 权限申请时，临时权限怎么填到期时间，工单要记录哪些信息？","expectedSkillIds":["synthetic-testing-mobile-app-access-request"],"type":"specific","category":"测试与质量","lang":"zh","split":"dev"}
+{"id":"Q073","query":"需要把之前的验证记录和测试结论整理归档进知识库，还要同步更新索引，该怎么做？","expectedSkillIds":["knowledge-archive"],"type":"paraphrase","category":"文档与知识","lang":"zh","split":"test"}
+{"id":"Q074","query":"How do I archive old verification records and test conclusions into the knowledge base and update the index?","expectedSkillIds":["knowledge-archive"],"type":"english","category":"文档与知识","lang":"en","split":"test"}
+{"id":"Q075","query":"公司绩效评估周期到了，自评模板和面谈流程该怎么准备？","expectedSkillIds":["performance-review-guide"],"type":"paraphrase","category":"文档与知识","lang":"zh","split":"test"}
+{"id":"Q076","query":"准备 performance review 时，自评模板和评级标准有什么要注意的？","expectedSkillIds":["performance-review-guide"],"type":"cross-lingual","category":"文档与知识","lang":"mixed","split":"test"}
+{"id":"Q077","query":"开完会要写会议纪要，行动项该由谁负责、什么时候截止怎么标？","expectedSkillIds":["meeting-notes-template"],"type":"paraphrase","category":"文档与知识","lang":"zh","split":"test"}
+{"id":"Q078","query":"整理会议纪要模板时，行动项负责人和截止时间按什么格式记录，后续怎么跟进？","expectedSkillIds":["meeting-notes-template"],"type":"specific","category":"文档与知识","lang":"zh","split":"test"}
+{"id":"Q079","query":"技术设计文档的编写和评审该按什么标准流程走？","expectedSkillIds":["synthetic-docs-tech-design-doc-standard-process"],"type":"paraphrase","category":"文档与知识","lang":"zh","split":"dev"}
+{"id":"Q080","query":"What is the standard procedure for a technical design document, including pre-checks and escalation paths?","expectedSkillIds":["synthetic-docs-tech-design-doc-standard-process"],"type":"english","category":"文档与知识","lang":"en","split":"dev"}
+{"id":"Q081","query":"技术设计文档上线前要核对哪些检查项才不算带风险发布？","expectedSkillIds":["synthetic-docs-tech-design-doc-launch-checklist"],"type":"paraphrase","category":"文档与知识","lang":"zh","split":"dev"}
+{"id":"Q082","query":"上线前帮我过一遍技术设计文档的 Checklist，重点核对冒烟验证和 rollback 点。","expectedSkillIds":["synthetic-docs-tech-design-doc-launch-checklist"],"type":"cross-lingual","category":"文档与知识","lang":"mixed","split":"dev"}
+{"id":"Q083","query":"技术设计文档出故障了，排查手册里要求先收集哪些信息？","expectedSkillIds":["synthetic-docs-tech-design-doc-troubleshooting-guide"],"type":"paraphrase","category":"文档与知识","lang":"zh","split":"test"}
+{"id":"Q084","query":"按故障排查手册处理时，要先确认最近变更，RCA 时间线该怎么记录？","expectedSkillIds":["synthetic-docs-tech-design-doc-troubleshooting-guide"],"type":"specific","category":"文档与知识","lang":"zh","split":"test"}
+{"id":"Q085","query":"我们设计系统的 Design Token 该怎么命名、维护和发布，能给我一套规范吗？","expectedSkillIds":["design-system-tokens"],"type":"paraphrase","category":"前端与规范","lang":"zh","split":"test"}
+{"id":"Q086","query":"Can you help me define naming, maintenance, and release guidelines for our design system Design Tokens?","expectedSkillIds":["design-system-tokens"],"type":"english","category":"前端与规范","lang":"en","split":"test"}
+{"id":"Q087","query":"帮我核对一下前端页面的无障碍，键盘焦点顺序、对比度这些有没有漏","expectedSkillIds":["frontend-accessibility-checklist"],"type":"paraphrase","category":"前端与规范","lang":"zh","split":"test"}
+{"id":"Q088","query":"前端这边要做 accessibility 自查，帮我按 a11y checklist 过一遍语义化标签和 keyboard 操作","expectedSkillIds":["frontend-accessibility-checklist"],"type":"cross-lingual","category":"前端与规范","lang":"mixed","split":"test"}
+{"id":"Q089","query":"React 组件的开发流程该按哪些标准步骤执行和留痕？","expectedSkillIds":["synthetic-frontend-react-component-standard-process"],"type":"paraphrase","category":"前端与规范","lang":"zh","split":"dev"}
+{"id":"Q090","query":"React 组件接入时，Props/State、无障碍 a11y 和埋点这些检查项分别怎么过？","expectedSkillIds":["synthetic-frontend-react-component-standard-process"],"type":"specific","category":"前端与规范","lang":"zh","split":"dev"}
+{"id":"Q091","query":"React 组件发上线前要逐项核对哪些清单内容？","expectedSkillIds":["synthetic-frontend-react-component-launch-checklist"],"type":"paraphrase","category":"前端与规范","lang":"zh","split":"dev"}
+{"id":"Q092","query":"What should I check before releasing a React component, including smoke tests, rollback points, and accessibility?","expectedSkillIds":["synthetic-frontend-react-component-launch-checklist"],"type":"english","category":"前端与规范","lang":"en","split":"dev"}
+{"id":"Q093","query":"React 组件在线上报错了，想按故障排查手册的流程一步步定位根因","expectedSkillIds":["synthetic-frontend-react-component-troubleshooting-guide"],"type":"paraphrase","category":"前端与规范","lang":"zh","split":"test"}
+{"id":"Q094","query":"React 组件挂了，想按 troubleshooting 流程先收集报错日志和影响范围，再定位 root cause","expectedSkillIds":["synthetic-frontend-react-component-troubleshooting-guide"],"type":"cross-lingual","category":"前端与规范","lang":"mixed","split":"test"}
+{"id":"Q095","query":"想给 React 组件申请权限，具体该走什么流程？","expectedSkillIds":["synthetic-frontend-react-component-access-request"],"type":"paraphrase","category":"前端与规范","lang":"zh","split":"test"}
+{"id":"Q096","query":"React 组件权限申请要提交哪些信息，临时权限的有效期怎么写？","expectedSkillIds":["synthetic-frontend-react-component-access-request"],"type":"specific","category":"前端与规范","lang":"zh","split":"test"}
+{"id":"Q097","query":"我们对外API要升版本号，想确认下接口兼容约定和废弃接口的迁移流程怎么处理","expectedSkillIds":["api-versioning-guide"],"type":"paraphrase","category":"后端与架构","lang":"zh","split":"test"}
+{"id":"Q098","query":"How should we handle API versioning and backward compatibility when deprecating an interface and planning its migration?","expectedSkillIds":["api-versioning-guide"],"type":"english","category":"后端与架构","lang":"en","split":"test"}
+{"id":"Q099","query":"REST API 的标准操作流程该怎么一步步执行？","expectedSkillIds":["synthetic-backend-rest-api-standard-process"],"type":"paraphrase","category":"后端与架构","lang":"zh","split":"dev"}
+{"id":"Q100","query":"REST API 做 standard SOP 时，超时重试和幂等要怎么处理？","expectedSkillIds":["synthetic-backend-rest-api-standard-process"],"type":"cross-lingual","category":"后端与架构","lang":"mixed","split":"dev"}
+{"id":"Q101","query":"REST API 上线前要逐项检查哪些内容？","expectedSkillIds":["synthetic-backend-rest-api-launch-checklist"],"type":"paraphrase","category":"后端与架构","lang":"zh","split":"dev"}
+{"id":"Q102","query":"REST API 上线检查清单里预发冒烟验证和回滚点怎么确认？","expectedSkillIds":["synthetic-backend-rest-api-launch-checklist"],"type":"specific","category":"后端与架构","lang":"zh","split":"dev"}
+{"id":"Q103","query":"REST API 出故障了该怎么排查并定位根因？","expectedSkillIds":["synthetic-backend-rest-api-troubleshooting-guide"],"type":"paraphrase","category":"后端与架构","lang":"zh","split":"test"}
+{"id":"Q104","query":"How do I troubleshoot a REST API failure and find the root cause?","expectedSkillIds":["synthetic-backend-rest-api-troubleshooting-guide"],"type":"english","category":"后端与架构","lang":"en","split":"test"}
+{"id":"Q105","query":"REST API 权限申请怎么提交并跟踪审批进度？","expectedSkillIds":["synthetic-backend-rest-api-access-request"],"type":"paraphrase","category":"后端与架构","lang":"zh","split":"test"}
+{"id":"Q106","query":"REST API 权限申请要在工单里填哪些 scope 和有效期？","expectedSkillIds":["synthetic-backend-rest-api-access-request"],"type":"cross-lingual","category":"后端与架构","lang":"mixed","split":"test"}
+{"id":"Q107","query":"REST API 配置变更前怎么备份旧配置和准备回退？","expectedSkillIds":["synthetic-backend-rest-api-config-change-spec"],"type":"paraphrase","category":"后端与架构","lang":"zh","split":"test"}
+{"id":"Q108","query":"REST API 配置变更前要准备哪些配置基线和差异对比？","expectedSkillIds":["synthetic-backend-rest-api-config-change-spec"],"type":"specific","category":"后端与架构","lang":"zh","split":"test"}
+{"id":"Q109","query":"PRD 从梳理到验收的步骤怎么走，遇到超时或权限不足怎么兜底？","expectedSkillIds":["synthetic-product-prd-standard-process"],"type":"paraphrase","category":"产品与需求","lang":"zh","split":"dev"}
+{"id":"Q110","query":"What steps should I follow to run a PRD from drafting through acceptance, and how do I handle exceptions?","expectedSkillIds":["synthetic-product-prd-standard-process"],"type":"english","category":"产品与需求","lang":"en","split":"dev"}
+{"id":"Q111","query":"PRD 功能上线前那份核对清单，怎么逐项确认并留下记录？","expectedSkillIds":["synthetic-product-prd-launch-checklist"],"type":"paraphrase","category":"产品与需求","lang":"zh","split":"dev"}
+{"id":"Q112","query":"PRD 上线前帮我把 checklist 过一遍，重点看预发 smoke test 和回滚点","expectedSkillIds":["synthetic-product-prd-launch-checklist"],"type":"cross-lingual","category":"产品与需求","lang":"mixed","split":"dev"}
+{"id":"Q113","query":"PRD 相关功能出故障了，排查思路和过程记录该怎么走？","expectedSkillIds":["synthetic-product-prd-troubleshooting-guide"],"type":"paraphrase","category":"产品与需求","lang":"zh","split":"test"}
+{"id":"Q114","query":"线上报错后先确认影响范围和最近变更，再按症状列假设查日志链路，最后做根因分析和时间线记录","expectedSkillIds":["synthetic-product-prd-troubleshooting-guide"],"type":"specific","category":"产品与需求","lang":"zh","split":"test"}
+{"id":"Q115","query":"PRD 系统权限要申请，审批链路和有效期该怎么定？","expectedSkillIds":["synthetic-product-prd-access-request"],"type":"paraphrase","category":"产品与需求","lang":"zh","split":"test"}
+{"id":"Q116","query":"How do I request access to the PRD system, including approval path, permission scope, and expiry date?","expectedSkillIds":["synthetic-product-prd-access-request"],"type":"english","category":"产品与需求","lang":"en","split":"test"}
+{"id":"Q117","query":"PRD 里的配置项要改动，评审材料和回退准备该怎么弄？","expectedSkillIds":["synthetic-product-prd-config-change-spec"],"type":"paraphrase","category":"产品与需求","lang":"zh","split":"test"}
+{"id":"Q118","query":"改 PRD 配置前先 export 一份 baseline，再走 review 并准备好 rollback 步骤","expectedSkillIds":["synthetic-product-prd-config-change-spec"],"type":"cross-lingual","category":"产品与需求","lang":"mixed","split":"test"}
+{"id":"Q119","query":"PRD 的数据备份和恢复演练该怎么安排，多久校验一次？","expectedSkillIds":["synthetic-product-prd-backup-recovery"],"type":"paraphrase","category":"产品与需求","lang":"zh","split":"dev"}
+{"id":"Q120","query":"备份任务要配全量和增量，RPO/RTO 定好后在隔离环境做恢复演练并校验文件完整性","expectedSkillIds":["synthetic-product-prd-backup-recovery"],"type":"specific","category":"产品与需求","lang":"zh","split":"dev"}
+{"id":"O001","query":"今天心情有点低落，陪我聊聊天吧","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O002","query":"怎么用Python读取Excel里的数据","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O003","query":"为什么天空是蓝色的","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O004","query":"想学做番茄炒蛋，步骤简单点","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O005","query":"推荐几本适合睡前读的小说","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O006","query":"周末去爬山要准备些什么","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O007","query":"帮我写一段浪漫的生日祝福","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O008","query":"猫为什么总喜欢钻纸箱","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O009","query":"英语口语怎么练进步快","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O010","query":"给二年级孩子讲个恐龙故事","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O011","query":"怎么缓解长时间看手机的眼睛疲劳","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O012","query":"JavaScript里数组去重怎么写","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O013","query":"唐朝有哪些有名的诗人","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O014","query":"想培养早起习惯，有什么办法","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O015","query":"推荐几部适合全家看的电影","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O016","query":"红烧肉怎么做才不腻","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O017","query":"世界上最大的沙漠是哪个","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O018","query":"用通俗的话解释什么是量子纠缠","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O019","query":"如何跟不太熟的人开启话题","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O020","query":"跑步膝盖疼是怎么回事","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O021","query":"写一首关于秋天的短诗","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O022","query":"Git里怎么撤销最近一次提交","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O023","query":"咖啡和茶哪个提神效果更好","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O024","query":"家里绿萝叶子发黄怎么办","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}
+{"id":"O025","query":"想学摄影，入门该先了解什么","expectedSkillIds":[],"type":"ood","category":"ood","lang":"zh","split":"test"}

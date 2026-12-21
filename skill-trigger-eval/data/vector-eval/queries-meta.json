@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-20T11:59:06.732Z",
+  "generatedAt": "2026-12-21T03:02:36.200Z",
   "corpus": "data/vector-corpus.json",
   "model": "deepseek/deepseek-v4.1-flash",
   "baseUrl": "https://opencode.ai/inference/go/openai/v1",
   "counts": {
-    "total": 145,
+    "total": 170,
     "matching": 120,
-    "ood": 25,
-    "dev": 48,
+    "ood": 50,
+    "dev": 73,
     "test": 97,
     "byType": {
       "paraphrase": 60,
       "english": 20,
       "cross-lingual": 20,
       "specific": 20,
-      "ood": 25
+      "ood": 50
     }
   },
   "selectedSkills": [
@@ -452,7 +452,9 @@
     "models": {
       "deepseek-v4.1-flash-fast": 24,
       "deepseek/deepseek-v4.1-flash": 37
-    }
+    },
+    "oodExtraModel": "deepseek/deepseek-v4.1-flash",
+    "oodExtra": 25
   },
   "failures": []
 }

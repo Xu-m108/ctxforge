@@ -1,0 +1,12 @@
+准备评审材料：目标、范围、方案、检查项、测试证据和风险说明，逐项核对后记录结论。
+这次验收有 15 个检查项，3 个待整改，参与方是前端、测试和产品三方。
+关键待办没关闭就不进下一阶段，签字确认前先把整改项复核一遍。
+验收单要负责人和相关方签字，归档后按季度复盘实际效果并补遗留项。
+Prepare the review pack: scope, plan, checklist, test evidence and risks, then record conclusions, owners and deadlines for each open item.
+review 材料里的 test evidence 补上，3 个 pending item 定好 owner 和 deadline。
+评审没过能上线吗？
+给我一份验收记录模板：检查项、结论、待办、负责人、截止时间、签字、归档。
+验收会上有人说测试证据不全，是先补证据还是先过评审？怎么定优先级？
+口头确认和签字验收，哪种更适合跨团队交付？
+上一轮评审留下的 3 个待办现在关了没？复盘时怎么追溯？
+内部小改动也要走完整评审和签字验收吗？

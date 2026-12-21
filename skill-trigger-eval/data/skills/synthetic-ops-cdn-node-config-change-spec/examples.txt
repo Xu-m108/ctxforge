@@ -1,0 +1,12 @@
+帮我把 CDN 节点这次配置变更按规范走一遍，先导出当前配置基线再改。
+CDN 节点要改回源超时和缓存开关两个字段，版本从 v3.2 升到 v3.3，差异对比怎么做？
+CDN 节点配置推送后业务错误率升高，按回退步骤恢复旧配置要多久？
+生产 CDN 节点配置变更需要谁审批，变更窗口和生效时间怎么申请？
+Prepare a config change review for CDN nodes with baseline export, field diff, dependency impact, rollback steps, and a gray rollout window.
+CDN 节点这个 config change 要先在预发验证哪些异常分支，审批没过能不能推？
+CDN 配置改坏怎么退？
+给我一份 CDN 节点配置变更交付清单：基线快照、测试环境验证、评审材料、灰度观察和配置台账更新。
+CDN 节点配置生效后部分节点没变化，帮排查是字段没下发、依赖方缓存还是灰度范围问题。
+CDN 节点配置变更用全量推送还是灰度分批，风险和生效速度怎么选？
+CDN 节点配置变更从人工改配置到评审加灰度，中间经历了哪些阶段？
+CDN 节点哪些配置变更可以不进评审，紧急回滚时能不能跳过差异对比？

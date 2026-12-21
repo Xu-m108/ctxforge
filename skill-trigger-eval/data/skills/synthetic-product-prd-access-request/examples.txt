@@ -1,0 +1,12 @@
+我要申请 PRD 的查看权限，先把申请人、使用人、权限范围和用途填清楚。
+这次 PRD 权限只开 7 天，范围限定在会员权益方案目录，审批人是产品负责人，别给编辑权限。
+PRD 权限工单被驳回，说用途不清，是补最小权限说明还是换审批人？
+PRD 的临时权限到期后会不会自动回收？如果还要用，续期需要谁批？
+Request read-only access to the PRD for seven days under least privilege, listing the requester, actual user, scope, business reason, and approver.
+PRD 权限申请走 least privilege，scope 只到会员权益方案，ticket 里写清 expiry 和 approver。
+PRD权限找谁批？
+把 PRD 权限申请要交的材料列一下：申请人、使用人、系统/对象名称、权限级别、审批人、业务理由、有效期和工单号。
+PRD 权限申请一直卡在审批中，是审批人不对、理由不足还是权限级别过高？帮我排一下。
+PRD 权限是申请只读还是编辑？从最小权限和后续回收成本上怎么选？
+PRD 权限从临时开通到到期回收，一般多久走完审批、续期和失效确认？
+如果只是看一眼 PRD 里的验收标准、不下载不修改，还需要单独申请权限吗？

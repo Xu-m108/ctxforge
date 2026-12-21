@@ -1,0 +1,12 @@
+给订单 REST API 做数据备份，先明确数据范围、保留周期和 RPO/RTO，再配置全量和增量任务。
+订单库要求 RPO 15 分钟、RTO 2 小时，全量每天一次、增量每 15 分钟，备份保留 30 天并存到加密对象存储。
+增量备份连续两次告警失败，恢复演练还发现文件校验不通过，是先补全量还是切回旧备份？
+备份文件的访问权限给谁？恢复生产数据需要哪个负责人审批，加密密钥的有效期怎么管？
+Define the backup and restore plan for the orders REST API: data scope, retention, RPO/RTO, encryption, full and incremental schedules, and a restore drill.
+订单 API 的 backup 要做 full + incremental，RPO 15 分钟，恢复演练在 isolated 环境跑，确认 consistency。
+订单备份 RTO 多久能恢复？
+出一份订单 API 备份恢复清单：数据范围、保留周期、RPO/RTO、全量/增量计划、告警、完整性校验、隔离演练和归档。
+订单 API 恢复后数据对不上，帮我按备份时间点、增量链、完整性校验和恢复耗时排原因优先级。
+订单数据备份选全量每天一次还是增量每 15 分钟？在 RPO、存储成本和恢复复杂度之间怎么取舍？
+把订单 API 备份策略的演进时间线讲一下：全量备份、增量备份、加密和恢复演练分别是何时加上的。
+只备份测试环境的订单 API 且保留 3 天，还需要 RPO/RTO 和隔离恢复演练吗？哪些要求可以放宽？

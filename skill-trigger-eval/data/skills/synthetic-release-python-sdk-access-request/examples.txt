@@ -1,0 +1,12 @@
+我要给 Python SDK 申请权限，先明确申请人和使用人、权限范围、用途和有效期，再提交工单。
+Python SDK 只读权限申请 30 天，权限级别填到项目级还是仓库级，工单里要写哪些系统和对象名称？
+Python SDK 权限申请被驳回，原因是审批人缺失和用途不清；是补业务理由重新提交还是先回收临时令牌？
+生产环境 Python SDK 的写权限要走审批，申请人和使用人不同，有效期 7 天，能不能共用账号？
+Request least-privilege access for the Python SDK with a named requester, scope, business justification, approver, and a 14-day expiry.
+Python SDK 申请 read-only 权限，scope 只给测试项目，approval 通过后别共用账号，到期记得 revoke，OK？
+Python SDK 权限咋申请？
+列一份 Python SDK 权限申请清单：申请人、使用人、权限范围、用途、有效期、审批人、工单号和到期回收，缺一项会怎样？
+Python SDK 调用一直 403，是权限范围没批、令牌过期还是账号被回收？按审批链路和有效期排个排查顺序。
+Python SDK 申请项目级权限还是仓库级只读权限？最小权限和续期成本怎么取舍，临时权限要不要写到期时间？
+Python SDK 权限从共用账号到最小权限的演进里，有效期、审批人和到期回收是什么时候加进工单的？
+Python SDK 只在本地跑 Demo、不接生产数据时，审批、有效期和账号安全选项能不能免掉？

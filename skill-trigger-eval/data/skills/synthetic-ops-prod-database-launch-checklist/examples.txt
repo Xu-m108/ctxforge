@@ -1,0 +1,12 @@
+生产数据库要上线了，帮我把版本差异、容量、权限、监控告警和回滚点逐项核对。
+上线检查清单里把当前版本、3 个副本、磁盘容量余量和 P99 告警阈值都填成具体值，再让负责人签字。
+上线检查发现版本差异和容量不足，先建整改跟踪，不允许带风险上线；如果窗口内回滚点没确认就暂停发布。
+上线检查的临时豁免需要谁审批、有效期到什么时候，豁免项没关闭能不能进变更窗口？
+Before the production database release, please run the go-live checklist for version drift, capacity, permissions, alerting, and the rollback point, and flag anything without an owner.
+生产数据库 go-live checklist 里 version drift、容量和 rollback point 谁来核对，未通过项怎么跟踪？
+上线检查谁签字？
+上线前给我一张核对表，按版本差异、依赖、容量、权限、监控告警、回滚点逐项写负责人和结论，未通过项列整改截止时间。
+上线后核心链路抖动，怎么按检查清单判断是版本差异、容量不足，还是回滚点没核对？
+上线检查用一页 Checklist 还是工单逐项卡点，生产库变更窗口里哪种更不容易漏项？
+上线检查清单从最初只看版本，到后来加容量、监控告警和回滚点，哪些检查项是踩坑后才补的？
+只读查询、账号权限微调这类操作能不能不走上线检查清单；紧急修复又该怎么留痕，边界在哪？

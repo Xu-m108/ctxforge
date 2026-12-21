@@ -1,0 +1,12 @@
+给用户隐私数据定备份与恢复策略，先明确数据范围和保留周期。
+RPO 15 分钟、RTO 2 小时，全量每天一次、增量每小时一次，存储位置要加密。
+备份成功告警没发出来，恢复演练又失败，先查备份告警还是完整性校验？
+恢复演练要用生产备份，谁能批访问权限？隔离环境的数据保留多久？
+Define a backup and recovery strategy for user privacy data, covering RPO/RTO, encryption, retention, and restore drills.
+user privacy data 的 backup 每天全量，restore drill 要不要每季度做一次完整性校验？
+隐私数据备份恢复演练做了吗？
+给我一份备份恢复清单：数据范围、保留周期、RPO/RTO、全量增量、加密、告警、完整性校验、演练和归档。
+恢复后数据不一致，先查备份文件完整性、恢复耗时还是覆盖范围？帮我排原因。
+全量备份还是增量备份为主？结合 RPO/RTO、存储成本和恢复耗时怎么取舍？
+上次恢复演练是半年前，RPO/RTO 改过了，这次要不要更新预案并重做演练？
+只备份脱敏后的测试数据、不涉及用户隐私数据，也要按 RPO/RTO 和加密要求走吗？

@@ -1,0 +1,12 @@
+内部知识库的搜索服务要接监控告警，先把成功率、延迟、饱和度和业务量这些核心指标配起来。
+告警规则按 P95 延迟超过 800ms 持续 5 分钟触发，分 P1/P2 两级，并把值班群和升级路径绑上。
+告警一直误报，先检查阈值、持续时间和抑制规则，别直接把接收人关掉；关键告警还要保留升级路径。
+告警接收人必须是知识库值班人和负责人，告警说明里放排查手册链接，没有接收人的规则不允许上线。
+Configure monitoring and alerts for the internal knowledge base: track success rate, latency, saturation, and traffic, set thresholds and duration, and bind on-call receivers plus escalation paths.
+给 knowledge base 的 search 服务加 alert，success rate 低于 99% 持续 5 分钟就发 P1，值班群和 escalation path 都要绑好。
+告警为啥老响？
+给我一份告警配置清单：核心指标、日志字段、看板、阈值、持续时间、分级、抑制规则、接收人、升级路径和模拟触发验证。
+同一时间段告警很多但业务没受影响，帮我按阈值、抑制规则、重复告警和分级排一下原因。
+成功率告警和延迟告警哪个更该设为 P1？我要比较误报率、影响面和升级路径。
+知识库监控从最早只看看板，到现在有分级告警，中间阈值和接收人调整过几次？
+只配一个业务量看板、不配告警，算不算符合监控标准？哪些低优先级指标可以不设升级路径？

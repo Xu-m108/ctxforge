@@ -1,0 +1,12 @@
+Kubernetes 集群要改配置，先把当前配置基线、字段含义、依赖方和变更原因记下来，再导出旧配置快照。
+这次只改 2 个开关和 1 个副本数，涉及 3 个下游服务，差异对比和生效时间要写进评审材料。
+如果灰度生效后核心业务流异常，按回退步骤恢复旧配置，别直接批量推送，回滚时间点要记录。
+生产配置变更要先提交评审，附影响范围、回退步骤和生效时间，审批通过后在变更窗口操作。
+Prepare a Kubernetes cluster config change for two feature flags and one replica count, with a baseline snapshot, diff, downstream dependency list, and rollback steps.
+这次 K8s 配置变更先做 baseline 和 diff，review 里附 rollback steps，change window 内小步生效。
+K8s 配置回滚了吗？
+给我一份配置变更清单：基线、目标值、字段含义、依赖方、测试验证、差异对比、回退步骤和配置台账更新。
+配置生效后业务异常，帮我排原因：是共享配置影响下游、字段兼容性有问题，还是灰度范围超出预期？
+配置变更是一次全量推送，还是按 10% 灰度逐步生效？在依赖方多、回退窗口短的情况下怎么选？
+把这次 Kubernetes 配置从基线记录、测试验证、评审、灰度生效到台账更新的时间线列出来。
+哪些配置改动不适合走灰度？比如只改日志级别或注释，是否还要完整评审和回退步骤？

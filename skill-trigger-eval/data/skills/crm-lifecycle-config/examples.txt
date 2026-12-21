@@ -1,0 +1,12 @@
+帮我把 CRM 里客户生命周期状态从 lead 流转到 qualified 的规则配一下，先记录当前配置基线再动手改。
+客户生命周期状态现在一共几档？lead 到 qualified 的流转条件都挂在哪些字段上？
+生产上改完之后发现历史客户也被刷成 qualified 了，怎么回退到改之前的配置？
+这次改客户生命周期流转规则，变更评审要谁签字？生效时间和变更窗口怎么定？
+We need to add a qualified transition rule to the CRM lifecycle settings — can you walk me through the pre-prod validation and rollback steps?
+CRM 里 lead 转 qualified 想加一个字段校验，先在 test 环境跑通再提审批行吗？
+lead 怎么转 qualified？
+给我一份改流转规则的清单：配置基线、差异对比、影响评估、回退步骤、台账更新，按顺序列出来。
+上线后 qualified 的客户数突然掉了，帮我按可能性排一下：是流转条件写错、权限边界收紧，还是下游流程依赖没同步？
+lead 自动流转和人工确认后再转 qualified，哪个更稳？我们团队人少，怕误转。
+客户生命周期这套配置以前是怎么演进的？从只有 lead 到加上 qualified，中间改过几次？
+客户已经走到关闭状态还能不能退回 lead？这种历史数据兼容的情况该怎么处理？

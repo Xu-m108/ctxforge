@@ -1,0 +1,12 @@
+Python SDK 要改配置，先记录当前基线、字段含义和依赖方，再导出旧配置快照。
+Python SDK 配置里 timeout 和 retry 两个字段要从 3 秒、2 次改成 5 秒、3 次，差异对比和影响范围怎么写？
+Python SDK 配置在预发验证时异常分支没过，是恢复旧快照还是先回退 timeout，回退步骤怎么记？
+生产环境 Python SDK 共享配置项要改，变更评审和审批没过、生效时间在发布窗口外，能不能先小步保存？
+Before changing the Python SDK config, export a baseline snapshot, review the field diffs, test in staging, and write down the rollback steps.
+Python SDK 先 export 当前 config baseline，在 staging 验证 compatibility，再提 change review；异常就按 rollback steps 恢复，OK？
+Python SDK 配置咋改？
+列一份 Python SDK 配置变更清单：基线快照、字段含义、依赖方、测试环境验证、差异对比、回退步骤、生效时间和台账更新。
+Python SDK 改完 timeout 后调用变慢，是字段兼容性、下游依赖还是配置没生效？按配置基线、差异和日志排个排查顺序。
+Python SDK 配置先改共享项还是先改单实例？灰度生效和批量推送怎么取舍，回退步骤要准备到什么程度？
+Python SDK 配置变更从手工改文件到评审加台账的演进里，差异对比和回退步骤是什么时候变成必填的？
+Python SDK 只在本地开发环境改配置、没有下游依赖时，备份快照、变更评审和配置台账能不能省略？

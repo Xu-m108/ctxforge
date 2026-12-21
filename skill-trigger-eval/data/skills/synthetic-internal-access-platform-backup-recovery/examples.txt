@@ -1,0 +1,12 @@
+给权限平台的数据配一套备份，先定数据范围和保留周期。
+RPO 15 分钟、RTO 2 小时，每周一次全量、每小时增量，备份文件必须加密。
+恢复演练时一致性校验没过，是退回上一个全量还是用增量继续补？
+备份文件的访问权限给谁？恢复生产环境的操作要谁审批，演练窗口多长？
+Define the backup and restore plan for the permission platform: scope, retention, RPO 15 minutes, RTO 2 hours, encrypted storage, and a drill in an isolated environment.
+增量 backup 每小时跑一次，成功后要 alert，失败了按预案 fallback 到全量。
+备份恢复演练咋做？
+交付物要这四样：备份任务配置、完整性校验记录、恢复演练报告、预案更新说明。
+备份任务显示成功但恢复出来少数据，先查增量链、保留周期还是存储访问权限？
+数据量 2TB、保留 90 天，全量备份和增量备份怎么选，成本差多少？
+备份策略从最早每周一次全量，到现在每小时增量加季度演练，中间因为什么改的？
+哪些数据不该进备份？日志和临时附件要不要排除？

@@ -1,0 +1,12 @@
+给这次 Docker 镜像发布做评审验收，把目标、范围、方案和测试证据都收齐。
+镜像版本 3.2.0 的验收单里要有 6 个检查项，测试证据覆盖正常路径和异常分支，负责人和截止时间都要填。
+评审时发现关键待办没关闭，先不进入灰度，把问题退回给负责人整改后重新签字确认。
+生产镜像验收需要负责人和相关方参加，变更单审批通过后才能排发布窗口。
+Prepare the Docker image review package for version 3.2.0, including scope, test evidence, risk notes, open items, and sign-off from the service owner.
+Docker 镜像的 acceptance review 明天下午，checklist 里还差回滚点和测试证据，先让 QA 补上再签字。
+镜像评审谁签字？
+按 Docker 镜像验收流程走一遍：先准备材料和检查项，再邀请相关方逐项核对，待整改项复核通过后归档评审记录。
+Docker 镜像验收被卡住，帮我按材料缺失、测试证据不足、关键待办未关闭、相关方没到场排原因。
+Docker 镜像评审是先看测试证据还是先过检查项，签字确认和口头同意怎么取舍？
+Docker 镜像评审从最早只核对版本号，到现在要求风险说明和归档记录，中间经历了几次调整？
+Docker 镜像只在内部测试环境用、不对外交付时，还需要完整评审和验收签字吗？

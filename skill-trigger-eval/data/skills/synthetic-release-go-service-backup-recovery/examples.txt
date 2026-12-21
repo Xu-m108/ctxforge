@@ -1,0 +1,12 @@
+给订单 Go 微服务做数据备份与恢复策略，先明确数据范围、保留周期和 RPO/RTO。
+核心订单库要求 RPO 15 分钟、RTO 2 小时，保留 30 天，每天全量加每小时增量，备份文件加密后放异地存储。
+备份任务连续失败触发告警，先检查存储容量和凭据，再补一次全量备份，恢复演练前别覆盖生产数据。
+备份存储访问权限只给备份管理员和值班负责人，恢复生产数据要变更审批并确认覆盖范围。
+Design backup and recovery for the Go payment service with a 15-minute RPO, 2-hour RTO, encrypted daily full backups, and quarterly restore drills.
+Go 微服务的 backup job 失败了，先看 retention 和存储告警，再做 restore drill，别拿旧快照覆盖 prod。
+备份多久演练一次？
+Go 微服务备份恢复清单：定数据范围和 RPO/RTO、配全量和增量任务、加成功告警、校验完整性、隔离环境演练、归档问题项。
+Go 微服务恢复演练超时，按备份文件损坏、网络带宽不足、恢复脚本顺序错、存储限流排原因。
+Go 微服务备份用每天全量还是全量加增量，存储成本和 RTO 怎么取舍？
+Go 微服务备份策略从每周全量，到现在每小时增量加季度演练，RPO 和保留周期是怎么演进的？
+Go 微服务只存临时缓存、丢了能重建时，还要不要纳入备份范围和恢复演练？

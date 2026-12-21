@@ -1,0 +1,12 @@
+故障复盘报告要提交评审验收，先准备目标、范围、方案、检查项、测试证据和风险说明。
+这次验收有 6 个检查项、2 个待整改项，评审记录里写清负责人和截止时间。
+关键待办没关闭，评审结论不能通过，先跟踪复核再签字确认。
+验收签字需要发布负责人和测试负责人共同确认，评审记录归档权限设为只读。
+Prepare the review and acceptance package for the incident postmortem report: scope, checklist, test evidence, risks, open actions, owners, and sign-off.
+把 review 的 check items 和 test evidence 对齐，2 个 open action 没关闭前不要 sign off。
+评审没过能签字吗
+交付评审材料清单：目标范围、检查项结论、测试证据、风险说明、待办跟踪和签字页。
+评审会上争议集中在测试证据不足，帮我按风险高低和待办依赖排整改优先级。
+先评审后验收还是合并一次会议？比较参与方时间、待办关闭周期和签字风险。
+把故障复盘报告评审从材料准备到归档复盘的阶段时间线列出来，标出每次结论和待办关闭点。
+哪些变更不需要完整评审验收？比如只改错别字，说明例外条件和仍需保留的记录。

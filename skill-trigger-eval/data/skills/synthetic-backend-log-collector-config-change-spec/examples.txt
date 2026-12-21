@@ -1,0 +1,12 @@
+日志采集服务要改采集规则配置，先帮我记录当前基线、字段含义和依赖方，再导出旧配置快照。
+这次把日志采集服务的 batch_size 从 500 调到 2000、flush_interval 从 5 秒改到 2 秒，影响哪些下游？
+日志采集服务配置推送到一半报权限不足，已经生效的实例怎么回退，回退步骤和旧值在哪找？
+生产日志采集服务配置变更需要谁审批，变更窗口和生效时间怎么填，临时权限有效期多久？
+Review a configuration change for the log collection service: capture the baseline, validate in staging, list downstream dependencies, and define the rollback steps.
+日志采集服务要改 config，先在 staging 验证 normal path 和异常分支，再提交 change review，diff 和 rollback 都要附上。
+采集配置改错怎么回退旧值？
+给我一份日志采集服务配置变更清单：基线快照、差异对比、测试验证、评审审批、灰度生效、回退步骤和配置台账。
+日志采集服务改完配置后采集量骤降，按原因排序：采样率调错、字段映射变更、下游依赖未同步、灰度实例未生效。
+日志采集服务配置变更，全量推送和灰度分批怎么选，生效速度和回退成本怎么权衡？
+日志采集服务的配置基线从旧版本演进到新版本，历史变更记录和每次审批人怎么追溯？
+如果只是改日志采集服务的一个展示开关，不改采集链路，这种边界情况还要走完整评审吗？

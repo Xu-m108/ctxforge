@@ -1,0 +1,12 @@
+Docker 镜像上线前帮我按检查清单逐项核对版本差异、依赖、容量、权限、监控告警和回滚点。
+这次 Docker 镜像上线范围是 2 个服务、目标版本 3.6.0，发布窗口 22:00 到 23:00，清单里要写 8 个检查项和负责人。
+Docker 镜像冒烟检查发现核心指标异常，但发布窗口只剩 10 分钟，是先按回滚点恢复还是带风险继续上线？
+Docker 镜像上线检查里，生产发布权限和临时豁免分别要谁审批？发布窗口外上线需要补哪些记录？
+Run through the Docker image launch checklist: version and config diffs, dependencies, capacity, permissions, monitoring, smoke test and rollback point before the release window.
+上线前帮我过一遍 Docker image checklist，version diff、依赖、容量和 rollback point 都要有负责人确认，未通过项不能带风险发。
+镜像上线检查哪些项？
+给我一份 Docker 镜像上线交付清单：检查项、负责人、通过标准、预发冒烟结果、灰度批次、回滚点和上线后核心链路复核记录。
+Docker 镜像上线后日志报错、监控告警也响了，帮我按原因排序：配置差异、依赖缺失、容量不足、权限问题，并说明先看哪个指标。
+Docker 镜像上线用全量发布还是灰度批次？从回滚点、监控告警和检查清单通过标准三个角度比较取舍。
+Docker 镜像上线检查从发布窗口前多久开始？版本差异核对、预发冒烟、灰度验证和上线后复核分别排在什么时间点？
+只更新 Docker 镜像的一个无关紧要的标签、且不改配置和依赖，还要走完整上线检查清单吗？哪些项可以申请临时豁免？

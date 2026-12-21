@@ -1,0 +1,12 @@
+帮我把设计系统里的颜色和间距整理成 Design Token，按命名规范统一一遍。
+主色有 6 个色阶，间距按 4 的倍数，字号从 12 到 32，这些 token 该怎么命名？
+改完 token 之后几个老组件样式崩了，怎么回退到上一版？下游到底谁在用这些变量？
+发布 token 包需要谁审批？动公共组件要不要先通知所有使用方？
+We are renaming the color and spacing design tokens — can you check the naming convention and which shared components depend on them?
+design token 里的 spacing 想统一成 4 的倍数，老组件的样式会不会 break？
+颜色 token 怎么命名？
+列一份 token 发布检查项：命名、组件依赖、对比度、静态资源版本、缓存策略、下游通知。
+换成新 token 后按钮对比度不达标，帮我排原因：是颜色值给错，还是组件没引用对变量？
+颜色 token 用语义命名还是直接写色值？后面还要接暗色模式。
+这套 token 最早只覆盖颜色，后来加了间距和字体，演进过程有记录吗？
+只在某个模块用的特殊间距，也要提成全局 token 吗？

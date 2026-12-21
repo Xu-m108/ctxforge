@@ -1,0 +1,12 @@
+帮我把 CDN 节点最常被问到的报错和踩坑做法整理成问答。
+CDN 节点问答先收 20 条，按适用场景、报错类型和权限限制分类，每条标维护人。
+CDN 节点某个问答给出的做法在实际环境不生效，怎么标注反例和替代方案？
+CDN 节点问答内容的维护人和更新周期怎么定，过期条目谁有权下线？
+Build a CDN node FAQ and best-practice list with causes, recommended fixes, examples, applicability notes, and an owner for regular updates.
+CDN 节点这些 FAQ 里，哪些是通用 best practice，哪些只适合特定 cache 场景？
+CDN 问答过期咋整？
+给我一份 CDN 节点常见问题整理清单：收集问题、分类、写原因和检查步骤、补最佳实践、定期淘汰过期问答。
+CDN 节点同一条问答在生产不生效，按原因排序是版本过期、权限限制还是适用场景标错？
+CDN 节点同一个问题有两条不同推荐做法，选通用最佳实践还是按特定场景写替代方案？
+CDN 节点最佳实践从早期手工经验到现在的版本化问答，更新节奏怎么演进的？
+CDN 节点哪些经验不能写成通用最佳实践，灰度环境和生产环境的限制条件要怎么标？

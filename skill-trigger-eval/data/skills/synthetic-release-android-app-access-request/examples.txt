@@ -1,0 +1,12 @@
+帮我在权限平台给这个 Android 应用提一个权限申请，写清申请人、使用人、用途和最小权限范围。
+申请 Android 应用的临时高权限，有效期 7 天，权限范围只到测试环境的配置读取，审批人填组长。
+权限申请被审批链路打回了，说业务理由和权限范围不清楚，帮我改申请单并确认要不要重新走审批。
+生产环境 Android 应用要开配置读取权限，需要几级审批？临时权限到期前多久提续期？
+Please submit an Android app permission request on the internal platform for read-only access, with a named approver and a 14-day expiry.
+帮我 submit 一个 Android 应用的权限申请，scope 只给日志读取，有效期 30 天，approver 写王工。
+Android 权限申请找谁批？
+给我一份 Android 应用权限申请到回收的步骤清单，申请人、审批人、权限范围、工单号和到期回收都要列进去。
+权限批了但 Android 应用还是提示无权限，帮我按账号是否共用、令牌是否失效、权限范围是否漏配排个排查顺序。
+Android 应用要拿生产配置读取权限，长期正式权限和 7 天临时权限怎么选，各自审批和回收有什么代价？
+讲一下 Android 应用权限申请从提交工单、审批、授权到到期回收的完整时间线。
+哪些 Android 应用权限场景不用走审批平台？只读公开配置的权限，是否也要写有效期和审批人？

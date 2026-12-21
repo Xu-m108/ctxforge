@@ -1,0 +1,12 @@
+生产数据库 P99 延迟太高，按检查表采集基线、定位慢查询并做回归压测。
+优化前先记录 P95 200ms、P99 500ms、吞吐和 CPU 占用，再拿慢查询 TOP 20 做基线对比。
+优化后 P99 反而升高、错误率上升，按回滚方案恢复旧配置，再复核慢查询和缓存命中率。
+生产库压测和改配置需要什么权限，变更窗口内谁批、双人复核怎么留痕？
+Our production database P99 is above 500 ms; capture a baseline, check slow queries and flame graphs, then rank optimizations by benefit and cost before regression testing.
+Production DB 的 P99 太高，先看 slow query 还是 flame graph，baseline 和压测数据怎么对比？
+P99 高先查慢查询？
+做一次性能优化复盘，输出优化前基线、慢查询 TOP 列表、火焰图结论、压测对比和遗留风险，按收益与成本排序。
+优化后 P99 没降反升，怎么用基线、火焰图和慢查询把缓存、索引和资源瓶颈排个优先级？
+P99 优化先加缓存还是先改慢查询索引，按收益与成本和回归压测结果怎么选？
+性能优化从只看慢查询到用火焰图、P95/P99 和压测基线，优化项优先级这些年怎么变化？
+哪些性能优化不该做，比如没有压测基线、会牺牲正确性，或者缓存命中率本来就很低的方案？

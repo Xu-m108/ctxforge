@@ -1,0 +1,12 @@
+帮我把移动端 App 的数据备份与恢复策略整理出来，重点写清全量/增量备份任务怎么配、恢复演练怎么走。
+本地缓存 8GB、保留周期 30 天、RPO 1 小时、RTO 4 小时，这几个数怎么落到全量和增量备份任务上？
+增量备份跑完提示完整性校验失败、备份文件读不出来，是该回滚到上一次全量，还是直接重跑？
+备份数据的加密密钥谁能拿、访问权限要谁审批，保留周期到期后是自动删还是走流程？
+Write the mobile app backup and recovery plan, covering RPO/RTO targets, full and incremental jobs, encryption and a restore drill in an isolated environment.
+移动端 App 的 RPO/RTO 已经定好，full backup 每周一次、incremental 每天一次，恢复演练放在 isolated environment 里怎么排？
+全量备份之后还要做恢复演练吗？
+给我一份备份与恢复检查清单：数据范围、保留周期、RPO/RTO、加密、完整性校验、恢复演练记录，每项标负责人。
+恢复演练耗时超过 RTO，数据一致性校验也报错，先查哪几个地方？给个原因排序。
+全量备份和增量备份怎么选？保留周期 30 天的情况下，存储成本和恢复速度怎么权衡？
+从最早每周只做一次全量，到现在每天增量加每月恢复演练，帮我按时间线理一下这个演进过程。
+哪些数据不该进备份范围？比如临时缓存，或者已经被新数据取代的旧备份，这种边界怎么划？

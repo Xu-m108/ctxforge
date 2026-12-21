@@ -1,0 +1,12 @@
+按标准操作流程处理生产数据库变更，先做前置校验和权限确认，再保存每一步结果。
+这次 SOP 涉及 2 个生产库、3 个副本和 1 个下游系统，把对象编号、参与角色和操作权限都列出来。
+SOP 执行中超时、重复提交或权限不足时先暂停，按兜底步骤处理，必要时升级给值班负责人并保留操作编号。
+SOP 里的高风险步骤要什么权限，审批没下来能不能先操作，操作人变更怎么记录？
+Walk me through the standard operating procedure for a production database change: pre-checks, permissions, key steps, exception branches, and where to record each result.
+按 SOP 处理 production database 变更，pre-check 和 permission 先做，异常分支怎么 escalate？
+SOP 权限不足找谁？
+把这次生产库操作拆成 SOP 步骤清单，写清输入、输出、角色、前置校验、异常分支和归档位置。
+SOP 执行卡住时，怎么判断是前置校验漏了、角色权限不对，还是审批还没下来？
+标准操作流程做成脚本自动化还是保留人工双人复核，权限控制和操作留痕怎么平衡？
+SOP 从手工步骤到工单留痕，版本迭代时输入输出、角色分工和异常分支怎么同步更新？
+哪些操作不适合套标准操作流程，比如一次性手工修复、跨团队临时授权或紧急故障处置？

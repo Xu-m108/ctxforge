@@ -1,0 +1,12 @@
+Python SDK 明天要发版，帮我把上线前检查项过一遍，重点是依赖和回滚点。
+目标版本 3.1.0-preview.2，配置差异有 4 处，容量按灰度 10% 来算，这些都要在检查表里标结论。
+预发环境冒烟验证挂了，核心链路报错，是先修还是按回滚点撤回上一版？
+这次变更在发布窗口外，需要提前走变更审批吗？临时豁免没有审批记录到底能不能上？
+Walk me through the pre-release checklist for the Python SDK: version and config diff, dependencies, capacity, permissions, alerts, and the rollback point.
+SDK release 前的 checklist，配置差异和 dependencies 已经 OK，剩下的监控告警和 rollback point 谁来 confirm？
+灰度冒烟过了能上线吗？
+给我一份能签字的检查清单：每项写负责人、通过标准、结论，未通过的建立整改跟踪。
+上次发布后日志里一堆告警，帮我排一下是检查项漏了监控告警，还是回滚点没设对。
+带风险上线和推迟到下个发布窗口，哪个代价小？现在检查表里有 2 项未通过。
+把最近三次 Python SDK 上线的检查记录拉出来，看版本差异和豁免项是怎么演变的。
+哪些检查项可以临时豁免？只改配置、不动依赖的那种变更，还要不要全走一遍？

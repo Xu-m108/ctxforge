@@ -1,0 +1,12 @@
+按标准流程处理对外 API 的新增接入申请，先确认输入输出、参与角色和当前状态。
+这次对外 API 操作涉及 3 个上下游系统和 2 个角色，工单号、业务对象编号和操作权限要填哪些字段？
+操作时遇到重复提交和权限不足，应该先暂停还是继续走下一步？升级给谁？
+临时操作权限只给到本周五，审批人写直属主管还是系统负责人？到期后怎么确认令牌失效？
+Walk me through the standard procedure for onboarding a new public API consumer, including the pre-checks, role assignment, exception handling, and where to archive the operation record.
+这个对外 API 的 SOP 里，前置校验和 permission check 谁负责？遇到 timeout 是先重试还是直接 escalate？
+对外 API 超时怎么处理？
+给我一份对外 API 操作交付物：输入输出说明、角色分工、关键步骤结果、异常处理记录和归档工单号。
+同一个对外 API 工单反复失败，日志显示数据不一致又夹着权限不足，帮我按排查顺序理一下。
+对外 API 接入是走人工工单还是自助审批？涉及 5 个下游系统时哪种更稳？
+对外 API 标准操作从提交申请到归档，哪几步必须留痕？每一步的时间点怎么记？
+哪些对外 API 操作不能按常规流程直接执行？比如批量删除或跨系统同步，遇到未定义状态该怎么停？

@@ -1,0 +1,12 @@
+React 组件报错和常见用法问题帮我按场景分类，再给每个问题补推荐做法。
+Props/State 相关的 5 个高频报错、对应的版本号和更新时间，整理成问答条目。
+这条问答的示例在当前版本失效，是标成过期还是下线，过期条目怎么处理？
+谁能维护组件常见问题的权限说明和安全注意事项，内容多久复审一次？
+Group the most common React component errors by scenario, add a recommended fix and a check step for each, and mark cases where the advice does not apply.
+把 React 组件的 FAQ 按 props、state 和副作用分类，每个 error 给原因和 best practice，再标适用场景。
+组件报错去哪查？
+给我一份最佳实践清单：语义化标签、键盘焦点、对比度、懒加载和埋点注意事项，每条附反例和检查步骤。
+组件在低版本浏览器白屏，先查构建产物、i18n 资源还是 Props 兼容性？帮我按可能性排序。
+同一个组件问题，给通用规则还是限定适用场景的替代方案，怎么取舍？
+从早期零散问答到按版本更新、标注维护人和淘汰过期条目，这套 React 组件常见问题内容是怎么演进的？
+哪些经验只适用于特定场景，不能当通用最佳实践？比如某个懒加载写法或埋点参数。

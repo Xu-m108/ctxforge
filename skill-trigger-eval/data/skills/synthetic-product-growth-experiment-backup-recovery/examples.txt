@@ -1,0 +1,12 @@
+增长实验的埋点数据和实验分组数据要做备份，帮我先定数据范围、保留周期和 RPO/RTO，再选全量还是增量。
+每天一次全量、每 6 小时一次增量，保留 90 天，RPO 15 分钟、RTO 2 小时，这个组合在增长实验数据上够不够，备份存储要多大？
+恢复演练时增量备份校验失败，提示文件不完整；如果直接拿上周快照覆盖生产，会不会把新实验数据冲掉，失败处理怎么回滚？
+备份文件加密后只有授权账号能读，增长实验分析师需要恢复权限，审批和访问有效期怎么设？
+We need backup and restore for growth experiment data with a 15-minute RPO and 2-hour RTO. Should we use full plus incremental backups, where should they be stored, and how do we test integrity in an isolated environment?
+增长实验的 incremental backup 成功了，但 restore 演练发现数据不一致；RPO 是 15 分钟，要不要先做 full backup 再校验？
+增长实验 RTO 两小时够吗？
+给我一份增长实验数据恢复演练清单，包含数据范围、备份位置、加密权限、完整性校验、隔离环境、恢复耗时和一致性结论。
+恢复后实验分组数据对不上，可能是增量链断了、快照太旧还是一致性校验没做？按原因可能性排序并给出验证顺序。
+全量备份和增量备份在增长实验数据上怎么取舍？我们要 90 天保留、RPO 15 分钟，但存储成本有限，选哪种组合？
+把过去三次增长实验数据恢复演练按时间线列出来，标出每次的 RPO/RTO、恢复耗时、失败项和预案更新。
+如果只备份聚合后的实验报表、不备份原始埋点，RPO/RTO 和一致性校验还适用吗？哪些数据范围可以排除？

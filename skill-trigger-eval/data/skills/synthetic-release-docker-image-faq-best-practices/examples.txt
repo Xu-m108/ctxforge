@@ -1,0 +1,12 @@
+帮我整理 Docker 镜像最常见的报错和使用问题，按拉取失败、构建失败、运行权限三类给出原因和推荐做法。
+Docker 镜像常见问题清单先收 12 条，覆盖 3 个版本，每条标适用场景、维护人和下次更新日期。
+Docker 镜像拉取报错 manifest unknown，之前的问答只写了重试，帮我补失败分支、检查步骤和替代方案。
+Docker 镜像最佳实践里，非 root 运行、镜像仓库权限和安全扫描分别要注意什么？哪些做法需要额外审批？
+Compile the top Docker image FAQs and best practices, covering common errors, recommended fixes, security and performance notes, and when each tip does not apply.
+整理一份 Docker image FAQ，重点写 pull 失败和 build 缓存的 best practice，每条标适用场景和维护人。
+镜像常见坑有哪些？
+给我一份 Docker 镜像最佳实践清单：基础镜像选择、分层缓存、非 root 运行、镜像签名、权限最小化、性能检查和不适用场景。
+Docker 镜像构建越来越慢，帮我按原因排序：缓存失效、层数太多、基础镜像太大、网络拉取慢，并给每条检查步骤。
+Docker 镜像用 alpine 还是 slim 基础镜像？从体积、兼容性、安全漏洞和维护成本四个角度给推荐做法和限制条件。
+Docker 镜像常见问题多久更新一次？版本升级后哪些过期问答要下线，维护人和更新时间怎么标？
+Docker 镜像的某些经验只适用于单机开发，不该当通用规则；帮我列出哪些最佳实践在 Kubernetes 多租户场景不适用，并给替代方案。

@@ -1,0 +1,12 @@
+先采一版前端加载延迟和吞吐的基线，再用火焰图定位瓶颈。
+目标是把 P95 延迟从 1.2 秒压到 800ms 以内，错误率不高于 0.1%，压测在预发环境跑。
+优化后回归压测吞吐没涨反而跌了，先回退这次缓存改动，再看缓存命中率。
+压测只能在预发环境跑，生产只做只读观察，容量结论要评审后才改配置。
+Capture the baseline latency P95/P99 and throughput before optimizing, locate the bottleneck with flame graphs, then re-run the load test.
+先看 flame graph 找 bottleneck，P95 从 1.2s 降到 800ms 再 regression 压测。
+首屏慢先查哪里？
+给我一份优化记录：优化前基线、瓶颈定位、收益成本排序、回归压测结果、遗留风险。
+延迟高但 CPU 占用不高，先怀疑慢查询还是缓存命中率低？排个可能性顺序。
+加缓存和减少请求数，前端首屏优化先做哪个收益大？
+从 1.2 秒到 800ms 一共改了几轮？每轮压测的吞吐和错误率是多少？
+后台管理类前端访问量很小，还需要做压测和容量评估吗？

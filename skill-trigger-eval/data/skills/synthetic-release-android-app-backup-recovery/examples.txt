@@ -1,0 +1,12 @@
+帮我把这个 Android 应用的备份任务配起来，先明确备份范围和存放位置，再设成功告警。
+Android 应用要做全量加增量备份，保留 30 天，RPO 4 小时、RTO 2 小时，备份文件必须加密。
+增量备份昨晚失败了，告警也没发出来，帮我查原因并确认能不能从上一份全量备份恢复，别覆盖生产数据。
+恢复生产环境的 Android 应用数据需要谁审批？备份保留周期和加密密钥的有效期怎么定？
+Set up full and incremental backups for the Android app with 30-day retention, encrypted storage, and a restore drill in an isolated environment.
+Android 应用的 backup 策略要满足 RPO 4 小时、RTO 2 小时，保留 30 天，恢复演练在 isolated env 做。
+Android 备份恢复演练怎么做？
+给我一份恢复演练清单，包含全量/增量备份校验、隔离环境恢复、耗时记录和数据一致性检查。
+恢复演练发现数据对不上，帮我按备份完整性、恢复顺序、覆盖范围、加密密钥排一下原因优先级。
+全量备份和增量备份怎么选？Android 应用数据量不大，但要求 RTO 2 小时、保留 30 天。
+从配置备份任务到完成一次恢复演练，Android 应用的备份策略要经历哪些阶段，分别产出什么？
+只读的 Android 应用缓存数据也要纳入备份吗？哪些数据可以不备份、不适用保留 30 天的要求？

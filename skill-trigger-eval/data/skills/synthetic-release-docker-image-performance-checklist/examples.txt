@@ -1,0 +1,12 @@
+给支付服务的 Docker 镜像做一轮性能优化，先采集延迟、吞吐、资源占用和错误率的基线数据。
+镜像基于 2.3.1 版本，压测目标定在 P99 低于 300ms、吞吐提升 20%，资源占用不能超过 4 核 8G。
+优化后回归压测发现错误率升高，先回滚到上一个镜像标签，再按火焰图定位是不是缓存配置改坏了。
+生产镜像调优要在发布窗口内走变更审批，压测环境和回滚点确认后再动 stable 通道。
+Profile the Docker image for the order service, collect P95 and P99 latency, throughput, and memory usage, then rank optimizations by benefit and cost.
+这个 Docker image 的 slow query 太多，先看火焰图，再决定是加缓存还是调连接池，压测基线别丢。
+镜像压测基线怎么采？
+出一份 Docker 镜像优化检查表：记录优化前基线、列瓶颈排序、逐项改完做回归压测，最后写容量结论和遗留风险。
+Docker 镜像上线后 P99 抖动，帮我按数据库慢查询、缓存命中率、CPU 饱和度和 GC 排一下原因优先级。
+同样是 Docker 镜像优化，先改代码减少内存分配，还是先调 JVM 参数和缓存，收益和回滚成本怎么选？
+这个 Docker 镜像从 1.8 到 2.3 做了哪些性能优化，P95 和吞吐各版本是怎么变化的？
+Docker 镜像只改日志级别、没动核心链路时，还要不要重新做压测和容量评估？

@@ -1,0 +1,12 @@
+内部知识库要改搜索排序开关，先记录当前配置基线，再在预发环境改完提交评审。
+这次变更涉及 3 个配置项和两个下游依赖方，差异对比要标出旧值、新值和生效时间。
+灰度生效后发现搜索报错，按回退步骤恢复旧配置，同时确认下游依赖方是否受到影响。
+生产配置变更需要知识库负责人审批，变更窗口定在周四晚上，回退步骤和影响范围必须附在评审单里。
+Change the search ranking switch in the internal knowledge base: capture the baseline, validate in staging, attach a diff and rollback plan, and get approval before the change window.
+帮我把 knowledge base 的 config baseline 导出来，改 search ranking 开关前先做 diff，异常就 rollback 到旧配置。
+配置改坏了怎么退？
+给我一份配置变更清单：记录基线、备份旧配置、预发验证、提交评审、灰度保存、核对业务流、更新配置台账。
+配置保存成功但搜索没变化，帮我按配置基线、依赖方、缓存和灰度范围排一下原因。
+这次搜索排序调整，是直接改生产配置还是先灰度？我要比较影响范围、回退速度和验证成本。
+这个搜索开关从上线到现在改过哪些版本？当前配置基线是哪次评审通过的，配置台账里有记录吗？
+只改一个展示字段、不涉及下游依赖，也要走完整评审和回退步骤吗？哪些共享配置项属于例外？

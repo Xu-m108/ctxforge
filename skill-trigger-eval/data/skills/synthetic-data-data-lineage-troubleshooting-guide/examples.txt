@@ -1,0 +1,12 @@
+数据血缘图谱查不到下游了，先收集故障现象、报错信息和影响范围，再看最近变更。
+影响的是 2 个分区任务和 1 张核心事实表，错误码是 503，从今天 9 点 20 分开始。
+先别重启，保留日志和现场证据；需要降级就按预案操作并记录时间线。
+生产高风险操作要双人复核，日志和监控权限得先确认，值班联系人也要在。
+The lineage graph stopped showing downstream tables after last night's deploy; collect the error code, logs, monitoring metrics and recent config diff before touching anything.
+帮我做一次 RCA，lineage 任务从昨晚开始 timeout，日志里全是 permission denied，先查哪块？
+血缘图谱断了怎么查？
+输出故障记录：现象、影响范围、排查假设、根因、时间线、修复动作和后续改进项。
+核心指标还没恢复，按可能性排一下是缓存、调度重跑失败还是权限变更导致的。
+直接回滚昨晚的变更和先隔离受影响分区，哪个更快止血？
+这个故障从第一次报警到定位根因用了 40 分钟，帮我理一下每一步的时间线。
+只是单个维度表血缘缺失、其他链路正常，也要按完整流程走复盘吗？

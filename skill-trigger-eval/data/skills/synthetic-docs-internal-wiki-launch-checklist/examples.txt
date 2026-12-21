@@ -1,0 +1,12 @@
+内部知识库版本要上线，先按上线检查清单核对版本差异、依赖、容量和回滚点，再安排发布窗口。
+这次上线范围包含两个目录和一个搜索配置，检查项要标负责人、通过标准和结论，未通过项不能带风险上线。
+预发冒烟发现核心指标异常，先暂停发布，按回滚点恢复，并把未通过项加入整改跟踪。
+临时豁免一项容量检查需要审批记录，发布负责人和知识库维护人都要确认，检查清单要留存作为变更证据。
+Run the internal knowledge base launch checklist: review version and config diffs, dependencies, capacity, permissions, monitoring, and rollback points, then smoke test in staging before release.
+上线前帮我过一遍 launch checklist，重点看 version diff、capacity、permission 和 rollback point，所有 item 要有 owner。
+知识库上线检查完了吗？
+给我一份上线交付清单：发布窗口、负责人、上线范围、版本差异、依赖、容量、权限、监控告警、回滚点和冒烟结果。
+上线后核心链路报错，帮我按版本差异、依赖、权限、容量和监控告警逐项排查，判断该不该回滚。
+这次知识库上线是选预发全量验证还是灰度发布？我要比较检查成本、回滚点和风险暴露。
+从检查清单确认到发布完成一般要多久？历史上哪次因为容量检查没过推迟了上线窗口？
+只改一个目录文案、不涉及版本和容量，还要走完整上线检查清单吗？哪些低风险变更可以例外？

@@ -1,0 +1,12 @@
+帮我把 CDN 节点这次评审与验收组织起来，先收齐方案、检查项和测试证据。
+CDN 节点验收要覆盖 8 个检查项，评审材料里的结论、负责人和截止时间怎么记？
+CDN 节点评审有 2 个关键待办没关闭，能不能先进验收，后续怎么复核？
+CDN 节点验收单谁签字确认，评审参与方和归档权限怎么定？
+Organize a CDN node review and acceptance with scope, criteria, test evidence, risk notes, owners, deadlines, sign-off, and archival records.
+CDN 节点这次 review 的 acceptance criteria 还差测试证据，关键 todo 没关能签字吗？
+CDN 评审能过吗？
+给我一份 CDN 节点验收交付清单：材料准备、逐项核对、待办跟踪、签字确认和上线后复盘。
+CDN 节点验收后被判定效果不达标，帮分析是测试证据不足、检查项漏项还是遗留风险没关。
+CDN 节点验收用一次评审还是分阶段评审，风险和交付周期怎么取舍？
+CDN 节点评审验收从口头确认到签字归档，流程是怎么一步步演进的？
+CDN 节点哪些变更不需要完整验收，紧急回滚后的补验收要怎么处理？

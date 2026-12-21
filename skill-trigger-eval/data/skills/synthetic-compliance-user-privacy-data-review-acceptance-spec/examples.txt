@@ -1,0 +1,12 @@
+帮我把用户隐私数据的评审与验收走完，先准备目标、范围、方案、检查项和测试证据。
+验收单上还差 4 个待整改项和 2 份测试证据，帮我列清每项负责人和截止时间。
+评审时关键待办还没关闭，这种情况不能进入下一阶段吧？把待整改项和复核结论都记下来。
+验收签字需要数据责任人和合规负责人都在场吗？只做口头确认能不能算数？
+Prepare the review and acceptance materials for user privacy data: goals, scope, design, checklist, test evidence and risk notes, then record a conclusion, owner and deadline for every open item.
+评审材料里把 test evidence 和 risk 说明补全，conclusion 和 todo 都要写清 owner 和 deadline。
+评审没通过能上线吗？
+交付一套验收材料：评审记录、逐项结论、待办清单、签字确认页和归档位置。
+验收老是被打回，帮我按原因排序：材料缺测试证据、风险说明太笼统，还是关键待办没责任人？
+同一批隐私改动，开正式评审会还是走书面验收单，哪种留痕更完整、推进更快？
+把这轮评审的时间线理一下：材料准备、评审会、待整改复核、签字确认、上线后复盘各在什么时候。
+只是内部小改动、不涉及用户隐私数据范围和权限的，也要走完整评审和签字验收吗？

@@ -1,0 +1,12 @@
+上线前帮我把用户隐私数据的检查清单过一遍，逐项核对版本配置差异、依赖、容量、权限、监控告警和回滚点。
+这次发布有 3 个配置项和 1 个字段变更，清单里要写清版本差异和每一项的负责人结论。
+冒烟验证时核心指标没恢复、告警也没触发，这种未通过项先建整改跟踪，不能带风险上线。
+有个检查项来不及做想临时豁免，需要谁的审批记录？负责人没确认能放行吗？
+Run through the pre-launch checklist for user privacy data: version and config diffs, dependencies, capacity, permissions, monitoring alerts and the rollback point, each with an owner and a pass or fail result.
+上线前帮我把 checklist 里的 smoke test 和 rollback point 补齐，灰度环境的核心链路也要验一遍。
+检查项没勾完能发吗？
+给我一份上线交付物清单：核对表、负责人结论、冒烟记录、回滚点、发布后核心链路复查记录。
+上线后核心链路异常，帮我按顺序排查：是依赖项漏勾、灰度冒烟没做，还是回滚点根本没准备好？
+同样一次隐私相关发布，走完整清单还是只做灰度冒烟，风险和耗时该怎么权衡？
+把这轮上线的时间线列出来：清单核对、预发冒烟、窗口内复核发布、上线后复查，各自留了什么记录。
+只改前端文案、不涉及用户隐私数据字段、权限和容量的发布，还需要走这套上线检查清单吗？

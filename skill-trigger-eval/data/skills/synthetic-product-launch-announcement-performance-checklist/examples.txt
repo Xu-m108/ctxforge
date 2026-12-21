@@ -1,0 +1,12 @@
+上线公告接口要做性能优化，先采集优化前的延迟和吞吐基线。
+目标 P95 压到 200ms、吞吐提到 800 QPS，错误率不超过 0.1%，当前压测环境够不够。
+优化后回归压测发现错误率上升，要不要回退？怎么确认不是功能改坏了。
+压测环境和生产权限要分开申请吗？谁能批准在生产做链路追踪采样。
+Before optimizing the announcement endpoint, capture baseline latency, throughput, and error rate, then find bottlenecks with flame graphs and slow query logs.
+用 flame graph 看了下，瓶颈在慢查询，cache 命中率只有 40%，先优化哪个收益大。
+没基线能直接优化吗？
+给我一份优化记录：基线、瓶颈、优化项、回归压测结果、容量结论，按收益成本排序。
+P99 突然变高但吞吐没掉，帮我排原因：慢查询、缓存命中率下降、资源占用打满。
+加缓存和改慢查询，在收益和改造成本上怎么选，先做哪个。
+这个接口从 P95 800ms 优化到 200ms，中间试过哪些方案、哪些最后被回退了。
+只是内部公告查询、QPS 很低，还要按 P95/P99 和压测基线走完整流程吗。

@@ -1,0 +1,12 @@
+按这版 PRD 做性能优化检查，先把延迟、吞吐、资源占用和错误率的基线压出来，再谈改代码。
+重点看延迟 P95/P99、缓存命中率和慢查询，压测环境要和线上容量接近，不然数据没法比。
+优化后回归压测如果吞吐没涨、错误率反而升了，就回退这次变更，别硬上。
+压测要占生产同规格环境，需要谁审批？临时开大容量和延长压测窗口的有效期怎么定？
+Review the PRD performance checklist: capture baseline latency P95/P99, throughput, resource usage, and error rate, then use flame graphs, slow query analysis, and tracing to rank optimizations by benefit and cost.
+PRD 的 performance 检查表里，P95 latency 和 cache hit rate 都达标了，但吞吐没上去，下一步先看火焰图还是慢查询？
+压测基线有了吗？
+出一份优化交付物：优化前基线、瓶颈定位证据（火焰图、慢查询、链路追踪）、按收益与成本排序的优化项、回归压测对比和容量结论。
+接口延迟突然升高，按慢查询、缓存命中率下降、资源饱和、最近代码变更排优先级，先查哪一项能最快定位？
+先加缓存还是先改慢查询？预算只够做一项，按延迟收益、资源占用和回归风险怎么选？
+这版 PRD 从第一轮压测到现在，优化项从缓存命中率扩展到慢查询和容量评估，遗留风险还剩哪些？
+只改前端展示、不动后端接口的 PRD 需求，也要做完整压测吗？哪些性能检查项可以判定不适用？

@@ -1,0 +1,12 @@
+从这份 PRD 提炼测试点和测试用例，先按优先级标出边界与异常场景，评审后等我确认再输出 Xmind。
+PRD 里 4 个功能模块要覆盖正常、边界、异常和权限 4 类用例，帮我给每个用例写清预期结果和可观察指标。
+如果评审时发现用例缺少超时和重复提交分支，先退回补充，不要直接生成 Xmind；确认后再重新跑冒烟。
+只有拿到 PRD 的评审结论和会话确认权限，才能把用例导出 Xmind；确认有效期到本周五，过期要重新评审。
+Turn this PRD into prioritized test points and test cases, cover boundary and permission scenarios, then wait for my confirmation in the session before exporting the Xmind file.
+帮我把 PRD 里的 test points 按 P0/P1 分一下，边界和异常 case 先评审，session 里确认后再导出 Xmind。
+PRD 测试点咋分优先级？
+按这个顺序交付：PRD 测试点清单、正常/边界/异常/权限用例、评审意见、会话确认记录、Xmind 文件，最后附覆盖率和遗留风险。
+PRD 评审后被说覆盖率不够，帮我按影响排原因：是边界场景漏了、权限用例没写，还是异常输入和重复提交没覆盖？
+这次只有半天，PRD 里 6 个模块是先出全量测试点还是先写 P0 用例并评审？按覆盖率和交付风险帮我选。
+从第一版 PRD 到现在的 3 次评审，测试点是怎么从正常路径扩展到边界、权限和异常场景的？Xmind 结构又改过哪几版？
+哪些 PRD 变更不用重新生成 Xmind？比如只改文案、不动权限和边界条件时，是否只更新测试点并补一条会话确认？

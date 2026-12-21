@@ -1,0 +1,12 @@
+npm 组件包要做性能优化，先定延迟和吞吐目标，再采集优化前基线和压测数据。
+npm 组件包 3.2.0 的 P99 延迟从 800ms 降到 500ms 以内、吞吐提升 20%，压测环境用哪套基准指标？
+回归压测发现错误率上升，火焰图也显示热点没消，先回滚到 stable 还是继续调缓存命中率？
+生产环境 npm 组件包要改缓存配置，变更单和回滚点未确认，发布窗口外能先做灰度压测吗？
+Profile the npm package with flame graphs and slow-query tracing, then run regression load tests against the P95 latency and throughput baseline.
+这个 npm 组件包先做 baseline 压测，再用 flame graph 找 bottleneck，canary 批次只放 10% 流量，OK？
+npm 包性能咋压测？
+列一份 npm 组件包性能优化清单：基线采集、火焰图定位、慢查询、缓存命中率、回归压测和容量结论，按收益排序。
+npm 组件包上线后 P95 延迟翻倍、吞吐没变，按链路追踪、慢查询、缓存命中率、资源占用给个原因排序。
+npm 组件包优化先做缓存还是先改慢查询？收益和回滚成本怎么取舍，canary 灰度批次要不要缩到 5%？
+npm 组件包从 2.0 到 4.0 的性能演进里，延迟 P99、吞吐和资源占用分别在哪些版本做过优化？
+npm 组件包只在本地开发环境用、没有生产流量时，压测基线、容量评估和回滚点还要不要做？

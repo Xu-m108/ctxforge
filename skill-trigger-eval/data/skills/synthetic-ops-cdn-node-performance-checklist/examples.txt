@@ -1,0 +1,12 @@
+帮我对 CDN 节点做性能优化，先采优化前基线和压测数据。
+CDN 节点延迟 P99 要从 800ms 降到 300ms，吞吐和资源占用目标怎么定？
+CDN 节点优化后回归压测发现错误率上升，怎么回滚并确认功能正确性？
+CDN 节点压测环境和生产权限怎么申请，优化上线需要谁审批？
+Create a CDN node performance optimization checklist with baseline metrics, P95/P99 latency, throughput, resource usage, flame graphs, and regression load tests.
+CDN 节点这个 perf 优化先看 flame graph 还是慢查询，cache hit rate 低算瓶颈吗？
+CDN P99 为啥降不下来？
+给我一份 CDN 节点性能优化交付清单：基线采集、瓶颈定位、收益排序、逐项优化、回归压测和容量结论。
+CDN 节点吞吐上不去，按原因排序是慢查询、缓存命中率低还是副本容量不足？
+CDN 节点优化先做缓存还是先扩副本，延迟收益和资源成本怎么选？
+CDN 节点性能优化从单点调参到火焰图加回归压测，方法经历了哪些变化？
+CDN 节点哪些优化不能只看 P99，资源占用和错误率恶化时要不要排除？

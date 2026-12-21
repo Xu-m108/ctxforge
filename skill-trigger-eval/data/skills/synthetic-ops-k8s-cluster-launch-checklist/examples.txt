@@ -1,0 +1,12 @@
+Kubernetes 集群下周上线，先列上线检查清单：版本和配置差异、依赖、容量、权限、监控告警与回滚点。
+这次上线涉及 4 个服务、2 个命名空间和 30 个副本，检查表里要填负责人、通过标准和回滚点。
+如果有检查项未通过或冒烟验证失败，不允许带风险上线，先建整改跟踪并按回滚点恢复。
+临时豁免要有审批记录，上线窗口和发布负责人先确认，权限不足的检查项不能跳过。
+Run the Kubernetes cluster go-live checklist for four services across two namespaces, including version diffs, capacity, permissions, smoke tests, and the rollback point.
+上线前把 K8s checklist 过一遍，version/config diff、capacity、permissions 和 rollback point 都要有 owner 确认。
+K8s 上线检查过了吗？
+给我一份上线交付清单：检查项、负责人、结论、未通过项整改、预发冒烟结果、发布窗口和回滚点。
+上线后核心链路异常，帮我按原因排序：是配置差异、依赖没就绪、容量不足，还是权限或告警没配好？
+上线前是先做全量冒烟，还是只验核心链路？在窗口只有 30 分钟、回滚点明确的情况下怎么取舍？
+把这次 Kubernetes 上线从检查清单确认、预发验证、窗口发布到上线后复核的时间线列出来。
+哪些变更不适合走完整上线检查？比如只改监控告警阈值或回滚点说明，是否还要预发冒烟和负责人签字？

@@ -1,0 +1,12 @@
+帮我把 iOS 应用的性能优化项排一下，先采优化前基线，再看火焰图和链路追踪定位瓶颈。
+iOS 应用目标是把 P95 从 1.2 秒降到 800 毫秒、吞吐提升 30%、错误率低于 0.5%，压测环境用 4 台设备。
+iOS 应用优化后压测吞吐上去了但登录偶发失败，错误率从 0.2% 涨到 1.1%，这次优化要回滚吗？
+生产环境做性能压测需要谁审批？发布窗口外只开放 2 小时压测，回滚点和监控谁盯？
+Profile our iOS app, capture baseline P95/P99 latency and throughput, rank bottlenecks by benefit versus cost, then rerun the load test.
+iOS 应用的 performance checklist 帮我看下：先拿 baseline，火焰图找 bottleneck，优化后 regression 压测看 P95 和 cache hit rate。
+iOS 卡顿看火焰图还是链路？
+给我一份 iOS 应用性能优化交付清单：定目标和基线、压测采集、定位瓶颈、按收益成本排序、逐项优化、回归压测、记录前后对比和遗留风险。
+iOS 应用列表页 P99 延迟高，按火焰图、慢查询、缓存命中率、链路追踪排原因，哪个优先查？
+iOS 应用优化先做图片缓存还是先改数据库慢查询？比较收益、成本和回归风险再选。
+把 iOS 应用性能优化历程按基线采集、第一轮缓存优化、第二轮慢查询治理、回归压测通过整理时间线。
+哪些 iOS 应用性能问题不适合靠改代码解决？比如设备老化、网络抖动和三方 SDK，优化边界和替代方案怎么定？

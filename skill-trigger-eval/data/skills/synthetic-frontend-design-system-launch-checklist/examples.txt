@@ -1,0 +1,12 @@
+设计系统这次发组件库新版本，上线前先核对版本差异还是先确认回滚点？
+本次上线包含 12 个组件、3 个 i18n 文案包和 1 个埋点开关，检查清单要写容量和权限两项吗？
+预发冒烟时核心指标正常但日志告警没触发，这种情况算未通过吗，先整改还是按回滚点撤销发布？
+上线检查清单里临时豁免一项无障碍检查，需要谁审批，豁免有效期能覆盖整个发布窗口吗？
+Before releasing the design-system component package, please check version diffs, dependencies, capacity, permissions, monitoring alerts, and rollback point; no risky go-live.
+设计系统 release 前 checklist 要覆盖 version diff、dependency、capacity、permission 和 rollback point，smoke test 在预发做还是灰度做？
+设计系统上线前查什么？
+帮我出一份设计系统上线检查交付物：逐项检查版本配置差异、依赖容量权限、监控告警与回滚点，标负责人和结论，未通过项建整改跟踪，发布后留存记录。
+设计系统上线后首屏性能下降，先查构建产物、懒加载配置还是监控告警，回滚点和核心链路怎么排序？
+设计系统上线走预发全量冒烟还是灰度小流量，检查清单里容量和监控告警哪项优先确认，怎么权衡发布窗口？
+设计系统上线检查从最早只看构建成功到现在覆盖权限、容量和回滚点，检查记录是从哪个版本开始强制留存的？
+只改设计系统一个文案的 i18n 值、不动组件和埋点，还需要完整上线检查清单和负责人签字吗，哪些项可以豁免？

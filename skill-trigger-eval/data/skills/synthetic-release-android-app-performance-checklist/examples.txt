@@ -1,0 +1,12 @@
+帮我把这个 Android 应用的性能优化项过一遍，先采优化前基线，再按收益和成本排序。
+Android 应用目标是把 P95 延迟从 900ms 降到 500ms、吞吐提升 30%，压测环境要准备监控和火焰图。
+优化后回归压测发现错误率上升，帮我判断是功能回归还是容量不足，并决定是否回退这次改动。
+性能优化上线需要谁审批？压测数据和遗留风险由谁确认后才能发？
+Create a performance optimization checklist for the Android app with baseline P95/P99 latency, throughput, resource usage, load tests, and a before-and-after comparison.
+Android 应用要做 performance optimization，先拿 baseline metrics，再用 flame graph 定位瓶颈，最后 regression 压测。
+Android 性能基线怎么采？
+给我一份性能优化交付清单，包含基线数据、瓶颈定位、优化项排序、回归压测、容量结论和遗留风险。
+Android 应用优化后延迟没降，帮我按火焰图、慢查询、缓存命中率、资源占用排一下排查顺序。
+先改代码还是先扩容？Android 应用 P99 高但 CPU 不高，性能优化和容量评估怎么取舍？
+回顾一次 Android 应用性能优化从采集基线、定位瓶颈、实施优化到上线观察的完整过程。
+哪些 Android 应用性能问题不适合直接改代码？没有基线和压测数据时是否可以先上线再观察？

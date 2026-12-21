@@ -1,0 +1,12 @@
+给刚构建好的 Docker 镜像配一套监控告警，把成功率、延迟、饱和度和业务量都纳入看板。
+这次镜像用 1.4.0 版本，延迟告警阈值按 800ms 持续 5 分钟来设，分级先做 P1 和 P2。
+告警模拟触发后值班群没收到消息，先检查接收人和升级路径，必要时回滚这次规则变更到上一个配置版本。
+生产环境的告警规则要在发布窗口内上线，变更单先拿到负责人审批，临时抑制规则写明有效期。
+Set up Docker image monitoring for the payments service, covering success rate, latency, saturation, and traffic volume, with P1 alerts routed to the on-call group.
+帮我把 Docker 镜像的 canary 通道告警配上，threshold 先按 P95 500ms、持续 3 分钟，接收人填支付值班群。
+镜像告警阈值怎么定？
+给我一份 Docker 镜像告警上线清单：先补指标采集，再配看板和分级阈值，然后绑定值班群与升级路径，最后模拟触发验收。
+最近 Docker 镜像告警误报特别多，按阈值过低、持续时间太短、抑制规则缺失排个排查顺序，并说明怎么验证。
+Docker 镜像的延迟告警用固定 800ms 阈值还是按基线浮动，P1 和 P2 的分级怎么取舍？
+从最早只看容器存活，到现在覆盖成功率、延迟、饱和度和业务量，Docker 镜像告警规则这几版是怎么演进的？
+Docker 镜像只在 canary 通道发布、还没进 stable 时，要不要配生产告警和 P1 升级路径？

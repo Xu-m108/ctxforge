@@ -1,0 +1,12 @@
+Python SDK 线上出故障了，帮我把现象、报错和影响范围先收齐，再看最近变更。
+错误码 503 从 14:20 开始，影响 3 个业务方，监控和日志的查看权限我都已经开通了，从哪查起？
+定位到是配置差异引起的，是先做隔离降级还是直接回滚？时间线要记到分钟。
+生产环境重启需要双人复核吗？我现在只有只读日志权限，够不够排查？
+Triage the Python SDK incident: collect symptoms, error codes and blast radius, check recent changes, then verify hypotheses from logs and traces and record the timeline for the RCA.
+SDK 的报错集中爆发了一波，root cause 还没定，先按 symptom 到各种假设的顺序逐一排查，日志和 trace 我都拉了。
+SDK 一直报错先看哪？
+输出故障记录：现象、影响范围、根因、修复动作、时间线和后续改进项。
+延迟突然翻倍，帮我按可能性排一下：最近变更、下游超时、配置差异，还是容量不够？
+降级和回滚选哪个？降级能保住部分功能，回滚要 20 分钟。
+把这次故障从告警到恢复的时间线理出来，每一步是谁做的、花了多久。
+只是单个用户报错，没有扩散，也要走完整 RCA 和观察一个监控周期吗？

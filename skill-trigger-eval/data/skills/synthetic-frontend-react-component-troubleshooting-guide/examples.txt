@@ -1,0 +1,12 @@
+线上有个 React 组件一挂载就白屏，帮我先收故障现象、错误码和影响范围，再判断是 Props/State 还是副作用的问题。
+这次构建产物比上个版本多了 180KB，首屏从 1.2 秒涨到 2.8 秒，查一下懒加载和 i18n 资源是不是都进主包了。
+回滚到上一版后 React 组件仍报 500，副作用在卸载后还在跑，先隔离还是降级，给我一个恢复步骤。
+生产环境动 React 组件要双人复核，这次回滚谁审批？审批记录和值班联系人要保留多久？
+A React component crashes on mount after the latest build; please collect the error code and affected users, then check whether Props/State or a side effect is the cause.
+这个 React 组件的 Props 一改就重复发请求，帮我看 useEffect 依赖和 500 错误码，必要时先降级。
+组件白屏，先查 Props 还是副作用？
+给我一份 React 组件故障处理清单：从收集错误码、看监控指标到根因分析、回滚记录和复盘改进项，每步标负责人。
+多个 React 组件同时首屏变慢，按影响范围、最近变更和监控指标排个优先级，先查懒加载还是 i18n？
+同样报错，选最小化修复还是直接回滚？比较恢复时间、影响范围和副作用风险，给我结论。
+从 class 组件迁到 hooks 后，这个 React 组件的错误码和首屏时间怎么演化？按版本给我时间线。
+只是 a11y 对比度不达标、没有线上报错，也要按故障排查走吗？键盘焦点问题的例外怎么算？

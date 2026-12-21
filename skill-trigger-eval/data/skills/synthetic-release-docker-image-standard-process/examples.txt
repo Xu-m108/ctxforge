@@ -1,0 +1,12 @@
+按 Docker 镜像标准操作流程处理这次发布，先确认输入输出、参与角色和当前状态。
+这次操作对象是镜像 4.1.0，工单号 PO-2381，涉及发布负责人、值班同学和制品库管理员三个角色。
+提交时遇到重复提交和权限不足，先暂停操作，把工单号和报错留痕，再升级给发布负责人处理。
+生产镜像操作要拿变更单审批，发布窗口是周三 22:00 到 23:00，回滚点确认后才能执行。
+Walk through the Docker image standard operating procedure for release 4.1.0, confirm the pre-checks, record each step, and archive the ticket when done.
+Docker 镜像 SOP 走到 push 这步超时了，先别重试，确认 registry 权限和工单状态，再升级给 release owner。
+镜像发布先校验啥？
+给我 Docker 镜像操作清单：前置校验、权限确认、关键步骤留痕、异常分支兜底、结果核对和归档，一项别漏。
+Docker 镜像操作卡在数据不一致，帮我按超时、重复提交、权限不足、上下游状态不同步排排查顺序。
+Docker 镜像发布是走全自动流水线还是人工按 SOP 逐步确认，速度和可追溯性怎么取舍？
+Docker 镜像操作流程从手工 push 到 stable/canary 分通道，中间加了哪些校验和留痕要求？
+Docker 镜像只是本地构建、没进制品库也没发布时，还要不要走完整 SOP 和工单归档？

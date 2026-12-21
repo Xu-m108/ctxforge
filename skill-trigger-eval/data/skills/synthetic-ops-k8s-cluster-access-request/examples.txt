@@ -1,0 +1,12 @@
+我要给新同事申请 Kubernetes 集群权限，先明确申请人、使用人、权限范围、用途和有效期。
+工单里要填集群名称、命名空间、权限级别、审批人和 30 天有效期，涉及 2 个命名空间的只读权限。
+如果审批被驳回或权限不足，不要借用他人账号，先补充业务理由和最小权限范围再重新提交。
+临时权限必须写到具体到期时间，审批通过后启用必要安全选项，到期前评估续期或回收。
+Apply for Kubernetes cluster access for a new team member with read-only permission on two namespaces for 30 days, including the approver and business justification.
+帮我提个 K8s 权限申请，scope 只要两个 namespace 的 read-only，validity 写 30 天，approver 找值班负责人。
+K8s 权限申请谁批？
+给我一份权限申请清单：申请人、使用人、集群和命名空间、权限级别、用途、有效期、审批人、工单号和回收时间。
+权限申请一直没生效，帮我排查：是审批没过、账号配置漏了，还是令牌和访问入口没同步？
+给开发同学开集群管理员权限，还是只给两个命名空间的只读权限？从最小权限和排障效率上怎么选？
+把这套 Kubernetes 权限从提交工单、审批、授权、验证到到期回收的时间线列清楚，每个节点谁负责。
+哪些权限申请不适用临时授权？比如长期值班账号或跨集群只读，是否也要写有效期和回收计划？

@@ -1,0 +1,12 @@
+帮我给 CDN 节点定一套数据备份与恢复策略，明确全量/增量任务和保留周期。
+按 RPO 15 分钟、RTO 2 小时来配 CDN 节点备份，保留 30 天并开启加密。
+CDN 节点恢复演练时如果备份文件校验失败，先怎么回滚，避免旧备份覆盖生产新数据？
+备份存储的访问权限和加密密钥有效期怎么定，谁审批才能改保留周期？
+Draft a backup and restore runbook for CDN nodes covering RPO/RTO, full and incremental jobs, encryption, and restore drills in an isolated environment.
+CDN 节点这套 backup 策略里，全量/增量怎么排，RPO 15 分钟能达到吗？
+CDN 节点备份能恢复吗？
+给我一份 CDN 节点备份恢复演练清单，包含任务配置、完整性校验、隔离环境恢复和结果归档。
+CDN 节点备份任务连续告警，按原因可能性排序，是存储容量、权限还是任务超时？
+CDN 节点备份选全量还是增量，RPO 和存储成本怎么取舍？
+CDN 节点备份策略从每天全量演进到增量加周度全量，各阶段保留周期怎么变？
+CDN 节点哪些数据不适合纳入备份恢复，临时文件和日志要不要排除？

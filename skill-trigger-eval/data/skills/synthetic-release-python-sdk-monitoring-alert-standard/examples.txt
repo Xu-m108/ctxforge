@@ -1,0 +1,12 @@
+给 Python SDK 配上监控告警，成功率、延迟、饱和度和业务量四个指标都要有看板。
+延迟阈值先按 P95 定，告警持续时间设 5 分钟还是 10 分钟更合适？分级怎么分？
+告警一直误报，把值班群刷爆了，帮我加抑制规则，顺便查一下接收人是不是配错。
+生产环境的告警规则改动需要变更审批和发布窗口吗？没有接收人的告警能不能先上？
+Set up alerting for the Python SDK: define thresholds, durations and severity levels for success rate and latency, then wire up the on-call group and escalation path.
+SDK 的 alert 阈值先按 baseline 定，持续时间 5min，升级路径挂到值班群，帮我 review 一下 suppression 规则。
+延迟告警老是误报咋调？
+交付一份告警配置清单：指标、阈值、持续时间、分级、接收人、升级路径，外加排查手册链接。
+昨晚 SDK 成功率掉了但没人收到告警，帮我按原因排一下：阈值太高、抑制规则误伤，还是接收人配错。
+延迟告警用固定阈值还是基线偏离，哪个误报更少？值班群一天几十条噪声顶不住。
+把这一年告警规则的阈值调整历史拉出来，看哪次改完误报率反而涨了。
+纯客户端 SDK 没有服务端指标，饱和度和业务量这两项还适用吗？不适用的话替代方案是什么？

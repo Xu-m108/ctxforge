@@ -1,0 +1,12 @@
+我们要给订单服务新增的 gRPC 接口申请调用权限，帮我把从提交申请到验证可用的流程走一遍。
+申请时权限范围要写到方法级，比如只开 OrderService/GetOrder ，有效期填 30 天，审批人写我们组长。
+提交后审批被驳回说业务理由不充分，或者授权后发现调用返回 PERMISSION_DENIED，这两种情况怎么改申请、怎么把已开的权限收回？
+临时权限到期前是续期还是直接回收？申请人和使用人不是同一个人时，审批链路要怎么走才合规？
+I need to request access to a gRPC service for our batch job; the scope is read-only on three methods and it expires in two weeks, who approves it?
+帮我 submit 一个 gRPC 权限申请工单，scope 只给 GetUser 和 ListUser，validity 写 14 天，approver 填我主管。
+gRPC 接口权限申请要走工单吗？
+给我一份权限申请交付清单：工单号、授权范围、审批人签字、权限验证记录、到期回收时间，少一项都不算完成。
+调用一直报 UNAUTHENTICATED，是令牌过期、账号没开通还是权限范围没覆盖这个方法？帮我按可能性排个序。
+同一个 gRPC 方法，走长期角色授权还是走 7 天临时权限更合适？我们只是做一次数据核对，用完就不需要了。
+去年权限还是走邮件审批的，现在改成工单加审批链路了，令牌和密钥的回收方式有什么变化？
+只是本地调试连测试环境的 gRPC 服务，也要走审批吗？借用同事账号这种例外能不能通融？

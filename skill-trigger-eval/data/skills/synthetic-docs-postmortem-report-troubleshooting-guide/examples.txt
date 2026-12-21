@@ -1,0 +1,12 @@
+故障复盘报告生成失败，按现有排查步骤先收集现象、报错、发生时间和影响范围。
+错误码 5003，影响 12 个用户，最近一次变更在 14:20，先查监控、日志和配置差异。
+定位到配置回滚后指标没恢复，按预案降级并记录时间线，别盲目重启。
+查看生产日志需要值班负责人授权，高风险操作双人复核，操作记录保留到复盘结束。
+Troubleshoot the incident postmortem report failure: collect symptoms, error codes, impact scope, recent changes, logs, metrics, traces, and rank possible root causes.
+先看 error log 和 trace，按 symptom → possible cause 列假设，再决定 rollback 还是降级。
+5003 先看日志还是回滚
+输出故障排查记录：现象、影响范围、排查假设、验证结果、根因、回滚时间线和改进项。
+核心指标没恢复，按最近变更、依赖故障、容量瓶颈和配置差异排原因优先级。
+先回滚还是先降级？比较恢复时间、数据一致性和对用户的影响。
+把这次故障从告警触发到复盘完成的排查时间线列出来，标出每次隔离、降级和回滚时间点。
+哪些故障不能直接重启？比如数据不一致或疑似脏数据，说明隔离条件和升级联系人。

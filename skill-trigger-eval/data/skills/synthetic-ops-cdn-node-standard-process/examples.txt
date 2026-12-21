@@ -1,0 +1,12 @@
+帮我把 CDN 节点这次操作按标准流程走完，先确认输入、输出和参与角色。
+CDN 节点操作单号 CDN-20261221-07，涉及 3 个角色，前置校验和操作留痕要记哪些字段？
+CDN 节点操作遇到重复提交和数据不一致，按兜底步骤是暂停还是升级给负责人？
+CDN 节点标准操作需要哪些权限，操作窗口和负责人确认找谁审批？
+Walk through the CDN node standard operating procedure with inputs, outputs, roles, pre-checks, exception branches, escalation, and ticket archival.
+CDN 节点这个 SOP 里前置 check 没过，权限不足的 branch 是暂停还是找 owner 升级？
+CDN 操作卡住咋办？
+给我一份 CDN 节点标准操作交付清单：对象编号、前置校验、权限确认、关键步骤留痕、异常处理和工单归档。
+CDN 节点操作超时后状态不一致，按原因排序是前置校验漏了、权限不足还是重复提交？
+CDN 节点操作选按 SOP 逐步执行还是并行处理，效率和可追溯性怎么取舍？
+CDN 节点标准操作从手工工单到现在的分角色留痕，流程经历了哪些版本？
+CDN 节点哪些操作不适用这套标准流程，未定义状态能不能先执行再补记录？

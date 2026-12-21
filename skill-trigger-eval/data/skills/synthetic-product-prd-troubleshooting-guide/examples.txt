@@ -1,0 +1,12 @@
+线上 PRD 功能出故障，先收集报错信息、发生时间和影响范围，再确认最近变更和受影响系统。
+把错误码、监控指标、日志和链路追踪都对一遍，配置差异也要查，别只看单条报错。
+定位不到根因就先做隔离或降级，需要回滚时按预案执行并记录时间线，别盲目重启。
+生产环境做高风险修复要双人复核，谁有权限执行回滚？临时提权的有效期怎么卡？
+Troubleshoot the PRD incident by collecting symptoms, error codes, timing, and blast radius, checking recent changes, metrics, logs, traces, and config diffs, then apply the smallest fix or rollback and verify recovery over one monitoring cycle.
+PRD 功能报错 code 500，日志和 trace 都看了，最近变更只有配置 diff，是先 rollback 还是先隔离？
+先查日志还是监控？
+输出故障排查记录：现象、影响范围、错误码、时间线、根因、隔离与降级及回滚动作、核心指标恢复验证和一个监控周期的观察结果。
+核心指标还没恢复，按最近变更、配置差异、依赖超时、日志异常排根因优先级，先验证哪一个？
+先回滚还是先降级？如果影响范围只涉及部分用户、回滚又会丢新数据，怎么取舍？
+从故障发生到核心指标恢复，把报错出现、最近变更、隔离、回滚和观察期的时间线拉出来，复盘缺哪段？
+只是单个用户报错、核心链路正常，也要按 PRD 故障排查手册走完整流程吗？哪些情况可以只记工单不升级？

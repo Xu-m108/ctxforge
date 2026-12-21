@@ -1,0 +1,12 @@
+定价策略这周要上线，帮我把上线前的检查项列出来，逐项标负责人和结论。
+清单里版本差异、容量、权限、监控告警这几项要单独列，回滚点写清楚是哪个版本。
+预发冒烟时核心指标没起来，这种带风险的情况能不能上线，未通过项怎么建整改跟踪？
+临时豁免某个检查项需要谁的审批，豁免记录和有效期要留在哪里？
+Before the pricing strategy release, go through the checklist: config diff, dependencies, capacity, permissions, alerting and the rollback point, and mark an owner for each item.
+上线 checklist 里 smoke test 没过，rollback point 又没确认，这种情况能 release 吗？
+上线检查清单还差哪几项？
+给我一份上线交付物：检查清单、预发冒烟记录、核心链路复核结果、回滚点说明和上线后的检查记录。
+灰度发布后核心链路有问题，帮我按顺序排查：是检查项漏了、冒烟没覆盖到，还是回滚点选错了版本？
+这次定价策略上线，是走灰度小流量验证还是直接全量发布，检查清单上哪些项会因此不同？
+把上次定价策略上线的时间线还原：清单核对、预发冒烟、发布窗口执行、上线后复核各在什么时候。
+只改一个不影响计价结果的展示文案，还需要走完整的上线检查清单和回滚点确认吗？

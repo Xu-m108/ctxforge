@@ -1,0 +1,12 @@
+线上 gRPC 服务调用失败，帮我先收集报错信息、发生时间和影响范围，再确认最近变更。
+gRPC 服务错误码是 DeadlineExceeded，影响 3 个调用方，从 14:05 开始，日志里超时集中在哪个实例？
+定位到是新配置导致 gRPC 服务熔断误触发，最小化修复和回滚预案分别怎么走，谁来双人复核？
+我要查生产 gRPC 服务的日志和链路，值班联系人是谁，查看监控需要什么审批？
+The gRPC service is returning UNAVAILABLE for one caller; help me build a symptom-to-cause checklist and decide whether to roll back or degrade.
+gRPC 服务 latency 突然升高，trace 里看到下游 timeout，先 check 最近变更还是先看 metrics？
+gRPC 超时先查日志还是链路？
+输出一份 gRPC 服务故障排查记录：现象、影响范围、假设验证、根因、回滚时间线和后续改进项。
+gRPC 服务成功率下降，按原因可能性排序：连接池耗尽、下游超时、限流误配、版本不兼容，先验证哪个？
+gRPC 服务故障时，先做限流降级还是直接回滚版本，影响面和恢复速度怎么取舍？
+把这次 gRPC 服务故障从告警触发到指标恢复的时间线整理出来，标出每次操作和结果。
+如果 gRPC 服务只是单个调用方报错、核心指标正常，这种边界情况还要按全量故障预案回滚吗？

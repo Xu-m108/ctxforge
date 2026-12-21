@@ -1,0 +1,12 @@
+帮我按备份存储的数据备份与恢复策略，把全量备份和增量备份任务配好，并加上成功告警。
+这批数据保留周期定 30 天，RPO 4 小时、RTO 2 小时，备份文件要加密存放。
+如果备份任务失败或者校验发现文件不可读，就重跑并告警，恢复时绝不能用旧备份覆盖生产新数据。
+恢复演练要在隔离环境做，访问备份的权限按最小权限开，演练结束就回收。
+Configure full and incremental backups for the backup storage with a 30-day retention, an RPO of 4 hours and an RTO of 2 hours, then verify integrity and run a restore drill in an isolated environment.
+帮我看下 backup job，full 和 incremental 的 schedule 对不对，retention 是不是 30 天。
+备份文件校验过了吗？
+给我一份演练报告：数据范围、保留周期、恢复耗时、一致性校验结果、失败处理和待跟踪问题。
+恢复比预期慢了一倍，帮我排原因：是备份文件太大、存储带宽不够，还是增量链太长？
+全量备份每天跑还是每周跑？每天全量占容量但恢复快，每周全量加增量省空间但恢复链长，怎么取舍？
+这套备份策略从最早每天全量，到后来改成每周全量加每日增量，演进过程和各阶段的 RTO 帮我理一下。
+哪些数据不用纳入备份范围？临时缓存或者可重新生成的报表，还要不要算进 RPO？

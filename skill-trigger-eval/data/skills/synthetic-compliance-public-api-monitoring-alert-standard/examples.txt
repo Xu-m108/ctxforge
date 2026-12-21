@@ -1,0 +1,12 @@
+给对外 API 配监控告警，先梳理成功率、延迟、饱和度和业务量四个核心指标。
+对外 API 成功率低于 99.5% 持续 5 分钟才告警，阈值、持续时间和分级怎么设才能减少噪声？
+对外 API 告警发到值班群但没人认领，是升级路径没配还是接收人写错？
+关键告警的接收人变更和升级路径调整要不要审批？值班群生效时间和告警说明里的排查入口怎么确认？
+Set up external API alerts for success rate, latency, saturation, and traffic; what thresholds, durations, and escalation paths should we use to avoid noise?
+对外 API 的 latency 告警阈值设 500ms 还是 1s，duration 5 分钟，severity 怎么分？
+API 告警误报，阈值调吗？
+给我一份对外 API 监控告警配置清单：指标、看板、阈值、持续时间、分级、抑制规则、接收人和升级路径。
+对外 API 告警太多，按原因排序是阈值太低、抑制规则缺失还是接收人配置错？
+对外 API 关键告警用电话升级还是值班群通知，误报率和响应速度怎么取舍？
+对外 API 告警规则从基线设定到定期复盘误报漏报，时间线怎么安排？
+对外 API 的测试流量和压测流量要不要触发生产告警，能不能用抑制规则排除？

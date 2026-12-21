@@ -1,0 +1,12 @@
+对外 API 上线前先列检查项，把版本差异、依赖、容量和权限逐项分给负责人。
+这次对外 API 上线涉及 3 个版本、2 个依赖系统和 1 个回滚点，检查清单怎么编号和留结论？
+对外 API 预发冒烟失败，但发布窗口只剩 1 小时，未通过项能不能先上线后补？
+对外 API 上线要临时豁免一项容量检查，审批记录、负责人确认和回滚点怎么留？
+Before the external API release, can you check version diffs, dependencies, capacity, permissions, alerts, and the rollback point, with an owner for each item?
+对外 API 上线 checklist 里 smoke test 没过，release window 还能开吗，谁签豁免？
+API 上线，回滚点设哪？
+给我一份对外 API 上线交付清单：版本差异、依赖、容量、权限、监控告警、回滚点和冒烟结论。
+对外 API 上线后核心链路报错，按可能性排序是配置差异、依赖容量还是权限没配？
+对外 API 上线用预发全量验证还是灰度冒烟，发布窗口紧时怎么取舍？
+对外 API 从检查项核对到上线后复核，时间线怎么排，检查记录什么时候归档？
+只改对外 API 的文案、不动版本和配置，也要走完整上线检查清单吗？

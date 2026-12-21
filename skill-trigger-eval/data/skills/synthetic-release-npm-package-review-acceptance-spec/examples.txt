@@ -1,0 +1,12 @@
+npm 组件包要发版，先组织评审会把目标、范围、检查项和测试证据过一遍，再决定能不能验收。
+npm 组件包 2.1.0-rc.1 的验收材料里缺 P95 延迟证据和风险说明，评审记录还能签字吗？
+评审发现关键待办未关闭，验收单先不签；是退回整改还是按回滚点撤回 canary 制品？
+生产环境 npm 组件包验收要提前走变更审批，评审参与方和签字人没到齐，发布窗口内能先归档吗？
+Prepare the review packet for the npm package with scope, checklist, test evidence, and risk notes, then collect sign-off from the owner and stakeholders.
+npm 组件包先走 review meeting，checklist 里补测试证据和 risk，待办 close 后再签 acceptance，对吧？
+npm 包验收要哪些材料？
+给我一份 npm 组件包验收清单：目标范围、检查项、测试证据、风险说明、待办负责人和截止时间，最后怎么归档？
+npm 组件包验收被卡住，是测试证据不足、关键待办未关闭还是评审参与方没签字？帮我排个排查顺序。
+npm 组件包先做书面评审还是直接开验收会？canary 灰度批次的测试证据要准备到什么程度？
+npm 组件包评审要求从 1.0 到 3.0 改过哪些验收项，签字确认和归档要求是什么时候加进去的？
+npm 组件包只是内部小改动、不涉及生产环境时，评审记录、验收单和变更审批能不能简化？

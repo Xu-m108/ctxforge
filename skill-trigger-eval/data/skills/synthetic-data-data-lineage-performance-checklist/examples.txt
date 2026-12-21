@@ -1,0 +1,12 @@
+数据血缘图谱查询慢，先采优化前的基线和压测数据，再谈改哪里。
+目标是把延迟 P95 从 800ms 降到 300ms，吞吐提到 200 QPS，资源占用不能涨超过 10%。
+改完回归压测发现错误率上去了，就得回退这次优化，别为了延迟牺牲正确性。
+压测环境要单独申请权限，在生产上做容量评估得先过审批，不要直接压生产。
+Capture the baseline latency P95/P99, throughput and resource usage before optimizing the lineage graph, then use flame graphs and slow query logs to rank bottlenecks by benefit over cost.
+帮我看看这个 lineage 查询的 flame graph，cache 命中率只有 40%，是不是该先优化慢查询？
+血缘图谱查询慢怎么查？
+出一份优化交付物：优化前基线、瓶颈定位依据、逐项优化记录、回归压测对比和遗留风险。
+延迟 P99 高但 P50 正常，按可能性排一下是缓存命中率、慢查询还是分区扫描的问题。
+加缓存和改慢查询 SQL，哪个收益更高、成本更低？现在吞吐只有 50 QPS。
+从最早的单机查询到现在按分区裁剪加缓存，这套性能优化经历了哪几个阶段？
+只是维度表数据量小、查询本来就在 50ms 以内，还需要做压测和容量评估吗？

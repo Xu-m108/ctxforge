@@ -1,0 +1,12 @@
+把 PRD 使用中最常被问的问题收集起来，按场景分类，并给每个问题写原因和推荐做法。
+这次 PRD 常见问题整理先覆盖 20 条，按权限、验收、变更 3 类分，标注适用场景和更新时间。
+PRD 的问答如果示例已经过期、链接打不开，是下线还是标注失效？维护人要不要重新校对版本？
+PRD 常见问题内容谁能改？更新周期是一个月还是一季度，过期条目由谁审批下线？
+Collect the most common PRD questions by scenario, add the cause, recommended practice, example, applicability, and owner, and flag outdated entries for removal.
+PRD FAQ 按 scenario 分类，每条给 root cause 和 best practice，过期的 entry 要标注 owner 和更新时间。
+PRD常见坑有哪些？
+给我 PRD 常见问题和推荐做法的整理清单：问题分类、原因说明、推荐做法、示例、检查步骤、适用/不适用场景、维护人和更新周期。
+PRD 问答里同一个问题有两种说法，是版本过期、场景不同还是链接失效？帮我按影响排一下。
+PRD 常见问题用 FAQ 列表还是按标准流程展开？比较查找效率和维护成本。
+PRD 常见问题从最早的口口相传到现在定期更新，内容和维护周期是怎么演进的？
+PRD 里某个特定业务线的经验，能不能直接写成通用推荐做法？哪些场景不适用？

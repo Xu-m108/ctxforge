@@ -1,0 +1,12 @@
+API 使用配置要变更，先记录当前基线、字段含义、依赖方和变更原因，再导出旧配置快照。
+API 配置这次要改超时和重试开关，涉及 3 个下游依赖，差异对比、生效时间和回退版本号怎么填？
+API 配置灰度生效后异常分支报错，批量推送还没做完，按回退步骤恢复旧值要多久，配置台账怎么补？
+改 API 生产配置需要谁审批？变更窗口 2 小时，审批有效期过了还能继续推送吗？
+Plan an API configuration change with baseline snapshot, field meanings, downstream dependencies, test and staging validation, diff review, rollback steps and change window.
+API config 的 baseline 和 diff 都准备好了，staging 只测了正常路径，permission boundary 没验，能不能先小步 push？
+API 配置改坏了咋回退？
+给我 API 配置变更清单：基线快照、字段与依赖方、测试和预发验证、差异对比、影响范围、回退步骤、生效时间、审批、灰度观察和台账更新。
+API 配置生效后关键业务流异常，帮我按字段含义理解错、下游依赖未同步、权限边界遗漏、灰度顺序错排原因，并说先回退哪一项。
+API 配置一次批量推送还是小步灰度？变更窗口短、下游依赖多时，生效速度和回退成本怎么取舍？
+把 API 配置从基线记录、预发验证、评审、灰度生效、异常回退到台账更新的时间线排出来。
+哪些 API 配置变更可以不进评审？比如只改展示名称或注释、不触碰开关和下游依赖时，还需要备份旧值和回退步骤吗？

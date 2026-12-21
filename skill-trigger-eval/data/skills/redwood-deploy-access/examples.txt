@@ -1,0 +1,12 @@
+我要给 billing 服务的同事申请 redwood 部署平台的访问权限，走哪个工单、找谁审批？
+申请范围只给 billing 的预发环境读权限，期限两周，工单里要填成本中心和资产编号。
+工单被退回了，说材料不全，先记下工单号和退回原因，再补直属主管的审批。
+redwood 的权限要按最小权限授予，临时权限必须写清到期日，两周后不续期就回收。
+Submit an access request for the redwood deployment platform, limited to the billing service and two weeks.
+帮 billing 组在 redwood 上开个 access，scope 只要预发环境，approval 找直属主管。
+redwood 权限找谁审批？
+申请 redwood 权限要准备哪些东西：工单、用途说明、成本中心、资产编号、审批人，列个清单给我。
+提交三天了还没开通，帮我看看卡在哪：审批人没点、材料被退回，还是 SLA 已超要升级。
+共用账号和每人单独申请 redwood 权限，哪个更省事又不违反最小权限？
+以前 billing 申请 redwood 权限大概几天批下来？现在审批流程改过几版了？
+只是看一眼 redwood 上的部署日志，也要走完整审批吗？还是只读权限可以走快速通道？

@@ -1,0 +1,12 @@
+ADR 相关故障先收集现象、报错、发生时间和影响范围，再确认最近变更和受影响系统。
+故障记录里要写错误码、影响用户数、最近变更版本、监控指标和排查时间点，这几个字段哪些必须齐？
+ADR 故障定位后最小修复没效果，回滚又超过变更窗口，降级预案和双人复核该怎么走？
+查 ADR 故障的日志和监控要什么权限？生产隔离操作需要谁审批，值班联系人不在时升级给谁？
+Troubleshoot the ADR incident: capture symptoms, error codes, impact scope, recent changes, logs, traces and configuration diffs, then isolate or roll back.
+ADR 故障的 root cause 还没定，先 restart 还是先 rollback？log 和 trace 都对不上，impact scope 又扩大了。
+ADR 故障先查监控还是日志？
+给我 ADR 故障排查的交付清单：现象与影响范围、最近变更、监控日志链路、假设验证、最小修复或隔离、回滚降级时间线、核心指标恢复观察和 RCA 改进项。
+ADR 故障后核心指标没恢复，帮我按配置差异、最近发布、日志错误码、链路异常排原因，并给出验证顺序。
+ADR 故障时先重启还是先隔离？影响范围大但根因不明，回滚和降级怎么取舍，怎样避免清理现场证据？
+把 ADR 这次故障从首次报警、最近变更、隔离、回滚、指标恢复到复盘改进，按时间线整理成 RCA。
+哪些 ADR 故障不该走完整排查？比如核心指标正常、影响范围只涉及单个请求且没有最近变更时，还要不要拉值班和做 RCA？

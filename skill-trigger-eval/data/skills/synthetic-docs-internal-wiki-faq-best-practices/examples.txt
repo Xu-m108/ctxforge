@@ -1,0 +1,12 @@
+内部知识库最近老有人问权限申请和备份恢复，帮我整理成常见问题与最佳实践，按场景分类。
+先收 20 条最常被问到的报错和易错点，每条给出原因、推荐做法和适用场景，更新周期定为每季度。
+有条 FAQ 说所有目录都能直接外链，结果被安全同学指出不适用，帮我标注限制条件并下线过期条目。
+常见问题里涉及权限和安全的内容要由知识库维护人审核，更新时间超过半年的条目需要重新确认。
+Build an FAQ and best-practice list for the internal knowledge base, covering common errors, recommended fixes, examples, and when each answer does not apply.
+把 internal knowledge base 的 FAQ 整理一下，按 permission、backup、performance 分类，每条加上 best practice 和适用边界。
+知识库常见报错有哪些？
+给我一份 FAQ 维护清单：收集高频问题和报错、补原因和示例、标适用与不适用、链接标准流程、定期淘汰过期问答。
+同一类知识库报错，有人按 FAQ 修好了，有人照做却失败，帮我按场景、版本和权限差异排一下原因。
+FAQ 条目和最佳实践清单要怎么分工？一个偏报错处理，一个偏推荐做法，我不想内容重复。
+这份常见问题从第一版到现在更新过几轮？哪些条目因为版本变化被淘汰，维护人有没有变更？
+某个只在测试环境出现的报错，能不能写进通用 FAQ？如果不适用，应该放到哪个限制条件里？

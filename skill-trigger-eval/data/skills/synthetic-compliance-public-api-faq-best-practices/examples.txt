@@ -1,0 +1,12 @@
+把对外 API 最常被问到的报错和踩坑做法按场景归类，并标出适用与不适用场景。
+对外 API 的 429 和 401 两类报错各出现 20 次，常见问题里先补哪一类，更新周期定多久？
+对外 API 常见问题里有一条推荐做法在版本升级后失效了，是标注过期还是直接下线？
+对外 API 问答的维护人、更新周期和发布审批谁来定，权限、安全、性能注意事项由谁复核？
+Can you turn the top external API errors into a FAQ with causes, recommended fixes, examples, and when each workaround does not apply?
+对外 API 的 FAQ 里 429 这条，cause 和 best practice 怎么写，还要补不适用场景吗？
+API 429 报错，是限流吗？
+整理一份对外 API 最佳实践清单：常见报错、原因、推荐做法、示例、检查步骤和不适用场景。
+对外 API 调用超时，按常见原因排序是限流、鉴权失败还是请求体过大，给排查顺序。
+对外 API 的通用最佳实践和特定业务经验怎么区分，遇到限制条件时该选哪个方案？
+对外 API 问答从上线到现在的版本变化怎么标，过期条目按什么时间淘汰？
+对外 API 的某个 workaround 只对沙箱有效，生产环境是不是不能写进通用问答？

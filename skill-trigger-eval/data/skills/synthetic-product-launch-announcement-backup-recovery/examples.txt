@@ -1,0 +1,12 @@
+上线公告的数据要做备份，先确定数据范围、保留周期和备份存储位置。
+RPO 定 15 分钟、RTO 定 2 小时，全量加增量怎么排，保留 30 天够不够。
+恢复演练失败或者备份文件损坏怎么处理？会不会用旧备份把生产新数据覆盖掉。
+备份文件的加密和访问权限给谁？恢复操作需要谁审批才能动生产。
+Set up full and incremental backups for the launch announcement data with a 15-minute RPO, encryption, and restore drills in an isolated environment.
+备份任务加了 success alert，但 restore drill 还没做，RTO 2 小时能不能算达标。
+只备份不演练行不行？
+给我一份备份检查清单：数据范围、保留周期、告警、完整性校验、演练记录，分别谁签字。
+恢复后数据对不上，帮我按原因排序：备份不完整、增量链断了、覆盖范围搞错。
+全量备份和增量备份怎么选？在存储成本和恢复耗时上怎么权衡。
+这套策略从每月全量到现在每天增量，保留周期和 RPO 是怎么一步步演进的。
+上线公告只是静态文案、没有用户数据，还需要按 RPO/RTO 做恢复演练吗。

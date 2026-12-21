@@ -1,0 +1,12 @@
+申请 CDN 节点权限时，写清申请人、使用人、权限范围、用途和有效期，按最小权限原则提交。
+工单里要填系统或对象名称、权限级别、审批人和业务理由，缺一项就会被退回。
+权限到期前评估要不要续期，不再需要的及时回收；回收后确认令牌和密钥一并失效。
+别借用同事账号，也别绕过审批申请高权限；临时权限必须写明到期时间。
+Submit the CDN node access request with the requester, the actual user, the permission scope, the business reason and an expiry date, following least privilege.
+在权限平台提 ticket，填好 scope 和 approver，通过后按指引配账号，不要共用 account。
+CDN 节点权限怎么申请？
+交付物是工单号、审批记录、授权后的验证结果，以及到期回收的时间点。
+申请一直卡在审批，先看是审批人填错、权限级别超范围，还是业务理由写得不清楚。
+CDN 节点给只读权限还是可操作权限？临时权限和长期权限怎么选？
+CDN 节点权限一般给多久？到期前多久提续期，换岗或离场后怎么回收？
+哪些 CDN 节点操作不需要单独申请？跨团队共用节点、紧急故障时能不能先授权后补审批？

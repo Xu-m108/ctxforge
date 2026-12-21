@@ -1,0 +1,12 @@
+架构决策记录 ADR 上线前，把版本差异、依赖和回滚点逐项核一遍。
+这次 ADR 上线范围涉及 3 个版本和 2 个依赖方，检查清单里容量、权限和回滚点各由谁确认？
+冒烟验证时核心指标没恢复，是卡住发布还是按回滚点退回？未通过项怎么跟踪？
+ADR 上线窗口谁批？临时豁免要不要审批记录，负责人没签字能不能发？
+Run the ADR go-live checklist: version diff, dependencies, capacity, permissions, monitoring, smoke test, and rollback point.
+ADR release 前帮我对一遍 checklist，重点看 config diff、dependency 和 rollback point。
+ADR 上线卡哪了？
+给我一份 ADR 上线清单：版本差异、依赖、容量、权限、监控告警、灰度冒烟、回滚点和发布后核心链路检查。
+ADR 发布后告警一直响，可能是配置差异、依赖没就绪还是容量不够？帮我按风险排序。
+ADR 上线是选预发全量验证还是灰度小流量？回滚点只有一个时怎么取舍？
+ADR 上线检查从最早 5 项扩到现在的版本、容量、权限和回滚，检查项是怎么演进的？
+只改 ADR 的一行说明也要走完整上线清单和灰度冒烟吗？哪些变更可以走例外？

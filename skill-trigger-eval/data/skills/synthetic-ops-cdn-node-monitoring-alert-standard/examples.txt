@@ -1,0 +1,12 @@
+帮我把 CDN 节点的监控告警规则配起来，先梳理成功率、延迟和饱和度指标。
+CDN 节点延迟超过 200ms、持续 5 分钟就告警吗，成功率阈值又该设多少？
+CDN 节点告警一直不触发，模拟故障也收不到，怎么排查采集、规则和接收人？
+CDN 节点告警接收人和值班群怎么绑定，关键告警升级路径谁审批？
+Set up CDN node monitoring with success rate, latency, saturation, and traffic metrics, plus thresholds, durations, severity levels, and alert suppression.
+CDN 节点这个 alert rule 的 threshold 和 duration 怎么定，误报太多要不要加 suppression？
+CDN 告警为啥没人收？
+给我一份 CDN 节点告警配置清单：指标采集、看板、分级阈值、接收人、升级路径和模拟触发验证。
+CDN 节点误报和漏报同时出现，按原因排序是阈值太低、抑制规则太宽还是采集延迟？
+CDN 节点延迟告警按固定阈值还是相对基线配，噪声和灵敏度怎么取舍？
+CDN 节点监控从单机脚本告警到统一看板和分级告警，规则是怎么演进的？
+CDN 节点哪些指标不适合配告警，业务低峰期的阈值要不要单独排除？

@@ -1,0 +1,12 @@
+把这版 PRD 的评审材料准备齐：目标、范围、方案、检查项、测试证据和风险说明，缺一项都别拉会。
+验收标准里要写清范围边界和测试证据，关键待办必须带负责人和截止时间，不能只写结论。
+评审没通过或者关键待办没关闭，就别进入下一阶段；已经签字的记录要能追溯到整改项。
+验收单签字需要哪些相关方到场？如果负责人出差，代签和授权有效期怎么处理？
+Prepare the PRD review and acceptance pack with goals, scope, solution, checklist, test evidence, and risks; record conclusions, action items, owners, and deadlines, and get sign-off only after all items pass.
+PRD review 会上范围边界没对齐，acceptance criteria 和测试证据也不全，是先补材料还是先记录待办？
+验收单谁签字？
+交付评审归档包：评审结论、待办清单及负责人与截止时间、整改复核记录、验收单签字页和上线后复盘计划。
+验收阶段发现实际效果和 PRD 目标不一致，按范围变更、测试证据缺失、验收口径不一致排原因，先找谁确认？
+评审会先过方案还是先看测试证据？时间只够一轮，按风险说明和关键待办关闭情况怎么取舍？
+从需求评审到验收签字，这版 PRD 的结论和待办改了三轮，归档时要不要保留每轮记录和决策人？
+只改内部配置、没有用户可见变化的 PRD 变更，还需要完整评审和验收签字吗？哪些检查项可以豁免？

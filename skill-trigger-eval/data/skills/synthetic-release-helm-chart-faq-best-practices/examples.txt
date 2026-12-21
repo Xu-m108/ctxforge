@@ -1,0 +1,12 @@
+把 Helm Chart 部署时最常被问的报错整理成问答，按安装失败、升级冲突分类。
+values 覆盖顺序这块老有人搞错，帮我把 3 种覆盖来源和优先级写清楚，配个示例。
+UPGRADE FAILED: another operation in progress 这个报错的原因和推荐处理步骤是什么？
+新人不看变更单就直接 helm upgrade 生产，这类权限和审批的坑要怎么在清单里提醒？
+What is the recommended practice for pinning chart dependencies versus using a version range?
+helm rollback 之后 release 状态还是 failed，这种 case 的最佳做法是啥？
+Chart 升级报错咋办？
+给我一份问答维护清单：收集问题、写原因和检查步骤、标适用场景、定期淘汰过期条目。
+同一个 Chart 在 A 集群装得上、B 集群失败，帮我按 API 版本差异、CRD 缺失、RBAC 权限排原因。
+子 Chart 依赖用本地 charts 目录和远程 repository 两种方式，各自适用和不适用在哪？
+这些问答写的还是 Helm 3.8 的行为，哪些在 3.12 之后已经过期了？
+多集群联邦部署这种特殊经验能当通用规则写进去吗，还是只标成个例？

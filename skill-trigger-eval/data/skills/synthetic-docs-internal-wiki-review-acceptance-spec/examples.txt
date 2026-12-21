@@ -1,0 +1,12 @@
+内部知识库新版目录要评审验收，先准备目标、范围、方案、检查项和测试证据，再约负责人参加。
+验收单里要有 8 个检查项、测试证据、风险说明、结论、待办负责人和截止时间，不能只口头确认。
+评审发现关键待办没关闭，先不进入下一阶段；整改后复核，全部通过再签字确认。
+验收需要知识库负责人和相关方签字，未通过项不能上线，评审记录要归档并写清责任人和时间点。
+Prepare the internal knowledge base review and acceptance package: scope, plan, checklist, test evidence, risks, open items, owners, and deadlines; get sign-off only after all key items are closed.
+帮我准备 review and acceptance 材料，checklist 要覆盖 scope、test evidence、risk 和 open items，结论由负责人签字确认。
+知识库验收签了吗？
+给我一份评审验收清单：材料准备、相关方邀请、逐项核对、记录结论和待办、跟踪整改、签字确认、归档并复盘。
+验收被卡住了，帮我按检查项、测试证据、待办关闭情况和相关方确认排一下原因。
+这次知识库改版是走正式评审验收，还是只做一次演示确认？我要比较签字成本、风险覆盖和归档要求。
+从评审材料准备到签字归档一般要几天？上次验收的待办是什么时候关闭的，复盘安排在哪个周期？
+只改一个目录名称、不涉及方案和测试证据，也要走完整评审验收吗？哪些低风险改动可以不签字？

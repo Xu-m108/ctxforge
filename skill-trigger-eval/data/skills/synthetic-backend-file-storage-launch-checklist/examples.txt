@@ -1,0 +1,12 @@
+文件存储服务下周上线，帮我把上线前的检查项按负责人列成清单。
+这次上线涉及 3 个服务和 2 个配置项，容量、权限、监控告警、回滚点都要逐项核对。
+预发冒烟时发现 gRPC 调用超时，这种未通过的项怎么记，还能不能上线？
+临时豁免某个检查项需要谁审批？豁免记录要留多久？
+Build the pre-launch checklist for the file storage service release, covering version diff, capacity, permissions, alerts and rollback points.
+上线 checklist 里 capacity 那项谁负责？预发 smoke test 还没跑完。
+容量和回滚点核对了吗？
+给我上线交付物：核对完的清单、冒烟结果、监控截图和回滚点，缺一不可。
+灰度之后核心链路错误率上升，帮我判断是版本差异、依赖没就绪还是告警没配上。
+全量发布和先灰度一批机器，哪个风险更小？
+上次上线到现在，检查清单加了哪些项、去掉了哪些项？
+只改一个日志级别的小发布，也要走完整清单和冒烟验证吗？

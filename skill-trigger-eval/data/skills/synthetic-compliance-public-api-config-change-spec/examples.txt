@@ -1,0 +1,12 @@
+对外 API 要改超时配置，先把当前配置基线、字段含义、依赖方和变更原因记下来。
+对外 API 的限流字段从 100 QPS 调到 200 QPS，差异对比和生效时间怎么写进变更评审？
+对外 API 配置在预发验证时报兼容性错误，回退步骤里旧快照放哪，怎么恢复？
+生产配置变更窗口只有 30 分钟，审批人和回退确认人能不能是同一个人？
+We need to change the external API rate limit from 100 to 200 QPS; what baseline, diff, and rollback steps should go into the review?
+对外 API 的 timeout 字段要改，baseline 和 rollback plan 已备好，review 还要补哪些依赖方确认？
+API 配置回退，旧值在哪？
+给我一份对外 API 配置变更清单：基线快照、差异对比、预发验证、影响范围、回退步骤和配置台账更新。
+对外 API 改完配置后 5xx 升高，按可能性排是共享配置影响下游、权限边界没验还是批量推送太快？
+对外 API 配置用灰度生效还是全量推送，30 分钟变更窗口里怎么取舍？
+对外 API 配置从提交评审到生效再到台账更新，时间线怎么排，回退点记在哪？
+只改对外 API 的说明字段、不动开关，也要走配置变更评审和回退步骤吗？

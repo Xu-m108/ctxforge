@@ -1,0 +1,12 @@
+按配置变更规范改生产数据库配置，先记录当前配置基线、字段含义、依赖方和变更原因。
+变更单要附差异对比、影响范围、回退步骤和生效时间，旧配置得先导出快照。
+灰度生效后关键业务流异常，按回退步骤怎么恢复？批量推送前发现兼容性问题怎么办？
+配置变更评审要谁审批？共享配置项改动要不要通知下游依赖方？
+Change the production database config with a baseline snapshot, diff review, staged rollout in the change window, and a rollback plan if key flows break.
+先 export 旧 config 做 baseline，改完在 staging 验证，再走 review 附 diff 和 rollback 步骤，change window 里灰度生效。
+配置改错了怎么退？
+给我一份配置变更清单：配置基线、字段和开关说明、差异对比、测试验证、评审记录、生效观察和台账更新。
+配置生效后连接数飙升，帮我排查：字段含义理解错、下游依赖没同步，还是回退步骤没生效？
+一次性全量推送和灰度生效怎么选？共享配置项改动风险怎么权衡？
+把这个配置项的历史变更拉一下：每次改动时间、旧值、审批人和回退记录。
+哪些配置改动不用走评审？只改注释或者测试环境算例外吗？

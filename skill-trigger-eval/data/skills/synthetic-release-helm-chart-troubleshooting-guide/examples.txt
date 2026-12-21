@@ -1,0 +1,12 @@
+Helm Chart 发布后接口 502，帮我按报错时间、影响范围和最近变更先定位原因。
+这次 Helm Chart 要发 2.3.1，预发布标签用 rc.2，制品库选 stable 通道，回滚点定在上一个 2.3.0。
+Helm Chart 回滚到 2.3.0 后 Pod 还是 CrashLoopBackOff，日志里报配置差异，先隔离还是继续降级？
+生产环境 Helm Chart 发布窗口外要改 canary 批次，需要谁审批、双人复核怎么记录、回滚点谁确认？
+Troubleshoot a failed Helm Chart release: collect the error code and impact scope, compare the last change, and verify each hypothesis before rollback.
+Helm Chart 的 canary 发布卡住了，先看 monitor 指标还是查 pod log？rollback point 是 2.3.0 吗？
+Chart 发布报错先查啥？
+给我一份 Helm Chart 故障处理步骤：收集现象和时间线、列出症状到原因的假设、做最小化修复或隔离、验证一个监控周期并输出 RCA。
+Helm Chart 发布后成功率掉了，按最近变更、配置差异、监控指标、日志链路排原因，先查哪个？
+同一个 Helm Chart 故障，选直接回滚 2.3.0 还是先灰度修复？比较影响范围、回滚成本和验证时间。
+把这次 Helm Chart 故障按发现时间、最近变更、执行回滚、指标恢复四个节点整理时间线。
+哪些 Helm Chart 故障不该直接重启？比如生产环境、无回滚点或涉及制品签名校验时，隔离和降级的边界在哪？

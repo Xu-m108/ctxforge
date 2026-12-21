@@ -1,0 +1,12 @@
+我要改 gRPC 服务的超时和重试配置，先把当前配置基线导出来做备份。
+这次只动 max_connection_age 和 keepalive 两个字段，影响三个下游调用方，差异对比要怎么出？
+配置保存后核心链路报 UNAVAILABLE，怎么按回退步骤把旧配置恢复回去？
+生产配置变更评审要谁批？变更窗口和生效时间需要提前多久报备？
+We need to change the gRPC service timeout from 3s to 5s in production; show me the diff, the rollback steps, and who must approve.
+帮我 review 一下这次 gRPC config 变更，主要动的是 retry policy 和 max_concurrent_streams。
+gRPC 配置改了怎么回滚？
+出一份配置变更交付物：基线快照、差异对比、影响范围、回退步骤、生效时间、配置台账更新。
+灰度生效后只有部分实例异常，是配置没下发全、依赖方缓存了旧值还是字段含义理解错了？帮我诊断。
+共享配置项是直接在原配置上改，还是新开一份灰度配置再切流？哪种风险更小。
+配置从手改文件到走评审平台，再到现在的小步灰度，这几次演进分别解决了什么问题？
+只改注释和日志级别这种不影响行为的配置，也要走完整评审和回退步骤吗？

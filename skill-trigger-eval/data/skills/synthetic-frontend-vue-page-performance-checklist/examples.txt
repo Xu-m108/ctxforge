@@ -1,0 +1,12 @@
+我们要给 Vue 应用做一轮性能优化，先把延迟、吞吐、资源占用和错误率的基线采出来。
+首屏 P95 要从 2.4s 压到 1.2s 以内，构建产物 gzip 后不能超过 300KB。
+回归压测发现吞吐掉了 15%，是先回滚懒加载拆分还是先定位瓶颈？
+压测环境和线上灰度谁审批？性能变更的上线窗口和观察期怎么定？
+Build a perf checklist for our Vue app: capture P95/P99 latency and throughput baselines, profile with flame graphs, then rank optimizations by gain versus cost.
+用 flame graph 看首屏的 bottleneck，重点查 lazy load 拆分和 vendor chunk 的 size。
+首屏 P95 怎么降？
+交付物要这四样：优化前后对比数据、压测报告、容量结论、遗留风险清单。
+P99 延迟高但 P95 正常，先怀疑慢查询、缓存命中率下降还是链路里某个下游拖累？给个排查顺序。
+列表 5000 条，虚拟滚动和分页渲染二选一，哪个收益高、改动成本低？
+团队的性能标准从只看首屏时间，到现在纳入 P99、缓存命中率和容量评估，中间是哪几次事故推动的？
+哪些优化不适用？i18n 资源只有登录后才会用到，值得单独拆包懒加载吗？

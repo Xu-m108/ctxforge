@@ -1,0 +1,12 @@
+帮我把 API 使用手册里最常被问到的报错整理成 FAQ，按使用场景分类，并给每个问题写原因和推荐做法。
+API 使用手册这版有 37 条常见问题，想按权限、安全和性能三类重排，并在每条标上更新时间和维护人。
+用户照着 API 使用手册里的示例调用还是报 401，FAQ 里要不要补充回滚或替代做法，并标出不适用场景？
+API 使用手册里涉及高权限调用的问答，要不要写审批人和有效期，临时访问过期后怎么提示？
+Can you turn the API usage guide's top support questions into an FAQ with causes, recommended fixes, and cleanup dates for outdated answers?
+把 API 使用手册 的 FAQ 按 error code 分类，补上 root cause 和 examples，过期问答标出来。
+API 使用手册 FAQ 咋归类？
+给我一份 API 使用手册 FAQ 维护清单：先收集报错，再按场景分类，补原因、示例和检查步骤，最后标维护人和淘汰时间。
+API 使用手册的 FAQ 里用户老说示例跑不通，帮我按报错频率排原因，先查权限再查参数，最后给排查步骤。
+API 使用手册的常见问题，是每条都写完整示例，还是只给推荐做法加检查步骤？按读者和维护成本帮我选。
+API 使用手册的 FAQ 从 v1 到 v3 加了不少条目，帮我按版本记录梳理哪些已过期、哪些要保留并标更新时间。
+哪些经验不该写进 API 使用手册的通用 FAQ？比如只适用于内网高权限场景的做法，帮我标限制条件和替代方案。

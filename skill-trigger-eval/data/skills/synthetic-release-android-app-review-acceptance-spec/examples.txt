@@ -1,0 +1,12 @@
+帮我把这个 Android 应用的评审验收材料收齐，逐项核对并记录结论、待办和负责人。
+Android 应用验收要覆盖 3 个模块、12 项检查项，测试证据和风险说明都要附上，参与方名单也列一下。
+评审会上有 2 个关键待办没关闭，帮我判断能不能签字验收，还是先退回整改。
+验收单谁能签字？评审未通过时谁能批准进入下一阶段，记录归到哪里？
+Prepare the Android app review and acceptance pack with scope, test evidence, risk notes, checklist results, owners, and sign-off.
+Android 应用的 review 要邀请 owner 和相关方，逐项核对 acceptance criteria，todo 要写负责人和 deadline。
+Android 验收谁签字？
+给我一份评审验收清单，包含目标范围、方案、检查项、测试证据、风险说明、结论、待办、签字确认和归档。
+验收后线上效果不达预期，帮我按评审结论、测试证据、待办关闭情况、风险说明排原因优先级。
+这次 Android 应用评审是走书面签字还是开会逐项过？关键待办没关闭时怎么取舍？
+从准备评审材料到签字归档再到上线后复盘，Android 应用验收的完整时间线怎么排？
+哪些 Android 应用改动可以不进正式评审？只改配置或小版本修复是否也要测试证据和签字确认？

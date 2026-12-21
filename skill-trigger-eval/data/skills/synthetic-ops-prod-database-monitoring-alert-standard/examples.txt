@@ -1,0 +1,12 @@
+给生产数据库配监控告警，把成功率、延迟、饱和度和业务量都接进看板。
+生产数据库监控要覆盖成功率 99.9%、P95 延迟 200ms、P99 500ms 和 3 个副本的饱和度，阈值和持续时间都写进规则。
+告警模拟触发失败，接收人没收到、升级路径也没走通，先把规则回滚到上一版再查值班群配置。
+告警接收人和值班群变更要走什么审批，临时加人有没有到期时间，离职后怎么回收？
+Set up production database alerts for success rate, P95/P99 latency, saturation, and traffic volume, with thresholds, durations, and an escalation path to the on-call group.
+给 production database 配 alert，success rate、P99 latency 和 saturation 的 threshold 怎么定，值班群谁接？
+告警阈值和值班群怎么定？
+交付一份告警配置清单：核心指标、看板、阈值、持续时间、分级、抑制规则、接收人和升级路径都要逐项打勾。
+告警一直响但没人处理，先排查阈值太低、抑制规则冲突，还是接收人和升级路径没配？
+告警阈值按静态基线还是按同比波动设，误报和漏报之间怎么取舍？
+告警配置从人工看看板到分级、抑制和升级路径，历次误报复盘后阈值和持续时间怎么调整？
+哪些告警不适合自动抑制，核心链路 SLO 告警和容量告警能不能套用同一套规则？

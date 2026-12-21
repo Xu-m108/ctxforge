@@ -1,0 +1,12 @@
+采购审批项目要组织评审验收，我准备目标、范围、方案、检查项、测试证据和风险说明，负责人一起参加。
+这次验收覆盖3个采购审批流程、12个检查项，测试证据要附截图和日志，签字确认需要哪些相关方？
+采购审批评审有一个关键待办没关闭，验收单能不能先签字，后面再补整改？
+验收记录归档权限只给项目负责人和采购审批负责人，保存期2年，这样设置够吗？
+Please prepare the procurement approval acceptance review with test evidence, risk notes, open items, owners, and deadlines. We should not sign off until every key item is closed.
+采购审批的 acceptance review 里 test evidence 和 risk note 还没齐，open item 的 owner 和 deadline 要补到评审记录里。
+采购审批评审没过能签字吗？
+给我一份采购审批评审验收清单：评审材料、检查项结论、待办负责人和截止时间、测试证据、风险说明、签字确认和归档记录。
+采购审批验收被卡住，是因为测试证据缺失还是关键待办没关闭？怎么判断能不能进入下一阶段？
+采购审批交付前先做内部评审还是直接找相关方验收？内部评审快但证据不全，正式验收慢但能签字，怎么取舍？
+采购审批评审从口头确认改成验收单签字加归档，待办也要写负责人和截止时间，这个要求是哪次复盘后加的？
+只改采购审批的一个小功能，也要走完整评审、测试证据和签字验收吗？还是可以走简化流程？

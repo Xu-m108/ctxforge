@@ -1,0 +1,12 @@
+PRD 相关的数据要做备份，先把数据范围、保留周期、RPO/RTO 和备份位置定下来。
+这次 PRD 数据备份按每天全量、每 6 小时增量，保留 30 天，RPO 15 分钟、RTO 2 小时，存储要加密。
+PRD 数据恢复演练如果完整性校验失败，是重跑备份还是换上一个保留周期？旧备份不能覆盖生产新数据。
+PRD 备份文件的访问权限给谁？恢复操作要不要审批，隔离环境的账号有效期怎么算？
+Set up full and incremental backups for the PRD data with a 30-day retention, 15-minute RPO, 2-hour RTO, encryption, and a restore drill in an isolated environment.
+PRD 数据先做 full + incremental backup，RPO 15 分钟，restore drill 要在隔离环境跑一遍。
+PRD备份能恢复吗？
+给我 PRD 数据备份与恢复的检查清单：数据范围、全量/增量任务、成功告警、完整性校验、隔离环境演练、恢复耗时和数据一致性。
+PRD 数据恢复比预期慢，是备份文件太大、存储带宽不够还是校验步骤卡住？按影响排一下。
+PRD 数据备份是每天全量还是全量加增量？比较存储成本、RTO 和恢复复杂度。
+PRD 数据备份策略从最早手工导出到现在定时任务，保留周期和 RPO 是怎么演进的？
+PRD 里只有需求描述、没有用户数据，这种也需要按 RPO/RTO 做备份和恢复演练吗？

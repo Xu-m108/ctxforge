@@ -1,0 +1,12 @@
+线上 Docker 镜像启动失败，先收集故障现象、报错信息、发生时间和影响范围。
+镜像版本 5.0.2 在 14:20 开始报错，影响 3 个订单服务实例，日志里出现 OOMKilled 和连接超时。
+定位到是新镜像配置导致后，先做最小化回滚到 4.9.8，再记录时间线和回滚点，别直接重启掩盖现场。
+生产环境排查需要日志和监控查看权限，高风险操作要双人复核并走变更审批。
+Investigate why the Docker image 5.0.2 keeps restarting, check logs, metrics, recent changes, and error codes, then propose rollback or isolation.
+Docker 镜像的 pod 一直 CrashLoopBackOff，先看最近变更和 events，再决定 rollback 还是 scale down，别急着删日志。
+镜像故障先查日志？
+Docker 镜像故障排查清单：确认影响范围、拉监控和日志、列假设逐项验证、最小化修复、观察一个监控周期、输出 RCA。
+Docker 镜像起不来，帮我按镜像拉取失败、配置错误、资源不足、依赖超时排原因优先级。
+Docker 镜像故障先回滚还是先降级，P1 影响面和恢复时间怎么权衡？
+Docker 镜像故障处理从最早直接重启，到现在先保现场再 RCA，排查流程是怎么演进的？
+Docker 镜像只是开发环境偶发启动慢、没影响用户时，还要按生产故障走双人复核和 RCA 吗？

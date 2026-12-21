@@ -1,0 +1,12 @@
+协作空间本周要上线，我需要按上线检查清单逐项核对版本、依赖、容量、权限和回滚点。
+这次上线范围有 3 个模块、2 个配置差异，发布窗口 2 小时；检查项里的负责人和通过标准怎么填？
+预发冒烟发现核心链路告警没触发，清单里这项未通过；是先整改还是带风险上线？
+上线窗口内临时提权需要谁审批？豁免项只批到发布结束，之后怎么回收账号和权限？
+Before the collaboration space release, please walk me through the go-live checklist: version diffs, dependencies, capacity, permissions, monitoring, and the rollback point.
+帮我把 collaboration space 的 release checklist 过一遍，重点看 smoke test、告警和 rollback point。
+协作空间上线查什么？
+给我一份上线交付清单：版本/配置差异、依赖、容量、权限、监控告警、回滚点、预发冒烟、负责人确认和检查记录。
+上线后核心链路异常，但清单显示都通过了；按发布版本、配置差异、依赖、容量、监控告警、回滚点排排查顺序。
+这次协作空间上线是全量发布还是灰度发布？从回滚速度、验证覆盖和影响范围做个取舍。
+协作空间从上线前检查、预发冒烟、发布窗口到上线后复核，时间线怎么排？检查记录要保留多久？
+只改一个文案也要走完整上线检查清单吗？哪些低风险变更可以豁免，豁免需要什么审批记录？

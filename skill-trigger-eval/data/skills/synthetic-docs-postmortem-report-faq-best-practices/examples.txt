@@ -1,0 +1,12 @@
+故障复盘报告的常见问题想整理成 FAQ，先按使用场景把最常被问到的报错和踩坑做法分类。
+FAQ 里要覆盖 5 个高频问题，每条带原因说明、推荐做法和一个反例，并标注适用版本。
+有人照着旧问答操作导致预发环境报错，帮我把过期条目下线并补上替代方案。
+FAQ 的维护人和更新周期怎么定？权限只给内容维护人，过期问答需要评审后才能下线。
+Build an FAQ for the incident postmortem report: group common errors by scenario, add recommended practices, examples, and mark outdated answers for removal.
+把这 5 条 FAQ 的 root cause、recommended practice 和反例补齐，顺便标一下适用场景和不适用场景。
+FAQ 过期条目怎么清
+输出一份故障复盘报告最佳实践清单：高频问题、原因、推荐做法、示例、检查步骤和维护人。
+大家总在权限报错上踩坑，帮我按发生频率和影响面排序常见原因，再给排查步骤。
+同一个报错，FAQ 里写通用规则还是只写特定场景经验？两者在维护成本和误导风险上怎么取舍？
+按季度梳理故障复盘报告 FAQ 的更新记录，标出哪些问答因版本变化被淘汰。
+哪些经验不能写进通用 FAQ？比如只对某个预发环境有效的临时绕过，说明限制条件和替代方案。

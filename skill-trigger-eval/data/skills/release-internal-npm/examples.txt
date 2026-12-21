@@ -1,0 +1,12 @@
+design-system 这个内部组件包要发到公司 npm registry，scope 和 token 怎么弄？
+这次版本从 1.4.2 升到 1.5.0，先发 canary 标签，稳定后再打 stable。
+npm publish 报告 403，说 token 没权限，先不要重试，确认 scope 对不对，必要时回滚 dist-tag。
+发布 token 要找制品库管理员申请，走变更单审批，token 有效期 90 天，到期前换新的。
+Publish the design-system package to the internal npm registry under a canary tag before promoting it to stable.
+把 design-system 包 publish 到内部 npm，先打 canary，验证 OK 再上 stable。
+内部 npm 怎么发包？
+发包前给我一份清单：版本号、依赖、scope、token、灰度批次、回滚点，逐条确认。
+灰度版本装上去后报告找不到依赖，帮我排一下：是 peerDependencies 没写、scope 配错，还是 registry 缓存还没刷新。
+同一个改动，是发 1.5.0 正式版，还是先挂 canary 标签观察一个监控周期？
+design-system 从 0.x 到 1.5.0 都发过哪些版本，哪个版本回滚过？
+只改 README 不动代码，还要走完整的发布审批和灰度吗？

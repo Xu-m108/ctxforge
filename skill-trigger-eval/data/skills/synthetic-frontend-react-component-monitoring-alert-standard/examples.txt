@@ -1,0 +1,12 @@
+给 React 组件的成功率、延迟和业务量配置监控看板与告警规则。
+延迟 P95 超过 800ms 持续 5 分钟触发 P2，成功率低于 99.5% 触发 P1，这种阈值和分级怎么设？
+告警一直误报导致值班群炸了，先加抑制规则还是调持续时间，漏报又怎么补？
+告警接收人和升级路径由谁审批，值班轮换后权限多久失效？
+Configure alerts for React component success rate, P95 latency, saturation, and traffic volume, with thresholds, duration, severity, and an escalation path.
+React 组件的 error rate 和 P95 latency 要接监控平台，alert 阈值先按 baseline 设，值班群和 escalation 也一起配。
+组件告警阈值怎么配？
+输出一份告警配置清单：指标采集、看板、规则阈值、抑制、接收人、升级路径和模拟触发记录。
+首屏性能告警频繁触发但用户没反馈，先查阈值基线、埋点字段还是告警抑制？帮我排原因。
+告警阈值按静态基线还是动态基线，误报率和灵敏度怎么权衡？
+从只看成功率到加延迟、饱和度、分级和升级路径，React 组件监控告警是怎么逐步完善的？
+哪些组件异常不该配告警，比如偶发的埋点字段缺失或懒加载失败？没有接收人的告警能先上线吗？

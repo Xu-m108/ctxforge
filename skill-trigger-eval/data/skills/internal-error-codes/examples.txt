@@ -1,0 +1,12 @@
+nebula-gateway 一直报 E_CONN_POOL，帮我按错误码排查步骤过一遍并给出结论。
+429 的错误码日志里要抓哪些字段，连接池容量、副本数和最近变更记录都列出来。
+重启 nebula-gateway 后 E_CONN_POOL 还在，回滚连接池配置前要保留哪些日志和监控指标？
+想临时调大 nebula-gateway 的连接池上限，需要谁审批、有效期多久，值班负责人能直接改吗？
+nebula-gateway is returning 429 with E_CONN_POOL; walk me through the error-code checks and tell me whether to scale replicas or roll back.
+nebula-gateway 的 E_CONN_POOL 一直刷，帮我查下 connection pool 容量和 429 的告警阈值。
+E_CONN_POOL 和 429 啥关系？
+给我 nebula-gateway 错误码排查清单：日志检索、连接池容量、副本、回滚预案、升级路径，按顺序。
+429 同时出现 E_CONN_POOL 和超时告警，帮我按可能性排序：容量不足、副本异常、上游变更。
+遇到 E_CONN_POOL 是先扩容副本还是先回滚网关配置，两种做法的风险和恢复时间怎么比？
+把 nebula-gateway 从昨天上线到今早 429 的变更记录、告警时间和回滚点按时间线排出来。
+如果 E_CONN_POOL 只出现在单个租户、其他租户正常，还按全局限流处理吗，哪些排查步骤可以跳过？

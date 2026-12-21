@@ -1,0 +1,12 @@
+会员权益方案要配监控告警，先梳理成功率、延迟、饱和度和业务量这四个核心指标。
+成功率低于 99.5% 持续 5 分钟触发 P1，延迟超过 800ms 持续 10 分钟触发 P2，阈值要按基线设。
+告警发出去没人接就是无效配置，接收人、值班群和升级路径必须补齐，否则不要上线。
+关键告警的接收人和值班群要确认，临时值班变更要审批并写有效期，到期恢复原接收人。
+Configure monitoring and alerts for the membership benefits program: track success rate, latency, saturation, and traffic, with thresholds, durations, severity levels, and escalation paths.
+会员权益方案的 alert rules 先按 baseline 设 threshold 和持续时间，P1 要绑值班群和 escalation path。
+会员权益告警怎么配？
+给我一份监控告警配置清单：核心指标、日志字段、看板、阈值、分级、抑制规则、接收人和模拟触发结果。
+会员权益告警一直误报，帮我排查是阈值太低、持续时间太短还是抑制规则没生效。
+按固定阈值告警还是按基线动态阈值？比较误报率、漏报风险和配置维护成本。
+梳理会员权益方案监控告警的演进：从单指标阈值到分级告警、抑制规则和升级路径，各阶段解决了什么噪声问题？
+哪些会员权益指标不需要配告警？比如低频业务量、只用于看板展示的日志字段，边界怎么定？

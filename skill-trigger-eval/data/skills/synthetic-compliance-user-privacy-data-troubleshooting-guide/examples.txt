@@ -1,0 +1,12 @@
+用户隐私数据这块出故障了，先收集故障现象、报错信息、发生时间和影响范围。
+错误码 5003 从 10:20 开始出现，影响 3 个下游系统，帮我查最近变更和链路日志。
+定位不到根因就先做隔离或降级，需要回滚时按预案执行，每一步时间点都记下来。
+生产环境的高风险操作要双人复核，日志和监控查看权限、值班联系人都得先确认。
+Troubleshoot the user privacy data failure: collect the symptoms, error code and impact scope, check recent changes, monitoring metrics, logs and config diffs, then list hypotheses by likelihood and verify them one by one.
+先看 monitoring 和 log 里的 error code，把 symptoms 到可能原因的 hypothesis 列出来，按可能性逐项 verify。
+故障能直接重启吗？
+输出一份故障排查记录：现象、影响范围、排查假设、根因、时间线、修复动作和后续改进项。
+核心指标掉了，帮我按可能性排序：最近配置变更、下游依赖超时，还是权限变更导致数据读不到？
+同样这个故障，先回滚还是先隔离降级，哪个对核心链路影响更小？
+把这次故障的时间线拉出来：报错首次出现、监控告警、定位根因、回滚、指标恢复、复盘。
+只是单个测试账号的隐私数据查不到、不影响生产链路，也要按这套排查和双人复核走吗？

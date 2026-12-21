@@ -1,0 +1,12 @@
+给 Kubernetes 集群做数据备份与恢复策略，先明确数据范围、保留周期、RPO/RTO 和备份存储位置。
+这次要覆盖 3 个命名空间、每日全量加每小时增量，保留 14 天，备份存储容量按 2TB 估算。
+如果备份任务失败或恢复演练发现数据不一致，先告警并暂停覆盖生产，按失败处理步骤回退到上一个可用备份。
+恢复生产数据前确认操作权限和覆盖范围，访问备份存储要加密，破坏性恢复必须经过审批。
+Set up Kubernetes cluster backups for three namespaces with daily full and hourly incremental backups, a 14-day retention, and a restore drill in an isolated environment.
+K8s 备份策略要写清 RPO/RTO、retention 和 encryption，恢复演练放在 isolated namespace，别直接覆盖 production。
+K8s 备份 RTO 多少？
+给我一份备份恢复检查清单：数据范围、全量/增量计划、保留周期、完整性校验、隔离演练、恢复耗时和告警联系人。
+恢复演练失败了，帮我按原因排序：是备份文件损坏、保留周期设错、权限不足，还是目标环境覆盖范围不对？
+全量备份加增量备份，还是每天只做全量？在 RPO 要求 1 小时、存储容量有限的情况下怎么取舍？
+把过去三个月的备份和恢复演练按时间线整理：每次备份是否成功、校验结果、恢复耗时和问题项。
+哪些数据不适合纳入这套备份策略？比如临时缓存或可重建的镜像层，是否还要占保留周期和存储容量？

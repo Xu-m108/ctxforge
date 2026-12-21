@@ -1,0 +1,12 @@
+帮我按标准流程把 Android 应用从 2.4.0 发到 stable 通道，先确认负责人和评审结论。
+Android 应用这次要发 2.5.0-rc.1，灰度批次分 3 批、每批 10%，帮我确认制品签名和回滚点是否齐。
+Android 应用发布时如果制品库返回超时或者重复提交，按标准步骤是先暂停还是直接回滚到上一个 stable 版本？
+生产环境 Android 应用发布窗口在今晚 22:00 到 23:00，变更单还没批，负责人也联系不上，这种情况能先发 canary 吗？
+We need to ship the Android app 3.1.0 to the stable channel tonight; please check the change ticket, release window, and rollback point before we start.
+Android 应用 3.2.0 要进 canary，帮我确认制品签名和变更单审批都 OK 吗？
+安卓应用发 stable 咋弄？
+给我一份 Android 应用 2.6.0 上线前检查清单：版本差异、依赖、容量、权限、监控告警和回滚点，每项标负责人和结论。
+Android 应用发布卡在制品库超时，后面又出现重复提交和权限不足，帮我按影响排序，先升级负责人还是先回滚到上一个 stable 版本？
+Android 应用这次是走 stable 全量还是先 canary 灰度 20%？回滚点只有一个，帮我比较风险和恢复时间。
+把 Android 应用从 2.3.0 到 2.4.2 的发布记录按时间线整理出来，标出每次变更单、灰度批次和回滚点。
+Android 应用只在内部测试环境发补丁版本，不经过生产发布窗口，这种情况还需要变更单和制品签名吗？

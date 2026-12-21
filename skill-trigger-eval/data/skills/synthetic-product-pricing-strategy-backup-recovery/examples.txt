@@ -1,0 +1,12 @@
+给定价策略做数据备份，先定数据范围、保留周期、RPO/RTO 和备份存储位置，再配全量与增量任务。
+备份成功告警要开着，定期校验备份文件完整性和可读性，加密与访问权限也要一起确认。
+恢复失败或数据一致性校验不通过，就停在隔离环境排查，别直接覆盖生产；旧备份不能盖掉新数据。
+谁能访问加密备份？恢复生产需要谁审批，临时权限的有效期和回收怎么定？
+Set up pricing strategy backups with defined data scope, retention, RPO/RTO, storage location, encryption, and access control; enable full and incremental jobs with success alerts, verify integrity, and rehearse recovery in an isolated environment.
+定价策略的 backup 任务成功了，但 restore 演练时一致性校验没过，RPO/RTO 还达标吗？
+备份恢复演练做了吗？
+交付恢复演练报告：数据范围、备份位置、全量与增量任务、恢复耗时、一致性校验结果、失败处理和预案更新通知。
+备份任务显示成功但恢复不出来，按文件损坏、加密密钥不对、保留周期配错、存储权限不足排原因，先查哪个？
+全量备份还是增量备份为主？在 RPO 要求很紧、存储成本有限的情况下，保留周期怎么取舍？
+从最初只做全量备份，到现在加增量、告警和隔离环境演练，这套定价策略恢复预案还缺哪次演练？
+只备份定价策略的配置、不备份历史价格数据，可以吗？哪些数据范围必须纳入 RPO/RTO 目标？

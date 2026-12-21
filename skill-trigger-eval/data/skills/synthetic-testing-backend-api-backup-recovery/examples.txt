@@ -1,0 +1,12 @@
+后端接口的备份策略要重做，先帮我把数据范围、保留周期、RPO/RTO 和存储位置定下来。
+核心接口数据每天全量、每 6 小时增量，保留 30 天，RPO 15 分钟、RTO 2 小时，这套参数合理吗？
+恢复演练时备份文件校验失败，是换上一份增量备份，还是回退到昨天的全量？
+备份保留 30 天，哪些角色能拿到解密权限，恢复生产数据前要谁审批？
+We need a backup and restore plan for the backend API data: full and incremental schedules, 30-day retention, RPO 15 minutes, RTO 2 hours, and an isolated restore drill.
+后端接口的 RPO 是 15 分钟，可增量备份每 6 小时一次，这个 gap（间隔）怎么补？restore drill 还要不要做？
+全量备份成功，还要演练吗？
+给我一份恢复演练交付清单：恢复耗时、数据一致性校验、失败处理、告警验证和归档位置。
+恢复后数据比生产少了两小时，先查增量备份断点、恢复顺序还是 RPO 配置？
+每天全量备份和每小时增量备份，在存储成本、恢复速度和 RPO 上怎么选？
+从最早每天一次全量，到现在 6 小时增量加周度全量，保留周期和 RTO 是怎么演进的？
+只备份日志类接口数据、不涉及业务库，也要按 RPO/RTO 做恢复演练吗？

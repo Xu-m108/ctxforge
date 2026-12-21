@@ -1,0 +1,12 @@
+采购审批这次上线前，我要按清单核对版本差异、依赖、容量、权限、监控告警和回滚点。
+本次上线窗口定在周六凌晨2点到4点，负责人是我，范围只包含审批流和附件服务，检查项要列多少项？
+采购审批上线前发现一个检查项未通过，负责人也没确认，能不能先上线再补整改？
+上线检查清单里的临时豁免需要谁审批？有效期只覆盖发布窗口4小时可以吗？
+Before the procurement approval release, please verify the version diff, dependencies, capacity, permissions, alerts, and rollback point. No item should be waived without an approval record.
+采购审批 go-live checklist 里 smoke test 和 rollback point 还没填，release window 是今晚 22 点，负责人谁来确认？
+采购审批上线检查没过能发吗？
+给我一份采购审批上线交付清单：预发冒烟结果、核心指标、日志告警、回滚点、检查记录和未通过项整改跟踪，缺一项都不能发。
+采购审批灰度后核心链路成功率掉了，是版本差异还是依赖容量问题？先看监控告警还是直接回滚？
+采购审批上线用全量发布还是灰度发布？灰度能观察核心指标但窗口长，全量回滚快但风险集中，怎么选？
+采购审批上线检查从原来的10项扩到18项，新增容量和回滚点确认，这个清单是哪次发布后改的？
+只改采购审批的一个文案配置，也要走完整上线检查清单和回滚点确认吗？

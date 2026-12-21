@@ -1,0 +1,12 @@
+帮我按差旅报销性能优化检查表，先把延迟、吞吐、资源占用和错误率四项指标的基线测出来。
+优化前 P95 是 1.2 秒、P99 是 2.8 秒，压测并发 200，目标是把 P95 压到 500ms 以内。
+如果回归压测发现吞吐上去了但错误率也涨了，就回退这次优化，不能牺牲正确性。
+压测环境要单独申请权限，临时账号写明使用期限，压完就回收，不能拿生产账号跑。
+Profile the travel reimbursement service, locate the P95 and P99 latency bottleneck with flame graphs and slow query logs, then rank optimizations by benefit versus cost.
+帮我跑个 baseline，把 travel expense 的 throughput 和 cache hit rate 拉出来，再看看 slow query。
+P95 延迟高，先看哪里？
+给我一份优化前后对比：基线数据、压测结果、改了哪些项、容量结论和遗留风险，最后附回归结论。
+延迟突然涨了，帮我按收益与成本排查：先看慢查询，再看缓存命中率，最后确认资源占用是不是打满了。
+加缓存还是改慢查询？缓存命中率能到 90% 但有一致性风险，慢查询改起来慢但稳，怎么选？
+这个接口的延迟从 2 秒优化到 300ms 经历了哪几轮？把每轮的基线和压测数据按时间列出来。
+哪些情况不适合做压测？大促前一周生产环境已经满载，还能不能跑全量压测？

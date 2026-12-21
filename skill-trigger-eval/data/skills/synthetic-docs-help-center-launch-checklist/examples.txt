@@ -1,0 +1,12 @@
+用户帮助中心这次上线前，我要按清单核对版本差异、依赖、容量、权限、监控告警和回滚点，逐项标负责人和结论。
+本次上线范围是 2 个模块、1 个配置开关和 3 个下游依赖，检查项数量按这个范围列，不能漏容量和权限。
+冒烟验证发现核心链路报错时，先不许发布，把未通过项建整改跟踪，必要时按回滚点恢复并记录时间。
+上线窗口和负责人确认了吗？临时豁免要谁审批，没有审批记录的检查项能不能放行？
+Before the user help center release, run the checklist for version diffs, dependencies, capacity, permissions, alerts, and rollback points, and block the launch if any owner has not signed off.
+上线前把 help center 的 checklist 跑一遍，version diff、capacity 和 rollback point 都要 owner 确认，冒烟不过就不发。
+上线清单还差哪几项？
+给我一份上线交付清单：预发冒烟结果、核心指标、日志告警、回滚点、负责人签字和检查记录归档，按顺序列。
+预发冒烟通过但上线后核心链路失败，先看版本差异、依赖还是容量？帮我按排查顺序列原因并标出回滚点。
+这次是全量发布还是先灰度一个模块？从回滚成本和容量风险看，哪种更稳？
+上一次用户帮助中心上线用了哪些检查项？这次新增的监控告警和容量项是什么时候加进清单的？
+只改帮助中心文案、不动依赖和容量，也要走完整上线清单和负责人签字吗？哪些检查项可以豁免？

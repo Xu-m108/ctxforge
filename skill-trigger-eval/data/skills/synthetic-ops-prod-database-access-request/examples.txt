@@ -1,0 +1,12 @@
+我要申请生产数据库权限，先确认申请人、使用人、权限范围、用途和有效期。
+工单里要填系统或对象名称、权限级别、审批人和业务理由，临时权限得写到哪天到期。
+审批被驳回或者授权后账号登不上，这种失败分支怎么重新提交和排查？
+高权限申请要谁审批？最小权限原则下只读和写权限的有效期分别怎么定？
+Submit a production database access request with the object name, privilege level, approver, business justification, and an expiry date, following least privilege.
+帮我提个 production database 的 access 工单，scope 只给只读，approver 找 DBA 负责人，valid until 月底。
+生产库只读权限怎么申请？
+给我一份权限申请清单：申请人、使用人、权限范围、用途、有效期、审批人、工单号和到期回收。
+权限申请一直卡在审批，帮我看看原因：审批人填错、权限范围太大，还是业务理由不充分？
+共用账号和每人独立账号怎么选？临时权限和长期权限哪个更合适？
+把这条权限的生命周期理一下：申请时间、审批通过、授权、使用到期和回收确认。
+哪些情况不用走权限申请？查自己的测试库或者只读监控视图算例外吗？

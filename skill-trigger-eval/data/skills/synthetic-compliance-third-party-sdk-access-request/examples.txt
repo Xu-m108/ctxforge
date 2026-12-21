@@ -1,0 +1,12 @@
+我要给第三方 SDK 申请权限，先确认申请人、使用人、权限范围和用途。
+权限申请要填 SDK 名称、版本、涉及的 4 个接口、权限级别、审批人和有效期，这些字段哪些必填？
+申请被驳回说权限范围过大，是缩小到只读还是重新走审批？临时权限到期后怎么回收？
+临时权限只给 7 天，审批人写数据负责人还是合规负责人？到期前续期要重新提交吗？
+I need to request access for a third-party SDK with read-only scope for seven days. Who should approve it, what business justification is required, and how do we confirm the token is revoked when it expires?
+第三方 SDK 的 access request 被拒了，说 scope 太大，我改成只读再加个 expiry date 行不行？
+第三方 SDK 权限找谁批？
+给我一份权限申请交付物：工单号、SDK 名称和版本、权限范围、审批链、授权结果、到期回收确认。
+权限批了但 SDK 还是调不通，可能是账号未激活、令牌没生效或范围不够，帮我按顺序排查。
+第三方 SDK 接入选共享账号还是单独申请账号？涉及 3 个使用人，想比较审计和回收成本。
+第三方 SDK 权限从提交申请到到期回收，正常流程有哪几个节点？续期评估放在到期前几天？
+哪些第三方 SDK 权限不能申请长期有效？比如涉及个人信息或高权限写入时，边界和替代方案是什么？

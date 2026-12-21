@@ -1,0 +1,12 @@
+改 Helm Chart 的 values 之前，先把当前配置基线和旧值导出一份快照。
+这次要把 replicaCount 从 3 调到 6，同时打开 ingress 的 TLS 开关，差异对比和影响范围一起给我。
+配置推到预发后 Pod 一直 CrashLoopBackOff，回退到上一版 values 的具体步骤是什么？
+生产 namespace 的配置修改要走变更单，窗口是周四 22:00 到 24:00，这个谁来批？
+Show me the diff between the current release values and the target config baseline before we push to canary.
+帮我看看 Helm values 里 resource limits 这次改动会不会影响下游依赖方。
+改 values 要审批吗？
+出一份配置变更清单：基线记录、预发验证、差异评审、灰度生效、台账更新，每步标负责人。
+同一个开关在测试环境生效、预发没生效，帮我按配置未加载、依赖方覆盖、缓存未刷新排个序。
+直接改生产 values 和走 stable 到 canary 灰度，风险上怎么取舍？
+梳理这个 Chart 的配置项从 1.0 到 1.6 的演进，哪些字段已经被废弃了？
+只改注释和 description 这种不改行为的字段，还需要走变更评审和回退步骤吗？

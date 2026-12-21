@@ -1,0 +1,12 @@
+帮我把一个 gRPC 服务的发布操作按标准流程走一遍，先核对接口契约、调用方和数据模型。
+这次 gRPC 服务扩到 8 个实例，接口版本保持 v2，容量按峰值 3000 QPS 评估，前置校验要查哪些项？
+调用 gRPC 服务时客户端超时后又重复提交，出现两条重复工单，兜底步骤是先暂停还是先升级给负责人？
+我只需要临时查看 gRPC 服务生产调用的权限，审批人写谁，有效期能不能只给 4 小时？
+Walk me through the gRPC service standard operating procedure for a v2 interface change, including pre-checks, caller impact, and the rollback step.
+gRPC 服务这次 release 要改 request schema，帮我按 SOP 做 pre-check，确认 downstream callers 和 rollback plan。
+gRPC 上线先查契约还是权限？
+给我一份 gRPC 服务变更的操作清单：前置校验、权限确认、关键步骤留痕、结果核对和工单归档，每项写负责人。
+gRPC 服务返回数据不一致，按可能性从高到低排一下：缓存未刷新、事务未提交、版本不兼容，先查哪个？
+调用方还没全部升级时，gRPC 接口加字段是直接向后兼容发版，还是升版本做迁移，怎么选？
+从 v1 到 v2 的 gRPC 服务接口演进里，哪些字段是新增兼容，哪些属于破坏性变更需要迁移计划？
+如果 gRPC 服务操作到一半发现状态未定义，标准流程里哪一步不适用，应该停止并找谁确认？

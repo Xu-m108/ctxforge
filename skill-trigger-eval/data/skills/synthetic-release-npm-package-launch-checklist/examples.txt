@@ -1,0 +1,12 @@
+npm 组件包上线前要过一遍检查项，把版本差异、依赖和回滚点都核清楚。
+这次发 5.2.0，stable 和 canary 两个通道，检查项一共 18 条，未通过的要标负责人和整改期限。
+冒烟验证时监控告警没起来，是继续上线还是先回滚？带风险上线肯定不行吧。
+发布窗口是今晚 22 点到 24 点，临时豁免的检查项要有审批记录，负责人得签字。
+Run through the pre-release checklist for the npm package: version and config diff, dependencies, capacity, permissions, monitoring, and the rollback point.
+上线前帮我把 checklist 过一遍，smoke test 和 rollback point 这两项谁负责？
+npm 包上线前查哪几项？
+给我一份上线前的检查清单：版本和配置差异、依赖、容量、权限、监控告警、回滚点，逐项写负责人和通过标准。
+灰度批次发布后核心指标掉了，是配置差异、依赖版本还是容量不足？帮我按可能性排查。
+全量一次发完和分灰度批次发，在回滚速度和验证成本上怎么选？
+这个 npm 包的上线检查项从最早的几条增加到现在的十几条，中间加了哪些？想理一下演进。
+只改 README 或版本号的补丁发布，也要走完整上线检查和灰度吗？哪些情况可以简化？

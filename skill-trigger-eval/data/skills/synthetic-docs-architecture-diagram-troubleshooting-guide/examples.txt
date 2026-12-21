@@ -1,0 +1,12 @@
+帮我按架构图故障排查流程处理这次报错，先收集故障现象、发生时间和影响范围。
+架构图相关系统从14:20开始报错码502，影响3个下游系统和约200个用户，最近一次变更在14:05，排查入口在哪？
+架构图故障定位到配置差异后，最小化修复无效，应该回滚还是降级，时间线怎么记？
+架构图生产排查需要日志和监控查看权限，高风险操作要双人复核，值班联系人怎么确认？
+Troubleshoot the architecture diagram failure by collecting symptoms, error codes, logs and monitoring metrics, then verify hypotheses and document the RCA timeline.
+架构图这块先看 log 和 monitoring，按 symptom 到 root cause 列假设，再做 isolation 或 rollback。
+架构图报错先查哪？
+给我故障排查交付物：现象与影响范围、排查假设、验证结果、根因、回滚降级时间线和复盘改进项。
+架构图核心指标掉底，帮我按最近变更、日志错误码、链路追踪和配置差异排一下根因优先级。
+架构图故障先重启恢复还是先保留现场排查，恢复速度和根因定位怎么选？
+架构图这次故障从14:05变更到14:20报错再到15:10恢复，帮我把关键时间点和每步操作排出来。
+架构图只是外部链接打不开、不影响核心链路，这种还要按故障排查流程做RCA和复盘吗？

@@ -1,0 +1,12 @@
+支付接口从 14:20 开始大面积 502，帮我按手册走一遍，先定影响范围和最近变更。
+错误码集中在 504 和 429，涉及 3 个下游系统，日志里还有连接超时，先看哪块？
+排查到一半发现是上次配置变更引起的，是直接重启还是先回滚？时间线要怎么记？
+生产环境的高风险操作需要谁双人复核？日志和监控的查看权限找谁开？
+Walk me through troubleshooting a REST API outage: collect symptoms and affected scope, check recent changes, then verify hypotheses against metrics and traces.
+这个 incident 我怀疑是 retry storm，帮我按 timeout、rate limit、circuit breaker 排一下 hypothesis。
+接口 502 先查啥？
+给我一份故障记录：现象、影响范围、假设验证过程、根因、回滚时间线、恢复验证和后续改进项。
+同一时间延迟和错误率一起涨，帮我按下游超时、限流触发、缓存击穿、链路某段慢排一下最可能的原因。
+出故障时先限流降级还是先回滚，从恢复速度和数据一致性上怎么取舍？
+这个接口历史上出过三次故障，从超时、连接池耗尽到限流误配，能整理成复盘时间线吗？
+偶发的单次超时、也没有用户反馈，也要按这套流程拉根因分析吗？什么情况下可以不启动？

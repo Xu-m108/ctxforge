@@ -1,0 +1,12 @@
+PRD 里的配置项要改，先记录当前基线、字段含义、依赖方和变更原因。
+这次 PRD 配置变更涉及 4 个开关、2 个下游系统，差异对比和生效时间要写进评审。
+PRD 配置在预发验证时异常分支没过，是先回退旧配置还是只关掉新开关？回退步骤要能一步执行。
+生产 PRD 配置变更谁来审批？变更窗口只有 30 分钟，共享配置项还要下游确认吗？
+Before changing the PRD configuration, export the current baseline, compare the field-level diff, verify it in staging, and prepare a rollback step for the 30-minute production window.
+PRD config 先 backup 旧值，再做 diff review；gray release 时盯住下游依赖，异常就 rollback。
+PRD配置改了吗？
+给我 PRD 配置变更的交付清单：配置基线快照、字段说明、差异对比、测试验证、影响范围、回退步骤、生效时间和配置台账。
+PRD 配置生效后业务流不对，是字段含义理解错、下游依赖没同步还是灰度范围太大？帮我排一下。
+PRD 配置变更是一次全量推送还是灰度生效？比较回退难度和验证成本。
+PRD 配置从手工改到配置平台，基线管理和变更评审是怎么演进的？
+PRD 只改一个不影响业务的展示开关，还需要备份旧值、走评审和更新配置台账吗？

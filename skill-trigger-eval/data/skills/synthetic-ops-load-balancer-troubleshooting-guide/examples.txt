@@ -1,0 +1,12 @@
+负载均衡器刚出了 502 错误，帮我收集故障现象、发生时间和影响范围，先确认最近有没有变更。
+影响了大概 2000 个用户、3 个后端服务，错误码集中在 502 和 504，日志里还有连接被重置。
+定位到是某个副本的配置不一致，该做最小化修复还是直接回滚？重启前要不要先保留现场证据？
+查生产日志和监控需要什么权限？高风险操作要双人复核，第二个人找谁、怎么记录时间点？
+Troubleshoot the load balancer outage: gather the symptoms, error codes and blast radius, check recent changes, then list hypotheses from symptom to cause and verify each one.
+帮我 diagnostic 一下 LB 的故障，先看 monitoring 和 log，按 symptom 到 root cause 排假设，最后给 timeline。
+负载均衡器 502 咋排查？
+输出要包含：故障时间线、影响范围和错误码、排查假设与验证结果、根因、回滚或降级动作，以及后续改进项。
+成功率掉了但延迟正常、后端也没报错，帮我排一下优先级：配置差异、证书过期，还是健康检查误判？
+是先隔离出问题的那台负载均衡器，还是整体降级到备用链路？哪个影响面更小？
+从告警响到恢复用了 40 分钟，时间线上哪一段最耗时，历史上同类故障的根因有什么共性？
+哪些现象不该按这套思路排查，比如用户侧的 DNS 问题，或者只有一个副本集群受影响的偶发超时？

@@ -1,0 +1,12 @@
+给 API 使用数据定备份与恢复策略，先明确数据范围、保留周期、RPO/RTO 和备份存储位置。
+API 数据要全量加增量备份，保留 30 天，RPO 15 分钟、RTO 2 小时，加密和访问权限怎么配？
+API 备份任务连续失败但没告警，恢复演练又发现文件损坏，这种分支怎么回退到上一份可用备份？
+恢复 API 数据到隔离环境需要谁审批？备份文件的访问权限和密钥有效期怎么管，过期后还能解密吗？
+Define an API data backup and recovery strategy with data scope, retention, RPO/RTO, full and incremental jobs, encryption, integrity checks and restore drills.
+API backup 的 RPO 是 15 分钟，但 incremental 任务老失败，restore drill 还没做，先修告警还是先补全量？
+API 备份恢复演练多久做一次？
+给我 API 数据备份恢复清单：范围与保留周期、RPO/RTO、全量增量任务、成功告警、完整性校验、隔离环境演练、恢复耗时与一致性校验、失败处理和预案更新。
+API 恢复演练超时，帮我按备份文件损坏、增量备份缺失、恢复步骤顺序错、隔离环境资源不足排原因，并给出验证顺序。
+API 数据用全量备份还是全量加增量？RPO 15 分钟和存储成本、恢复复杂度怎么取舍，旧备份覆盖生产新数据的风险怎么防？
+把 API 备份策略从最初每日全量、后来加增量、再到 30 天保留和季度恢复演练的演进时间线理出来。
+哪些 API 数据不需要纳入备份？比如可重新生成的缓存或临时会话，RPO/RTO 和恢复演练能不能豁免？

@@ -1,0 +1,12 @@
+React 组件的功能开关要改默认值，先记录当前配置基线再提交变更。
+这个 React 组件的 3 个 Props 默认值和 2 个 i18n 开关一起改，差异对比要精确到字段级。
+灰度生效后关键业务流报错，回退步骤是先关开关还是恢复旧配置快照？
+共享配置项改动需要哪些依赖方审批，审批有效期到什么时候？
+Compare the current React component configuration baseline against the target values, list dependent teams, and include a rollback step before approval.
+这个 React 组件的 switch 默认值要改，先做 diff 对比和预发验证，再走 change review，可以吗？
+组件开关配置怎么改？
+出一份配置变更清单：基线快照、字段差异、依赖方确认、灰度观察和回退步骤，每项写负责人。
+改完 Props 默认值后首屏性能下降，先排查共享配置、灰度范围还是下游依赖方？帮我排优先级。
+配置变更用一次性全量推送还是灰度生效，兼容性和回退成本怎么选？
+从手工改配置到配置基线加变更评审，再到灰度生效和配置台账，React 组件配置管理经历了哪些阶段？
+只影响测试环境的 Props 调整也要走变更评审吗，组件内部常量算不算配置字段？

@@ -1,0 +1,12 @@
+REST API 的订单接口要改超时和重试配置，先记录当前基线、字段含义和依赖方，再导出快照。
+这次把 /orders 的重试次数从 2 改成 3、超时从 800ms 调到 1200ms，接口版本保持 v1，容量按 5000 QPS 复核。
+配置保存后调用方收到 429 错误码，按回退步骤恢复旧快照，并检查共享开关是否影响其他接口。
+修改生产 REST API 的限流降级开关需要谁审批？评审单要写生效时间和有效期吗？
+I need to change the timeout and retry config for the orders REST API; capture the baseline, validate in staging, and document the rollback and approval.
+订单 REST API 的 config 要改 rate limit，先做 diff 和 impact analysis，过 change review 后灰度生效。
+订单 API 超时配置咋回滚？
+给我一份 REST API 配置变更交付清单：基线快照、字段差异、依赖方影响、预发验证、评审审批、灰度观察和台账更新。
+订单 API 改完重试配置后错误率上升，帮我按配置差异、下游超时、幂等问题和限流降级排排查顺序。
+订单 API 超时配置改大还是加重试次数？在幂等风险和熔断触发之间怎么取舍？
+把订单 API 近几次配置变更的时间线列出来，包括基线版本、审批人、生效时间和是否触发回退。
+只改测试环境订单 API 的一个调试开关，不涉及生产共享配置，还需要评审和备份吗？

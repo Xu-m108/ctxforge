@@ -1,0 +1,12 @@
+帮我按规范走一遍用户隐私数据的配置变更：先导出当前配置基线并备份旧配置，再到预发环境验证字段和开关。
+这次要动的是 3 个开关和 2 个字段含义，帮我列出差异对比，并标出每个共享配置项的下游依赖方。
+配置在变更窗口生效后核心业务流报错，先按回退步骤恢复旧配置，再记录下是哪一步没验证到。
+生产配置变更评审要数据责任人和合规负责人双方签字，审批留痕里写清生效时间和有效期到哪天。
+Walk me through a config change for user privacy data: export the current baseline and back it up, submit the diff for review, and hand me the rollback steps before the change window opens.
+帮我把 user privacy data 的 config baseline 和 target config 做个 diff，评审材料里要附 impact scope 和 rollback steps。
+改隐私配置前要备份吗？
+给我一份配置变更交付清单：基线快照、字段差异对比、影响范围、回退步骤、生效时间，每项标负责人。
+配置改完业务流异常，帮我按可能性排序：开关取值错、下游依赖没同步，还是回退步骤没执行到位？
+同样一个隐私字段，改共享配置项还是给单个系统加独立开关，哪个影响面更小、回退更快？
+把这次配置变更的时间线理出来：基线导出、预发验证、评审通过、窗口内小步保存、配置台账更新分别是什么时候。
+如果只在测试环境调隐私开关、不碰生产数据和下游依赖，还要走变更评审和配置台账吗？

@@ -1,0 +1,12 @@
+我要给 Aurora 平台的 dataspace 申请写入凭证，先走工单还是先找系统负责人审批？
+申请 Aurora dataspace 写入凭证时，工单里的用途、权限范围、有效期、负责人和成本中心这几项必须都填吗？
+Aurora dataspace 写入凭证的工单被退回了，提示材料不全，我是补资产编号还是重新提交审批？
+临时 Aurora dataspace 写入权限能不能只开 7 天，到期自动回收，还是需要直属主管再批一次？
+How do I request write credentials for an Aurora dataspace, and which approver needs to sign off before access is granted?
+Aurora dataspace 的 write 权限申请，审批流里直属主管和系统负责人哪个先批？
+Aurora 写入凭证怎么开？
+帮我列一份 Aurora dataspace 写入凭证申请的检查清单，要包含工单材料、直属主管审批、最小权限配置和到期回收。
+Aurora dataspace 写入凭证开通后还是连不上，应该先查工单审批状态、账号权限范围，还是直接找系统支持人升级？
+Aurora dataspace 写入凭证是走常规审批拿长期权限，还是申请带期限的临时权限更合适？两者回收流程差在哪？
+从提交 Aurora dataspace 写入凭证工单到审批通过、完成开通，一般 SLA 是多久，卡住时升级路径怎么走？
+如果只是临时排查 Aurora dataspace 的写入问题，也要按正式写入凭证走完整审批吗，还是可以只记录工单号和报错信息？

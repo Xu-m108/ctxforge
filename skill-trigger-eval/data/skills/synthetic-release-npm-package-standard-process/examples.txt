@@ -1,0 +1,12 @@
+按 npm 组件包发布流程走一遍：先确认输入输出和参与角色，再做前置校验和权限确认。
+npm 组件包 4.3.0 发布涉及制品库、stable 通道和灰度批次，操作记录里要填哪些编号和状态字段？
+npm 组件包发布时遇到重复提交和权限不足，兜底步骤是先暂停并升级负责人还是回滚到上一个制品？
+发布窗口外的 npm 组件包变更，操作权限和变更单审批没下来，能不能先做前置校验？
+Walk through the npm package release SOP: verify inputs and outputs, confirm permissions, execute the key steps, and archive the operation record.
+npm 组件包先做 pre-check 和权限确认，再按 SOP 操作 key steps，遇到 timeout 就升级给 owner，OK？
+npm 包发布咋走流程？
+整理一份 npm 组件包发布操作清单：前置校验、权限确认、关键步骤、异常分支、输出核对和工单归档，每步谁负责？
+npm 组件包发布后数据不一致，是前置校验漏了、重复提交还是权限不足？按异常分支给个排查顺序。
+npm 组件包发布走 stable 还是 canary？灰度批次和回滚点怎么选，发布流程里哪步最容易漏？
+npm 组件包发布流程从手工发布到制品库签名的演进中，哪些版本加过前置校验和异常分支？
+npm 组件包只是内部演示包、不进入生产环境时，权限确认、变更单和操作留痕能不能不执行？

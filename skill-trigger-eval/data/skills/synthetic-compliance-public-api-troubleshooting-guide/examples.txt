@@ -1,0 +1,12 @@
+对外 API 出现 502，帮我收集故障现象、报错信息、发生时间和影响范围，再确认最近变更。
+故障影响 3 个下游系统，错误码集中在 504 和 429，日志时间窗要拉多长、监控指标看哪些？
+定位到是新配置导致的超时，应该先隔离还是直接回滚？回滚时间线怎么记？
+生产日志查看权限只给值班人员，双人复核怎么安排？高风险操作审批留痕要写到什么粒度？
+The public API is returning 504s for three downstream systems after the latest config change. Help me build a symptom-to-cause checklist, decide on isolation versus rollback, and capture the incident timeline.
+对外 API 的 error rate 突然上来了，trace 里看到 timeout，先查 recent change 还是先看 log？
+对外 API 502 怎么排查？
+给我一份故障排查记录：现象、影响范围、错误码、监控指标、根因、回滚时间线和后续改进项。
+对外 API 延迟高，可能是下游慢查询、连接池耗尽或缓存失效，帮我按可能性排序并说明验证方法。
+这次对外 API 故障是先降级还是先回滚？影响 2 个核心客户，想比较恢复时间和数据一致性风险。
+对外 API 故障从发现到复盘，时间线要记录哪些节点？隔离、降级、回滚分别放在哪一步？
+哪些对外 API 故障不能直接重启服务？比如涉及支付回调或审计日志缺失时，应该先保留哪些现场证据？

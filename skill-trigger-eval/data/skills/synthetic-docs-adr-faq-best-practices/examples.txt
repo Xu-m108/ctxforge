@@ -1,0 +1,12 @@
+把架构决策记录 ADR 最常被问的问题按场景分类，补上原因和推荐做法。
+ADR 常见问题现在有 18 条，更新周期定为每月一次，维护人写谁？
+有人照着 ADR 的最佳实践做却报错，是场景不适用还是步骤漏了？怎么补限制条件和替代方案？
+ADR 问答里涉及权限和安全的内容，谁来审？过期条目多久下线，更新记录保留多久？
+Turn the recurring ADR questions into a categorized FAQ with causes, recommended practices, examples, and applicability limits.
+ADR 的 FAQ 里哪些 best practice 只适合特定场景？帮我标一下 limitation 和替代方案。
+ADR 问答过时了咋办？
+给我一份 ADR 常见问题整理清单：分类、报错、原因、推荐做法、示例、检查步骤、适用边界和更新时间。
+ADR 使用反馈里同一类报错反复出现，先归因于版本变化、示例过期还是权限配置？帮我排序。
+ADR 经验总结是写成通用最佳实践还是按场景给替代方案？跨团队复用时怎么取舍？
+ADR 常见问题从最早 5 条发展到现在按场景分类，更新周期和维护人是怎么变的？
+只在某个团队成立的 ADR 做法，能直接写进通用问答吗？哪些情况要标注不适用？
