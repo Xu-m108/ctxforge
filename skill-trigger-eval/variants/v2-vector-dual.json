@@ -12,6 +12,10 @@
     "alpha": 0.05,
     "topK": 5,
     "minScore": 0.4541,
-    "aggregation": "max"
+    "aggregation": "max",
+    "kinds": [
+      "example",
+      "body"
+    ]
   }
 }

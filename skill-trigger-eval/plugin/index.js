@@ -103,10 +103,14 @@ export function formatSearchResult(query, hits, summary) {
   }
   const lines = [`技能检索：「${query}」（共 ${summary.skillCount} 个技能，命中 ${hits.length} 个）`];
   hits.forEach((hit, index) => {
+    const title = String(hit.name ?? hit.id).replace(/\s+/g, ' ').trim();
     const description = String(hit.description ?? '').replace(/\s+/g, ' ').trim();
-    lines.push(`${index + 1}. ${hit.id}  相关度 ${hit.score.toFixed(2)} — ${description}`);
+    lines.push(`${index + 1}. ${hit.id}`);
+    lines.push(`   标题：${title}`);
+    lines.push(`   描述：${description || '—'}`);
+    lines.push(`   相关度：${hit.score.toFixed(2)}`);
   });
-  lines.push('用同一工具传 id="..." 加载正文；若都不相关，可换更宽泛或同义的词重试一次。');
+  lines.push('从上面 5 个候选里选择最合适的一个，用同一工具传 id="..." 加载正文；若都不相关，可换更宽泛或同义的词重试一次。');
   return lines.join('\n');
 }
 
@@ -134,9 +138,13 @@ export default Plugin.define({
     const description = buildDescription(variant, summary);
     const toolName = String(variant.toolName ?? 'skills');
     const searchLimit = Number.isFinite(variant.searchLimit) ? Math.trunc(variant.searchLimit) : 5;
+    const VECTOR_TOP_K = 5;
     const systemPolicy = typeof variant.systemPolicy === 'string' && variant.systemPolicy.trim() ? variant.systemPolicy.trim() : null;
     const retrievalConfig = variant.retrieval && typeof variant.retrieval === 'object' ? variant.retrieval : {};
     const backend = retrievalConfig.backend === 'vector' ? 'vector' : 'baseline';
+    const configuredKinds = Array.isArray(retrievalConfig.kinds) ? retrievalConfig.kinds : ['example'];
+    const vectorKinds = configuredKinds.filter((kind) => kind === 'example' || kind === 'body');
+    if (vectorKinds.length === 0) throw new Error('retrieval.kinds 只能包含 example 或 body');
     let vectorRetriever = null;
     let vectorDisplayById = null;
     if (backend === 'vector') {
@@ -154,17 +162,18 @@ export default Plugin.define({
       vectorRetriever = loadVectorRetrieverFromDir({
         indexDir,
         embedder,
-        alpha: Number.isFinite(Number(retrievalConfig.alpha)) ? Number(retrievalConfig.alpha) : 0.6,
-        topK: Number.isFinite(Number(retrievalConfig.topK)) ? Math.trunc(Number(retrievalConfig.topK)) : searchLimit,
+        alpha: Number.isFinite(Number(retrievalConfig.alpha)) ? Number(retrievalConfig.alpha) : vectorKinds.includes('body') ? 0.6 : 1,
+        topK: VECTOR_TOP_K,
         minScore: retrievalConfig.minScore ?? null,
         aggregation: retrievalConfig.aggregation === 'top2mean' ? 'top2mean' : 'max',
+        kinds: vectorKinds,
       });
       if (Number(vectorRetriever.meta.dim) !== embeddingCfg.dimensions) {
         throw new Error(`embedding 维度配置 ${embeddingCfg.dimensions} 与向量索引维度 ${vectorRetriever.meta.dim} 不一致`);
       }
       vectorDisplayById = new Map(catalog.map((skill) => [skill.id, skill]));
       if (Number.isFinite(Number(retrievalConfig.alpha))) vectorRetriever.defaultAlpha = Number(retrievalConfig.alpha);
-      if (Number.isFinite(Number(retrievalConfig.topK))) vectorRetriever.defaultTopK = Math.trunc(Number(retrievalConfig.topK));
+      vectorRetriever.defaultTopK = VECTOR_TOP_K;
     }
 
     mkdirSync(evalDir, { recursive: true });
@@ -265,7 +274,7 @@ export default Plugin.define({
           let vectorResult = null;
           if (backend === 'vector') {
             try {
-              vectorResult = await vectorRetriever.search(derivedQuery, { topK: searchLimit });
+              vectorResult = await vectorRetriever.search(derivedQuery, { topK: VECTOR_TOP_K });
               hits = (vectorResult.hits ?? []).map((hit) => {
                 const display = vectorDisplayById?.get(hit.id);
                 return {
@@ -286,6 +295,7 @@ export default Plugin.define({
                 errorMessage: String(error?.message ?? error).slice(0, 240),
                 resultIds: [],
                 resultCount: 0,
+                kinds: vectorKinds,
               });
               return {
                 content: '技能检索服务暂时不可用（embedding 调用失败或超时），请基于现有能力继续，不要反复重试检索。',
@@ -306,6 +316,7 @@ export default Plugin.define({
             query: derivedQuery,
             resultIds: hits.map((hit) => hit.id),
             resultCount: hits.length,
+            ...(backend === 'vector' ? { kinds: vectorKinds } : {}),
             topScore: topHit ? Number(topHit.score.toFixed(3)) : null,
             topComponents: topHit?.components
               ? { example: roundComponent(topHit.components.example), body: roundComponent(topHit.components.body) }
