@@ -24,11 +24,12 @@ function parseArgs(argv) {
     overlap: 0.15,
     minTokens: 20,
     maxChunks: 12,
-    alpha: 0.6,
+    alpha: null,
     topK: 5,
     minScore: null,
     aggregation: 'max',
     embedConcurrency: 4,
+    examplesOnly: false,
     force: false,
     dryRun: false,
   };
@@ -45,6 +46,7 @@ function parseArgs(argv) {
     else if (key === '--min-tokens') args.minTokens = Number(value), i += 1;
     else if (key === '--max-chunks') args.maxChunks = Number(value), i += 1;
     else if (key === '--alpha') args.alpha = Number(value), i += 1;
+    else if (key === '--examples-only') args.examplesOnly = true;
     else if (key === '--top-k') args.topK = Number(value), i += 1;
     else if (key === '--min-score') args.minScore = value === 'null' ? null : Number(value), i += 1;
     else if (key === '--aggregation') args.aggregation = value, i += 1;
@@ -94,40 +96,44 @@ async function main() {
     ...(args.model ? { model: args.model } : {}),
     ...(Number.isFinite(args.dimensions) && args.dimensions > 0 ? { dimensions: args.dimensions } : {}),
     ...(Number.isFinite(args.batchSize) && args.batchSize > 0 ? { batchSize: args.batchSize } : {}),
+    ...(args.dryRun ? { apiKey: 'dry-run' } : {}),
   });
   const dim = ec.dimensions;
 
   // 1. 只读取 id / body / examples 三类字段，构造待嵌入条目。
+  // --examples-only 时不读取正文、不切块，只保留 example 条目。
   const entries = [];
   const skillCounts = {};
   const missingExamples = [];
   for (const skill of corpus.skills) {
     const skillId = String(skill.id ?? '').trim();
-    const body = typeof skill.body === 'string' ? skill.body : '';
     const examples = Array.isArray(skill.examples)
       ? skill.examples.map((item) => String(item ?? '').trim()).filter(Boolean)
       : [];
     if (!skillId) throw new Error('语料中存在缺少 id 的技能');
     if (examples.length === 0) missingExamples.push(skillId);
-    const chunks = chunkBody(body, {
-      maxTokens: args.maxTokens,
-      overlap: args.overlap,
-      minTokens: args.minTokens,
-      maxChunks: args.maxChunks,
-    });
     let exampleCount = 0;
     examples.forEach((text, index) => {
       entries.push({ skillId, kind: 'example', index, textHash: sha256(text), text });
       exampleCount += 1;
     });
     let chunkCount = 0;
-    chunks.forEach((chunk, index) => {
-      const text = chunk.text;
-      const entry = { skillId, kind: 'body', index, textHash: sha256(text), text };
-      if (chunk.heading) entry.heading = chunk.heading;
-      entries.push(entry);
-      chunkCount += 1;
-    });
+    if (!args.examplesOnly) {
+      const body = typeof skill.body === 'string' ? skill.body : '';
+      const chunks = chunkBody(body, {
+        maxTokens: args.maxTokens,
+        overlap: args.overlap,
+        minTokens: args.minTokens,
+        maxChunks: args.maxChunks,
+      });
+      chunks.forEach((chunk, index) => {
+        const text = chunk.text;
+        const entry = { skillId, kind: 'body', index, textHash: sha256(text), text };
+        if (chunk.heading) entry.heading = chunk.heading;
+        entries.push(entry);
+        chunkCount += 1;
+      });
+    }
     skillCounts[skillId] = { examples: exampleCount, chunks: chunkCount };
   }
   for (const entry of entries) {
@@ -144,7 +150,7 @@ async function main() {
   const oldCache = args.force ? null : readJson(cachePath, null);
   const oldCacheUsable = oldCache && oldCache.model === ec.model && Number(oldCache.dim) === dim && oldCache.entries;
 
-  console.log(`[index] corpus=${corpus.skills.length} skills entries=${entries.length} (examples=${exampleTotal}, body=${bodyTotal}) dim=${dim} model=${ec.model}`);
+  console.log(`[index] mode=${args.examplesOnly ? 'examples-only' : 'examples+body'} corpus=${corpus.skills.length} skills entries=${entries.length} (examples=${exampleTotal}, body=${bodyTotal}) dim=${dim} model=${ec.model}`);
   console.log(`[index] uniqueTexts=${uniqueByHash.size} indexBytes=${totalBytes} (${(totalBytes / 1024 / 1024).toFixed(1)} MB) cache=${oldCacheUsable ? 'loaded' : 'none'}`);
   if (missingExamples.length > 0) {
     console.error(`[index] 有 ${missingExamples.length} 个技能缺少 examples（如 ${missingExamples.slice(0, 5).join(', ')}）。请先运行: node scripts/synth-examples.mjs`);
@@ -153,7 +159,7 @@ async function main() {
   }
 
   if (args.dryRun) {
-    console.log(JSON.stringify({ dryRun: true, skills: corpus.skills.length, entries: entries.length, examples: exampleTotal, body: bodyTotal, uniqueTexts: uniqueByHash.size, dim, bytes: totalBytes }, null, 2));
+    console.log(JSON.stringify({ dryRun: true, mode: args.examplesOnly ? 'examples-only' : 'examples+body', skills: corpus.skills.length, entries: entries.length, examples: exampleTotal, body: bodyTotal, uniqueTexts: uniqueByHash.size, dim, bytes: totalBytes }, null, 2));
     return;
   }
 
@@ -263,11 +269,12 @@ async function main() {
     dim,
     normalized: true,
     createdAt: new Date().toISOString(),
-    alpha: Number.isFinite(args.alpha) ? args.alpha : 0.6,
+    alpha: Number.isFinite(args.alpha) ? args.alpha : args.examplesOnly ? 1 : 0.6,
     topK: Number.isFinite(args.topK) ? Math.trunc(args.topK) : 5,
     minScore: args.minScore !== null && Number.isFinite(Number(args.minScore)) ? Number(args.minScore) : null,
     aggregation: args.aggregation === 'top2mean' ? 'top2mean' : 'max',
-    chunking: {
+    mode: args.examplesOnly ? 'examples-only' : 'examples+body',
+    chunking: args.examplesOnly ? null : {
       maxTokens: args.maxTokens,
       overlap: args.overlap,
       minTokens: args.minTokens,

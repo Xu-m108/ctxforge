@@ -84,9 +84,9 @@ node --test "tests/**/*.test.js"
 ## 当前状态
 
 - 评测 harness、examples 生成、索引构建和触发评测已跑通。
+- 索引构建已支持 `--examples-only`；当前本地 `data/index` 为 examples-only（5825 条 example 向量，约 22.8MB，无 body 向量）。
 - 生产检索接入还需要：
-  1. 索引切换为 examples-only 模式；
-  2. 固定 `topK=5`；
-  3. top-5 摘要交给模型选择；
-  4. 用 examples-only 的 OOD 分数重新校准最终置信度门槛；
-  5. 增加“top-5 中模型选对率”的评测指标。
+  1. 插件读取 examples-only 索引并固定 `topK=5`；
+  2. top-5 摘要包含标题和描述，交给模型选择；
+  3. 用 examples-only 的 OOD 分数重新校准最终置信度门槛；
+  4. 增加“top-5 中模型选对率”的评测指标。

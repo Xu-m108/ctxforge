@@ -136,12 +136,14 @@ LLM_TRANSPORT=cli LLM_MODEL=opencode-go/deepseek-v4.1-flash-fast \
   node scripts/build-vector-queries.mjs
 EMBEDDING_BASE_URL=http://127.0.0.1:8766/v1 EMBEDDING_MODEL=Qwen3-Embedding-0.6B \
   EMBEDDING_DIMENSIONS=1024 EMBEDDING_BATCH_SIZE=64 EMBEDDING_TIMEOUT_MS=600000 \
-  node scripts/build-vector-index.mjs --force --embed-concurrency 1
+  node scripts/build-vector-index.mjs --examples-only --force --embed-concurrency 1
 EMBEDDING_BASE_URL=http://127.0.0.1:8766/v1 EMBEDDING_MODEL=Qwen3-Embedding-0.6B \
   EMBEDDING_DIMENSIONS=1024 EMBEDDING_BATCH_SIZE=128 \
   node eval/run-retrieval-eval.mjs --alpha-grid 0.05,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8
 node eval/vector-report.mjs
 ```
+
+`--examples-only` 只写入 `example` 向量，不读取正文、不生成 body 块；当前本地 `data/index` 已按该模式构建（5825 条向量，约 22.8MB）。
 
 索引文件 `data/index/vectors.f32` / `meta.json` 不进入 git；从 Release 下载 `ctxforge-index-20261220.zip` 解压到 `data/index/`，或运行上面的 `build-vector-index.mjs` 重建。`embed-cache.json` 可以不下载，重建时自动生成；examples 保留在仓库中，重建索引不需要重新生成 examples。
 
