@@ -62,6 +62,19 @@ node --test "tests/**/*.test.js"
 
 向量索引、examples、查询集和复现命令见 [`skill-trigger-eval/README.md`](skill-trigger-eval/README.md)。
 
+## 技能 examples 文件
+
+每个技能目录可以放一份纯文本 `examples.txt`：
+
+```text
+skills/<skill-id>/
+├── SKILL.md
+├── examples.txt
+└── meta.json
+```
+
+`examples.txt` 一行一条用户场景，空行和 `#` 注释行忽略。索引时使用 `--skills-dir` 读取，`meta.json` 不参与匹配。
+
 ## 向量索引文件
 
 `vectors.f32`、`meta.json` 和 `embed-cache.json` 不进入 git：

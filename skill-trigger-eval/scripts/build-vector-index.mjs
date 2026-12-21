@@ -10,12 +10,14 @@ import { chunkBody } from '../plugin/chunker.js';
 import { createHttpEmbedding } from '../plugin/embedding.js';
 import { ALLOWED_KINDS } from '../plugin/vector-retriever.js';
 import { resolveEmbeddingConfig } from './lib/opencode.mjs';
+import { loadSkillsFromDirectory } from './lib/skill-examples.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
 function parseArgs(argv) {
   const args = {
     corpus: 'data/vector-corpus.json',
+    skillsDir: null,
     out: 'data/index',
     model: null,
     dimensions: null,
@@ -37,6 +39,7 @@ function parseArgs(argv) {
     const key = argv[i];
     const value = argv[i + 1];
     if (key === '--corpus') args.corpus = value, i += 1;
+    else if (key === '--skills-dir') args.skillsDir = value, i += 1;
     else if (key === '--out') args.out = value, i += 1;
     else if (key === '--model') args.model = value, i += 1;
     else if (key === '--dimensions') args.dimensions = Number(value), i += 1;
@@ -90,7 +93,9 @@ async function main() {
   const args = parseArgs(process.argv.slice(2));
   const corpusPath = resolve(ROOT, args.corpus);
   const outDir = resolve(ROOT, args.out);
-  const corpus = JSON.parse(readFileSync(corpusPath, 'utf8'));
+  const corpus = args.skillsDir
+    ? loadSkillsFromDirectory(resolve(ROOT, args.skillsDir))
+    : JSON.parse(readFileSync(corpusPath, 'utf8'));
   if (!Array.isArray(corpus.skills) || corpus.skills.length === 0) throw new Error('语料为空：需要 data/vector-corpus.json 含 skills 数组');
   const ec = resolveEmbeddingConfig({
     ...(args.model ? { model: args.model } : {}),
@@ -150,7 +155,7 @@ async function main() {
   const oldCache = args.force ? null : readJson(cachePath, null);
   const oldCacheUsable = oldCache && oldCache.model === ec.model && Number(oldCache.dim) === dim && oldCache.entries;
 
-  console.log(`[index] mode=${args.examplesOnly ? 'examples-only' : 'examples+body'} corpus=${corpus.skills.length} skills entries=${entries.length} (examples=${exampleTotal}, body=${bodyTotal}) dim=${dim} model=${ec.model}`);
+  console.log(`[index] mode=${args.examplesOnly ? 'examples-only' : 'examples+body'} source=${args.skillsDir ? `skills-dir:${args.skillsDir}` : args.corpus} corpus=${corpus.skills.length} skills entries=${entries.length} (examples=${exampleTotal}, body=${bodyTotal}) dim=${dim} model=${ec.model}`);
   console.log(`[index] uniqueTexts=${uniqueByHash.size} indexBytes=${totalBytes} (${(totalBytes / 1024 / 1024).toFixed(1)} MB) cache=${oldCacheUsable ? 'loaded' : 'none'}`);
   if (missingExamples.length > 0) {
     console.error(`[index] 有 ${missingExamples.length} 个技能缺少 examples（如 ${missingExamples.slice(0, 5).join(', ')}）。请先运行: node scripts/synth-examples.mjs`);
@@ -159,7 +164,7 @@ async function main() {
   }
 
   if (args.dryRun) {
-    console.log(JSON.stringify({ dryRun: true, mode: args.examplesOnly ? 'examples-only' : 'examples+body', skills: corpus.skills.length, entries: entries.length, examples: exampleTotal, body: bodyTotal, uniqueTexts: uniqueByHash.size, dim, bytes: totalBytes }, null, 2));
+    console.log(JSON.stringify({ dryRun: true, mode: args.examplesOnly ? 'examples-only' : 'examples+body', source: args.skillsDir ? 'skills-dir' : 'corpus', skills: corpus.skills.length, entries: entries.length, examples: exampleTotal, body: bodyTotal, uniqueTexts: uniqueByHash.size, dim, bytes: totalBytes }, null, 2));
     return;
   }
 

@@ -145,6 +145,36 @@ node eval/vector-report.mjs
 
 `--examples-only` 只写入 `example` 向量，不读取正文、不生成 body 块；当前本地 `data/index` 已按该模式构建（5825 条向量，约 22.8MB）。
 
+### 每技能 examples.txt
+
+技能目录可以直接作为索引输入，不再需要把 examples 写进 JSON：
+
+```text
+skills/
+├── answer-me-with-html/
+│   ├── SKILL.md
+│   ├── examples.txt
+│   └── meta.json        # 可选；不参与匹配
+└── another-skill/
+    ├── SKILL.md
+    └── examples.txt
+```
+
+`examples.txt` 格式：
+
+- 一行一条用户请求或场景；
+- 空行忽略；
+- 以 `#` 开头的行当注释忽略；
+- 不做 JSON 包装。
+
+构建：
+
+```bash
+node scripts/build-vector-index.mjs   --skills-dir /path/to/skills   --examples-only   --force
+```
+
+`--skills-dir` 会只读取目录名、`SKILL.md` 正文和 `examples.txt`；`meta.json` 里的 `name` / `description` 不参与索引和匹配。
+
 索引文件 `data/index/vectors.f32` / `meta.json` 不进入 git；从 Release 下载 `ctxforge-index-20261220.zip` 解压到 `data/index/`，或运行上面的 `build-vector-index.mjs` 重建。`embed-cache.json` 可以不下载，重建时自动生成；examples 保留在仓库中，重建索引不需要重新生成 examples。
 
 默认（不设置 `EMBEDDING_BASE_URL` / `LLM_TRANSPORT`）走 `.env.example` 中的远程 OpenAI 兼容接口；本机 embedding 服务脚本只依赖 `torch`、`transformers`、`numpy`、`safetensors`（装在项目外 venv 即可，不写入仓库）。运行产物（临时项目、插件日志、临时凭证文件）在系统临时目录，不会修改工作区其他项目或配置。
