@@ -181,7 +181,7 @@ node scripts/build-vector-index.mjs   --skills-dir /path/to/skills   --examples-
 
 `--skills-dir` 会只读取目录名、`SKILL.md` 正文和 `examples.txt`；`meta.json` 里的 `name` / `description` 不参与索引和匹配。
 
-索引文件 `data/index/vectors.f32` / `meta.json` 不进入 git；从 Release 下载 `ctxforge-index-20261220.zip` 解压到 `data/index/`，或运行上面的 `build-vector-index.mjs` 重建。`embed-cache.json` 可以不下载，重建时自动生成；examples 保留在仓库中，重建索引不需要重新生成 examples。
+索引文件 `data/index/vectors.f32` / `meta.json` 不进入 git；从 Release 下载 `ctxforge-index-20261220.zip`（12000 条 examples-only 向量，约 41MB，SHA256 `ecee4ddae105f8310e82b96865788ee0e2227eaaac2c32d2c5dbc6c4ce62942d`）解压到 `data/index/`，或运行上面的 `build-vector-index.mjs` 重建。`embed-cache.json` 可以不下载，重建时自动生成；examples 保留在仓库中，重建索引不需要重新生成 examples。
 
 默认（不设置 `EMBEDDING_BASE_URL` / `LLM_TRANSPORT`）走 `.env.example` 中的远程 OpenAI 兼容接口；本机 embedding 服务脚本只依赖 `torch`、`transformers`、`numpy`、`safetensors`（装在项目外 venv 即可，不写入仓库）。运行产物（临时项目、插件日志、临时凭证文件）在系统临时目录，不会修改工作区其他项目或配置。
 
