@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "Q001",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "我准备提 PR，帮我列出提交代码前的自检项、PR 评审流程和合入前检查清单。",
+    "top1": "synthetic-product-prd-review-acceptance-spec",
+    "score": 0.7121848497030078,
+    "rank": 6
+  },
+  {
+    "id": "Q002",
+    "type": "english",
+    "split": "dev",
+    "query": "Can you list the pre-commit self-check items, PR review process, and merge checklist for code changes?",
+    "top1": "synthetic-internal-code-repo-management-launch-checklist",
+    "score": 0.6788555648714257,
+    "rank": 32
+  },
+  {
+    "id": "Q003",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "我们 nebula-gateway 一直在报 E_CONN_POOL，429 也冒出来了，该按什么步骤查？",
+    "top1": "internal-error-codes",
+    "score": 0.9230086116636097,
+    "rank": 1
+  },
+  {
+    "id": "Q004",
+    "type": "cross-lingual",
+    "split": "test",
+    "query": "nebula-gateway 出现 E_CONN_POOL error，能给我一份 429 troubleshooting checklist 吗？",
+    "top1": "internal-error-codes",
+    "score": 0.9312063222703295,
+    "rank": 1
+  },
+  {
+    "id": "Q005",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "帮我把CRM里客户从lead到qualified的状态流转规则配置一下，注意先验证再上线。",
+    "top1": "crm-lifecycle-config",
+    "score": 0.9013856392918493,
+    "rank": 1
+  },
+  {
+    "id": "Q006",
+    "type": "specific",
+    "split": "test",
+    "query": "CRM客户生命周期状态从lead到qualified的流转配置，可以先在预发环境验证权限边界，再提交变更评审吗？",
+    "top1": "crm-lifecycle-config",
+    "score": 0.8350426034302716,
+    "rank": 1
+  },
+  {
+    "id": "Q007",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "工单系统按标准流程处理时，前置校验和权限确认该怎么做？",
+    "top1": "synthetic-docs-newcomer-guide-standard-process",
+    "score": 0.8006560842019514,
+    "rank": 11
+  },
+  {
+    "id": "Q008",
+    "type": "english",
+    "split": "test",
+    "query": "Walk me through the standard operating procedure for handling a request in our ticket system, step by step.",
+    "top1": "synthetic-internal-ticket-system-faq-best-practices",
+    "score": 0.820896996258555,
+    "rank": 26
+  },
+  {
+    "id": "Q009",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "工单系统要上线了，发布前该逐项核对哪些检查项？",
+    "top1": "synthetic-internal-ticket-system-launch-checklist",
+    "score": 0.8733861642916269,
+    "rank": 1
+  },
+  {
+    "id": "Q010",
+    "type": "cross-lingual",
+    "split": "dev",
+    "query": "工单系统上线前帮我把 launch checklist 过一遍，重点看回滚点。",
+    "top1": "synthetic-internal-ticket-system-launch-checklist",
+    "score": 0.8654626041189594,
+    "rank": 1
+  },
+  {
+    "id": "Q011",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "工单系统出故障了，怎么按步骤定位根因并做修复？",
+    "top1": "synthetic-internal-ticket-system-troubleshooting-guide",
+    "score": 0.8799998969901633,
+    "rank": 1
+  },
+  {
+    "id": "Q012",
+    "type": "specific",
+    "split": "dev",
+    "query": "工单系统报错影响面大时，怎么按症状到可能原因列假设并输出 RCA？",
+    "top1": "synthetic-data-bi-report-troubleshooting-guide",
+    "score": 0.7470294574362167,
+    "rank": 2
+  },
+  {
+    "id": "Q013",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "正式发版前怎么按发布规范走变更单、发布窗口和回滚预案？",
+    "top1": "synthetic-release-go-service-monitoring-alert-standard",
+    "score": 0.8663030493462835,
+    "rank": 86
+  },
+  {
+    "id": "Q014",
+    "type": "english",
+    "split": "test",
+    "query": "What does our formal version release process require for change requests, release windows, and rollback plans?",
+    "top1": "synthetic-release-go-service-monitoring-alert-standard",
+    "score": 0.6848332509028139,
+    "rank": 50
+  },
+  {
+    "id": "Q015",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "要把 design-system 发到公司内网 npm 仓库，标准流程怎么走？",
+    "top1": "release-internal-npm",
+    "score": 0.8087912060068954,
+    "rank": 1
+  },
+  {
+    "id": "Q016",
+    "type": "cross-lingual",
+    "split": "test",
+    "query": "design-system 包 publish 到 internal npm registry，token 申请和审批怎么弄？",
+    "top1": "release-internal-npm",
+    "score": 0.8371464395369584,
+    "rank": 1
+  },
+  {
+    "id": "Q017",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "新服务第一次上线前，得按检查清单把容量、监控告警和回滚安排都确认一遍吧？",
+    "top1": "deploy-readiness-checklist",
+    "score": 0.8477854112167795,
+    "rank": 1
+  },
+  {
+    "id": "Q018",
+    "type": "specific",
+    "split": "test",
+    "query": "新服务上线走 canary 灰度时，至少观察一个完整监控周期，变更单里需要提前登记回滚点吗？",
+    "top1": "synthetic-release-android-app-launch-checklist",
+    "score": 0.83282252390414,
+    "rank": 39
+  },
+  {
+    "id": "Q019",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "npm 组件包发布时按标准流程走，版本号和评审结论要先确认吗？",
+    "top1": "synthetic-release-npm-package-monitoring-alert-standard",
+    "score": 0.8346020507614842,
+    "rank": 3
+  },
+  {
+    "id": "Q020",
+    "type": "english",
+    "split": "dev",
+    "query": "What is the standard procedure for publishing an npm package, including version number and review sign-off?",
+    "top1": "synthetic-release-npm-package-review-acceptance-spec",
+    "score": 0.7963768419466646,
+    "rank": 6
+  },
+  {
+    "id": "Q021",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "npm 组件包上线前，检查清单里版本差异和回滚点怎么核对？",
+    "top1": "synthetic-release-npm-package-launch-checklist",
+    "score": 0.9257070477667809,
+    "rank": 1
+  },
+  {
+    "id": "Q022",
+    "type": "cross-lingual",
+    "split": "dev",
+    "query": "npm package 上线前帮我跑一遍 checklist，确认 canary 和回滚点。",
+    "top1": "release-internal-npm",
+    "score": 0.767190931721992,
+    "rank": 4
+  },
+  {
+    "id": "Q023",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "npm 组件包出问题了，怎么排查影响范围并回滚？",
+    "top1": "synthetic-release-npm-package-troubleshooting-guide",
+    "score": 0.7975332963669729,
+    "rank": 1
+  },
+  {
+    "id": "Q024",
+    "type": "specific",
+    "split": "test",
+    "query": "npm 组件包发版后报错，怎么结合制品库版本和监控日志定位根因？",
+    "top1": "synthetic-release-npm-package-troubleshooting-guide",
+    "score": 0.7756007314779937,
+    "rank": 1
+  },
+  {
+    "id": "Q025",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "帮我按团队SOP整理一份线上事故复盘报告，包含时间线和根因分析。",
+    "top1": "incident-postmortem",
+    "score": 0.9358265593585646,
+    "rank": 1
+  },
+  {
+    "id": "Q026",
+    "type": "english",
+    "split": "test",
+    "query": "Can you help me write an online incident postmortem report following our team SOP, including timeline and root cause analysis?",
+    "top1": "incident-postmortem",
+    "score": 0.7029724725792961,
+    "rank": 1
+  },
+  {
+    "id": "Q027",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "生产环境要回滚到上一个稳定版本，帮我理一下前置检查和回滚后验证步骤。",
+    "top1": "production-rollback",
+    "score": 0.8986860129416181,
+    "rank": 1
+  },
+  {
+    "id": "Q028",
+    "type": "cross-lingual",
+    "split": "test",
+    "query": "生产环境服务要 rollback 到上一个稳定版本，帮我确认 pre-check 和回滚后监控验证怎么做。",
+    "top1": "production-rollback",
+    "score": 0.8314851434164308,
+    "rank": 1
+  },
+  {
+    "id": "Q029",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "On-call 值班时告警响应、交接和升级路径该按什么流程走？",
+    "top1": "oncall-handbook",
+    "score": 0.7898877387701667,
+    "rank": 1
+  },
+  {
+    "id": "Q030",
+    "type": "specific",
+    "split": "dev",
+    "query": "On-call 值班遇到告警后，响应时限和升级路径怎么定？请结合 SLO 与告警阈值说明。",
+    "top1": "oncall-handbook",
+    "score": 0.7961856797678218,
+    "rank": 1
+  },
+  {
+    "id": "Q031",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "Kubernetes 集群做变更想按标准流程走，步骤和留痕怎么安排？",
+    "top1": "synthetic-ops-k8s-cluster-config-change-spec",
+    "score": 0.7789793791154133,
+    "rank": 4
+  },
+  {
+    "id": "Q032",
+    "type": "english",
+    "split": "dev",
+    "query": "What is the standard operating procedure for a Kubernetes cluster change, and how should each step be recorded?",
+    "top1": "synthetic-ops-k8s-cluster-standard-process",
+    "score": 0.7180065694356066,
+    "rank": 1
+  },
+  {
+    "id": "Q033",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "Kubernetes 集群要上线了，帮我把发布前的检查项和负责人过一遍。",
+    "top1": "synthetic-ops-k8s-cluster-review-acceptance-spec",
+    "score": 0.7995783708942116,
+    "rank": 9
+  },
+  {
+    "id": "Q034",
+    "type": "cross-lingual",
+    "split": "test",
+    "query": "上线前帮我按 Kubernetes 集群的 checklist 逐项核对，rollback point 也要确认。",
+    "top1": "synthetic-ops-k8s-cluster-standard-process",
+    "score": 0.8170445323925603,
+    "rank": 10
+  },
+  {
+    "id": "Q035",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "Kubernetes 集群出故障，想按故障排查的思路理清现象和根因。",
+    "top1": "synthetic-ops-k8s-cluster-troubleshooting-guide",
+    "score": 0.8589016642269627,
+    "rank": 1
+  },
+  {
+    "id": "Q036",
+    "type": "specific",
+    "split": "test",
+    "query": "Kubernetes 集群告警后，帮我按症状列可能原因，做 RCA 并记录时间线。",
+    "top1": "synthetic-ops-k8s-cluster-troubleshooting-guide",
+    "score": 0.8302434557447909,
+    "rank": 1
+  },
+  {
+    "id": "Q037",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "生产数据库要清理日志表、删表，审批备份和回滚该怎么做？",
+    "top1": "prod-data-cleanup",
+    "score": 0.7796934740756053,
+    "rank": 1
+  },
+  {
+    "id": "Q038",
+    "type": "english",
+    "split": "test",
+    "query": "What is the approved procedure for backing up and dropping log tables during production database cleanup?",
+    "top1": "prod-data-cleanup",
+    "score": 0.8010965664334225,
+    "rank": 1
+  },
+  {
+    "id": "Q039",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "我想在 Aurora 平台申请 dataspace 的写入凭证，入口在哪、审批和配置该怎么走？",
+    "top1": "aurora-platform-credentials",
+    "score": 0.9639940348497998,
+    "rank": 1
+  },
+  {
+    "id": "Q040",
+    "type": "cross-lingual",
+    "split": "dev",
+    "query": "Aurora 平台的 dataspace 需要申请 write 凭证，能说下 ticket 入口和 approval 流程吗？",
+    "top1": "aurora-platform-credentials",
+    "score": 0.8388251999760739,
+    "rank": 1
+  },
+  {
+    "id": "Q041",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "数仓 SQL 写完提交评审前，分区字段和指标口径这些要按规范核对哪些点？",
+    "top1": "data-warehouse-sql-guide",
+    "score": 0.7433783925498375,
+    "rank": 1
+  },
+  {
+    "id": "Q042",
+    "type": "specific",
+    "split": "dev",
+    "query": "事实表和维度表做数仓 SQL 评审时，分区、数据血缘和空值/唯一性校验具体怎么检查？",
+    "top1": "synthetic-data-data-lake-table-faq-best-practices",
+    "score": 0.7726374737222971,
+    "rank": 4
+  },
+  {
+    "id": "Q043",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "数仓事实表要按标准流程处理，输入输出和异常分支该怎么走？",
+    "top1": "synthetic-data-warehouse-fact-table-standard-process",
+    "score": 0.7932653657941435,
+    "rank": 1
+  },
+  {
+    "id": "Q044",
+    "type": "english",
+    "split": "test",
+    "query": "How should I run the standard operating procedure for a data warehouse fact table, covering input, output and exception handling?",
+    "top1": "synthetic-data-warehouse-fact-table-standard-process",
+    "score": 0.6927534982689316,
+    "rank": 1
+  },
+  {
+    "id": "Q045",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "数仓事实表上线前，帮我列一份检查清单逐项确认负责人。",
+    "top1": "synthetic-data-warehouse-fact-table-launch-checklist",
+    "score": 0.835808989355817,
+    "rank": 1
+  },
+  {
+    "id": "Q046",
+    "type": "cross-lingual",
+    "split": "test",
+    "query": "数仓事实表上线前帮我过一遍 checklist，rollback point 和监控告警都要确认。",
+    "top1": "synthetic-data-warehouse-fact-table-launch-checklist",
+    "score": 0.8684806484690524,
+    "rank": 1
+  },
+  {
+    "id": "Q047",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "数仓事实表数据有问题，想按排查思路找根因并记录时间线。",
+    "top1": "synthetic-data-warehouse-fact-table-performance-checklist",
+    "score": 0.8019578248204624,
+    "rank": 2
+  },
+  {
+    "id": "Q048",
+    "type": "specific",
+    "split": "test",
+    "query": "数仓事实表某个分区指标异常，帮我按症状排查、做 RCA 并记录时间线。",
+    "top1": "synthetic-data-metric-dictionary-troubleshooting-guide",
+    "score": 0.7562856265518315,
+    "rank": 6
+  },
+  {
+    "id": "Q049",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "采购云服务器前，云服务供应商的合规审查要怎么走流程、准备哪些材料和评估表？",
+    "top1": "vendor-compliance-review",
+    "score": 0.9686184130129297,
+    "rank": 1
+  },
+  {
+    "id": "Q050",
+    "type": "english",
+    "split": "dev",
+    "query": "What are the steps and materials for a vendor compliance review before purchasing cloud servers?",
+    "top1": "vendor-compliance-review",
+    "score": 0.8811434318065428,
+    "rank": 1
+  },
+  {
+    "id": "Q051",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "往测试环境导用户手机号前得先做脱敏，审批和合规这块有什么要求？",
+    "top1": "pii-masking-compliance",
+    "score": 0.8420562691697181,
+    "rank": 1
+  },
+  {
+    "id": "Q052",
+    "type": "cross-lingual",
+    "split": "dev",
+    "query": "把用户表手机号做 PII 脱敏后导入 test 环境，approval 流程和合规要求怎么走？",
+    "top1": "pii-masking-compliance",
+    "score": 0.8375176006310161,
+    "rank": 1
+  },
+  {
+    "id": "Q053",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "公司马上做等保测评，安全合规这块的材料、责任分工和提交清单该怎么准备？",
+    "top1": "security-compliance-audit",
+    "score": 0.972615257598375,
+    "rank": 1
+  },
+  {
+    "id": "Q054",
+    "type": "specific",
+    "split": "test",
+    "query": "等保测评提交材料里，第三方云服务供应商评估和审计日志留存周期该怎么准备证据？",
+    "top1": "synthetic-compliance-payment-logs-review-acceptance-spec",
+    "score": 0.776934485592384,
+    "rank": 15
+  },
+  {
+    "id": "Q055",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "想按公司规范走一遍用户隐私数据的标准处理流程，涉及哪些检查项和注意事项？",
+    "top1": "synthetic-compliance-user-privacy-data-faq-best-practices",
+    "score": 0.7403736319474069,
+    "rank": 3
+  },
+  {
+    "id": "Q056",
+    "type": "english",
+    "split": "test",
+    "query": "What are the standard operating steps and checks for handling user privacy data under our team's compliance process?",
+    "top1": "synthetic-compliance-user-privacy-data-faq-best-practices",
+    "score": 0.7189694665029644,
+    "rank": 2
+  },
+  {
+    "id": "Q057",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "用户隐私数据上线前要逐项核对哪些检查项，谁来确认通过结论？",
+    "top1": "synthetic-compliance-user-privacy-data-review-acceptance-spec",
+    "score": 0.738227841995513,
+    "rank": 5
+  },
+  {
+    "id": "Q058",
+    "type": "cross-lingual",
+    "split": "test",
+    "query": "发布前帮我把用户隐私数据上线检查清单过一遍 checklist，确认 rollback point 和监控告警都 OK。",
+    "top1": "synthetic-docs-postmortem-report-launch-checklist",
+    "score": 0.793641177655228,
+    "rank": 3
+  },
+  {
+    "id": "Q059",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "用户隐私数据出故障时该怎么排查，先看日志还是先确认影响范围？",
+    "top1": "synthetic-compliance-user-privacy-data-troubleshooting-guide",
+    "score": 0.8376652653519294,
+    "rank": 1
+  },
+  {
+    "id": "Q060",
+    "type": "specific",
+    "split": "dev",
+    "query": "用户隐私数据故障排查手册里，遇到错误码和监控指标异常时，怎么按症状到根因做 RCA 并记录时间线？",
+    "top1": "synthetic-data-data-lineage-troubleshooting-guide",
+    "score": 0.7909153833619205,
+    "rank": 13
+  },
+  {
+    "id": "Q061",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "帮我根据这份PRD梳理测试点，评审确认后再生成测试用例并导出Xmind。",
+    "top1": "test-case-design-xmind",
+    "score": 0.9448650717205912,
+    "rank": 1
+  },
+  {
+    "id": "Q062",
+    "type": "english",
+    "split": "dev",
+    "query": "Can you extract test points from this PRD, review them with me, and then generate test cases and an Xmind file?",
+    "top1": "test-case-design-xmind",
+    "score": 0.8758453560605014,
+    "rank": 1
+  },
+  {
+    "id": "Q063",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "帮我把后端接口的自动化测试流程理一遍，最后出一份测试报告？",
+    "top1": "api-test-automation",
+    "score": 0.7372150989243842,
+    "rank": 1
+  },
+  {
+    "id": "Q064",
+    "type": "cross-lingual",
+    "split": "test",
+    "query": "后端 API 自动化测试想按团队规范来，先 smoke test 再 regression，最后出 test report，怎么安排？",
+    "top1": "synthetic-testing-open-platform-api-review-acceptance-spec",
+    "score": 0.8136115301545348,
+    "rank": 3
+  },
+  {
+    "id": "Q065",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "移动端 App 的标准操作流程怎么走，前置校验和异常分支该记录哪些内容？",
+    "top1": "synthetic-testing-mobile-app-standard-process",
+    "score": 0.9016271873534798,
+    "rank": 1
+  },
+  {
+    "id": "Q066",
+    "type": "specific",
+    "split": "test",
+    "query": "移动端 App 标准操作流程里，冒烟测试和回归测试的用例优先级、断言与预期结果怎么定？",
+    "top1": "synthetic-testing-web-page-performance-checklist",
+    "score": 0.9088814918885728,
+    "rank": 29
+  },
+  {
+    "id": "Q067",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "移动端 App 上线前，版本差异、权限和回滚点这些检查项要怎么逐项确认？",
+    "top1": "synthetic-testing-mobile-app-launch-checklist",
+    "score": 0.8170924257073648,
+    "rank": 1
+  },
+  {
+    "id": "Q068",
+    "type": "english",
+    "split": "test",
+    "query": "What should I verify in the mobile app release checklist before launch, including version differences, permissions, and rollback points?",
+    "top1": "synthetic-testing-mobile-app-launch-checklist",
+    "score": 0.753192382791844,
+    "rank": 1
+  },
+  {
+    "id": "Q069",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "移动端 App 线上出问题，怎么根据故障现象和日志定位根因并做复盘？",
+    "top1": "synthetic-testing-mobile-app-troubleshooting-guide",
+    "score": 0.8767406818240772,
+    "rank": 1
+  },
+  {
+    "id": "Q070",
+    "type": "cross-lingual",
+    "split": "dev",
+    "query": "移动端 App 故障排查手册里，遇到 crash 先看 monitoring 和日志，再按 RCA 记录 timeline 吗？",
+    "top1": "synthetic-testing-mobile-app-troubleshooting-guide",
+    "score": 0.7931483070436007,
+    "rank": 1
+  },
+  {
+    "id": "Q071",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "手机 App 要申请权限，该怎么走审批和到期回收流程？",
+    "top1": "synthetic-compliance-third-party-sdk-access-request",
+    "score": 0.7691859928773296,
+    "rank": 33
+  },
+  {
+    "id": "Q072",
+    "type": "specific",
+    "split": "dev",
+    "query": "移动端 App 权限申请时，临时权限怎么填到期时间，工单要记录哪些信息？",
+    "top1": "synthetic-product-tracking-requirement-access-request",
+    "score": 0.8161205723784648,
+    "rank": 22
+  },
+  {
+    "id": "Q073",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "需要把之前的验证记录和测试结论整理归档进知识库，还要同步更新索引，该怎么做？",
+    "top1": "knowledge-archive",
+    "score": 0.8903971706086566,
+    "rank": 1
+  },
+  {
+    "id": "Q074",
+    "type": "english",
+    "split": "test",
+    "query": "How do I archive old verification records and test conclusions into the knowledge base and update the index?",
+    "top1": "knowledge-archive",
+    "score": 0.8448396379040519,
+    "rank": 1
+  },
+  {
+    "id": "Q075",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "公司绩效评估周期到了，自评模板和面谈流程该怎么准备？",
+    "top1": "performance-review-guide",
+    "score": 0.8494248246449355,
+    "rank": 1
+  },
+  {
+    "id": "Q076",
+    "type": "cross-lingual",
+    "split": "test",
+    "query": "准备 performance review 时，自评模板和评级标准有什么要注意的？",
+    "top1": "performance-review-guide",
+    "score": 0.7715776833430621,
+    "rank": 1
+  },
+  {
+    "id": "Q077",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "开完会要写会议纪要，行动项该由谁负责、什么时候截止怎么标？",
+    "top1": "meeting-notes-template",
+    "score": 0.8609340134997386,
+    "rank": 1
+  },
+  {
+    "id": "Q078",
+    "type": "specific",
+    "split": "test",
+    "query": "整理会议纪要模板时，行动项负责人和截止时间按什么格式记录，后续怎么跟进？",
+    "top1": "meeting-notes-template",
+    "score": 0.917595064962842,
+    "rank": 1
+  },
+  {
+    "id": "Q079",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "技术设计文档的编写和评审该按什么标准流程走？",
+    "top1": "synthetic-docs-tech-design-doc-standard-process",
+    "score": 0.7808103266600428,
+    "rank": 1
+  },
+  {
+    "id": "Q080",
+    "type": "english",
+    "split": "dev",
+    "query": "What is the standard procedure for a technical design document, including pre-checks and escalation paths?",
+    "top1": "synthetic-docs-tech-design-doc-standard-process",
+    "score": 0.6844384319198219,
+    "rank": 1
+  },
+  {
+    "id": "Q081",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "技术设计文档上线前要核对哪些检查项才不算带风险发布？",
+    "top1": "synthetic-docs-tech-design-doc-launch-checklist",
+    "score": 0.8402136696256085,
+    "rank": 1
+  },
+  {
+    "id": "Q082",
+    "type": "cross-lingual",
+    "split": "dev",
+    "query": "上线前帮我过一遍技术设计文档的 Checklist，重点核对冒烟验证和 rollback 点。",
+    "top1": "synthetic-docs-postmortem-report-launch-checklist",
+    "score": 0.752172628923693,
+    "rank": 3
+  },
+  {
+    "id": "Q083",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "技术设计文档出故障了，排查手册里要求先收集哪些信息？",
+    "top1": "synthetic-docs-tech-design-doc-troubleshooting-guide",
+    "score": 0.8722248434431933,
+    "rank": 1
+  },
+  {
+    "id": "Q084",
+    "type": "specific",
+    "split": "test",
+    "query": "按故障排查手册处理时，要先确认最近变更，RCA 时间线该怎么记录？",
+    "top1": "synthetic-compliance-office-network-troubleshooting-guide",
+    "score": 0.7873440034623959,
+    "rank": 38
+  },
+  {
+    "id": "Q085",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "我们设计系统的 Design Token 该怎么命名、维护和发布，能给我一套规范吗？",
+    "top1": "design-system-tokens",
+    "score": 0.8405062348058635,
+    "rank": 1
+  },
+  {
+    "id": "Q086",
+    "type": "english",
+    "split": "test",
+    "query": "Can you help me define naming, maintenance, and release guidelines for our design system Design Tokens?",
+    "top1": "design-system-tokens",
+    "score": 0.7990733527993309,
+    "rank": 1
+  },
+  {
+    "id": "Q087",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "帮我核对一下前端页面的无障碍，键盘焦点顺序、对比度这些有没有漏",
+    "top1": "synthetic-frontend-admin-form-troubleshooting-guide",
+    "score": 0.8560362918435481,
+    "rank": 2
+  },
+  {
+    "id": "Q088",
+    "type": "cross-lingual",
+    "split": "test",
+    "query": "前端这边要做 accessibility 自查，帮我按 a11y checklist 过一遍语义化标签和 keyboard 操作",
+    "top1": "synthetic-frontend-design-system-faq-best-practices",
+    "score": 0.8405434268665019,
+    "rank": 41
+  },
+  {
+    "id": "Q089",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "React 组件的开发流程该按哪些标准步骤执行和留痕？",
+    "top1": "synthetic-frontend-react-component-troubleshooting-guide",
+    "score": 0.6988904365129286,
+    "rank": 24
+  },
+  {
+    "id": "Q090",
+    "type": "specific",
+    "split": "dev",
+    "query": "React 组件接入时，Props/State、无障碍 a11y 和埋点这些检查项分别怎么过？",
+    "top1": "synthetic-frontend-react-component-standard-process",
+    "score": 0.8154199500638007,
+    "rank": 1
+  },
+  {
+    "id": "Q091",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "React 组件发上线前要逐项核对哪些清单内容？",
+    "top1": "synthetic-frontend-react-component-launch-checklist",
+    "score": 0.7708933173712431,
+    "rank": 1
+  },
+  {
+    "id": "Q092",
+    "type": "english",
+    "split": "dev",
+    "query": "What should I check before releasing a React component, including smoke tests, rollback points, and accessibility?",
+    "top1": "synthetic-frontend-react-component-launch-checklist",
+    "score": 0.8504875593603664,
+    "rank": 1
+  },
+  {
+    "id": "Q093",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "React 组件在线上报错了，想按故障排查手册的流程一步步定位根因",
+    "top1": "synthetic-frontend-react-component-troubleshooting-guide",
+    "score": 0.9136442804095611,
+    "rank": 1
+  },
+  {
+    "id": "Q094",
+    "type": "cross-lingual",
+    "split": "test",
+    "query": "React 组件挂了，想按 troubleshooting 流程先收集报错日志和影响范围，再定位 root cause",
+    "top1": "synthetic-frontend-react-component-troubleshooting-guide",
+    "score": 0.8646096256870418,
+    "rank": 1
+  },
+  {
+    "id": "Q095",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "想给 React 组件申请权限，具体该走什么流程？",
+    "top1": "synthetic-frontend-react-component-access-request",
+    "score": 0.8868064772004907,
+    "rank": 1
+  },
+  {
+    "id": "Q096",
+    "type": "specific",
+    "split": "test",
+    "query": "React 组件权限申请要提交哪些信息，临时权限的有效期怎么写？",
+    "top1": "synthetic-frontend-react-component-access-request",
+    "score": 0.893945330581492,
+    "rank": 1
+  },
+  {
+    "id": "Q097",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "我们对外API要升版本号，想确认下接口兼容约定和废弃接口的迁移流程怎么处理",
+    "top1": "api-versioning-guide",
+    "score": 0.8431879590711125,
+    "rank": 1
+  },
+  {
+    "id": "Q098",
+    "type": "english",
+    "split": "test",
+    "query": "How should we handle API versioning and backward compatibility when deprecating an interface and planning its migration?",
+    "top1": "synthetic-backend-rest-api-backup-recovery",
+    "score": 0.7958241204678177,
+    "rank": 2
+  },
+  {
+    "id": "Q099",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "REST API 的标准操作流程该怎么一步步执行？",
+    "top1": "synthetic-backend-rest-api-standard-process",
+    "score": 0.7051284754391826,
+    "rank": 1
+  },
+  {
+    "id": "Q100",
+    "type": "cross-lingual",
+    "split": "dev",
+    "query": "REST API 做 standard SOP 时，超时重试和幂等要怎么处理？",
+    "top1": "synthetic-backend-rest-api-standard-process",
+    "score": 0.824789913745493,
+    "rank": 1
+  },
+  {
+    "id": "Q101",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "REST API 上线前要逐项检查哪些内容？",
+    "top1": "synthetic-docs-api-handbook-launch-checklist",
+    "score": 0.8183825843058206,
+    "rank": 2
+  },
+  {
+    "id": "Q102",
+    "type": "specific",
+    "split": "dev",
+    "query": "REST API 上线检查清单里预发冒烟验证和回滚点怎么确认？",
+    "top1": "synthetic-compliance-office-network-launch-checklist",
+    "score": 0.7982198610956297,
+    "rank": 17
+  },
+  {
+    "id": "Q103",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "REST API 出故障了该怎么排查并定位根因？",
+    "top1": "synthetic-backend-rest-api-troubleshooting-guide",
+    "score": 0.8049218267889452,
+    "rank": 1
+  },
+  {
+    "id": "Q104",
+    "type": "english",
+    "split": "test",
+    "query": "How do I troubleshoot a REST API failure and find the root cause?",
+    "top1": "synthetic-docs-api-handbook-troubleshooting-guide",
+    "score": 0.8072982216513032,
+    "rank": 3
+  },
+  {
+    "id": "Q105",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "REST API 权限申请怎么提交并跟踪审批进度？",
+    "top1": "synthetic-backend-rest-api-access-request",
+    "score": 0.7797774633498415,
+    "rank": 1
+  },
+  {
+    "id": "Q106",
+    "type": "cross-lingual",
+    "split": "test",
+    "query": "REST API 权限申请要在工单里填哪些 scope 和有效期？",
+    "top1": "synthetic-backend-rest-api-access-request",
+    "score": 0.8042494363730197,
+    "rank": 1
+  },
+  {
+    "id": "Q107",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "REST API 配置变更前怎么备份旧配置和准备回退？",
+    "top1": "synthetic-release-api-gateway-config-config-change-spec",
+    "score": 0.7809645257460968,
+    "rank": 2
+  },
+  {
+    "id": "Q108",
+    "type": "specific",
+    "split": "test",
+    "query": "REST API 配置变更前要准备哪些配置基线和差异对比？",
+    "top1": "synthetic-testing-backend-api-config-change-spec",
+    "score": 0.8137068548976577,
+    "rank": 23
+  },
+  {
+    "id": "Q109",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "PRD 从梳理到验收的步骤怎么走，遇到超时或权限不足怎么兜底？",
+    "top1": "synthetic-product-prd-launch-checklist",
+    "score": 0.7930620382485687,
+    "rank": 2
+  },
+  {
+    "id": "Q110",
+    "type": "english",
+    "split": "dev",
+    "query": "What steps should I follow to run a PRD from drafting through acceptance, and how do I handle exceptions?",
+    "top1": "synthetic-product-prd-launch-checklist",
+    "score": 0.7054271343309907,
+    "rank": 5
+  },
+  {
+    "id": "Q111",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "PRD 功能上线前那份核对清单，怎么逐项确认并留下记录？",
+    "top1": "synthetic-product-prd-launch-checklist",
+    "score": 0.7743190984035223,
+    "rank": 1
+  },
+  {
+    "id": "Q112",
+    "type": "cross-lingual",
+    "split": "dev",
+    "query": "PRD 上线前帮我把 checklist 过一遍，重点看预发 smoke test 和回滚点",
+    "top1": "synthetic-product-prd-launch-checklist",
+    "score": 0.809097309760066,
+    "rank": 1
+  },
+  {
+    "id": "Q113",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "PRD 相关功能出故障了，排查思路和过程记录该怎么走？",
+    "top1": "synthetic-product-prd-troubleshooting-guide",
+    "score": 0.8909451756981035,
+    "rank": 1
+  },
+  {
+    "id": "Q114",
+    "type": "specific",
+    "split": "test",
+    "query": "线上报错后先确认影响范围和最近变更，再按症状列假设查日志链路，最后做根因分析和时间线记录",
+    "top1": "synthetic-frontend-mini-program-troubleshooting-guide",
+    "score": 0.7984573663192965,
+    "rank": 14
+  },
+  {
+    "id": "Q115",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "PRD 系统权限要申请，审批链路和有效期该怎么定？",
+    "top1": "synthetic-product-prd-access-request",
+    "score": 0.7960603716870751,
+    "rank": 1
+  },
+  {
+    "id": "Q116",
+    "type": "english",
+    "split": "test",
+    "query": "How do I request access to the PRD system, including approval path, permission scope, and expiry date?",
+    "top1": "synthetic-product-prd-access-request",
+    "score": 0.8115639677900272,
+    "rank": 1
+  },
+  {
+    "id": "Q117",
+    "type": "paraphrase",
+    "split": "test",
+    "query": "PRD 里的配置项要改动，评审材料和回退准备该怎么弄？",
+    "top1": "synthetic-product-prd-config-change-spec",
+    "score": 0.8883158217326533,
+    "rank": 1
+  },
+  {
+    "id": "Q118",
+    "type": "cross-lingual",
+    "split": "test",
+    "query": "改 PRD 配置前先 export 一份 baseline，再走 review 并准备好 rollback 步骤",
+    "top1": "synthetic-product-prd-config-change-spec",
+    "score": 0.8289115434704984,
+    "rank": 1
+  },
+  {
+    "id": "Q119",
+    "type": "paraphrase",
+    "split": "dev",
+    "query": "PRD 的数据备份和恢复演练该怎么安排，多久校验一次？",
+    "top1": "synthetic-product-prd-backup-recovery",
+    "score": 0.8331018655510926,
+    "rank": 1
+  },
+  {
+    "id": "Q120",
+    "type": "specific",
+    "split": "dev",
+    "query": "备份任务要配全量和增量，RPO/RTO 定好后在隔离环境做恢复演练并校验文件完整性",
+    "top1": "synthetic-data-data-quality-rule-backup-recovery",
+    "score": 0.9025731100979515,
+    "rank": 54
+  },
+  {
+    "id": "O001",
+    "type": "ood",
+    "split": "test",
+    "query": "今天心情有点低落，陪我聊聊天吧",
+    "top1": "synthetic-docs-adr-faq-best-practices",
+    "score": 0.39689829159505163,
+    "rank": null
+  },
+  {
+    "id": "O002",
+    "type": "ood",
+    "split": "test",
+    "query": "怎么用Python读取Excel里的数据",
+    "top1": "synthetic-data-warehouse-fact-table-troubleshooting-guide",
+    "score": 0.46891729953639766,
+    "rank": null
+  },
+  {
+    "id": "O003",
+    "type": "ood",
+    "split": "test",
+    "query": "为什么天空是蓝色的",
+    "top1": "synthetic-data-realtime-job-faq-best-practices",
+    "score": 0.4281119172163096,
+    "rank": null
+  },
+  {
+    "id": "O004",
+    "type": "ood",
+    "split": "test",
+    "query": "想学做番茄炒蛋，步骤简单点",
+    "top1": "synthetic-compliance-prod-database-faq-best-practices",
+    "score": 0.5397623846490591,
+    "rank": null
+  },
+  {
+    "id": "O005",
+    "type": "ood",
+    "split": "dev",
+    "query": "推荐几本适合睡前读的小说",
+    "top1": "synthetic-backend-scheduled-job-faq-best-practices",
+    "score": 0.3416938426397038,
+    "rank": null
+  },
+  {
+    "id": "O006",
+    "type": "ood",
+    "split": "dev",
+    "query": "周末去爬山要准备些什么",
+    "top1": "synthetic-docs-api-handbook-launch-checklist",
+    "score": 0.4557861603261384,
+    "rank": null
+  },
+  {
+    "id": "O007",
+    "type": "ood",
+    "split": "test",
+    "query": "帮我写一段浪漫的生日祝福",
+    "top1": "synthetic-frontend-chart-visualization-standard-process",
+    "score": 0.288378843878646,
+    "rank": null
+  },
+  {
+    "id": "O008",
+    "type": "ood",
+    "split": "dev",
+    "query": "猫为什么总喜欢钻纸箱",
+    "top1": "synthetic-internal-internal-im-bot-faq-best-practices",
+    "score": 0.378708420419788,
+    "rank": null
+  },
+  {
+    "id": "O009",
+    "type": "ood",
+    "split": "test",
+    "query": "英语口语怎么练进步快",
+    "top1": "synthetic-compliance-public-api-performance-checklist",
+    "score": 0.44026473302180497,
+    "rank": null
+  },
+  {
+    "id": "O010",
+    "type": "ood",
+    "split": "dev",
+    "query": "给二年级孩子讲个恐龙故事",
+    "top1": "synthetic-compliance-prod-database-faq-best-practices",
+    "score": 0.3568236749461165,
+    "rank": null
+  },
+  {
+    "id": "O011",
+    "type": "ood",
+    "split": "test",
+    "query": "怎么缓解长时间看手机的眼睛疲劳",
+    "top1": "synthetic-internal-internal-im-bot-troubleshooting-guide",
+    "score": 0.5064314972982619,
+    "rank": null
+  },
+  {
+    "id": "O012",
+    "type": "ood",
+    "split": "test",
+    "query": "JavaScript里数组去重怎么写",
+    "top1": "synthetic-frontend-micro-frontend-standard-process",
+    "score": 0.42876426600436157,
+    "rank": null
+  },
+  {
+    "id": "O013",
+    "type": "ood",
+    "split": "dev",
+    "query": "唐朝有哪些有名的诗人",
+    "top1": "synthetic-backend-distributed-transaction-faq-best-practices",
+    "score": 0.2886775192541417,
+    "rank": null
+  },
+  {
+    "id": "O014",
+    "type": "ood",
+    "split": "test",
+    "query": "想培养早起习惯，有什么办法",
+    "top1": "synthetic-backend-scheduled-job-faq-best-practices",
+    "score": 0.4342222434843457,
+    "rank": null
+  },
+  {
+    "id": "O015",
+    "type": "ood",
+    "split": "test",
+    "query": "推荐几部适合全家看的电影",
+    "top1": "synthetic-compliance-prod-database-faq-best-practices",
+    "score": 0.39162047158837504,
+    "rank": null
+  },
+  {
+    "id": "O016",
+    "type": "ood",
+    "split": "dev",
+    "query": "红烧肉怎么做才不腻",
+    "top1": "synthetic-compliance-prod-database-faq-best-practices",
+    "score": 0.4707726140311166,
+    "rank": null
+  },
+  {
+    "id": "O017",
+    "type": "ood",
+    "split": "dev",
+    "query": "世界上最大的沙漠是哪个",
+    "top1": "synthetic-data-realtime-job-faq-best-practices",
+    "score": 0.4197138378933492,
+    "rank": null
+  },
+  {
+    "id": "O018",
+    "type": "ood",
+    "split": "test",
+    "query": "用通俗的话解释什么是量子纠缠",
+    "top1": "synthetic-product-tracking-requirement-faq-best-practices",
+    "score": 0.332671255196827,
+    "rank": null
+  },
+  {
+    "id": "O019",
+    "type": "ood",
+    "split": "dev",
+    "query": "如何跟不太熟的人开启话题",
+    "top1": "synthetic-docs-newcomer-guide-faq-best-practices",
+    "score": 0.5189544446901526,
+    "rank": null
+  },
+  {
+    "id": "O020",
+    "type": "ood",
+    "split": "dev",
+    "query": "跑步膝盖疼是怎么回事",
+    "top1": "synthetic-product-tracking-requirement-faq-best-practices",
+    "score": 0.41441704379888383,
+    "rank": null
+  },
+  {
+    "id": "O021",
+    "type": "ood",
+    "split": "test",
+    "query": "写一首关于秋天的短诗",
+    "top1": "synthetic-frontend-design-system-review-acceptance-spec",
+    "score": 0.3566690405798416,
+    "rank": null
+  },
+  {
+    "id": "O022",
+    "type": "ood",
+    "split": "dev",
+    "query": "Git里怎么撤销最近一次提交",
+    "top1": "synthetic-internal-code-repo-management-standard-process",
+    "score": 0.6202031052604011,
+    "rank": null
+  },
+  {
+    "id": "O023",
+    "type": "ood",
+    "split": "dev",
+    "query": "咖啡和茶哪个提神效果更好",
+    "top1": "design-system-tokens",
+    "score": 0.42528037862189977,
+    "rank": null
+  },
+  {
+    "id": "O024",
+    "type": "ood",
+    "split": "dev",
+    "query": "家里绿萝叶子发黄怎么办",
+    "top1": "synthetic-internal-onboarding-offboarding-troubleshooting-guide",
+    "score": 0.3610681003413442,
+    "rank": null
+  },
+  {
+    "id": "O025",
+    "type": "ood",
+    "split": "dev",
+    "query": "想学摄影，入门该先了解什么",
+    "top1": "synthetic-frontend-design-system-launch-checklist",
+    "score": 0.4236863372502335,
+    "rank": null
+  },
+  {
+    "id": "O026",
+    "type": "ood",
+    "split": "dev",
+    "query": "周末一个人在家有什么不无聊的安排",
+    "top1": "synthetic-internal-meeting-room-booking-review-acceptance-spec",
+    "score": 0.4492821301738353,
+    "rank": null
+  },
+  {
+    "id": "O027",
+    "type": "ood",
+    "split": "dev",
+    "query": "猫咪为什么总喜欢钻纸箱",
+    "top1": "synthetic-product-tracking-requirement-faq-best-practices",
+    "score": 0.37871292807746265,
+    "rank": null
+  },
+  {
+    "id": "O028",
+    "type": "ood",
+    "split": "dev",
+    "query": "JavaScript里怎么把数组去重",
+    "top1": "synthetic-frontend-mini-program-faq-best-practices",
+    "score": 0.43911836735392384,
+    "rank": null
+  },
+  {
+    "id": "O029",
+    "type": "ood",
+    "split": "dev",
+    "query": "怎么快速记英语单词还不容易忘",
+    "top1": "synthetic-data-realtime-job-faq-best-practices",
+    "score": 0.45938035052002874,
+    "rank": null
+  },
+  {
+    "id": "O030",
+    "type": "ood",
+    "split": "test",
+    "query": "第一次去西藏需要注意些什么",
+    "top1": "synthetic-release-static-site-launch-checklist",
+    "score": 0.5125929553078215,
+    "rank": null
+  },
+  {
+    "id": "O031",
+    "type": "ood",
+    "split": "test",
+    "query": "为什么有的人喝酒容易脸红",
+    "top1": "synthetic-product-tracking-requirement-faq-best-practices",
+    "score": 0.4189760007708283,
+    "rank": null
+  },
+  {
+    "id": "O032",
+    "type": "ood",
+    "split": "dev",
+    "query": "想开始跑步，先从多远开始比较合适",
+    "top1": "test-case-design-xmind",
+    "score": 0.4194656447207563,
+    "rank": null
+  },
+  {
+    "id": "O033",
+    "type": "ood",
+    "split": "dev",
+    "query": "怎么挑到又甜又沙的西瓜",
+    "top1": "synthetic-compliance-prod-database-faq-best-practices",
+    "score": 0.37502549452971967,
+    "rank": null
+  },
+  {
+    "id": "O034",
+    "type": "ood",
+    "split": "test",
+    "query": "电影院的爆米花为什么那么香",
+    "top1": "synthetic-compliance-prod-database-faq-best-practices",
+    "score": 0.37506946143454906,
+    "rank": null
+  },
+  {
+    "id": "O035",
+    "type": "ood",
+    "split": "test",
+    "query": "明朝灭亡的主要原因是什么",
+    "top1": "synthetic-internal-internal-im-bot-faq-best-practices",
+    "score": 0.4623468481943804,
+    "rank": null
+  },
+  {
+    "id": "O036",
+    "type": "ood",
+    "split": "test",
+    "query": "怎么用SQL查出每个月的销售总额",
+    "top1": "synthetic-compliance-payment-logs-standard-process",
+    "score": 0.5151773694509412,
+    "rank": null
+  },
+  {
+    "id": "O037",
+    "type": "ood",
+    "split": "test",
+    "query": "孩子不爱写作业该怎么办",
+    "top1": "synthetic-internal-doc-workspace-review-acceptance-spec",
+    "score": 0.44244368905447806,
+    "rank": null
+  },
+  {
+    "id": "O038",
+    "type": "ood",
+    "split": "test",
+    "query": "房间里总有异味该怎么去除",
+    "top1": "synthetic-product-tracking-requirement-faq-best-practices",
+    "score": 0.46846115806236394,
+    "rank": null
+  },
+  {
+    "id": "O039",
+    "type": "ood",
+    "split": "test",
+    "query": "为什么睡着后身体会突然抖一下",
+    "top1": "synthetic-frontend-chart-visualization-troubleshooting-guide",
+    "score": 0.43064729744331687,
+    "rank": null
+  },
+  {
+    "id": "O040",
+    "type": "ood",
+    "split": "test",
+    "query": "想自学吉他，第一把琴该怎么选",
+    "top1": "synthetic-internal-onboarding-offboarding-access-request",
+    "score": 0.3811095473945453,
+    "rank": null
+  },
+  {
+    "id": "O041",
+    "type": "ood",
+    "split": "dev",
+    "query": "用React写一个简单的计数器怎么写",
+    "top1": "synthetic-frontend-react-component-backup-recovery",
+    "score": 0.5903589709594966,
+    "rank": null
+  },
+  {
+    "id": "O042",
+    "type": "ood",
+    "split": "dev",
+    "query": "咖啡和茶哪个更适合下午喝",
+    "top1": "synthetic-compliance-prod-database-faq-best-practices",
+    "score": 0.3875430926100337,
+    "rank": null
+  },
+  {
+    "id": "O043",
+    "type": "ood",
+    "split": "test",
+    "query": "怎么跟室友商量家务分工又不吵架",
+    "top1": "synthetic-internal-doc-workspace-standard-process",
+    "score": 0.4932013260214266,
+    "rank": null
+  },
+  {
+    "id": "O044",
+    "type": "ood",
+    "split": "dev",
+    "query": "出门旅行怎么收拾行李最省地方",
+    "top1": "synthetic-internal-travel-expense-faq-best-practices",
+    "score": 0.5148378631654406,
+    "rank": null
+  },
+  {
+    "id": "O045",
+    "type": "ood",
+    "split": "test",
+    "query": "为什么月亮有时候白天也能看到",
+    "top1": "synthetic-product-tracking-requirement-faq-best-practices",
+    "score": 0.45583193494729285,
+    "rank": null
+  },
+  {
+    "id": "O046",
+    "type": "ood",
+    "split": "test",
+    "query": "怎么练习才能把普通话说标准",
+    "top1": "synthetic-frontend-i18n-copy-faq-best-practices",
+    "score": 0.46574825531527364,
+    "rank": null
+  },
+  {
+    "id": "O047",
+    "type": "ood",
+    "split": "dev",
+    "query": "手机存储空间不够了有什么办法清理",
+    "top1": "synthetic-ops-backup-storage-access-request",
+    "score": 0.5314674539961648,
+    "rank": null
+  },
+  {
+    "id": "O048",
+    "type": "ood",
+    "split": "dev",
+    "query": "古代人夏天是怎么避暑的",
+    "top1": "synthetic-data-realtime-job-faq-best-practices",
+    "score": 0.4063064404239626,
+    "rank": null
+  },
+  {
+    "id": "O049",
+    "type": "ood",
+    "split": "dev",
+    "query": "怎么判断自己是不是真的喜欢一个人",
+    "top1": "synthetic-docs-newcomer-guide-monitoring-alert-standard",
+    "score": 0.41175734608694275,
+    "rank": null
+  },
+  {
+    "id": "O050",
+    "type": "ood",
+    "split": "test",
+    "query": "坐久了腰疼，有哪些简单的拉伸动作",
+    "top1": "synthetic-internal-internal-im-bot-troubleshooting-guide",
+    "score": 0.41684141294509036,
+    "rank": null
+  }
+]

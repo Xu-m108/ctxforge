@@ -1,0 +1,42 @@
+{
+  "model": "commandcode/deepseek/deepseek-v4.1-flash",
+  "index": {
+    "mode": "examples-only",
+    "entries": 12000,
+    "dim": 1024
+  },
+  "total": 170,
+  "matching": {
+    "n": 120,
+    "top5HitRate": 0.8833,
+    "selectionAccuracy": 0.8667,
+    "conditionalSelectionAccuracy": 0.9811
+  },
+  "ood": {
+    "n": 50,
+    "noneRate": 0.96,
+    "selectedSkillCount": 2
+  },
+  "byType": {
+    "paraphrase": {
+      "n": 60,
+      "top5HitRate": 0.95,
+      "selectionAccuracy": 0.95
+    },
+    "english": {
+      "n": 20,
+      "top5HitRate": 0.85,
+      "selectionAccuracy": 0.85
+    },
+    "cross-lingual": {
+      "n": 20,
+      "top5HitRate": 0.95,
+      "selectionAccuracy": 0.95
+    },
+    "specific": {
+      "n": 20,
+      "top5HitRate": 0.65,
+      "selectionAccuracy": 0.55
+    }
+  }
+}

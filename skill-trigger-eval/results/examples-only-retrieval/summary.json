@@ -1,0 +1,78 @@
+{
+  "floor": 0.5954,
+  "index": {
+    "model": "Qwen3-Embedding-0.6B",
+    "dim": 1024,
+    "mode": "examples-only",
+    "entries": 5825
+  },
+  "ood": {
+    "total": 50,
+    "dev": 25,
+    "test": 25,
+    "devFalse": 1,
+    "testFalse": 0,
+    "devFalseRate": 0.04,
+    "testFalseRate": 0
+  },
+  "matching": {
+    "n": 120,
+    "r1": 0.65,
+    "r3": 0.7667,
+    "r5": 0.8083,
+    "mrr": 0.7218,
+    "belowFloor": 0
+  },
+  "byType": {
+    "paraphrase": {
+      "n": 60,
+      "r1": 0.75,
+      "r3": 0.8667,
+      "r5": 0.9,
+      "mrr": 0.8178,
+      "belowFloor": 0
+    },
+    "english": {
+      "n": 20,
+      "r1": 0.6,
+      "r3": 0.75,
+      "r5": 0.8,
+      "mrr": 0.6895,
+      "belowFloor": 0
+    },
+    "cross-lingual": {
+      "n": 20,
+      "r1": 0.7,
+      "r3": 0.85,
+      "r5": 0.9,
+      "mrr": 0.7687,
+      "belowFloor": 0
+    },
+    "specific": {
+      "n": 20,
+      "r1": 0.35,
+      "r3": 0.4,
+      "r5": 0.45,
+      "mrr": 0.4192,
+      "belowFloor": 0
+    }
+  },
+  "bySplit": {
+    "dev": {
+      "n": 48,
+      "r1": 0.625,
+      "r3": 0.7292,
+      "r5": 0.8125,
+      "mrr": 0.7032,
+      "belowFloor": 0
+    },
+    "test": {
+      "n": 72,
+      "r1": 0.6667,
+      "r3": 0.7917,
+      "r5": 0.8056,
+      "mrr": 0.7342,
+      "belowFloor": 0
+    }
+  }
+}

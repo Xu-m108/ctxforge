@@ -87,10 +87,11 @@ skills/<skill-id>/
 ## 评测结果
 
 - 40 条触发用例：`v1-desc-only` 和向量后端回归均为 **100%（40/40）**。
-- examples-only 检索（随机 30 技能、60 查询、全量 1000 技能）：
-  - 12 条自由补全 examples：recall@1 **51.7%**，recall@5 **78.3%**
-  - 12 条固定槽位 examples：recall@1 **60.0%**，recall@5 **90.0%**
-- examples-only 固定槽位已达到 recall@5 ≥85%，但 recall@1 仍需继续优化。
+- examples-only 检索（全量 1000 技能、12 条固定槽位 examples、120 条匹配查询 + 50 条 OOD）：
+  - recall@1 **68.3%**，recall@3 **81.7%**，recall@5 **88.3%**，MRR **0.758**
+  - test OOD 误匹配 **0/25**，正常查询被 floor 拦截 **0/120**，floor **0.6278**
+- specific 查询仍是短板：recall@5 **65%**；paraphrase 95%、cross-lingual 95%、english 85%。
+- top-5 模型选择（DeepSeek V4.1 Flash）：top-5 命中 88.3%，5 选 1 端到端准确率 **86.7%**；候选命中时选择准确率 **98.1%**。
 
 详细对比、分组指标、α/floor 校准和局限见 [`skill-trigger-eval/VECTOR_RETRIEVAL_REPORT.md`](skill-trigger-eval/VECTOR_RETRIEVAL_REPORT.md)。
 
@@ -98,8 +99,10 @@ skills/<skill-id>/
 
 - 评测 harness、examples 生成、索引构建和触发评测已跑通。
 - 索引构建已支持 `--examples-only`；当前本地 `data/index` 为 examples-only（5825 条 example 向量，约 22.8MB，无 body 向量）。
-- 生产检索接入还需要：
-  1. 插件读取 examples-only 索引并固定 `topK=5`；
-  2. top-5 摘要包含标题和描述，交给模型选择；
-  3. 用 examples-only 的 OOD 分数重新校准最终置信度门槛；
-  4. 增加“top-5 中模型选对率”的评测指标。
+- 插件已支持 examples-only 索引：固定 `topK=5`，只计算 example 分量，top-5 摘要包含 id、标题、描述和分数。
+- examples-only OOD floor 已用 25 条 dev OOD + 25 条 test OOD 校准：floor=**0.5954**，test OOD 误匹配 0/25，匹配查询被拦截 0/120。
+- 全量 1000 技能已替换为 12 条固定槽位 examples（12000 条向量），examples-only 索引 46.9MB。
+- 还需要：
+  1. 继续优化 specific 查询的 examples 覆盖；
+  2. 重新打包并上传 examples-only Release 索引；
+  3. 更新完整评测报告与版本说明。

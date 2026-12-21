@@ -167,6 +167,12 @@ skills/
 - 以 `#` 开头的行当注释忽略；
 - 不做 JSON 包装。
 
+生成 12 条固定槽位 examples：
+
+```bash
+node scripts/synth-examples-txt.mjs   --skills-dir /path/to/skills   --batch-size 8   --concurrency 3
+```
+
 构建：
 
 ```bash
