@@ -47,6 +47,38 @@ ctxforge/
 └── README.md
 ```
 
+## OpenCode 插件
+
+正式插件入口在：
+
+```text
+skill-trigger-eval/plugin/
+```
+
+安装到项目：
+
+```bash
+mkdir -p .opencode/plugins
+ln -s /path/to/ctxforge/skill-trigger-eval/plugin .opencode/plugins/ctxforge
+```
+
+然后在项目根目录创建 `ctxforge.plugin.json`：
+
+```json
+{
+  "skillsDir": "./skills",
+  "indexDir": "./.ctxforge/index",
+  "minScore": 0.6278,
+  "embedding": {
+    "baseUrl": "http://127.0.0.1:8766/v1",
+    "model": "Qwen3-Embedding-0.6B",
+    "dimensions": 1024
+  }
+}
+```
+
+插件只使用 examples-only 索引，固定返回 top-5 摘要，模型选中后才加载正文。详细说明见 [`skill-trigger-eval/plugin/README.md`](skill-trigger-eval/plugin/README.md)。
+
 ## 快速开始
 
 ```bash

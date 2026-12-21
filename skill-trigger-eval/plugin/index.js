@@ -5,6 +5,8 @@ import { Plugin } from '@opencode/plugin';
 import { createHttpEmbedding } from './embedding.js';
 import { buildRetriever } from './retrieval.js';
 import { loadVectorRetrieverFromDir } from './vector-retriever.js';
+import { loadCatalog, loadCatalogFromJson } from './catalog.js';
+import { resolvePluginConfig } from './config.js';
 
 function safeJson(value) {
   try {
@@ -51,22 +53,6 @@ export function findLastUserText(messages = []) {
     }
   }
   return '';
-}
-
-function requireVariant(projectDir) {
-  const variantPath = join(projectDir, '.skill-eval', 'variant.json');
-  const variant = readJson(variantPath, null);
-  if (!variant || typeof variant !== 'object') {
-    throw new Error(`缺少评测变体配置: ${variantPath}`);
-  }
-  return variant;
-}
-
-function loadCatalog(projectDir) {
-  const catalogPath = join(projectDir, '.skill-eval', 'catalog.json');
-  const raw = readJson(catalogPath, null);
-  if (!raw) throw new Error(`缺少技能目录: ${catalogPath}`);
-  return Array.isArray(raw) ? raw : raw.skills ?? [];
 }
 
 function resolveRuntimeEmbeddingConfig(projectDir, retrievalConfig = {}) {
@@ -127,20 +113,23 @@ export function formatSkillBlock(skill) {
 }
 
 export default Plugin.define({
-  id: 'skill-trigger-eval',
-  async setup(ctx) {
+  id: 'ctxforge-skill-retrieval',
+  async setup(ctx, options = {}) {
     const projectDir = ctx.location?.directory ?? process.cwd();
-    const evalDir = join(projectDir, '.skill-eval');
-    const variant = requireVariant(projectDir);
-    const catalog = loadCatalog(projectDir);
+    const pluginOptions = options && typeof options === 'object' ? { ...(ctx.options ?? {}), ...options } : ctx.options ?? {};
+    const config = resolvePluginConfig(projectDir, pluginOptions);
+    const logDir = config.logDir;
+    const catalog = config.catalogPath
+      ? loadCatalogFromJson(config.catalogPath)
+      : loadCatalog({ skillsDir: config.skillsDir });
     const catalogRetriever = buildRetriever(catalog);
     const summary = catalogRetriever.summary();
-    const description = buildDescription(variant, summary);
-    const toolName = String(variant.toolName ?? 'skills');
-    const searchLimit = Number.isFinite(variant.searchLimit) ? Math.trunc(variant.searchLimit) : 5;
+    const description = buildDescription(config, summary);
+    const toolName = String(config.toolName ?? 'skills');
+    const searchLimit = Number.isFinite(config.searchLimit) ? Math.trunc(config.searchLimit) : 5;
     const VECTOR_TOP_K = 5;
-    const systemPolicy = typeof variant.systemPolicy === 'string' && variant.systemPolicy.trim() ? variant.systemPolicy.trim() : null;
-    const retrievalConfig = variant.retrieval && typeof variant.retrieval === 'object' ? variant.retrieval : {};
+    const systemPolicy = typeof config.systemPolicy === 'string' && config.systemPolicy.trim() ? config.systemPolicy.trim() : null;
+    const retrievalConfig = config.retrieval && typeof config.retrieval === 'object' ? config.retrieval : {};
     const backend = retrievalConfig.backend === 'vector' ? 'vector' : 'baseline';
     const configuredKinds = Array.isArray(retrievalConfig.kinds) ? retrievalConfig.kinds : ['example'];
     const vectorKinds = configuredKinds.filter((kind) => kind === 'example' || kind === 'body');
@@ -148,17 +137,21 @@ export default Plugin.define({
     let vectorRetriever = null;
     let vectorDisplayById = null;
     if (backend === 'vector') {
-      const embeddingCfg = resolveRuntimeEmbeddingConfig(projectDir, retrievalConfig);
+      const embeddingCfg = config.legacy
+        ? resolveRuntimeEmbeddingConfig(projectDir, retrievalConfig)
+        : { ...config.embedding, apiKey: config.embedding.apiKey ?? '' };
       const embedder = createHttpEmbedding({
         baseUrl: embeddingCfg.baseUrl,
         model: embeddingCfg.model,
         apiKey: embeddingCfg.apiKey,
         dimensions: embeddingCfg.dimensions,
-        timeoutMs: Number.isFinite(Number(retrievalConfig.timeoutMs)) ? Number(retrievalConfig.timeoutMs) : 15000,
+        timeoutMs: Number.isFinite(Number(retrievalConfig.timeoutMs)) ? Number(retrievalConfig.timeoutMs) : Number.isFinite(Number(embeddingCfg.timeoutMs)) ? Number(embeddingCfg.timeoutMs) : 15000,
         batchSize: 1,
         maxRetries: 2,
       });
-      const indexDir = resolvePath(projectDir, retrievalConfig.indexDir ?? '.skill-eval/index');
+      const indexDir = config.legacy
+        ? resolvePath(projectDir, retrievalConfig.indexDir ?? '.skill-eval/index')
+        : config.indexDir;
       vectorRetriever = loadVectorRetrieverFromDir({
         indexDir,
         embedder,
@@ -176,9 +169,9 @@ export default Plugin.define({
       vectorRetriever.defaultTopK = VECTOR_TOP_K;
     }
 
-    mkdirSync(evalDir, { recursive: true });
-    const toolLog = join(evalDir, 'tool-calls.jsonl');
-    const contextLog = join(evalDir, 'context.jsonl');
+    mkdirSync(logDir, { recursive: true });
+    const toolLog = join(logDir, 'tool-calls.jsonl');
+    const contextLog = join(logDir, 'context.jsonl');
     const lastUserBySession = new Map();
     const loadedBySession = new Map();
     const contextLogged = new Set();

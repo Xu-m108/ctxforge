@@ -1,0 +1,10 @@
+{
+  "skillsDir": "./skills",
+  "indexDir": "./.ctxforge/index",
+  "minScore": 0.6278,
+  "embedding": {
+    "baseUrl": "http://127.0.0.1:8766/v1",
+    "model": "Qwen3-Embedding-0.6B",
+    "dimensions": 1024
+  }
+}

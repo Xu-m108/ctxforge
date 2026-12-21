@@ -1,0 +1,12 @@
+{
+  "name": "@ctxforge/opencode-plugin",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "description": "OpenCode V2 插件：examples-only 技能检索、固定 top-5 候选与正文加载",
+  "peerDependencies": {
+    "@opencode/plugin": "*"
+  }
+}
