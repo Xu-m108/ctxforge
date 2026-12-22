@@ -1,0 +1,19 @@
+{
+  "id": "test-driven-development",
+  "name": "test-driven-development",
+  "description": "Use when implementing any feature or bugfix, before writing implementation code",
+  "source": {
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/test-driven-development",
+  "importedAt": "2026-12-21T13:18:48.040Z",
+  "bodyHash": "sha256:64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
+  "examples": {
+    "count": 10,
+    "source": "ai",
+    "hash": "sha256:382bae8b9c6d49f153586df3d866ccfa5a501cbc9cdeb41853d3fd81596d37f2"
+  }
+}

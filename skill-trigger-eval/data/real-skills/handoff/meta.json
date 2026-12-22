@@ -1,0 +1,19 @@
+{
+  "id": "handoff",
+  "name": "handoff",
+  "description": "Compact the current conversation into a handoff document for another agent to pick up.",
+  "source": {
+    "repo": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/handoff",
+  "importedAt": "2026-12-21T13:18:48.032Z",
+  "bodyHash": "sha256:b6976f8159ee2d55c4810f955bbf6e16183c80ffcaff6f9627c0d7b6fa96fb05",
+  "examples": {
+    "count": 9,
+    "source": "ai",
+    "hash": "sha256:f877167b70c6cfb29e61a719138fa83f0ba91739b3fedd2518f93dfc8c7faf0f"
+  }
+}

@@ -68,7 +68,7 @@ ln -s /path/to/ctxforge/skill-trigger-eval/plugin .opencode/plugins/ctxforge
 {
   "skillsDir": "./skills",
   "indexDir": "./.ctxforge/index",
-  "minScore": 0.6278,
+  "minScore": 0.35,
   "embedding": {
     "baseUrl": "http://127.0.0.1:8766/v1",
     "model": "Qwen3-Embedding-0.6B",
@@ -119,10 +119,11 @@ skills/<skill-id>/
 ## 评测结果
 
 - 40 条触发用例：`v1-desc-only` 和向量后端回归均为 **100%（40/40）**。
-- examples-only 检索（全量 1000 技能、12 条固定槽位 examples、120 条匹配查询 + 50 条 OOD）：
+- 合成基准 examples-only 检索（1000 技能、12 条固定槽位 examples、120 条匹配查询 + 50 条 OOD）：
   - recall@1 **68.3%**，recall@3 **81.7%**，recall@5 **88.3%**，MRR **0.758**
   - test OOD 误匹配 **0/25**，正常查询被 floor 拦截 **0/120**，floor **0.6278**
 - specific 查询仍是短板：recall@5 **65%**；paraphrase 95%、cross-lingual 95%、english 85%。
+- 真实技能集（24 技能、72 匹配、40 easy OOD、10 hard OOD）：top-5 **93.1%**，模型选择端到端 **91.7%**，easy OOD none **95%**，hard OOD none **100%**；低分保险线 **0.35**。
 - top-5 模型选择（DeepSeek V4.1 Flash）：top-5 命中 88.3%，5 选 1 端到端准确率 **86.7%**；候选命中时选择准确率 **98.1%**。
 
 详细对比、分组指标、α/floor 校准和局限见 [`skill-trigger-eval/VECTOR_RETRIEVAL_REPORT.md`](skill-trigger-eval/VECTOR_RETRIEVAL_REPORT.md)。

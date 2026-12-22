@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-12-21T14:46:22.959Z",
+  "model": "commandcode/deepseek/deepseek-v4.1-flash",
+  "skills": 24,
+  "queries": 72,
+  "failures": [
+    {
+      "skillId": "frontend-design",
+      "type": "specific",
+      "reasons": [
+        "meta_phrase"
+      ],
+      "text": "首屏只保留一个视觉记忆点；正文行宽控制在80字符以内，移动端320px下不能横向滚动，键盘焦点必须可见，prefers-reduced-motion 下关闭入场动画。"
+    }
+  ]
+}

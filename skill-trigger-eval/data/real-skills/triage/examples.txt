@@ -1,0 +1,11 @@
+帮我看下 issue tracker 里现在有哪些还没人处理、需要我先过一遍的，最老的排前面
+issue #482 那个外部 pull request 说修了导出 CSV 的中文乱码，帮我确认 diff 到底有没有解决，再决定谁来接
+编号 #517 说删掉工作区后缓存没清，我按步骤复现不出来，你看是信息不够还是真没这问题
+老 issue #301 不用再评估了，直接挪到 ready-for-agent 吧，brief 先不写
+这条需求和之前拒掉的「支持多租户」是不是一回事？先去 .out-of-scope 翻一下再回我
+这个 issue 正文就一句「搜索不好用」，你看该打回要信息，还是先聊清楚再派给 agent
+队友 @lin 还在改的那个 pull request 别列进待办，我只想看我需要接手的外部提交
+Sort unassigned issues in the tracker, oldest first, and tell me which need more information.
+看看有哪些 issue 要处理。
+这个外部 PR 该由谁接，先看 diff 还是先看 issue？
+最老的 issue 从创建到现在拖了多久？

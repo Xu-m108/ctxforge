@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-12-21T14:47:33.921Z",
+  "model": "commandcode/deepseek/deepseek-v4.1-flash",
+  "counts": {
+    "total": 122,
+    "matching": 72,
+    "ood": 50,
+    "dev": 61,
+    "test": 61,
+    "byType": {
+      "paraphrase": 24,
+      "specific": 24,
+      "english": 12,
+      "cross-lingual": 12,
+      "ood": 50
+    }
+  }
+}

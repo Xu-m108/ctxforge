@@ -1,0 +1,19 @@
+{
+  "id": "verification-before-completion",
+  "name": "verification-before-completion",
+  "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+  "source": {
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/verification-before-completion",
+  "importedAt": "2026-12-21T13:18:48.042Z",
+  "bodyHash": "sha256:2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+  "examples": {
+    "count": 10,
+    "source": "ai",
+    "hash": "sha256:ebf562f7a7cecf09175cdfe34644f603be47487ccaaef7774b446e744e1c9d93"
+  }
+}

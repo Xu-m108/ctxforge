@@ -1,0 +1,19 @@
+{
+  "id": "requesting-code-review",
+  "name": "requesting-code-review",
+  "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+  "source": {
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/requesting-code-review",
+  "importedAt": "2026-12-21T13:18:48.037Z",
+  "bodyHash": "sha256:945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331",
+  "examples": {
+    "count": 10,
+    "source": "ai",
+    "hash": "sha256:2593b9bd314b47dd41f36d6330a891964645cdf5402bdee4fb21d7da41c24742"
+  }
+}

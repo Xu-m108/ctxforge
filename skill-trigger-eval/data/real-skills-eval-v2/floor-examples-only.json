@@ -1,0 +1,1181 @@
+{
+  "calibratedAt": "2026-12-21T14:48:50.599Z",
+  "index": {
+    "model": "Qwen3-Embedding-0.6B",
+    "dim": 1024,
+    "mode": "examples-only",
+    "entries": 240
+  },
+  "ood": {
+    "total": 50,
+    "dev": 25,
+    "test": 25
+  },
+  "floor": 0.4683,
+  "dev": {
+    "allowedFalseMatches": 1,
+    "highestScores": [
+      0.4748,
+      0.4633,
+      0.4483,
+      0.4458,
+      0.4448,
+      0.44,
+      0.4398,
+      0.4395,
+      0.4378,
+      0.43,
+      0.4264,
+      0.4229,
+      0.4166,
+      0.4157,
+      0.4149,
+      0.4006,
+      0.3952,
+      0.3909,
+      0.3768,
+      0.3593,
+      0.3537,
+      0.3536,
+      0.3464,
+      0.2992,
+      0.2962
+    ]
+  },
+  "test": {
+    "falseMatches": 5,
+    "falseMatchRate": 0.2,
+    "scores": [
+      0.5809,
+      0.559,
+      0.5132,
+      0.5056,
+      0.483,
+      0.468,
+      0.4673,
+      0.4466,
+      0.443,
+      0.4377,
+      0.4322,
+      0.4239,
+      0.4204,
+      0.4109,
+      0.4091,
+      0.4088,
+      0.4041,
+      0.401,
+      0.4005,
+      0.3949,
+      0.3813,
+      0.366,
+      0.3525,
+      0.3447,
+      0.2898
+    ]
+  },
+  "matching": {
+    "total": 72,
+    "belowFloor": 0,
+    "belowFloorRate": 0
+  },
+  "rows": [
+    {
+      "id": "R001",
+      "type": "paraphrase",
+      "split": "test",
+      "query": "从 main 到当前分支做一次双轴评审，先跑 git diff --merge-base 确认 diff 非空",
+      "top1": "verification-before-completion",
+      "score": 0.6408761919369013,
+      "rank": 5
+    },
+    {
+      "id": "R002",
+      "type": "specific",
+      "split": "test",
+      "query": "固定点用 tag v2.3.0；如果 git rev-parse 解析失败或 diff 为空，就在开两个子代理之前直接报错停下",
+      "top1": "to-tickets",
+      "score": 0.6076340179861793,
+      "rank": 3
+    },
+    {
+      "id": "R003",
+      "type": "english",
+      "split": "test",
+      "query": "Review the changes from tag v2.3.0 to HEAD on two separate axes — the rules in CONTRIBUTING.md and CODING_STANDARDS.md, plus the linked issue's spec — and run each axis in its own fresh parallel sub-agent so the two contexts never mix.",
+      "top1": "code-review",
+      "score": 0.7138215571007871,
+      "rank": 1
+    },
+    {
+      "id": "R004",
+      "type": "paraphrase",
+      "split": "dev",
+      "query": "用 npm 的 docx 生成一份 US Letter 的 Word 文件，标题每级单独写样式，别让它默认成 A4",
+      "top1": "docx",
+      "score": 0.743357088361597,
+      "rank": 1
+    },
+    {
+      "id": "R005",
+      "type": "specific",
+      "split": "dev",
+      "query": "横向时传纵向尺寸再加 PageOrientation.LANDSCAPE；表格 columnWidths 和各单元格 width 都要用 DXA 且加起来等于表宽",
+      "top1": "to-tickets",
+      "score": 0.604220049077285,
+      "rank": 4
+    },
+    {
+      "id": "R006",
+      "type": "cross-lingual",
+      "split": "dev",
+      "query": "把 doc.docx 用 zipfile 解包，只改 word/document.xml，先跑 merge_runs.py 合并碎片化的 run，再 cd 进去用 zip -XrDy 打包成 out.docx",
+      "top1": "docx",
+      "score": 0.659122735872901,
+      "rank": 1
+    },
+    {
+      "id": "R007",
+      "type": "paraphrase",
+      "split": "dev",
+      "query": "把「取消」在 GLOSSARY.md 里的定义和代码实际行为对一遍，对不上就当场指出来",
+      "top1": "domain-modeling",
+      "score": 0.649241208983684,
+      "rank": 1
+    },
+    {
+      "id": "R008",
+      "type": "specific",
+      "split": "dev",
+      "query": "仓库根有 GLOSSARY-MAP.md 时，ADR 要落到对应上下文的 docs/adr/；只有难以回退、反直觉且真有取舍才建",
+      "top1": "domain-modeling",
+      "score": 0.693931077185456,
+      "rank": 1
+    },
+    {
+      "id": "R009",
+      "type": "english",
+      "split": "dev",
+      "query": "When a term gets settled mid-discussion, write it into GLOSSARY.md right away, and keep implementation details and spec-like notes out of that file entirely.",
+      "top1": "domain-modeling",
+      "score": 0.5978734199337051,
+      "rank": 1
+    },
+    {
+      "id": "R010",
+      "type": "paraphrase",
+      "split": "test",
+      "query": "跑 npx skills find pr review 搜一下有没有现成的包能装，顺便看下安装量",
+      "top1": "find-skills",
+      "score": 0.7377536414293628,
+      "rank": 1
+    },
+    {
+      "id": "R011",
+      "type": "specific",
+      "split": "test",
+      "query": "搜索结果里安装量不到 100 的先别推荐，1K 以上再看 GitHub star 和安全审计，装之前必须我确认",
+      "top1": "find-skills",
+      "score": 0.7779973180020233,
+      "rank": 1
+    },
+    {
+      "id": "R012",
+      "type": "cross-lingual",
+      "split": "test",
+      "query": "先跑 npx skills find testing --owner anthropics，挑好之后再执行 npx skills add，不要加 -y，scope 等我确认 project 还是 global",
+      "top1": "find-skills",
+      "score": 0.7182520987988541,
+      "rank": 1
+    },
+    {
+      "id": "R013",
+      "type": "paraphrase",
+      "split": "test",
+      "query": "先出一版 ASCII wireframe 对比两种首屏布局，再给8–11岁女孩玩具品牌做视觉，别再用 #F4F1EA 配 #D97757。",
+      "top1": "frontend-design",
+      "score": 0.6603465887453641,
+      "rank": 1
+    },
+    {
+      "id": "R014",
+      "type": "english",
+      "split": "test",
+      "query": "Build a landing page for a subscription toy brand aimed at girls aged 8–11. Give it a distinctive palette and type treatment instead of the cream #F4F1EA with terracotta #D97757, let the hero show the actual toy, and keep body line length under 80 characters.",
+      "top1": "frontend-design",
+      "score": 0.7014040923902225,
+      "rank": 1
+    },
+    {
+      "id": "R015",
+      "type": "paraphrase",
+      "split": "dev",
+      "query": "把这次会话的交接说明写到$TMPDIR，开头注明写于2026-12-21 14:30，并提醒接手者分支和PR状态可能已经变化。",
+      "top1": "handoff",
+      "score": 0.6746551221202179,
+      "rank": 1
+    },
+    {
+      "id": "R016",
+      "type": "specific",
+      "split": "dev",
+      "query": "交接说明里把API key、密码和用户邮箱全部打码，已写进spec或issue的内容只给路径链接，不要再抄一遍；如果命令行传了参数，就按参数描述的下次会话重点调整篇幅。",
+      "top1": "handoff",
+      "score": 0.7784367290020342,
+      "rank": 1
+    },
+    {
+      "id": "R017",
+      "type": "cross-lingual",
+      "split": "dev",
+      "query": "Handoff note 写到 $TMPDIR 而非 repo，开头写 exact timestamp，提醒 next agent 重查 branches/PRs，附 suggested-skills，保存前 redact API keys。",
+      "top1": "handoff",
+      "score": 0.6340990388862769,
+      "rank": 1
+    },
+    {
+      "id": "R018",
+      "type": "paraphrase",
+      "split": "test",
+      "query": "按工单把功能实现完，开发中跑 typechecking 和单个测试文件，收尾跑一次 full test suite，最后在当前分支提交。",
+      "top1": "implement",
+      "score": 0.6615642145845949,
+      "rank": 1
+    },
+    {
+      "id": "R019",
+      "type": "specific",
+      "split": "test",
+      "query": "如果工单引用有歧义就先停下来问清楚，不要猜；类型检查报错必须清零，全量测试只在收尾跑一次，修复要追加提交到当前分支。",
+      "top1": "systematic-debugging",
+      "score": 0.6701443895018183,
+      "rank": 6
+    },
+    {
+      "id": "R020",
+      "type": "english",
+      "split": "test",
+      "query": "Implement the feature in ticket PAY-142, state its title before touching code, and ask me if the reference is ambiguous. Run typechecking and single test files as you go, run the full suite once at the end, then commit on the current branch and review every commit from this session.",
+      "top1": "code-review",
+      "score": 0.62557131347043,
+      "rank": 3
+    },
+    {
+      "id": "R021",
+      "type": "paraphrase",
+      "split": "test",
+      "query": "用 qpdf --empty --pages 把三份 PDF 合并成一个，再用 pdftotext -layout 导出文字并保留版面。",
+      "top1": "pdf",
+      "score": 0.7565320611951543,
+      "rank": 1
+    },
+    {
+      "id": "R022",
+      "type": "specific",
+      "split": "test",
+      "query": "扫描版 PDF 先转图片再用 pytesseract 做 OCR；reportlab 里下标必须用 <sub> 标签，不能写 Unicode 下标字符，否则会渲染成黑方块。",
+      "top1": "pdf",
+      "score": 0.6491163048832268,
+      "rank": 1
+    },
+    {
+      "id": "R023",
+      "type": "cross-lingual",
+      "split": "test",
+      "query": "用 pypdf 给 input.pdf 加 userpassword 和 ownerpassword，再读取第1页 metadata；如果 PDF 已加密，先 qpdf --decrypt 再打开。",
+      "top1": "pdf",
+      "score": 0.6986534751993785,
+      "rank": 1
+    },
+    {
+      "id": "R024",
+      "type": "paraphrase",
+      "split": "dev",
+      "query": "我们这套 E2E 用例单独跑能过，CI 上四个 shard 并行就偶发失败，想用 trace viewer 加 fixtures 把状态泄漏查出来。",
+      "top1": "systematic-debugging",
+      "score": 0.6667844054068861,
+      "rank": 4
+    },
+    {
+      "id": "R025",
+      "type": "specific",
+      "split": "dev",
+      "query": "先跑 npx playwright test --repeat-each=5 连跑五遍，只有多 worker 才挂的话，检查 fixtures 里测试数据是否按 worker 隔离，再把脆弱的 CSS 选择器换成 role locator。",
+      "top1": "webapp-testing",
+      "score": 0.6855667076058309,
+      "rank": 2
+    },
+    {
+      "id": "R026",
+      "type": "english",
+      "split": "dev",
+      "query": "Our checkout suite passes alone but fails on CI with four shards, and the trace shows a stale cart fixture. I need per-worker test data isolation and a role locator to replace the brittle CSS selector that breaks when the button label changes.",
+      "top1": "playwright-best-practices",
+      "score": 0.6274741651612753,
+      "rank": 1
+    },
+    {
+      "id": "R027",
+      "type": "paraphrase",
+      "split": "test",
+      "query": "我想直接连上自己 Chrome 里已经登录的会话，用 playwright-cli attach --cdp=remote-debugging://chrome 附着过去操作现有标签。",
+      "top1": "playwright-cli",
+      "score": 0.702077977704002,
+      "rank": 1
+    },
+    {
+      "id": "R028",
+      "type": "specific",
+      "split": "test",
+      "query": "attach 到用户 Chrome 后，如果只想关掉这次开的标签组、浏览器本身保留，就用 playwright-cli -s=finance detach --close-tabs；不要用 close 把外部浏览器一起关掉。",
+      "top1": "playwright-cli",
+      "score": 0.6297929121625969,
+      "rank": 1
+    },
+    {
+      "id": "R029",
+      "type": "cross-lingual",
+      "split": "test",
+      "query": "Only the product thumbnails 404 on staging. 用 playwright-cli route 把 **/*.jpg 设成 --status=404 复现破图，查完再 unroute 恢复，别把其他请求也拦了。",
+      "top1": "playwright-cli",
+      "score": 0.7317278855207153,
+      "rank": 1
+    },
+    {
+      "id": "R030",
+      "type": "paraphrase",
+      "split": "dev",
+      "query": "用 pptxgenjs 做季度汇报时把颜色写成 #FF0000，PowerPoint 打开就说文件损坏，是不是得换成不带井号的六位十六进制？",
+      "top1": "pptx",
+      "score": 0.5939832916648762,
+      "rank": 1
+    },
+    {
+      "id": "R031",
+      "type": "specific",
+      "split": "dev",
+      "query": "堆叠柱状图上给 dataLabelPosition 传 outEnd 之后文件直接打不开，改成 ctr 或 inEnd，再跑 python scripts/office/validate.py 确认没有残留报错。",
+      "top1": "xlsx",
+      "score": 0.6222139073810681,
+      "rank": 4
+    },
+    {
+      "id": "R032",
+      "type": "english",
+      "split": "dev",
+      "query": "The combo chart with a secondary value axis vanishes in PowerPoint after I add it with pptxgenjs. I passed only valAxes; does it also need two catAxes entries, and will validate.py flag the undeclared axis ids?",
+      "top1": "xlsx",
+      "score": 0.5946124608832221,
+      "rank": 2
+    },
+    {
+      "id": "R033",
+      "type": "paraphrase",
+      "split": "dev",
+      "query": "这个 PR 我打算在 Merge Danger 里标成 one-way door，Evidence 放修复前后的截图，Summary 用 mermaid 时序图说明调用链变化。",
+      "top1": "triage",
+      "score": 0.6893073750196756,
+      "rank": 2
+    },
+    {
+      "id": "R034",
+      "type": "specific",
+      "split": "dev",
+      "query": "改了后端接口会影响所有下游消费者，Blast Radius 不能只写 layout shift，还要在 Merge Danger 里点明回滚成本属于 one-way 还是 two-way。",
+      "top1": "pr",
+      "score": 0.6503693643165183,
+      "rank": 1
+    },
+    {
+      "id": "R035",
+      "type": "cross-lingual",
+      "split": "dev",
+      "query": "这个 PR 只是给 SessionToolbar 加了个 RunSkillButton，Evidence 里贴 before/after 截图，Merge Danger 标 two-way door，Blast Radius 写 layout shift 应该够了吧？",
+      "top1": "skill-creator",
+      "score": 0.6376564634646719,
+      "rank": 7
+    },
+    {
+      "id": "R036",
+      "type": "paraphrase",
+      "split": "test",
+      "query": "合并到 main 之前先跑 git rev-parse HEAD~1 取到 BASE_SHA 和 HEAD_SHA，再派一个 general-purpose subagent 按 code-reviewer.md 模板审这段 diff。",
+      "top1": "verification-before-completion",
+      "score": 0.6644007607315927,
+      "rank": 3
+    },
+    {
+      "id": "R037",
+      "type": "specific",
+      "split": "test",
+      "query": "reviewer 标成 Critical 的必须当场修，Important 没修完不能往下走，Minor 先记着；它要是判断错了，我拿能跑通的测试反驳，别闷头照改。",
+      "top1": "requesting-code-review",
+      "score": 0.698331628081716,
+      "rank": 1
+    },
+    {
+      "id": "R038",
+      "type": "english",
+      "split": "test",
+      "query": "I just finished the auth feature and want a fresh pair of eyes before merging to main. Grab BASE_SHA with git merge-base origin/main HEAD and HEAD_SHA with git rev-parse HEAD, then hand a general-purpose subagent the code-reviewer.md template with those SHAs filled in.",
+      "top1": "implement",
+      "score": 0.6076469918441967,
+      "rank": 2
+    },
+    {
+      "id": "R039",
+      "type": "paraphrase",
+      "split": "test",
+      "query": "开一个 background agent，用全新上下文查这个问题，只认官方 spec 和源码这类 primary source，把结论写成带引用的 Markdown 存进 repo。",
+      "top1": "to-tickets",
+      "score": 0.6509517951776499,
+      "rank": 9
+    },
+    {
+      "id": "R040",
+      "type": "specific",
+      "split": "test",
+      "query": "每条 claim 都要追回到拥有它的一手来源，不接受二手总结；仓库里若没有现成的笔记目录，就自己挑个合理位置，并在结果里说清放在哪。",
+      "top1": "handoff",
+      "score": 0.6702549476449822,
+      "rank": 2
+    },
+    {
+      "id": "R041",
+      "type": "cross-lingual",
+      "split": "test",
+      "query": "Datadog 的 log pipeline 到底怎么算 sampling？开一个 background agent，读官方 specs 和 source code，别抄二手博客，结论写成一份 Markdown 放进 repo，找不到现成目录就告诉我你放哪了。",
+      "top1": "handoff",
+      "score": 0.5562160949741779,
+      "rank": 4
+    },
+    {
+      "id": "R042",
+      "type": "paraphrase",
+      "split": "dev",
+      "query": "我写好了 SKILL.md 草稿，想先把 evals/evals.json 里那几条 prompt 用 with_skill 和 without_skill 各跑一遍，再用 eval-viewer/generate_review.py 看结果。",
+      "top1": "find-skills",
+      "score": 0.6961286754590962,
+      "rank": 3
+    },
+    {
+      "id": "R043",
+      "type": "specific",
+      "split": "dev",
+      "query": "baseline 别搞混：新建的用 without_skill，改旧版就先 cp -r 出 skill-snapshot 再指过去；grading.json 里只认 text、passed、evidence 三个字段，写成 name 或 met 视图就挂了。",
+      "top1": "find-skills",
+      "score": 0.6580884397328691,
+      "rank": 2
+    },
+    {
+      "id": "R044",
+      "type": "english",
+      "split": "dev",
+      "query": "I've got a draft SKILL.md for a CSV-cleaning skill plus 3 prompts in evals/evals.json. Run each prompt once with the skill and once as a baseline, snapshot timing.json as runs finish, then launch eval-viewer/generate_review.py so I can click through outputs and the benchmark tab.",
+      "top1": "find-skills",
+      "score": 0.6764745076920285,
+      "rank": 2
+    },
+    {
+      "id": "R045",
+      "type": "paraphrase",
+      "split": "dev",
+      "query": "CI 里 codesign 那步一直挂，先别动代码：按 Phase 1 把报错和完整 stack trace 读完、稳定复现，再逐层打印环境变量看是哪一层断了。",
+      "top1": "systematic-debugging",
+      "score": 0.6892930034105722,
+      "rank": 1
+    },
+    {
+      "id": "R046",
+      "type": "specific",
+      "split": "dev",
+      "query": "同一个问题试到第 3 次修复还不行就停手质疑架构，别再加第 4 个补丁；每轮只改一个变量，先写能复现的失败用例，确认红了再动。",
+      "top1": "verification-before-completion",
+      "score": 0.7412469393167239,
+      "rank": 3
+    },
+    {
+      "id": "R047",
+      "type": "cross-lingual",
+      "split": "dev",
+      "query": "login 接口偶发 500，我怀疑是 token 过期但没证据。先按 Phase 1 复现、翻 git diff 和 stack trace，别急着改；如果 3 次 fix 都打不中，我们就停下来看 architecture，而不是再猜一次。",
+      "top1": "playwright-cli",
+      "score": 0.640276605522848,
+      "rank": 4
+    },
+    {
+      "id": "R048",
+      "type": "paraphrase",
+      "split": "dev",
+      "query": "我想给 retryOperation 加重试三次的逻辑，先写一个会失败的 test，用 npm test 看它挂掉后再补最小实现。",
+      "top1": "test-driven-development",
+      "score": 0.8022032863070623,
+      "rank": 1
+    },
+    {
+      "id": "R049",
+      "type": "specific",
+      "split": "dev",
+      "query": "线上空邮箱被 submitForm 接受了，先补一个期望返回 Email required 的失败用例，等 npm test 红了再改校验。",
+      "top1": "test-driven-development",
+      "score": 0.783960326871539,
+      "rank": 1
+    },
+    {
+      "id": "R050",
+      "type": "english",
+      "split": "dev",
+      "query": "I need to add a three-attempt retry to retryOperation, but write the test first and run npm test to watch it fail before touching the function.",
+      "top1": "test-driven-development",
+      "score": 0.7373662762128035,
+      "rank": 1
+    },
+    {
+      "id": "R051",
+      "type": "paraphrase",
+      "split": "test",
+      "query": "把刚才讨论的导出成带 Problem Statement、User Stories 和 Testing Decisions 的 spec，再发布到 issue tracker 并打上 ready-for-agent。",
+      "top1": "to-spec",
+      "score": 0.7304407431686815,
+      "rank": 1
+    },
+    {
+      "id": "R052",
+      "type": "specific",
+      "split": "test",
+      "query": "别再问我问题了，按现有 ADR 选最高层的 seam，把测试落点写进 Testing Decisions，发布时只打 ready-for-agent，不要再加别的状态标签。",
+      "top1": "to-spec",
+      "score": 0.6791799164952913,
+      "rank": 1
+    },
+    {
+      "id": "R053",
+      "type": "cross-lingual",
+      "split": "test",
+      "query": "把这轮对话直接整理成 spec：Problem Statement 用用户视角，User Stories 写长，Testing Decisions 里先点明 seam，发到 issue tracker 后打 ready-for-agent。",
+      "top1": "to-spec",
+      "score": 0.7072885814284589,
+      "rank": 1
+    },
+    {
+      "id": "R054",
+      "type": "paraphrase",
+      "split": "dev",
+      "query": "把这次搜索改版拆成按依赖排序的 tracer bullet 工单，每条都写清 Blocked by，再发布到 .scratch/search/issues/ 下。",
+      "top1": "to-tickets",
+      "score": 0.7409530376959456,
+      "rank": 1
+    },
+    {
+      "id": "R055",
+      "type": "specific",
+      "split": "dev",
+      "query": "这次重命名字段影响全库，别硬拆垂直切片，按 expand–contract 分 expand、分批迁移和 contract，最后用集成验证工单统一收口。",
+      "top1": "to-tickets",
+      "score": 0.6905804582697218,
+      "rank": 1
+    },
+    {
+      "id": "R056",
+      "type": "english",
+      "split": "dev",
+      "query": "Break the saved-search plan into tracer-bullet tickets, give each its Blocked by edges, and wait for my approval on granularity and dependency order before publishing.",
+      "top1": "to-tickets",
+      "score": 0.6229644491815894,
+      "rank": 1
+    },
+    {
+      "id": "R057",
+      "type": "paraphrase",
+      "split": "dev",
+      "query": "先列出所有还没打 needs-triage 的 issue，外部 PR 也要标出来，按创建时间从老到新给我看。",
+      "top1": "triage",
+      "score": 0.8425021008483059,
+      "rank": 1
+    },
+    {
+      "id": "R058",
+      "type": "specific",
+      "split": "dev",
+      "query": "先复现 #57 的空指针，再搜 .out-of-scope/ 有无类似否决；若判 wontfix，评论开头要加 AI 生成声明并说明理由。",
+      "top1": "to-spec",
+      "score": 0.5834254161932857,
+      "rank": 9
+    },
+    {
+      "id": "R059",
+      "type": "cross-lingual",
+      "split": "dev",
+      "query": "分流这批外部 PR：缺复现步骤的先挂 needs-info，确认后移到 ready-for-agent 并附 agent brief，评论开头别忘了 AI disclaimer。",
+      "top1": "verification-before-completion",
+      "score": 0.7229489474963937,
+      "rank": 2
+    },
+    {
+      "id": "R060",
+      "type": "paraphrase",
+      "split": "test",
+      "query": "提交前先跑完整测试命令并贴出 exit code 和失败数，别只说应该通过了。",
+      "top1": "verification-before-completion",
+      "score": 0.7164813766606402,
+      "rank": 1
+    },
+    {
+      "id": "R061",
+      "type": "specific",
+      "split": "test",
+      "query": "如果测试命令显示 34/34 通过但 linter 报错，也要贴出完整输出和退出码，不能继续 commit 或创建 PR。",
+      "top1": "verification-before-completion",
+      "score": 0.7134014306955784,
+      "rank": 1
+    },
+    {
+      "id": "R062",
+      "type": "english",
+      "split": "test",
+      "query": "Before claiming the build passes, run the full build command and show exit code 0; a clean linter report and a previous green run are not enough.",
+      "top1": "verification-before-completion",
+      "score": 0.7011616562661794,
+      "rank": 1
+    },
+    {
+      "id": "R063",
+      "type": "paraphrase",
+      "split": "test",
+      "query": "按 references/command.md 的规则检查 components/**/*.tsx，结果只输出 file:line 和违规项。",
+      "top1": "verification-before-completion",
+      "score": 0.6596379257608802,
+      "rank": 2
+    },
+    {
+      "id": "R064",
+      "type": "specific",
+      "split": "test",
+      "query": "如果没给文件路径，就先问我要检查哪些文件；给了 components/**/*.tsx 就逐个匹配，结果按 file:line 输出。",
+      "top1": "verification-before-completion",
+      "score": 0.6112877646015258,
+      "rank": 2
+    },
+    {
+      "id": "R065",
+      "type": "cross-lingual",
+      "split": "test",
+      "query": "Review components/**/*.tsx against references/command.md and list findings as file:line only; if I don't give a path, ask which files to check before starting.",
+      "top1": "web-design-guidelines",
+      "score": 0.653843202418128,
+      "rank": 1
+    },
+    {
+      "id": "R066",
+      "type": "paraphrase",
+      "split": "test",
+      "query": "用 scripts/with_server.py 启动 npm run dev 的 5173 端口，再跑 Playwright 脚本等 networkidle 后点登录。",
+      "top1": "webapp-testing",
+      "score": 0.7401602329293012,
+      "rank": 1
+    },
+    {
+      "id": "R067",
+      "type": "specific",
+      "split": "test",
+      "query": "先运行 python scripts/with_server.py --help；如果 5173 端口已被占用，就换一个新端口并同步改 --port，不要直接结束现有进程。",
+      "top1": "webapp-testing",
+      "score": 0.6247510192187898,
+      "rank": 1
+    },
+    {
+      "id": "R068",
+      "type": "english",
+      "split": "test",
+      "query": "Use scripts/with_server.py to start npm run dev on port 5173, then run a headless Chromium Playwright script that waits for networkidle before clicking the login button.",
+      "top1": "webapp-testing",
+      "score": 0.7105272693399542,
+      "rank": 1
+    },
+    {
+      "id": "R069",
+      "type": "paraphrase",
+      "split": "dev",
+      "query": "用 openpyxl 在预算表写 SUMIFS 公式，保存后跑 recalc.py，确认 total_errors 为 0 再交付。",
+      "top1": "xlsx",
+      "score": 0.5979412249175915,
+      "rank": 1
+    },
+    {
+      "id": "R070",
+      "type": "specific",
+      "split": "dev",
+      "query": "如果 recalc.py 返回 not_computed 或 #NAME?，不要删公式；保留原公式，并把受影响的单元格和原因列出来。",
+      "top1": "xlsx",
+      "score": 0.627643546255257,
+      "rank": 1
+    },
+    {
+      "id": "R071",
+      "type": "cross-lingual",
+      "split": "dev",
+      "query": "用 openpyxl 改 .xlsm 时记得传 keep_vba=True，保存后跑 recalc.py；如果 status 是 errors_found，先按 error_summary 修完再交付。",
+      "top1": "xlsx",
+      "score": 0.7567965330301811,
+      "rank": 1
+    },
+    {
+      "id": "R072",
+      "type": "specific",
+      "split": "test",
+      "query": "首屏只保留一个视觉记忆点；文字行宽控制在 80 字符以内，移动端 320px 下不能横向滚动，键盘焦点必须可见。",
+      "top1": "frontend-design",
+      "score": 0.6215494691969096,
+      "rank": 1
+    },
+    {
+      "id": "O001",
+      "type": "ood",
+      "split": "test",
+      "query": "怎么才能早起不赖床，有什么实用的作息调整方法？",
+      "top1": "requesting-code-review",
+      "score": 0.43224538547711244,
+      "rank": null
+    },
+    {
+      "id": "O002",
+      "type": "ood",
+      "split": "dev",
+      "query": "为什么天空是蓝色的，日落时又变成红橙色？",
+      "top1": "test-driven-development",
+      "score": 0.4300450015919183,
+      "rank": null
+    },
+    {
+      "id": "O003",
+      "type": "ood",
+      "split": "test",
+      "query": "最近总觉得压力大睡不好，有什么放松的办法？",
+      "top1": "triage",
+      "score": 0.4465916211048504,
+      "rank": null
+    },
+    {
+      "id": "O004",
+      "type": "ood",
+      "split": "test",
+      "query": "推荐几本适合入门哲学的书籍吧。",
+      "top1": "find-skills",
+      "score": 0.2898084865437096,
+      "rank": null
+    },
+    {
+      "id": "O005",
+      "type": "ood",
+      "split": "dev",
+      "query": "做红烧肉要焯水吗，火候怎么掌握？",
+      "top1": "requesting-code-review",
+      "score": 0.3908644603558107,
+      "rank": null
+    },
+    {
+      "id": "O006",
+      "type": "ood",
+      "split": "test",
+      "query": "周末想带孩子去博物馆，怎么安排比较合适？",
+      "top1": "skill-creator",
+      "score": 0.39494385976725765,
+      "rank": null
+    },
+    {
+      "id": "O007",
+      "type": "ood",
+      "split": "dev",
+      "query": "黑洞是怎么形成的，它真的会吞噬一切吗？",
+      "top1": "to-spec",
+      "score": 0.3536806895802361,
+      "rank": null
+    },
+    {
+      "id": "O008",
+      "type": "ood",
+      "split": "test",
+      "query": "我想开始跑步锻炼，一周跑几次比较合适？",
+      "top1": "skill-creator",
+      "score": 0.4830129320039387,
+      "rank": null
+    },
+    {
+      "id": "O009",
+      "type": "ood",
+      "split": "dev",
+      "query": "猫咪为什么总喜欢钻进纸箱里？",
+      "top1": "systematic-debugging",
+      "score": 0.3535911668371267,
+      "rank": null
+    },
+    {
+      "id": "O010",
+      "type": "ood",
+      "split": "dev",
+      "query": "学吉他先练和弦还是先练音阶比较好？",
+      "top1": "verification-before-completion",
+      "score": 0.47480433608248057,
+      "rank": null
+    },
+    {
+      "id": "O011",
+      "type": "ood",
+      "split": "dev",
+      "query": "地球上的水是从哪里来的？",
+      "top1": "webapp-testing",
+      "score": 0.2992314819828678,
+      "rank": null
+    },
+    {
+      "id": "O012",
+      "type": "ood",
+      "split": "dev",
+      "query": "背单词总是记不住，有没有更有效的记忆方式？",
+      "top1": "playwright-best-practices",
+      "score": 0.44581778543552397,
+      "rank": null
+    },
+    {
+      "id": "O013",
+      "type": "ood",
+      "split": "dev",
+      "query": "为什么咖啡喝多了会心慌？",
+      "top1": "frontend-design",
+      "score": 0.4157070038907792,
+      "rank": null
+    },
+    {
+      "id": "O014",
+      "type": "ood",
+      "split": "dev",
+      "query": "假期去云南旅行，七天时间怎么规划路线？",
+      "top1": "skill-creator",
+      "score": 0.35925519211515855,
+      "rank": null
+    },
+    {
+      "id": "O015",
+      "type": "ood",
+      "split": "test",
+      "query": "我最近和朋友闹矛盾了，该怎么开口和好？",
+      "top1": "requesting-code-review",
+      "score": 0.5590256086973968,
+      "rank": null
+    },
+    {
+      "id": "O016",
+      "type": "ood",
+      "split": "test",
+      "query": "煮意面怎么判断熟没熟，需要过冷水吗？",
+      "top1": "web-design-guidelines",
+      "score": 0.4108507653559257,
+      "rank": null
+    },
+    {
+      "id": "O017",
+      "type": "ood",
+      "split": "test",
+      "query": "月亮为什么有时候白天也能看到？",
+      "top1": "playwright-best-practices",
+      "score": 0.40876859813085364,
+      "rank": null
+    },
+    {
+      "id": "O018",
+      "type": "ood",
+      "split": "test",
+      "query": "想学游泳，成年人零基础大概多久能学会？",
+      "top1": "skill-creator",
+      "score": 0.3660135831326686,
+      "rank": null
+    },
+    {
+      "id": "O019",
+      "type": "ood",
+      "split": "dev",
+      "query": "怎么跟楼下邻居打招呼才不显得尴尬",
+      "top1": "to-spec",
+      "score": 0.4377714305366554,
+      "rank": null
+    },
+    {
+      "id": "O020",
+      "type": "ood",
+      "split": "test",
+      "query": "洗衣机洗完的衣服总有股怪味，该怎么处理",
+      "top1": "triage",
+      "score": 0.42394060387161453,
+      "rank": null
+    },
+    {
+      "id": "O021",
+      "type": "ood",
+      "split": "test",
+      "query": "久坐腰酸，每天做几个简单拉伸有用吗",
+      "top1": "systematic-debugging",
+      "score": 0.4040710725271938,
+      "rank": null
+    },
+    {
+      "id": "O022",
+      "type": "ood",
+      "split": "dev",
+      "query": "打羽毛球之前一般要做哪些热身动作",
+      "top1": "verification-before-completion",
+      "score": 0.46329918510978224,
+      "rank": null
+    },
+    {
+      "id": "O023",
+      "type": "ood",
+      "split": "dev",
+      "query": "早餐吃什么比较抗饿又不太油腻",
+      "top1": "skill-creator",
+      "score": 0.3767868501237506,
+      "rank": null
+    },
+    {
+      "id": "O024",
+      "type": "ood",
+      "split": "dev",
+      "query": "一个人去成都玩三天怎么安排比较轻松",
+      "top1": "skill-creator",
+      "score": 0.4005524340494592,
+      "rank": null
+    },
+    {
+      "id": "O025",
+      "type": "ood",
+      "split": "test",
+      "query": "坐长途飞机耳朵疼有什么办法缓解",
+      "top1": "implement",
+      "score": 0.38125626373002386,
+      "rank": null
+    },
+    {
+      "id": "O026",
+      "type": "ood",
+      "split": "dev",
+      "query": "零基础学吉他，先练和弦还是先练爬格子",
+      "top1": "verification-before-completion",
+      "score": 0.42289465672437293,
+      "rank": null
+    },
+    {
+      "id": "O027",
+      "type": "ood",
+      "split": "test",
+      "query": "为什么高铁的座位号里没有 E",
+      "top1": "implement",
+      "score": 0.5055744269698811,
+      "rank": null
+    },
+    {
+      "id": "O028",
+      "type": "ood",
+      "split": "test",
+      "query": "为什么轮船的速度要用节来表示",
+      "top1": "xlsx",
+      "score": 0.443007242564177,
+      "rank": null
+    },
+    {
+      "id": "O029",
+      "type": "ood",
+      "split": "test",
+      "query": "背单词总是忘，有没有记得更牢的方法",
+      "top1": "playwright-best-practices",
+      "score": 0.46795591051132973,
+      "rank": null
+    },
+    {
+      "id": "O030",
+      "type": "ood",
+      "split": "test",
+      "query": "读一本专业书，怎么整理笔记比较高效",
+      "top1": "research",
+      "score": 0.5809374935473409,
+      "rank": null
+    },
+    {
+      "id": "O031",
+      "type": "ood",
+      "split": "dev",
+      "query": "最近有什么适合全家一起看的电影推荐",
+      "top1": "code-review",
+      "score": 0.39523246125620004,
+      "rank": null
+    },
+    {
+      "id": "O032",
+      "type": "ood",
+      "split": "test",
+      "query": "为什么打雷时先看到闪电后听到声音",
+      "top1": "verification-before-completion",
+      "score": 0.5131502846140472,
+      "rank": null
+    },
+    {
+      "id": "O033",
+      "type": "ood",
+      "split": "dev",
+      "query": "冰箱里的剩菜放几天就不能吃了",
+      "top1": "triage",
+      "score": 0.42642378208209847,
+      "rank": null
+    },
+    {
+      "id": "O034",
+      "type": "ood",
+      "split": "dev",
+      "query": "为什么有些国家的插座是三个孔",
+      "top1": "to-tickets",
+      "score": 0.4483115987829773,
+      "rank": null
+    },
+    {
+      "id": "O035",
+      "type": "ood",
+      "split": "test",
+      "query": "去海边玩要提前准备哪些防晒用品",
+      "top1": "triage",
+      "score": 0.42036806323970427,
+      "rank": null
+    },
+    {
+      "id": "O036",
+      "type": "ood",
+      "split": "test",
+      "query": "想学拍照，手机摄影入门该注意什么",
+      "top1": "skill-creator",
+      "score": 0.4004609321129004,
+      "rank": null
+    },
+    {
+      "id": "O037",
+      "type": "ood",
+      "split": "dev",
+      "query": "新买的铁锅第一次用要怎么处理",
+      "top1": "webapp-testing",
+      "score": 0.4397760575238971,
+      "rank": null
+    },
+    {
+      "id": "O038",
+      "type": "ood",
+      "split": "test",
+      "query": "注意力容易分散，有什么让人专注的小办法",
+      "top1": "systematic-debugging",
+      "score": 0.4672970976395636,
+      "rank": null
+    },
+    {
+      "id": "O039",
+      "type": "ood",
+      "split": "test",
+      "query": "为什么海水是咸的，湖水却大多是淡的",
+      "top1": "requesting-code-review",
+      "score": 0.3447029106617981,
+      "rank": null
+    },
+    {
+      "id": "O040",
+      "type": "ood",
+      "split": "test",
+      "query": "换季时皮肤干痒，洗澡要注意些什么",
+      "top1": "triage",
+      "score": 0.4376709557682551,
+      "rank": null
+    },
+    {
+      "id": "O041",
+      "type": "ood",
+      "split": "test",
+      "query": "最近总觉得睡不够，晚上要怎么做才能更快入睡呢",
+      "top1": "playwright-best-practices",
+      "score": 0.40906658641866633,
+      "rank": null
+    },
+    {
+      "id": "O042",
+      "type": "ood",
+      "split": "dev",
+      "query": "跑步的时候膝盖有点疼，是不是应该先停下来休息几天",
+      "top1": "verification-before-completion",
+      "score": 0.43946568869327096,
+      "rank": null
+    },
+    {
+      "id": "O043",
+      "type": "ood",
+      "split": "test",
+      "query": "家里养的多肉叶子变软了，大概多久浇一次水比较合适",
+      "top1": "playwright-best-practices",
+      "score": 0.35247670880734533,
+      "rank": null
+    },
+    {
+      "id": "O044",
+      "type": "ood",
+      "split": "dev",
+      "query": "想利用周末学做几道家常菜，从哪几道开始练手比较好",
+      "top1": "skill-creator",
+      "score": 0.4400175695724016,
+      "rank": null
+    },
+    {
+      "id": "O045",
+      "type": "ood",
+      "split": "dev",
+      "query": "秋天去哪个城市旅行能看到最好看的银杏",
+      "top1": "code-review",
+      "score": 0.2962061747612435,
+      "rank": null
+    },
+    {
+      "id": "O046",
+      "type": "ood",
+      "split": "dev",
+      "query": "为什么下雨之前会觉得特别闷，空气里到底发生了什么",
+      "top1": "systematic-debugging",
+      "score": 0.44484540876208006,
+      "rank": null
+    },
+    {
+      "id": "O047",
+      "type": "ood",
+      "split": "dev",
+      "query": "长期久坐的人每天做哪些拉伸动作对身体有帮助",
+      "top1": "skill-creator",
+      "score": 0.41659035412685913,
+      "rank": null
+    },
+    {
+      "id": "O048",
+      "type": "ood",
+      "split": "test",
+      "query": "想开始读一些经典小说，有没有容易读进去的推荐",
+      "top1": "find-skills",
+      "score": 0.40100366857005254,
+      "rank": null
+    },
+    {
+      "id": "O049",
+      "type": "ood",
+      "split": "dev",
+      "query": "第一次自己包饺子，馅料和面皮怎么准备比较省事？",
+      "top1": "skill-creator",
+      "score": 0.4148899104341588,
+      "rank": null
+    },
+    {
+      "id": "O050",
+      "type": "ood",
+      "split": "dev",
+      "query": "去公园野餐需要提前准备哪些东西？",
+      "top1": "verification-before-completion",
+      "score": 0.3464370750415876,
+      "rank": null
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "to-spec",
+  "name": "to-spec",
+  "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
+  "source": {
+    "repo": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/to-spec",
+  "importedAt": "2026-12-21T13:18:48.040Z",
+  "bodyHash": "sha256:43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088",
+  "examples": {
+    "count": 10,
+    "source": "ai",
+    "hash": "sha256:08f2393401694c8e9590932eea1c2aa20e81190474f2617a1d67a26d85978616"
+  }
+}

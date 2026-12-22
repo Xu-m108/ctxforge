@@ -1,0 +1,9 @@
+分支改完了，帮我把 pull request 描述写了，重点是 stream 断线重连那块的行为变化
+描述里得放前后对比，登录页的截图我放在 ~/Desktop/before.png 和 after.png 了
+这次把 transport 拆成了 client 和 stream 两个文件，正文里用文件树讲清楚新增了什么
+这个迁移会删掉旧的 /v1/webhook 接口，合并前得让人知道回滚代价，帮我标一下风险
+就改了个拼写错误，描述随便写两句就行，别套那一长串模板
+Write a pull request description for the stream reconnect changes, including before/after behavior and risks.
+帮我写个 pull request 描述。
+pull request 描述该详细写实现，还是只写行为变化？
+把这次迁移从旧接口到新接口的变更按顺序写清楚。

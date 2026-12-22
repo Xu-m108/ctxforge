@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-12-22T03:43:39.272Z",
+  "model": "deepseek/deepseek-v4.1-flash",
+  "counts": {
+    "total": 112,
+    "matching": 72,
+    "easyOod": 40,
+    "hardOod": 10,
+    "dev": 56,
+    "test": 56,
+    "byType": {
+      "paraphrase": 24,
+      "specific": 24,
+      "english": 12,
+      "cross-lingual": 12,
+      "ood": 40
+    }
+  },
+  "tiers": {
+    "easy": {
+      "total": 40,
+      "dev": 20,
+      "test": 20
+    },
+    "hard": {
+      "total": 10,
+      "dev": 5,
+      "test": 5
+    }
+  },
+  "hardIds": [
+    "O003",
+    "O012",
+    "O015",
+    "O019",
+    "O029",
+    "O030",
+    "O036",
+    "O038",
+    "O041",
+    "O048"
+  ]
+}

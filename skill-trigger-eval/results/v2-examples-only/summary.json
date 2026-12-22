@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:40:01.855Z",
+  "generatedAt": "2026-12-22T04:12:08.735Z",
   "variant": {
     "id": "v2-examples-only",
     "label": "v2：examples-only（固定 top-5 + 模型看标题/描述选择）",
@@ -9,7 +9,7 @@
   "model": "commandcode/deepseek/deepseek-v4.1-flash",
   "opencodeVersion": "opencode v2.6.4",
   "casesFile": "data/eval-cases.jsonl",
-  "runDir": "/var/folders/b0/2r6qglhd52g9qlmstxj3s4s00000gn/T/opencode/skill-trigger-eval/v2-examples-only-20261221042844-75777",
+  "runDir": "/var/folders/b0/2r6qglhd52g9qlmstxj3s4s00000gn/T/opencode/skill-trigger-eval/v2-examples-only-20261222040119-93221",
   "metrics": {
     "total": 40,
     "tp": 20,
@@ -98,30 +98,29 @@
   },
   "callBehavior": {
     "calledSessions": 20,
-    "totalToolCalls": 49,
-    "averageCallsPerCalledSession": 2.45,
+    "totalToolCalls": 48,
+    "averageCallsPerCalledSession": 2.4,
     "modeCounts": {
-      "search_query": 24,
-      "load": 24,
-      "search_default": 1
+      "search_query": 27,
+      "load": 21
     },
     "calledPositives": 20,
-    "loadedInCalledPositives": 19,
-    "searchToLoadRate": 0.95,
+    "loadedInCalledPositives": 20,
+    "searchToLoadRate": 1,
     "noQueryErrors": 0
   },
   "performance": {
-    "totalDurationMs": 677441,
-    "averageDurationMs": 16936,
-    "medianDurationMs": 10531,
-    "maxDurationMs": 90016,
+    "totalDurationMs": 648961,
+    "averageDurationMs": 16224,
+    "medianDurationMs": 9673,
+    "maxDurationMs": 90017,
     "tokens": {
-      "input": 63513,
-      "output": 32635,
-      "reasoning": 23947,
-      "cacheRead": 1027200,
+      "input": 58286,
+      "output": 41315,
+      "reasoning": 22594,
+      "cacheRead": 1396096,
       "cacheWrite": 0,
-      "cost": 0.046557749999999995
+      "cost": 0.051276588000000005
     },
     "errors": [
       {
@@ -411,11 +410,30 @@
     "allHaveSkillsTool": true,
     "systemPolicyInjected": null,
     "availableSkillsEntries": [
-      2
+      21
     ],
     "availableSkillIds": [
+      "code-review",
+      "docx",
+      "domain-modeling",
+      "find-skills",
+      "frontend-design",
       "opencode",
-      "report"
+      "pdf",
+      "playwright-best-practices",
+      "playwright-cli",
+      "pptx",
+      "pr",
+      "report",
+      "requesting-code-review",
+      "research",
+      "skill-creator",
+      "systematic-debugging",
+      "test-driven-development",
+      "verification-before-completion",
+      "web-design-guidelines",
+      "webapp-testing",
+      "xlsx"
     ],
     "toolDescriptionLengths": [
       672

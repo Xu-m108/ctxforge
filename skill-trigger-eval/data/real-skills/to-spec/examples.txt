@@ -1,0 +1,10 @@
+刚才聊的批量导出方案差不多了，帮我整理成 spec 发到 issue tracker
+把下午讨论的 webhook 重试策略写成正式需求，标成 ready-for-agent，别再追问我了
+这个功能我还没想清楚，你先采访我一轮，把边界问明白再动笔
+spec 里测试部分写清楚在哪个 seam 测，尽量复用现有的 API 层测试
+我们内部管这个叫「对账批次」，写的时候用这个说法，别自己造词
+这次只写导出，导入和权限先放 out of scope，别顺手扩
+Turn the batch export discussion into a spec and mark it ready for an agent.
+帮我把这个方案写成 spec。
+spec 里哪些内容算 in scope，哪些先放到 out of scope？
+从讨论到 ready-for-agent，这份 spec 要经过哪些阶段？

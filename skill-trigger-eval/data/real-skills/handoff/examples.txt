@@ -1,0 +1,9 @@
+我晚点要关电脑，帮我把现在的进度整理一份交接文档，明天换台机器接着做导出模块
+下一个 session 主要用来收尾 review 意见，说明里重点写这块
+上下文快满了，把刚才排查 webhook 重试那段整理成给另一个 agent 看的材料
+交接里别写 API key 和客户邮箱，这些直接略过
+分支、issue 号给链接就行，别再抄一遍详细内容
+I am shutting down soon; write a handover note for the export module so another session can continue tomorrow.
+帮我写个交接文档。
+交接里哪些内容要详细写，哪些只给链接？
+把今天从排查到修复的过程按时间线整理进交接。

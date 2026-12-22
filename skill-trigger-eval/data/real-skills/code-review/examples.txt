@@ -1,0 +1,10 @@
+从 main 分出来的 feature/checkout-v2 帮我审一下，重点看跟 #482 那个需求对不对得上。
+我这一堆没提交的改动，从 v1.8.0 那个 tag 往后看一遍，规范和需求两个角度都要。
+上周那三个 commit 我不太放心，从 a3f9c2e 开始帮我过一遍。
+这个 PR 代码写得挺规矩，但产品说漏了优惠券叠加，你确认下需求那边有没有缺项。
+我们仓库里 CODING_STANDARDS.md 和 CONTRIBUTING.md 都有，审的时候按那个来，别凭感觉。
+需求放在 docs/specs/refund-flow.md，也一起对着看，标出哪几条没实现。
+这个分支既没有关联 issue 也没有 spec，那就只照代码规范那一面看。
+Review the commits from v1.8.0 to HEAD for coding-standard violations and missing spec items, and report both sides side by side.
+帮我审下这个分支。
+这次是只看代码规范，还是规范和需求两边一起审？

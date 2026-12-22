@@ -1,0 +1,19 @@
+{
+  "id": "playwright-cli",
+  "name": "playwright-cli",
+  "description": "Automate browser interactions, test web pages and work with Playwright tests.",
+  "source": {
+    "repo": "microsoft/playwright-cli",
+    "url": "https://github.com/microsoft/playwright-cli.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/playwright-cli",
+  "importedAt": "2026-12-21T13:18:48.035Z",
+  "bodyHash": "sha256:5496dc89594cae778ee7b06d96a7ad494419e1d6a7cbead885737da4840f683b",
+  "examples": {
+    "count": 10,
+    "source": "ai",
+    "hash": "sha256:42e2b1c7f2e6e3ef0e83049e2e0ac8b597b7bddbe2779ebd6ed0955644d14df8"
+  }
+}

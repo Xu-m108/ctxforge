@@ -1,0 +1,19 @@
+{
+  "id": "systematic-debugging",
+  "name": "systematic-debugging",
+  "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+  "source": {
+    "repo": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/systematic-debugging",
+  "importedAt": "2026-12-21T13:18:48.039Z",
+  "bodyHash": "sha256:4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8",
+  "examples": {
+    "count": 11,
+    "source": "ai",
+    "hash": "sha256:7d1bb97cafc9f3bc906370ff59a33bf0dee4b7fd2e90a1d3b25cfbaed51ae2d6"
+  }
+}

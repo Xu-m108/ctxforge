@@ -1,0 +1,19 @@
+{
+  "id": "find-skills",
+  "name": "find-skills",
+  "description": "Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability.",
+  "source": {
+    "repo": "vercel-labs/skills",
+    "url": "https://github.com/vercel-labs/skills.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/find-skills",
+  "importedAt": "2026-12-21T13:18:48.029Z",
+  "bodyHash": "sha256:d542de73019c0b1158bd8e16318ec9085bd8a76489cbe2e1516e097a0f72041b",
+  "examples": {
+    "count": 9,
+    "source": "ai",
+    "hash": "sha256:9f6db810fbef721c105ece6e7581f3d8672232f8bccd2f516fa1baf1e49f1cae"
+  }
+}

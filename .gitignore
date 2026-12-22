@@ -11,3 +11,6 @@ dist/
 skill-trigger-eval/data/index/vectors.f32
 skill-trigger-eval/data/index/meta.json
 skill-trigger-eval/data/index/embed-cache.json
+skill-trigger-eval/data/index-real/vectors.f32
+skill-trigger-eval/data/index-real/meta.json
+skill-trigger-eval/data/index-real/embed-cache.json

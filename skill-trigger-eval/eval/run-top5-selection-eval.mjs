@@ -6,10 +6,11 @@ import { fileURLToPath } from 'node:url';
 
 import { createHttpEmbedding } from '../plugin/embedding.js';
 import { computeComponents, loadIndexFromDir, rankBySource } from '../plugin/vector-retriever.js';
+import { loadCatalog } from '../plugin/catalog.js';
 import { callChatCompletion, extractJsonValue } from '../scripts/lib/opencode.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const args = { queries: 'data/vector-eval/queries.jsonl', index: 'data/index', out: 'results/top5-selection', batchSize: 10, concurrency: 3, limit: 0, model: 'commandcode/deepseek/deepseek-v4.1-flash' };
+const args = { queries: 'data/vector-eval/queries.jsonl', index: 'data/index', out: 'results/top5-selection', batchSize: 10, concurrency: 3, limit: 0, skillsDir: null, minScore: 0.35, model: 'commandcode/deepseek/deepseek-v4.1-flash' };
 const argv = process.argv.slice(2);
 for (let i = 0; i < argv.length; i += 1) {
   const key = argv[i]; const value = argv[i + 1];
@@ -20,6 +21,8 @@ for (let i = 0; i < argv.length; i += 1) {
   else if (key === '--concurrency') args.concurrency = Number(value), i += 1;
   else if (key === '--model') args.model = value, i += 1;
   else if (key === '--limit') args.limit = Number(value), i += 1;
+  else if (key === '--skills-dir') args.skillsDir = value, i += 1;
+  else if (key === '--min-score') args.minScore = value === 'null' ? null : Number(value), i += 1;
 }
 const round = (v, d = 4) => (v == null ? null : Math.round(v * 10 ** d) / 10 ** d);
 const readJson = (file) => JSON.parse(readFileSync(file, 'utf8'));
@@ -34,19 +37,27 @@ async function main() {
   let queries = readLines(resolve(ROOT, args.queries));
   if (args.limit > 0) queries = queries.slice(0, args.limit);
   const { meta, vectors } = loadIndexFromDir(resolve(ROOT, args.index));
-  const catalog = readJson(resolve(ROOT, 'data/skills.catalog.json'));
-  const byId = new Map((catalog.skills ?? []).map((s) => [s.id, s]));
+  const catalog = args.skillsDir
+    ? loadCatalog({ skillsDir: resolve(ROOT, args.skillsDir) })
+    : readJson(resolve(ROOT, 'data/skills.catalog.json'));
+  const byId = new Map((Array.isArray(catalog) ? catalog : catalog.skills ?? []).map((s) => [s.id, s]));
   const ec = { baseUrl: process.env.EMBEDDING_BASE_URL || 'http://127.0.0.1:8766/v1', model: process.env.EMBEDDING_MODEL || 'Qwen3-Embedding-0.6B', dimensions: meta.dim };
   const embedder = createHttpEmbedding({ ...ec, apiKey: '', batchSize: 64, timeoutMs: 120000 });
   const queryVectors = await embedder.embed(queries.map((q) => q.query));
+  let autoNoneCount = 0;
   const items = queries.map((q, i) => {
     const comps = computeComponents(meta, vectors, queryVectors[i], { aggregation: 'max', kinds: ['example'] });
     const hits = rankBySource(comps, 'example', { topK: 5 });
-    return { ...q, candidates: hits.map((h) => ({ id: h.id, score: h.score, title: byId.get(h.id)?.name ?? h.id, description: String(byId.get(h.id)?.description ?? '').replace(/\s+/g, ' ').slice(0, 240) })) };
+    const top1Score = hits[0]?.score ?? null;
+    const autoNone = args.minScore !== null && (top1Score === null || top1Score < args.minScore);
+    if (autoNone) autoNoneCount += 1;
+    return { ...q, top1Score, autoNone, candidates: autoNone ? [] : hits.map((h) => ({ id: h.id, score: h.score, title: byId.get(h.id)?.name ?? h.id, description: String(byId.get(h.id)?.description ?? '').replace(/\s+/g, ' ').slice(0, 240) })) };
   });
-  const batches = [];
-  for (let i = 0; i < items.length; i += args.batchSize) batches.push(items.slice(i, i + args.batchSize));
   const selections = new Map();
+  for (const item of items) if (item.autoNone) selections.set(item.id, { selected: 'none', error: null });
+  const batches = [];
+  const needModel = items.filter((item) => !item.autoNone);
+  for (let i = 0; i < needModel.length; i += args.batchSize) batches.push(needModel.slice(i, i + args.batchSize));
   let cursor = 0;
   async function worker() {
     while (cursor < batches.length) {
@@ -77,7 +88,7 @@ async function main() {
     const top5Hit = expected.size === 0 ? false : candidateIds.some((id) => expected.has(id));
     const selected = selection.selected;
     const correct = expected.size === 0 ? selected === 'none' : expected.has(selected);
-    return { id: item.id, type: item.type, split: item.split, query: item.query, expected: [...expected], candidates: item.candidates, selected, correct, top5Hit, selectionError: selection.error };
+    return { id: item.id, type: item.type, split: item.split, query: item.query, expected: [...expected], top1Score: item.top1Score, autoNone: item.autoNone, candidates: item.candidates, selected, correct, top5Hit, selectionError: selection.error };
   });
   const matching = rows.filter((r) => r.type !== 'ood');
   const ood = rows.filter((r) => r.type === 'ood');
@@ -86,6 +97,7 @@ async function main() {
     model: args.model,
     index: { mode: meta.mode, entries: meta.entries.length, dim: meta.dim },
     total: rows.length,
+    lowScoreGuard: { minScore: args.minScore, autoNoneCount },
     matching: { n: matching.length, top5HitRate: round(matching.filter((r) => r.top5Hit).length / matching.length), selectionAccuracy: accuracy(matching), conditionalSelectionAccuracy: round(matching.filter((r) => r.top5Hit && r.correct).length / Math.max(1, matching.filter((r) => r.top5Hit).length)) },
     ood: { n: ood.length, noneRate: accuracy(ood), selectedSkillCount: ood.filter((r) => r.selected !== 'none').length },
     byType: Object.fromEntries([...new Set(matching.map((r) => r.type))].map((type) => { const list = matching.filter((r) => r.type === type); return [type, { n: list.length, top5HitRate: round(list.filter((r) => r.top5Hit).length / list.length), selectionAccuracy: accuracy(list) }]; })),

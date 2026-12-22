@@ -96,7 +96,7 @@ export function formatSearchResult(query, hits, summary) {
     lines.push(`   描述：${description || '—'}`);
     lines.push(`   相关度：${hit.score.toFixed(2)}`);
   });
-  lines.push('从上面 5 个候选里选择最合适的一个，用同一工具传 id="..." 加载正文；若都不相关，可换更宽泛或同义的词重试一次。');
+  lines.push('从上面 5 个候选里选择最合适的一个，用同一工具传 id="..." 加载正文；如果 5 个都不能完成当前请求，直接回复 none，不要强行选择，也不要加载不相关的正文。');
   return lines.join('\n');
 }
 

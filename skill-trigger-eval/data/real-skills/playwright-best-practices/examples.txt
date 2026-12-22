@@ -1,0 +1,10 @@
+给结算流程补几条 E2E 用例，覆盖优惠券叠加和库存不足两个分支，放 tests/checkout 下
+刚加的支付回调那条用例还是偶尔红，日志里是 element detached，是不是该等列表渲染完再点
+tests 目录里到处复制的登录步骤收成 fixture 吧，换成 storageState，别每个文件手动登一遍
+CI 跑全量要四十分钟，帮我按 @smoke 拆成 PR 必跑和每晚全量两档
+商品列表的 selector 都是从 Chrome 里复制的那种长串 class，帮我换成稳定的定位方式
+发票上传要测超过 10MB 被拒、下载回来文件名对不对，给个能跑通的写法
+Add E2E coverage for coupon stacking and out-of-stock branches under tests/checkout, using stable locators.
+这个测试老偶发失败，怎么改？
+storageState 和每个文件手动登录，哪种更适合 CI？
+这套测试从手工登录到 fixture，应该怎么逐步演进？

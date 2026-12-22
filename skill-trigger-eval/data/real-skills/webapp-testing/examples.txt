@@ -1,0 +1,10 @@
+本地 5173 起了 vite，帮我用 Playwright 走一遍注册流程，看验证码那步会不会卡住。
+登录后侧边栏有时候不渲染，帮我截个图，等 networkidle 之后再看看 DOM 长啥样。
+前端后端要一起起，backend 3000、frontend 5173，能不能一条命令都拉起来再跑脚本。
+控制台一直刷 hydration mismatch 的警告，帮我把浏览器日志抓下来看是哪个组件。
+这个是纯静态的 index.html，没有服务，直接 file:// 打开也能测吗？
+刚才那个按钮选择器点了没反应，你重新看一眼渲染后的 DOM，别再用那个 class 了。
+Vite is running on 5173; walk through the signup flow with Playwright and check whether the verification step gets stuck.
+帮我点一遍注册流程。
+这个组件该用 Playwright 还是 Jest 测？
+从本地手动测试到 CI 自动跑，应该怎么推进？

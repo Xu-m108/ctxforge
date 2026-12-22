@@ -1,0 +1,19 @@
+{
+  "id": "triage",
+  "name": "triage",
+  "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
+  "source": {
+    "repo": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/triage",
+  "importedAt": "2026-12-21T13:18:48.041Z",
+  "bodyHash": "sha256:917b0baf74be583e74f110857ed45df2766617f75c00baf61fd136d7af515edf",
+  "examples": {
+    "count": 11,
+    "source": "ai",
+    "hash": "sha256:3acd15b4941f47eab2751ac1bec61beacf535455da4fdd37cf2e48cb5076e457"
+  }
+}

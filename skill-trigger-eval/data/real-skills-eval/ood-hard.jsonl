@@ -1,0 +1,10 @@
+{"id":"O003","query":"最近总觉得压力大睡不好，有什么放松的办法？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O012","query":"背单词总是记不住，有没有更有效的记忆方式？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O015","query":"我最近和朋友闹矛盾了，该怎么开口和好？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O019","query":"怎么跟楼下邻居打招呼才不显得尴尬","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O029","query":"背单词总是忘，有没有记得更牢的方法","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O030","query":"读一本专业书，怎么整理笔记比较高效","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O036","query":"想学拍照，手机摄影入门该注意什么","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O038","query":"注意力容易分散，有什么让人专注的小办法","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O041","query":"最近总觉得睡不够，晚上要怎么做才能更快入睡呢","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O048","query":"想开始读一些经典小说，有没有容易读进去的推荐","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}

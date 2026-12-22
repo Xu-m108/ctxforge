@@ -1,0 +1,10 @@
+下周董事会的季度报告要交 Word，带目录、页眉页脚和页码，封面放我们 logo
+contracts/nda-v3.docx 里乙方名称从「星澜科技」全换成「星澜智能」，其他一个字别改
+采购合同里付款期限从 30 天改成 45 天，要留修订痕迹，修订人写 Liam
+法务发来的 employment-agreement.docx，第 4 条竞业限制旁边加条批注问清覆盖哪些岗位
+这份 60 页的 .doc 是老版本，先转成新格式，再把附录里的赔偿条款抽出来给我
+用 letterhead.dotx 那套信纸出 12 封录用通知，每封只改姓名、岗位和入职日期
+Create a board-ready Word report with a table of contents, header, footer, page numbers, and our logo on the cover.
+帮我排一份 Word 报告。
+客户只给了旧版 .doc，没有模板；先转成 .docx，再保留原有标题和页码。
+从去年的旧模板到今年新版，目录和页眉页脚的要求有哪些变化？

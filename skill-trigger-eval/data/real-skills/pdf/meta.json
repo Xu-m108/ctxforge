@@ -1,0 +1,19 @@
+{
+  "id": "pdf",
+  "name": "pdf",
+  "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
+  "source": {
+    "repo": "anthropics/skills",
+    "url": "https://github.com/anthropics/skills.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/pdf",
+  "importedAt": "2026-12-21T13:18:48.032Z",
+  "bodyHash": "sha256:d1c7caf5f35eb7d37877dd7fc33a095037be2b34fb5d2f7f4d43bde3165bb4ee",
+  "examples": {
+    "count": 11,
+    "source": "ai",
+    "hash": "sha256:952bd1f54aaa9de5a5e84f8357cc292c883b37d66bef3f4c2e67f72d4e930ab3"
+  }
+}

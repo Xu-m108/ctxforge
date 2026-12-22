@@ -1,0 +1,19 @@
+{
+  "id": "to-tickets",
+  "name": "to-tickets",
+  "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+  "source": {
+    "repo": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/to-tickets",
+  "importedAt": "2026-12-21T13:18:48.041Z",
+  "bodyHash": "sha256:d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1",
+  "examples": {
+    "count": 11,
+    "source": "ai",
+    "hash": "sha256:6da1df00a9da8e71a27e4cd497301f87045ff3ce2608e8d24bc78f09e20fc01e"
+  }
+}

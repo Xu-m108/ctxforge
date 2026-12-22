@@ -1,0 +1,19 @@
+{
+  "id": "skill-creator",
+  "name": "skill-creator",
+  "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+  "source": {
+    "repo": "anthropics/skills",
+    "url": "https://github.com/anthropics/skills.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/skill-creator",
+  "importedAt": "2026-12-21T13:18:48.039Z",
+  "bodyHash": "sha256:dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf",
+  "examples": {
+    "count": 11,
+    "source": "ai",
+    "hash": "sha256:73fba4aec5245a52b2920fac9b2e930cccabfa018d9c5865df1a9e528ac4c678"
+  }
+}

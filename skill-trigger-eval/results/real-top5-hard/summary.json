@@ -1,0 +1,25 @@
+{
+  "model": "commandcode/deepseek/deepseek-v4.1-flash",
+  "index": {
+    "mode": "examples-only",
+    "entries": 240,
+    "dim": 1024
+  },
+  "total": 10,
+  "lowScoreGuard": {
+    "minScore": 0.35,
+    "autoNoneCount": 0
+  },
+  "matching": {
+    "n": 0,
+    "top5HitRate": null,
+    "selectionAccuracy": null,
+    "conditionalSelectionAccuracy": 0
+  },
+  "ood": {
+    "n": 10,
+    "noneRate": 1,
+    "selectedSkillCount": 0
+  },
+  "byType": {}
+}

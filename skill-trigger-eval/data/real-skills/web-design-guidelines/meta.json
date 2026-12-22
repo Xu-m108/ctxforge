@@ -1,0 +1,19 @@
+{
+  "id": "web-design-guidelines",
+  "name": "web-design-guidelines",
+  "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
+  "source": {
+    "repo": "vercel-labs/agent-skills",
+    "url": "https://github.com/vercel-labs/agent-skills.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/web-design-guidelines",
+  "importedAt": "2026-12-21T13:18:48.042Z",
+  "bodyHash": "sha256:360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070",
+  "examples": {
+    "count": 9,
+    "source": "ai",
+    "hash": "sha256:3d1a1e6022eb5a0f6afe1db635eb2e2e85930a1e5e278f5e8d930c30c5d9fea1"
+  }
+}

@@ -1,0 +1,9 @@
+团队没人写过 Kubernetes 的部署清单，有没有现成的东西能直接装上用，别让我从零啃
+想给这边加个自动生成 changelog 的能耐，GitHub 上要是有人做过帮我找找
+你列的第一个安装量才 80 多，作者仓库也没几个 star，还有更靠谱点的吗
+先只查不装，把候选、安装量、来源仓库都列给我，装哪个我自己定
+装的时候只装在这个 monorepo 里，别弄到全局去，我别的项目不想被影响
+Find existing skills for generating changelogs and Kubernetes deployment checklists; show sources and install counts before I choose.
+有没有现成的 K8s 部署 skill？
+这几个候选的安装量和维护活跃度怎么比？
+之前装的版本太旧了，怎么找到还在维护的替代品？

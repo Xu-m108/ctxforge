@@ -1,0 +1,19 @@
+{
+  "id": "domain-modeling",
+  "name": "domain-modeling",
+  "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+  "source": {
+    "repo": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/domain-modeling",
+  "importedAt": "2026-12-21T13:18:48.028Z",
+  "bodyHash": "sha256:d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092",
+  "examples": {
+    "count": 11,
+    "source": "ai",
+    "hash": "sha256:39a3642427d3df021da480682946eef0c083aef4632b597d6da935acbd2e73e5"
+  }
+}

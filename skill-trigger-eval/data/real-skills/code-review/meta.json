@@ -1,0 +1,19 @@
+{
+  "id": "code-review",
+  "name": "code-review",
+  "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \\\"review since X\\\".",
+  "source": {
+    "repo": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/code-review",
+  "importedAt": "2026-12-21T13:18:48.021Z",
+  "bodyHash": "sha256:a3f74e069e9f8fc81fd11471dd16f4002f81bd7abb84c4879a4461b5f17bba81",
+  "examples": {
+    "count": 10,
+    "source": "ai",
+    "hash": "sha256:39f8be1684ab7dc60a9e33da7c53bf8a1726c96b391005d4784bd462452768fd"
+  }
+}

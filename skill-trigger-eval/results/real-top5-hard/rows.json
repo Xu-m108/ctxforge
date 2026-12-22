@@ -1,0 +1,452 @@
+[
+  {
+    "id": "O003",
+    "type": "ood",
+    "split": "test",
+    "query": "最近总觉得压力大睡不好，有什么放松的办法？",
+    "expected": [],
+    "top1Score": 0.4466991928714041,
+    "autoNone": false,
+    "candidates": [
+      {
+        "id": "triage",
+        "score": 0.4466991928714041,
+        "title": "triage",
+        "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs."
+      },
+      {
+        "id": "systematic-debugging",
+        "score": 0.4409078889352048,
+        "title": "systematic-debugging",
+        "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+      },
+      {
+        "id": "verification-before-completion",
+        "score": 0.43258697820831976,
+        "title": "verification-before-completion",
+        "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always"
+      },
+      {
+        "id": "frontend-design",
+        "score": 0.42421471876061867,
+        "title": "frontend-design",
+        "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults."
+      },
+      {
+        "id": "requesting-code-review",
+        "score": 0.42360281337065275,
+        "title": "requesting-code-review",
+        "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements"
+      }
+    ],
+    "selected": "none",
+    "correct": true,
+    "top5Hit": false,
+    "selectionError": null
+  },
+  {
+    "id": "O012",
+    "type": "ood",
+    "split": "dev",
+    "query": "背单词总是记不住，有没有更有效的记忆方式？",
+    "expected": [],
+    "top1Score": 0.4457145147958173,
+    "autoNone": false,
+    "candidates": [
+      {
+        "id": "playwright-best-practices",
+        "score": 0.4457145147958173,
+        "title": "playwright-best-practices",
+        "description": "Use when writing Playwright tests, fixing flaky tests, debugging failures, implementing Page Object Model, configuring CI/CD, optimizing performance, mocking APIs, handling authentication or OAuth, testing accessibility (axe-core), file upl"
+      },
+      {
+        "id": "skill-creator",
+        "score": 0.42864121162869573,
+        "title": "skill-creator",
+        "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with varia"
+      },
+      {
+        "id": "triage",
+        "score": 0.4281266464349811,
+        "title": "triage",
+        "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs."
+      },
+      {
+        "id": "research",
+        "score": 0.42146531985164043,
+        "title": "research",
+        "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent."
+      },
+      {
+        "id": "handoff",
+        "score": 0.4205728219451227,
+        "title": "handoff",
+        "description": "Compact the current conversation into a handoff document for another agent to pick up."
+      }
+    ],
+    "selected": "none",
+    "correct": true,
+    "top5Hit": false,
+    "selectionError": null
+  },
+  {
+    "id": "O015",
+    "type": "ood",
+    "split": "test",
+    "query": "我最近和朋友闹矛盾了，该怎么开口和好？",
+    "expected": [],
+    "top1Score": 0.5592815145847639,
+    "autoNone": false,
+    "candidates": [
+      {
+        "id": "requesting-code-review",
+        "score": 0.5592815145847639,
+        "title": "requesting-code-review",
+        "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements"
+      },
+      {
+        "id": "triage",
+        "score": 0.4785166369620843,
+        "title": "triage",
+        "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs."
+      },
+      {
+        "id": "pr",
+        "score": 0.4665802597550644,
+        "title": "pr",
+        "description": "Use when writing a PR body."
+      },
+      {
+        "id": "systematic-debugging",
+        "score": 0.45038372554673006,
+        "title": "systematic-debugging",
+        "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+      },
+      {
+        "id": "verification-before-completion",
+        "score": 0.4478521316332205,
+        "title": "verification-before-completion",
+        "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always"
+      }
+    ],
+    "selected": "none",
+    "correct": true,
+    "top5Hit": false,
+    "selectionError": null
+  },
+  {
+    "id": "O019",
+    "type": "ood",
+    "split": "dev",
+    "query": "怎么跟楼下邻居打招呼才不显得尴尬",
+    "expected": [],
+    "top1Score": 0.43798262831061485,
+    "autoNone": false,
+    "candidates": [
+      {
+        "id": "to-spec",
+        "score": 0.43798262831061485,
+        "title": "to-spec",
+        "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed."
+      },
+      {
+        "id": "requesting-code-review",
+        "score": 0.4306240357228692,
+        "title": "requesting-code-review",
+        "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements"
+      },
+      {
+        "id": "handoff",
+        "score": 0.4171055587618641,
+        "title": "handoff",
+        "description": "Compact the current conversation into a handoff document for another agent to pick up."
+      },
+      {
+        "id": "triage",
+        "score": 0.40973899436206784,
+        "title": "triage",
+        "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs."
+      },
+      {
+        "id": "pptx",
+        "score": 0.4060972664251995,
+        "title": "pptx",
+        "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if"
+      }
+    ],
+    "selected": "none",
+    "correct": true,
+    "top5Hit": false,
+    "selectionError": null
+  },
+  {
+    "id": "O029",
+    "type": "ood",
+    "split": "dev",
+    "query": "背单词总是忘，有没有记得更牢的方法",
+    "expected": [],
+    "top1Score": 0.4680583273049928,
+    "autoNone": false,
+    "candidates": [
+      {
+        "id": "playwright-best-practices",
+        "score": 0.4680583273049928,
+        "title": "playwright-best-practices",
+        "description": "Use when writing Playwright tests, fixing flaky tests, debugging failures, implementing Page Object Model, configuring CI/CD, optimizing performance, mocking APIs, handling authentication or OAuth, testing accessibility (axe-core), file upl"
+      },
+      {
+        "id": "skill-creator",
+        "score": 0.43588906113658854,
+        "title": "skill-creator",
+        "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with varia"
+      },
+      {
+        "id": "requesting-code-review",
+        "score": 0.43150877939123483,
+        "title": "requesting-code-review",
+        "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements"
+      },
+      {
+        "id": "handoff",
+        "score": 0.43024507843152027,
+        "title": "handoff",
+        "description": "Compact the current conversation into a handoff document for another agent to pick up."
+      },
+      {
+        "id": "systematic-debugging",
+        "score": 0.42816065900422307,
+        "title": "systematic-debugging",
+        "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+      }
+    ],
+    "selected": "none",
+    "correct": true,
+    "top5Hit": false,
+    "selectionError": null
+  },
+  {
+    "id": "O030",
+    "type": "ood",
+    "split": "test",
+    "query": "读一本专业书，怎么整理笔记比较高效",
+    "expected": [],
+    "top1Score": 0.580826348097824,
+    "autoNone": false,
+    "candidates": [
+      {
+        "id": "research",
+        "score": 0.580826348097824,
+        "title": "research",
+        "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent."
+      },
+      {
+        "id": "skill-creator",
+        "score": 0.5155014437524819,
+        "title": "skill-creator",
+        "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with varia"
+      },
+      {
+        "id": "pptx",
+        "score": 0.49587317455459046,
+        "title": "pptx",
+        "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if"
+      },
+      {
+        "id": "playwright-cli",
+        "score": 0.48741721800504434,
+        "title": "playwright-cli",
+        "description": "Automate browser interactions, test web pages and work with Playwright tests."
+      },
+      {
+        "id": "handoff",
+        "score": 0.462079739853871,
+        "title": "handoff",
+        "description": "Compact the current conversation into a handoff document for another agent to pick up."
+      }
+    ],
+    "selected": "none",
+    "correct": true,
+    "top5Hit": false,
+    "selectionError": null
+  },
+  {
+    "id": "O036",
+    "type": "ood",
+    "split": "test",
+    "query": "想学拍照，手机摄影入门该注意什么",
+    "expected": [],
+    "top1Score": 0.40042824873542693,
+    "autoNone": false,
+    "candidates": [
+      {
+        "id": "skill-creator",
+        "score": 0.40042824873542693,
+        "title": "skill-creator",
+        "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with varia"
+      },
+      {
+        "id": "triage",
+        "score": 0.38656163008587524,
+        "title": "triage",
+        "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs."
+      },
+      {
+        "id": "systematic-debugging",
+        "score": 0.38514773090380167,
+        "title": "systematic-debugging",
+        "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+      },
+      {
+        "id": "webapp-testing",
+        "score": 0.37873795429326035,
+        "title": "webapp-testing",
+        "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs."
+      },
+      {
+        "id": "to-spec",
+        "score": 0.37766500428047656,
+        "title": "to-spec",
+        "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed."
+      }
+    ],
+    "selected": "none",
+    "correct": true,
+    "top5Hit": false,
+    "selectionError": null
+  },
+  {
+    "id": "O038",
+    "type": "ood",
+    "split": "test",
+    "query": "注意力容易分散，有什么让人专注的小办法",
+    "expected": [],
+    "top1Score": 0.46739266064067847,
+    "autoNone": false,
+    "candidates": [
+      {
+        "id": "systematic-debugging",
+        "score": 0.46739266064067847,
+        "title": "systematic-debugging",
+        "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+      },
+      {
+        "id": "requesting-code-review",
+        "score": 0.46298196010558695,
+        "title": "requesting-code-review",
+        "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements"
+      },
+      {
+        "id": "playwright-best-practices",
+        "score": 0.4540571089510859,
+        "title": "playwright-best-practices",
+        "description": "Use when writing Playwright tests, fixing flaky tests, debugging failures, implementing Page Object Model, configuring CI/CD, optimizing performance, mocking APIs, handling authentication or OAuth, testing accessibility (axe-core), file upl"
+      },
+      {
+        "id": "to-tickets",
+        "score": 0.4464023197499606,
+        "title": "to-tickets",
+        "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tr"
+      },
+      {
+        "id": "triage",
+        "score": 0.4460564208958196,
+        "title": "triage",
+        "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs."
+      }
+    ],
+    "selected": "none",
+    "correct": true,
+    "top5Hit": false,
+    "selectionError": null
+  },
+  {
+    "id": "O041",
+    "type": "ood",
+    "split": "dev",
+    "query": "最近总觉得睡不够，晚上要怎么做才能更快入睡呢",
+    "expected": [],
+    "top1Score": 0.40919124100919824,
+    "autoNone": false,
+    "candidates": [
+      {
+        "id": "playwright-best-practices",
+        "score": 0.40919124100919824,
+        "title": "playwright-best-practices",
+        "description": "Use when writing Playwright tests, fixing flaky tests, debugging failures, implementing Page Object Model, configuring CI/CD, optimizing performance, mocking APIs, handling authentication or OAuth, testing accessibility (axe-core), file upl"
+      },
+      {
+        "id": "skill-creator",
+        "score": 0.4087862362837897,
+        "title": "skill-creator",
+        "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with varia"
+      },
+      {
+        "id": "requesting-code-review",
+        "score": 0.40449830932086045,
+        "title": "requesting-code-review",
+        "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements"
+      },
+      {
+        "id": "systematic-debugging",
+        "score": 0.4007604023294634,
+        "title": "systematic-debugging",
+        "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+      },
+      {
+        "id": "find-skills",
+        "score": 0.39249164951716714,
+        "title": "find-skills",
+        "description": "Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability."
+      }
+    ],
+    "selected": "none",
+    "correct": true,
+    "top5Hit": false,
+    "selectionError": null
+  },
+  {
+    "id": "O048",
+    "type": "ood",
+    "split": "dev",
+    "query": "想开始读一些经典小说，有没有容易读进去的推荐",
+    "expected": [],
+    "top1Score": 0.40088601242475785,
+    "autoNone": false,
+    "candidates": [
+      {
+        "id": "find-skills",
+        "score": 0.40088601242475785,
+        "title": "find-skills",
+        "description": "Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability."
+      },
+      {
+        "id": "frontend-design",
+        "score": 0.3883538995152315,
+        "title": "frontend-design",
+        "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults."
+      },
+      {
+        "id": "playwright-cli",
+        "score": 0.3459664984262184,
+        "title": "playwright-cli",
+        "description": "Automate browser interactions, test web pages and work with Playwright tests."
+      },
+      {
+        "id": "playwright-best-practices",
+        "score": 0.3424975912882821,
+        "title": "playwright-best-practices",
+        "description": "Use when writing Playwright tests, fixing flaky tests, debugging failures, implementing Page Object Model, configuring CI/CD, optimizing performance, mocking APIs, handling authentication or OAuth, testing accessibility (axe-core), file upl"
+      },
+      {
+        "id": "webapp-testing",
+        "score": 0.33853158552477547,
+        "title": "webapp-testing",
+        "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs."
+      }
+    ],
+    "selected": "none",
+    "correct": true,
+    "top5Hit": false,
+    "selectionError": null
+  }
+]

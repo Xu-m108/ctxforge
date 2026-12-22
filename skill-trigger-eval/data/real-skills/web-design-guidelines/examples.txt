@@ -1,0 +1,9 @@
+帮我看 app/settings/page.tsx 和它引的几个组件，按交互和可访问性规范挑毛病，用文件:行号列
+首页表单用键盘 tab 根本进不去，你扫一遍 components/SignupForm.tsx 还藏着哪些同类问题
+整个项目所有 .tsx 都过一遍，重点看图片 alt、按钮 aria-label 和颜色对比度
+你标出来的第三条，拿 div 当按钮用那个，具体该怎么改，先只动这一处
+只审 dashboard 目录，marketing 那部分是旧页面不归我们管，别碰
+Review app/settings/page.tsx and its components for interaction and accessibility issues, and report file:line.
+帮我审下这个页面吧。
+可访问性和视觉规范，哪个应该先检查？
+从旧版到新版，这个页面的规范问题应该怎么跟踪？

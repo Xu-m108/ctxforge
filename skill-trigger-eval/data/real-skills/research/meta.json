@@ -1,0 +1,19 @@
+{
+  "id": "research",
+  "name": "research",
+  "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
+  "source": {
+    "repo": "mattpocock/skills",
+    "url": "https://github.com/mattpocock/skills.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/research",
+  "importedAt": "2026-12-21T13:18:48.037Z",
+  "bodyHash": "sha256:1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33",
+  "examples": {
+    "count": 9,
+    "source": "ai",
+    "hash": "sha256:b56c7f040836ed173a7278e1b824b9f09321dc7d7788162bac9d562856ee00cd"
+  }
+}

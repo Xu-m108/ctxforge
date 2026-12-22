@@ -14,7 +14,7 @@
     ],
     "alpha": 1,
     "topK": 5,
-    "minScore": 0.6278,
+    "minScore": 0.35,
     "aggregation": "max"
   }
 }

@@ -1,0 +1,10 @@
+按 specs/2026-03-export-audit.md 里写的把导出审计日志做掉，做完提交到当前分支
+把 #233 这个 ticket 实现了吧，标题先念给我听，确认没拿错单
+昨天聊的批量归档方案就照那个来写，先补测试再动 src/archive 里的代码
+这个重构分三步，先把 shipping 模块拆出来跑通，再继续下一步
+功能写完了，把这次所有 commit 过一遍代码审查，有问题直接补在上面
+先别写代码，你评估下 #233 大概要动哪些文件、有没有坑，我好排期
+Build the export audit log described in specs/2026-03-export-audit.md on the current branch, with tests first.
+按这个 spec 把功能做了。
+如果 spec 和 #233 的描述冲突，先按哪个实现？
+这个重构分三步，今天先做哪一步、怎么验证？

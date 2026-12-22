@@ -1,0 +1,112 @@
+{"id":"R001","query":"帮我从某个提交点开始审一遍改动，分别检查有没有遵守项目编码规范，以及有没有真正实现最初需求。","expectedSkillIds":["code-review"],"type":"paraphrase","lang":"zh","split":"test"}
+{"id":"R002","query":"以 HEAD~5 为基准，比较 merge-base 和未跟踪文件，再按 commit 里的 Closes #45 找需求，规范和需求两路同时审。","expectedSkillIds":["code-review"],"type":"specific","lang":"zh","split":"test"}
+{"id":"R003","query":"Review the changes since HEAD~5 against our repo standards and the spec for issue #45, running the standards and spec passes in parallel and reporting them separately.","expectedSkillIds":["code-review"],"type":"english","lang":"en","split":"test"}
+{"id":"R004","query":"帮我做一份 Word 合同，要美式信纸、横向表格和自动目录，生成后转成 PDF 检查排版。","expectedSkillIds":["docx"],"type":"paraphrase","lang":"zh","split":"dev"}
+{"id":"R005","query":"把这份 .doc 转成 .docx，解包后改 word/document.xml 里的费用条款，再用 zip 打包并用 validate.py 校验，修订作者写张三。","expectedSkillIds":["docx"],"type":"specific","lang":"zh","split":"dev"}
+{"id":"R006","query":"帮我把这个 .docx 里的费用条款改掉，unpack 后编辑 word/document.xml，再 rezip，并用 validate.py 检查，comments 也要锚定到原文。","expectedSkillIds":["docx"],"type":"cross-lingual","lang":"mixed","split":"dev"}
+{"id":"R007","query":"我们讨论订单取消时你把术语理清，统一说法，并马上把结论写进词表和架构决策记录。","expectedSkillIds":["domain-modeling"],"type":"paraphrase","lang":"zh","split":"dev"}
+{"id":"R008","query":"如果 billing 和 ordering 两个上下文对 refund 理解不同，帮我在各自 GLOSSARY.md 里定清楚，并判断是否值得写 docs/adr 记录。","expectedSkillIds":["domain-modeling"],"type":"specific","lang":"zh","split":"dev"}
+{"id":"R009","query":"When our ordering and billing contexts disagree about what cancellation means, help me pin down the terms and decide whether this trade-off deserves an ADR.","expectedSkillIds":["domain-modeling"],"type":"english","lang":"en","split":"dev"}
+{"id":"R010","query":"我想找一个能自动整理变更日志的扩展包，先看看热门榜单里有没有靠谱的，再决定装不装。","expectedSkillIds":["find-skills"],"type":"paraphrase","lang":"zh","split":"test"}
+{"id":"R011","query":"帮我用 npx skills find react performance 搜一下，只考虑安装量 1K 以上、来自 vercel-labs 或 anthropics 的，装之前把命令给我确认。","expectedSkillIds":["find-skills"],"type":"specific","lang":"zh","split":"test"}
+{"id":"R012","query":"我想找一个能 review PR 的现成能力包，先用 npx skills find pr review 搜，安装量不到 100 的先别推荐，最后把 install command 给我确认。","expectedSkillIds":["find-skills"],"type":"cross-lingual","lang":"mixed","split":"test"}
+{"id":"R013","query":"我要给一家独立书店做官网首屏，希望风格一眼就能认出来，先给出配色、字体和版式的方案，再动手写代码。","expectedSkillIds":["frontend-design"],"type":"paraphrase","lang":"zh","split":"test"}
+{"id":"R014","query":"给儿童滑板品牌做落地页，先出 4–6 个命名十六进制色的配色，正文行宽控制在 80 字符内，别用奶油底加陶土橙那一套。","expectedSkillIds":["frontend-design"],"type":"specific","lang":"zh","split":"test"}
+{"id":"R015","query":"Design the landing page for a small ship-charter company. Give me a deliberate palette and type plan before any code, take one real aesthetic risk, and skip the cream-background-with-clay-accent look everyone ships.","expectedSkillIds":["frontend-design"],"type":"english","lang":"en","split":"test"}
+{"id":"R016","query":"把这轮对话整理成一份交接说明，放到系统临时目录，写清生成时间、下次该关注什么，以及哪些内容不必重复写。","expectedSkillIds":["handoff"],"type":"paraphrase","lang":"zh","split":"dev"}
+{"id":"R017","query":"把这次会话写成交接材料存到 $TMPDIR，开头标明生成时间并提示分支和 PR 状态可能已变，抹掉 API key 与客户手机号，附一份建议清单。","expectedSkillIds":["handoff"],"type":"specific","lang":"zh","split":"dev"}
+{"id":"R018","query":"写一份 handoff 给下一个 agent，save 到 $TMPDIR，开头写生成时间，提醒先 check 分支和 PR 再动手，把 API key、密码都 redact 掉，别重复已经写进 spec 的内容。","expectedSkillIds":["handoff"],"type":"cross-lingual","lang":"mixed","split":"dev"}
+{"id":"R019","query":"按需求单把这个功能做出来，边做边跑类型检查和测试，做完提交到当前分支，再回头审一遍这次的改动。","expectedSkillIds":["implement"],"type":"paraphrase","lang":"zh","split":"test"}
+{"id":"R020","query":"照着 JIRA-2381 这个单子实现，先报出它的标题，在约好的接缝处先写测试，最后跑一次全量测试，提交后把本次所有 commit 再审一遍并补提交修复。","expectedSkillIds":["implement"],"type":"specific","lang":"zh","split":"test"}
+{"id":"R021","query":"Implement ticket GH-1187 — fetch it first and state its title, work test-first at the agreed seams, typecheck and run single test files as you go, run the full suite at the end, commit, then review every commit from this session and commit the fixes.","expectedSkillIds":["implement"],"type":"english","lang":"en","split":"test"}
+{"id":"R022","query":"帮我把几份 PDF 合成一个文件，把里面的表格抽出来存成 Excel，最后给整份加上水印和打开密码。","expectedSkillIds":["pdf"],"type":"paraphrase","lang":"zh","split":"test"}
+{"id":"R023","query":"用 pypdf 合并三个 PDF，用 pdfplumber 把每页表格抽出来拼成一张表存成 xlsx，再加密并加水印，reportlab 里别用 Unicode 上下标。","expectedSkillIds":["pdf"],"type":"specific","lang":"zh","split":"test"}
+{"id":"R024","query":"用 pypdf 把 report1.pdf 和 report2.pdf merge 成一个，再 split 出第 1-5 页，加密的那份用 qpdf --password 去掉密码，扫描件先转图再 OCR。","expectedSkillIds":["pdf"],"type":"cross-lingual","lang":"mixed","split":"test"}
+{"id":"R025","query":"我的 Playwright 用例只在开多个 worker 时才偶发失败，该从哪查起？","expectedSkillIds":["playwright-best-practices"],"type":"paraphrase","lang":"zh","split":"dev"}
+{"id":"R026","query":"项目里 React 和 Next.js 两套前端都要做 Playwright 端到端测试，各自该看哪些参考？","expectedSkillIds":["playwright-best-practices"],"type":"specific","lang":"zh","split":"dev"}
+{"id":"R027","query":"Should we use page objects or fixtures for our Playwright suite, and when should we mock services instead of hitting the real ones? Point me at the right guidance for both decisions.","expectedSkillIds":["playwright-best-practices"],"type":"english","lang":"en","split":"dev"}
+{"id":"R028","query":"想把登录后的 cookie 和 localStorage 存下来，下次直接复用登录状态，怎么弄？","expectedSkillIds":["playwright-cli"],"type":"paraphrase","lang":"zh","split":"test"}
+{"id":"R029","query":"把所有 **/*.jpg 请求拦成 404，再把 /api/users 换成 users.json 的内容，命令该怎么写？","expectedSkillIds":["playwright-cli"],"type":"specific","lang":"zh","split":"test"}
+{"id":"R030","query":"我想用 iPhone 15 模拟打开站点，再在快照里用 find --regex 搜 \"Sign in\"，给我几条能直接跑的命令。","expectedSkillIds":["playwright-cli"],"type":"cross-lingual","lang":"mixed","split":"test"}
+{"id":"R031","query":"用 pptxgenjs 做堆叠柱状图时，数据标签位置怎么设才不会把文件弄坏？","expectedSkillIds":["pptx"],"type":"paraphrase","lang":"zh","split":"dev"}
+{"id":"R032","query":"给形状填色时写成 \"#FF0000\" 或者把透明度揉进十六进制 \"00000020\"，会发生什么？正确写法是什么？","expectedSkillIds":["pptx"],"type":"specific","lang":"zh","split":"dev"}
+{"id":"R033","query":"My generated deck loses a chart in PowerPoint and gets flagged as corrupt — the combo series sits on a secondary value axis. What am I missing?","expectedSkillIds":["pptx"],"type":"english","lang":"en","split":"dev"}
+{"id":"R034","query":"写 PR 描述时，怎么用一张图把改动涉及的调用链讲明白？","expectedSkillIds":["pr"],"type":"paraphrase","lang":"zh","split":"dev"}
+{"id":"R035","query":"PR 的 Summary 里我想放一段 diff，展示 transport.ts 拆成 client.ts 和 stream.ts，应该怎么排版？","expectedSkillIds":["pr"],"type":"specific","lang":"zh","split":"dev"}
+{"id":"R036","query":"这个改动基本没法回退，我在 PR 里该怎么写 Merge Danger 和 Blast Radius 这两块？","expectedSkillIds":["pr"],"type":"cross-lingual","lang":"mixed","split":"dev"}
+{"id":"R037","query":"我这个功能刚写完，准备合并到主分支，能不能让一个独立的审查者先看一遍改动，并把问题按严重程度反馈给我？","expectedSkillIds":["requesting-code-review"],"type":"paraphrase","lang":"zh","split":"test"}
+{"id":"R038","query":"我改完支付模块了，帮我把 BASE_SHA 取成 git merge-base origin/main HEAD、HEAD_SHA 取当前提交，再派一个 general-purpose 子代理去评审，Critical 问题必须马上修。","expectedSkillIds":["requesting-code-review"],"type":"specific","lang":"zh","split":"test"}
+{"id":"R039","query":"I just finished the checkout feature and want a review before merging to main. Use the merge base with origin/main as the base commit and current HEAD as the head, and give the reviewer a tight description plus requirements rather than my chat history.","expectedSkillIds":["requesting-code-review"],"type":"english","lang":"en","split":"test"}
+{"id":"R040","query":"我想搞清楚某个库的重试机制，能不能开一个后台代理去查官方资料和源码，把结论整理成一份带出处的笔记，我这边继续做别的？","expectedSkillIds":["research"],"type":"paraphrase","lang":"zh","split":"test"}
+{"id":"R041","query":"帮我查一下 Next.js 15 的 fetch 默认缓存行为，只依据官方原始资料和源码，不要二手文章；把结论写成一份 Markdown，每条都标出处，放到仓库现有调研笔记所在目录，没有就挑个合理位置并告诉我。","expectedSkillIds":["research"],"type":"specific","lang":"zh","split":"test"}
+{"id":"R042","query":"I need to verify LangChain 0.3 的 callback 行为，spin up 一个 background agent 去查 primary sources，官方发布内容和 source code 都要看，最后只写一个 Markdown 文件、每条 claim 带 citation，放到 repo 里已有 notes 的地方。","expectedSkillIds":["research"],"type":"cross-lingual","lang":"mixed","split":"test"}
+{"id":"R043","query":"我想让 Claude 以后都能按固定流程把播客转成摘要，先帮我想清楚什么时候该用、输出长什么样，再写初稿和几条测试请求。","expectedSkillIds":["skill-creator"],"type":"paraphrase","lang":"zh","split":"dev"}
+{"id":"R044","query":"我要把客服工单归类这套做法固化下来，先写 3 条真实测试提示存到 evals/evals.json，再分别跑有和没有这版说明的两个版本，结果放进 iteration-1 并用 generate_review.py 给我看对比。","expectedSkillIds":["skill-creator"],"type":"specific","lang":"zh","split":"dev"}
+{"id":"R045","query":"I've got a rough reusable prompt for turning invoices into CSV rows. Take me through the rest: clarify when it should kick in, draft the instructions, write 2–3 realistic test prompts, run both with and without it, then show me a side-by-side review with pass rates and token counts.","expectedSkillIds":["skill-creator"],"type":"english","lang":"en","split":"dev"}
+{"id":"R046","query":"线上偶发 500，我已经乱改了两处还是没好；先别继续猜，帮我从报错和最近改动入手定位真正原因，再决定怎么修。","expectedSkillIds":["systematic-debugging"],"type":"paraphrase","lang":"zh","split":"dev"}
+{"id":"R047","query":"CI 到签名再到安装这条链路挂了，别直接改脚本；先在 secrets、build、keychain、codesign 每个边界打日志确认哪层断掉，如果我已尝试 3 次以上就停下来一起讨论架构。","expectedSkillIds":["systematic-debugging"],"type":"specific","lang":"zh","split":"dev"}
+{"id":"R048","query":"Our staging deploy 挂在 notarization 这一步，I’ve already tried 3 fixes and each one broke something else. Before a fourth attempt, help me instrument the boundary between build and signing, reproduce it reliably, and decide whether the architecture is wrong.","expectedSkillIds":["systematic-debugging"],"type":"cross-lingual","lang":"mixed","split":"dev"}
+{"id":"R049","query":"我要加一个重试功能，先别写实现，帮我把会失败的测试写出来并确认失败原因，再写最少代码让它通过。","expectedSkillIds":["test-driven-development"],"type":"paraphrase","lang":"zh","split":"dev"}
+{"id":"R050","query":"给 retryOperation 加最多重试 3 次的行为：先写一个能观察 attempts 为 3 的失败测试，确认它因功能缺失而失败，再只实现刚好通过的最小代码。","expectedSkillIds":["test-driven-development"],"type":"specific","lang":"zh","split":"dev"}
+{"id":"R051","query":"Add retry behavior to our uploader. Before any implementation, write one focused failing test, run it and show me the expected failure, then write only the minimal code needed to make it pass.","expectedSkillIds":["test-driven-development"],"type":"english","lang":"en","split":"dev"}
+{"id":"R052","query":"别继续追问了，根据我们已经聊过的内容和代码现状，直接产出一份规格，并把测试切入点先和我确认。","expectedSkillIds":["to-spec"],"type":"paraphrase","lang":"zh","split":"test"}
+{"id":"R053","query":"把现在的讨论整理成规格，不要采访我，按问题陈述、解决方案、编号用户故事、实现决策、测试决策、范围外和补充说明来写。","expectedSkillIds":["to-spec"],"type":"specific","lang":"zh","split":"test"}
+{"id":"R054","query":"把我们刚才讨论的这个功能直接整理成 spec，不要 interview；用户故事要编号且尽量全，Testing Decisions 里写清只测外部行为以及复用现有 seam。","expectedSkillIds":["to-spec"],"type":"cross-lingual","lang":"mixed","split":"test"}
+{"id":"R055","query":"把这份计划拆成能独立演示的小票，每张都打通各层，并标出它被哪些前置项挡住，先给我确认再发布。","expectedSkillIds":["to-tickets"],"type":"paraphrase","lang":"zh","split":"dev"}
+{"id":"R056","query":"把这个功能拆成 tracer bullet 小票，按依赖从 01 编号写到 .scratch/<feature-slug>/issues/ 下，一张票一个文件，绝不要合并成单个文件，并列出 Blocked by。","expectedSkillIds":["to-tickets"],"type":"specific","lang":"zh","split":"dev"}
+{"id":"R057","query":"Split this plan into tracer-bullet tickets, each cutting through schema, API, UI and tests and demoable on its own. Show me the numbered list with blocked-by edges before publishing anything.","expectedSkillIds":["to-tickets"],"type":"english","lang":"en","split":"dev"}
+{"id":"R058","query":"帮我看看现在哪些议题没人处理，把未标注、待评估和等回复的三类列出来，按最早时间排。","expectedSkillIds":["triage"],"type":"paraphrase","lang":"zh","split":"dev"}
+{"id":"R059","query":"把 #42 移到 ready-for-agent 前先确认它是否已实现；如果功能已存在就按已实现关掉，不要写进 .out-of-scope，并在评论开头加上 AI 生成声明。","expectedSkillIds":["triage"],"type":"specific","lang":"zh","split":"dev"}
+{"id":"R060","query":"帮我 triage 一下这个 external PR：先看 diff 并跑相关测试确认它真的做到所说的事，再给 category 和 state 建议；要发评论的话开头必须有那句 AI disclaimer。","expectedSkillIds":["triage"],"type":"cross-lingual","lang":"mixed","split":"dev"}
+{"id":"R061","query":"代码刚改完，我正准备跟同事说都弄好了，先帮我把该执行的验证完整跑一遍，拿到结果再决定怎么汇报。","expectedSkillIds":["verification-before-completion"],"type":"paraphrase","lang":"zh","split":"test"}
+{"id":"R062","query":"我不确定那个 bug 是否真修好，能不能按最初复现的症状跑测试、看退出码和失败数是否为 0，再判断能不能说已修复？","expectedSkillIds":["verification-before-completion"],"type":"specific","lang":"zh","split":"test"}
+{"id":"R063","query":"I'm about to open a PR and tell everyone the work is done. What exactly do I need to run and read first so I can honestly say the tests, linter and build all pass?","expectedSkillIds":["verification-before-completion"],"type":"english","lang":"en","split":"test"}
+{"id":"R064","query":"请按交互与可用性规范帮我检查这几个前端文件，问题用简短的文件名加行号形式列出来。","expectedSkillIds":["web-design-guidelines"],"type":"paraphrase","lang":"zh","split":"test"}
+{"id":"R065","query":"检查 src/components 下的 tsx 文件，规则用仓库里固定 commit 的那份快照，不要联网抓取，结论按 file:line 输出。","expectedSkillIds":["web-design-guidelines"],"type":"specific","lang":"zh","split":"test"}
+{"id":"R066","query":"Review login.tsx and the checkout components against the bundled rule snapshot, don't fetch anything from the network, and list findings as file:line. If I forget to name files, ask me which ones first.","expectedSkillIds":["web-design-guidelines"],"type":"cross-lingual","lang":"mixed","split":"test"}
+{"id":"R067","query":"我本地起了个前端项目，想自动点一遍注册流程并截图确认，帮我从拉起服务到检查渲染结果都走通。","expectedSkillIds":["webapp-testing"],"type":"paraphrase","lang":"zh","split":"test"}
+{"id":"R068","query":"前端在 5173、后端在 3000，两个服务要一起自动启动，浏览器固定用无头 chromium，等 networkidle 之后再去定位按钮和输入框。","expectedSkillIds":["webapp-testing"],"type":"specific","lang":"zh","split":"test"}
+{"id":"R069","query":"I need to test the signup flow, but the backend on 3000 and the Vite server on 5173 both have to be up first. Give me a Python Playwright script that runs headless, waits until the page settles, and only then picks selectors.","expectedSkillIds":["webapp-testing"],"type":"english","lang":"en","split":"test"}
+{"id":"R070","query":"我有个财务模型表格，想加一段带公式的预测期并配好货币和百分比显示，最后确认重算不出错。","expectedSkillIds":["xlsx"],"type":"paraphrase","lang":"zh","split":"dev"}
+{"id":"R071","query":"在现有 xlsx 里加 2025 到 2029 年的收入预测，增长率放在单独单元格并被公式引用，货币用 $#,##0、百分比存成小数，收尾跑 recalc 确认没有 #NAME? 或 #VALUE!。","expectedSkillIds":["xlsx"],"type":"specific","lang":"zh","split":"dev"}
+{"id":"R072","query":"帮我 edit 一个 financial model 的 xlsx：assumptions 用蓝色字体并加黄色底，formulas 保持黑色，2026 之后的 revenue 必须引用 growth 单元格而不是 hardcode，最后 recalc 确认 zero formula errors。","expectedSkillIds":["xlsx"],"type":"cross-lingual","lang":"mixed","split":"dev"}
+{"id":"O001","query":"怎么才能早起不赖床，有什么实用的作息调整方法？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O002","query":"为什么天空是蓝色的，日落时又变成红橙色？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O004","query":"推荐几本适合入门哲学的书籍吧。","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O005","query":"做红烧肉要焯水吗，火候怎么掌握？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O006","query":"周末想带孩子去博物馆，怎么安排比较合适？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O007","query":"黑洞是怎么形成的，它真的会吞噬一切吗？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O008","query":"我想开始跑步锻炼，一周跑几次比较合适？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O009","query":"猫咪为什么总喜欢钻进纸箱里？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O010","query":"学吉他先练和弦还是先练音阶比较好？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O011","query":"地球上的水是从哪里来的？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O013","query":"为什么咖啡喝多了会心慌？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O014","query":"假期去云南旅行，七天时间怎么规划路线？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O016","query":"煮意面怎么判断熟没熟，需要过冷水吗？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O017","query":"月亮为什么有时候白天也能看到？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O018","query":"想学游泳，成年人零基础大概多久能学会？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O020","query":"洗衣机洗完的衣服总有股怪味，该怎么处理","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O021","query":"久坐腰酸，每天做几个简单拉伸有用吗","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O022","query":"打羽毛球之前一般要做哪些热身动作","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O023","query":"早餐吃什么比较抗饿又不太油腻","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O024","query":"一个人去成都玩三天怎么安排比较轻松","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O025","query":"坐长途飞机耳朵疼有什么办法缓解","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O026","query":"零基础学吉他，先练和弦还是先练爬格子","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O027","query":"为什么高铁的座位号里没有 E","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O028","query":"为什么轮船的速度要用节来表示","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O031","query":"最近有什么适合全家一起看的电影推荐","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O032","query":"为什么打雷时先看到闪电后听到声音","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O033","query":"冰箱里的剩菜放几天就不能吃了","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O034","query":"为什么有些国家的插座是三个孔","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O035","query":"去海边玩要提前准备哪些防晒用品","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O037","query":"新买的铁锅第一次用要怎么处理","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O039","query":"为什么海水是咸的，湖水却大多是淡的","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O040","query":"换季时皮肤干痒，洗澡要注意些什么","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O042","query":"跑步的时候膝盖有点疼，是不是应该先停下来休息几天","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O043","query":"家里养的多肉叶子变软了，大概多久浇一次水比较合适","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}
+{"id":"O044","query":"想利用周末学做几道家常菜，从哪几道开始练手比较好","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O045","query":"秋天去哪个城市旅行能看到最好看的银杏","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O046","query":"为什么下雨之前会觉得特别闷，空气里到底发生了什么","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O047","query":"长期久坐的人每天做哪些拉伸动作对身体有帮助","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O049","query":"第一次自己包饺子，馅料和面皮怎么准备比较省事？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"dev"}
+{"id":"O050","query":"去公园野餐需要提前准备哪些东西？","expectedSkillIds":[],"type":"ood","lang":"zh","split":"test"}

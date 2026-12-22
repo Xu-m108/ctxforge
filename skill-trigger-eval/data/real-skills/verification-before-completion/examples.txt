@@ -1,0 +1,10 @@
+这轮改完你下结论前，先把 pytest 整个跑一遍，把结果原样贴给我。
+我要提交了，帮我确认 npm run build 真能过，别只拿 lint 干净当证据。
+子任务回来说迁移脚本已经跑通了，你自己去 git diff 看一眼到底改了哪些文件。
+你说这个回归用例能挡住问题，那就把修复回滚一次，看它是不是真的会变红。
+我要提 PR 了，帮我把需求里那几条要求逐条对一遍，缺哪条标出来。
+你刚才说类型检查是干净的，可 CI 上 tsc 还是红的，到底哪个是真的？
+Before claiming completion, run the full pytest suite and paste the raw output as evidence.
+先跑测试再下结论。
+lint 通过和 build 通过，哪个才算完成的证据？
+提交前、提交后、合并前分别要验证什么？

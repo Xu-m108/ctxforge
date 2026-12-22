@@ -1,0 +1,10 @@
+下周三给投资人讲 15 分钟，十二页左右，把 SaaS 增长数据讲清楚，风格偏深色
+客户发的 kickoff deck 三十多页，把每页要点和备注里的待办整理成邮件草稿
+Q3 review 那个 pptx 里的 2024 数字全换成 2025，模板别弄坏
+按 brand-2026.potx 出八页渠道复盘，每页换不同版式，别全是标题加要点
+三个部门各交了一份 deck，合成一个，重复的封面删掉，页码统一
+每页底下加我的讲稿，两分钟一页，别写到页面上让人看见
+Build a 12-slide investor deck that explains SaaS growth data, using a dark visual style.
+帮我把这个 deck 精简到 12 页。
+把去年和今年的 Q3 review 结构做个前后对比。
+品牌模板里缺一个版式，能基于现有版式改吗？

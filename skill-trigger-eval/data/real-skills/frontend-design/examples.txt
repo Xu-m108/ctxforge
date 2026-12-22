@@ -1,0 +1,9 @@
+给一家做手冲咖啡器具的小店做首页，老板嫌上一版像模板，要一眼看出是卖咖啡的
+儿童编程课的落地页现在满屏渐变卡片，太像生成的了，重新定一套配色和字体
+后台数据看板要改版，用户是财务分析师，帮我定版式和字号层级，别大数字配标签那套
+先别写代码，给我两版方向对比：配色 hex、字体组合，再加粗线框草图
+你选的衬线标题在手机上会不会太沉？给我看 375 宽下的实际排版再定
+文案也一起写了，按钮和空状态还都是 lorem ipsum，口吻贴这个品牌
+Design a distinctive landing page for a specialty coffee gear shop; avoid template-like gradients and choose a clear type and color direction.
+首页太像模板了，帮我改。
+从上一版到这一版，品牌视觉应该怎么演进？

@@ -72,7 +72,7 @@ export function resolvePluginConfig(projectDir, options = {}) {
       kinds: ['example'],
       alpha: 1,
       topK: 5,
-      minScore: options.minScore ?? fileConfig.minScore ?? 0.6278,
+      minScore: options.minScore ?? fileConfig.minScore ?? 0.35,
       aggregation: 'max',
     },
     skillsDir: resolve(projectDir, options.skillsDir ?? fileConfig.skillsDir ?? retrieval.skillsDir ?? 'skills'),

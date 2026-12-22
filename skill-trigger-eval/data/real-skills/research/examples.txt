@@ -1,0 +1,9 @@
+Postgres 17 的 logical replication 遇到 DDL 变更到底怎么处理，我要官方文档和源码里的说法，不要博客
+帮我查清楚 Stripe webhook 的重试策略和签名校验算法，结论整理成 markdown 放 docs/notes 里
+这块先别写代码，你在后台起一个去把 OAuth PKCE 的规范读一遍，我需要 RFC 原文的要求
+你写的那份里说 token 一小时过期，出处呢？把链接和原文那句贴出来
+仓库里要是没有 notes 目录你看着放，放完跟我说一下路径
+Look up how Postgres 17 logical replication handles DDL changes; cite official docs and source, not blog posts.
+帮我查下这个 RFC 的原文。
+官方文档和源码说法冲突时，以哪个为准？
+这个结论从上个月到现在有变化吗？把版本差异列出来。

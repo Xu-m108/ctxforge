@@ -1,0 +1,11 @@
+specs/checkout-v2.md 那份方案帮我拆成能直接开工的 ticket，每个都标清楚被谁阻塞
+刚聊的搜索改版别写文档了，直接拆成五六个 ticket 放到 .scratch 下，阻塞关系写进文件里
+这些拆好的建到 GitHub 上吧，阻塞用原生的关系，再统一打上 ready-for-agent
+第 3 个和第 4 个并成一个吧，现在每个都要单独建，粒度太碎了，拆法再调一下
+tenant_id 要加到四十多张表上，这种一改就全红的横向改动，也能按垂直切片拆吗
+Linear 上 #4821 的评论里有完整方案，照它拆成子 issue，父 issue 别动
+Split specs/checkout-v2.md into tickets that can start independently, and record blockers between them.
+把这些拆成 ticket。
+垂直切片和按层拆，哪种更适合这次改动？
+从 spec 评审通过到 ticket 建好，中间还需要哪些步骤？
+一个只改三行的任务，需要拆成几个 ticket？

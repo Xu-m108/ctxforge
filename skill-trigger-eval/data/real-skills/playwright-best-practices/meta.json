@@ -1,0 +1,19 @@
+{
+  "id": "playwright-best-practices",
+  "name": "playwright-best-practices",
+  "description": "Use when writing Playwright tests, fixing flaky tests, debugging failures, implementing Page Object Model, configuring CI/CD, optimizing performance, mocking APIs, handling authentication or OAuth, testing accessibility (axe-core), file uploads/downloads, date/time mocking, WebSockets, geolocation, permissions, multi-tab/popup flows, mobile/responsive layouts, touch gestures, GraphQL, error handling, offline mode, multi-user collaboration, third-party services (payments, email verification), console error monitoring, global setup/teardown, test annotations (skip, fixme, slow), test tags (@smoke, @fast, @critical, filtering with --grep), project dependencies, security testing (XSS, CSRF, auth), performance budgets (Web Vitals, Lighthouse), iframes, component testing, canvas/WebGL, service workers/PWA, test coverage, i18n/localization, Electron apps, or browser extension testing. Covers E2E, component, API, visual, accessibility, security, Electron, and extension testing.",
+  "source": {
+    "repo": "currents-dev/playwright-best-practices-skill",
+    "url": "https://github.com/currents-dev/playwright-best-practices-skill.git",
+    "type": "github",
+    "scope": "global"
+  },
+  "upstreamPath": "/Users/min/.agents/skills/playwright-best-practices",
+  "importedAt": "2026-12-21T13:18:48.034Z",
+  "bodyHash": "sha256:42684b93abd595551d6f4b6949b951645503baa445aefa76aa2f0d52ddda2bf7",
+  "examples": {
+    "count": 10,
+    "source": "ai",
+    "hash": "sha256:d560300a732cf7bcf5df692f6af0172f955ca4c73802c82aa82d115d98aaf705"
+  }
+}

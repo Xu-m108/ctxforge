@@ -1,0 +1,11 @@
+我们 glossary 里 order 和 cart 到底怎么分的？我总觉得代码里这俩混着用
+你刚说的「账户冻结」，指的是 Customer 还是 User？在系统里这俩不是一回事
+讨论退款时提到「部分取消订单」，但 OrderService 里 cancel 是整单干掉，哪个才算对
+「结算周期」这个概念想写进 GLOSSARY.md，顺便给 billing 补一条按自然月结算的 ADR
+仓库现在有 ordering 和 billing 两个上下文，GLOSSARY-MAP 是不是也该建起来
+帮我看下 GLOSSARY.md 里 refund 那条现在怎么写的，我引用一下
+Our glossary uses 'account' for both Customer and User; clarify which term belongs in the domain model and where to record the decision.
+order 和 cart 到底怎么分？
+术语冲突时，应该先改 GLOSSARY 还是先补 ADR？
+从最早只有 order 到后来拆出 cart，这个术语是怎么演进的？
+代码里的命名和 GLOSSARY 不一致时，以哪个为准？

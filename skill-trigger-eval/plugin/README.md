@@ -26,7 +26,7 @@ ln -s /path/to/ctxforge/skill-trigger-eval/plugin .opencode/plugins/ctxforge
 {
   "skillsDir": "./skills",
   "indexDir": "./.ctxforge/index",
-  "minScore": 0.6278,
+  "minScore": 0.35,
   "embedding": {
     "baseUrl": "http://127.0.0.1:8766/v1",
     "model": "Qwen3-Embedding-0.6B",
@@ -41,7 +41,7 @@ ln -s /path/to/ctxforge/skill-trigger-eval/plugin .opencode/plugins/ctxforge
 
 - `skillsDir`：技能目录，每个技能一个子目录，至少包含 `SKILL.md`；`meta.json` 可选，只用于展示名称/描述。
 - `indexDir`：`vectors.f32` 和 `meta.json` 所在目录。
-- `minScore`：examples-only OOD floor；低于该分数返回无匹配。
+- `minScore`：低分保险线；低于该分数直接返回无匹配，其余交给模型判断 `id` 或 `none`。
 - `embedding`：OpenAI 兼容 embedding 服务；可用 `EMBEDDING_BASE_URL` / `EMBEDDING_MODEL` / `EMBEDDING_DIMENSIONS` 环境变量覆盖。
 
 ## 索引
