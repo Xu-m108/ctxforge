@@ -10,7 +10,7 @@
   },
   "upstreamPath": "/Users/min/.agents/skills/skill-creator",
   "importedAt": "2026-12-21T13:18:48.039Z",
-  "bodyHash": "sha256:dcd4803e61e913e6fc27294184cd3a71f09f5e924ff20c8a9a20173e7b3c2bcf",
+  "bodyHash": "sha256:b535e630a730056a9ccab461839451d15befda13847986c866206e975330e665",
   "examples": {
     "count": 11,
     "source": "ai",

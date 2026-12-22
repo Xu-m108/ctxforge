@@ -10,7 +10,7 @@
   },
   "upstreamPath": "/Users/min/.agents/skills/research",
   "importedAt": "2026-12-21T13:18:48.037Z",
-  "bodyHash": "sha256:1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33",
+  "bodyHash": "sha256:66b62c4b2953ad72aeaf328150a031137f40fc380a098a43af15b2933c8a371d",
   "examples": {
     "count": 9,
     "source": "ai",

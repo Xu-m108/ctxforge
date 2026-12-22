@@ -10,7 +10,7 @@
   },
   "upstreamPath": "/Users/min/.agents/skills/webapp-testing",
   "importedAt": "2026-12-21T13:18:48.042Z",
-  "bodyHash": "sha256:51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2",
+  "bodyHash": "sha256:10de3ae05795087989a29ea4ebb38b92c579fa23116c0684981b5fc631418e93",
   "examples": {
     "count": 10,
     "source": "ai",

@@ -33,6 +33,22 @@ node scripts/check-real-skills.mjs --dir data/real-skills
 node scripts/build-vector-index.mjs --skills-dir data/real-skills --out data/index-real
 ```
 
+## 关闭原生技能列表
+
+OpenCode 默认在每个模型步骤把所有技能的 `id + name + description` 放进 `<available_skills>`。如果希望会话里完全不出现技能列表、只由本插件按需检索，需要给技能加：
+
+```yaml
+metadata:
+  opencode/autoinvoke: false
+```
+
+- 只影响 OpenCode 的“可用列表”，技能仍然注册，仍可按精确 id 或 `@id` 加载；
+- 本仓库的 `data/real-skills/` 已统一带上该字段；
+- 宿主真正加载的是全局目录（如 `~/.agents/skills`），需要同步修改，否则列表不会消失；
+- 上游 `skills update` 可能覆盖 `SKILL.md`，更新后要重新检查该字段。
+
+验证方式：跑 `eval/run-eval.mjs` 后看 `context.jsonl` 的 `availableSkillsEntries`，应从 21 降到 0（或只剩内置技能）。
+
 ## 与合成基准集的差异
 
 | 维度 | data/skills | data/real-skills |

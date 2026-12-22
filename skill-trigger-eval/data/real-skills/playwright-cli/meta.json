@@ -10,7 +10,7 @@
   },
   "upstreamPath": "/Users/min/.agents/skills/playwright-cli",
   "importedAt": "2026-12-21T13:18:48.035Z",
-  "bodyHash": "sha256:5496dc89594cae778ee7b06d96a7ad494419e1d6a7cbead885737da4840f683b",
+  "bodyHash": "sha256:cfa207b6532554a84b38de7d4aff7ea36f4de3d2b62bb424db42d38ef433200f",
   "examples": {
     "count": 10,
     "source": "ai",

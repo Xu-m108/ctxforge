@@ -10,7 +10,7 @@
   },
   "upstreamPath": "/Users/min/.agents/skills/requesting-code-review",
   "importedAt": "2026-12-21T13:18:48.037Z",
-  "bodyHash": "sha256:945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331",
+  "bodyHash": "sha256:3f690866e64c7fae25161be8f9187adc871a653e3921ea679c65630e5b0005dc",
   "examples": {
     "count": 10,
     "source": "ai",

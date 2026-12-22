@@ -10,7 +10,7 @@
   },
   "upstreamPath": "/Users/min/.agents/skills/handoff",
   "importedAt": "2026-12-21T13:18:48.032Z",
-  "bodyHash": "sha256:b6976f8159ee2d55c4810f955bbf6e16183c80ffcaff6f9627c0d7b6fa96fb05",
+  "bodyHash": "sha256:1f036a5f19372372ea7f167ede02692b94c542c4b2501733764caf3c287de45a",
   "examples": {
     "count": 9,
     "source": "ai",

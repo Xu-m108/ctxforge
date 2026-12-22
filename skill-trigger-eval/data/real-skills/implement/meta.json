@@ -10,7 +10,7 @@
   },
   "upstreamPath": "/Users/min/.agents/skills/implement",
   "importedAt": "2026-12-21T13:18:48.032Z",
-  "bodyHash": "sha256:8985000d99a4634448f5c82000ef67e65aee9502355a9b90d0b4bc45207b3edb",
+  "bodyHash": "sha256:b2e83ed8637c0ae2996aef1651ed2e7f1879b333afea8e33f3274b26485e3f3d",
   "examples": {
     "count": 10,
     "source": "ai",

@@ -10,7 +10,7 @@
   },
   "upstreamPath": "/Users/min/.agents/skills/pdf",
   "importedAt": "2026-12-21T13:18:48.032Z",
-  "bodyHash": "sha256:d1c7caf5f35eb7d37877dd7fc33a095037be2b34fb5d2f7f4d43bde3165bb4ee",
+  "bodyHash": "sha256:3dc719281d4ece83f44d7d37dc7799f84c3945323e7137bfda46e440b3e8e7be",
   "examples": {
     "count": 11,
     "source": "ai",

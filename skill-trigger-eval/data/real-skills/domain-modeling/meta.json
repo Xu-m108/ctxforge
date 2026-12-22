@@ -10,7 +10,7 @@
   },
   "upstreamPath": "/Users/min/.agents/skills/domain-modeling",
   "importedAt": "2026-12-21T13:18:48.028Z",
-  "bodyHash": "sha256:d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092",
+  "bodyHash": "sha256:66f64b0ecd65eb523175618ca789936de604d2597e4fd9e5b41286286824db62",
   "examples": {
     "count": 11,
     "source": "ai",

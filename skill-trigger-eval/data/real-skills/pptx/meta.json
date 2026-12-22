@@ -10,7 +10,7 @@
   },
   "upstreamPath": "/Users/min/.agents/skills/pptx",
   "importedAt": "2026-12-21T13:18:48.036Z",
-  "bodyHash": "sha256:598c981d93f2173b251f86a4bc94e9fb4e4f5ddaa314ba2dd4eca24b7a07808e",
+  "bodyHash": "sha256:5362c368ee12f19877f30a37b0916943344364d2b4f4e4591623dade4f095a13",
   "examples": {
     "count": 10,
     "source": "ai",

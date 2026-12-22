@@ -10,7 +10,7 @@
   },
   "upstreamPath": "/Users/min/.agents/skills/pr",
   "importedAt": "2026-12-21T13:18:48.036Z",
-  "bodyHash": "sha256:ab63f1cf78647389edcd386c9427c5dfca27ed2836930c24773ffee834c19bcd",
+  "bodyHash": "sha256:38e4cb15a51897662e2377f5d3ea1928c9562b446f71e67fab234f0ba19e0bf7",
   "examples": {
     "count": 9,
     "source": "ai",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:12:08.735Z",
+  "generatedAt": "2026-12-22T06:18:06.139Z",
   "variant": {
     "id": "v2-examples-only",
     "label": "v2：examples-only（固定 top-5 + 模型看标题/描述选择）",
@@ -9,7 +9,7 @@
   "model": "commandcode/deepseek/deepseek-v4.1-flash",
   "opencodeVersion": "opencode v2.6.4",
   "casesFile": "data/eval-cases.jsonl",
-  "runDir": "/var/folders/b0/2r6qglhd52g9qlmstxj3s4s00000gn/T/opencode/skill-trigger-eval/v2-examples-only-20261222040119-93221",
+  "runDir": "/var/folders/b0/2r6qglhd52g9qlmstxj3s4s00000gn/T/opencode/skill-trigger-eval/v2-examples-only-20261222060803-95354",
   "metrics": {
     "total": 40,
     "tp": 20,
@@ -98,39 +98,33 @@
   },
   "callBehavior": {
     "calledSessions": 20,
-    "totalToolCalls": 48,
-    "averageCallsPerCalledSession": 2.4,
+    "totalToolCalls": 42,
+    "averageCallsPerCalledSession": 2.1,
     "modeCounts": {
-      "search_query": 27,
-      "load": 21
+      "search_query": 23,
+      "load": 19
     },
     "calledPositives": 20,
-    "loadedInCalledPositives": 20,
-    "searchToLoadRate": 1,
+    "loadedInCalledPositives": 19,
+    "searchToLoadRate": 0.95,
     "noQueryErrors": 0
   },
   "performance": {
-    "totalDurationMs": 648961,
-    "averageDurationMs": 16224,
-    "medianDurationMs": 9673,
-    "maxDurationMs": 90017,
+    "totalDurationMs": 602515,
+    "averageDurationMs": 15063,
+    "medianDurationMs": 9733,
+    "maxDurationMs": 90016,
     "tokens": {
-      "input": 58286,
-      "output": 41315,
-      "reasoning": 22594,
-      "cacheRead": 1396096,
+      "input": 42826,
+      "output": 36781,
+      "reasoning": 21678,
+      "cacheRead": 897280,
       "cacheWrite": 0,
-      "cost": 0.051276588000000005
+      "cost": 0.04419114000000001
     },
     "errors": [
       {
         "id": "P13",
-        "timedOut": true,
-        "exitCode": -1,
-        "parseErrors": 0
-      },
-      {
-        "id": "P14",
         "timedOut": true,
         "exitCode": -1,
         "parseErrors": 0
@@ -410,33 +404,14 @@
     "allHaveSkillsTool": true,
     "systemPolicyInjected": null,
     "availableSkillsEntries": [
-      21
+      2
     ],
     "availableSkillIds": [
-      "code-review",
-      "docx",
-      "domain-modeling",
-      "find-skills",
-      "frontend-design",
       "opencode",
-      "pdf",
-      "playwright-best-practices",
-      "playwright-cli",
-      "pptx",
-      "pr",
-      "report",
-      "requesting-code-review",
-      "research",
-      "skill-creator",
-      "systematic-debugging",
-      "test-driven-development",
-      "verification-before-completion",
-      "web-design-guidelines",
-      "webapp-testing",
-      "xlsx"
+      "report"
     ],
     "toolDescriptionLengths": [
-      672
+      702
     ],
     "toolCounts": [
       13

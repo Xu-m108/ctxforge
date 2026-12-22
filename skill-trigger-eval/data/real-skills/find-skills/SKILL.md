@@ -1,6 +1,8 @@
 ---
 name: find-skills
 description: Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability.
+metadata:
+  opencode/autoinvoke: false
 ---
 
 # Find Skills

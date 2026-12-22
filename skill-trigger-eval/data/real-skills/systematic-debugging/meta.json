@@ -10,7 +10,7 @@
   },
   "upstreamPath": "/Users/min/.agents/skills/systematic-debugging",
   "importedAt": "2026-12-21T13:18:48.039Z",
-  "bodyHash": "sha256:4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8",
+  "bodyHash": "sha256:384ac37fc1fc2f9ee42630f5307085615e6e0e20b661eb5f614d2651ade1b96c",
   "examples": {
     "count": 11,
     "source": "ai",

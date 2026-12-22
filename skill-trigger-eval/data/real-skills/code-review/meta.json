@@ -10,7 +10,7 @@
   },
   "upstreamPath": "/Users/min/.agents/skills/code-review",
   "importedAt": "2026-12-21T13:18:48.021Z",
-  "bodyHash": "sha256:a3f74e069e9f8fc81fd11471dd16f4002f81bd7abb84c4879a4461b5f17bba81",
+  "bodyHash": "sha256:8484f7c31d2532ceca86c4f4218052e988510be2329dc184c4d837fef76f7f64",
   "examples": {
     "count": 10,
     "source": "ai",

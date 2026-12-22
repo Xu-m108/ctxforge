@@ -10,7 +10,7 @@
   },
   "upstreamPath": "/Users/min/.agents/skills/to-spec",
   "importedAt": "2026-12-21T13:18:48.040Z",
-  "bodyHash": "sha256:43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088",
+  "bodyHash": "sha256:3ca5a350dc073b481eef50e4458520e250b46d73a613a221dc322c16fca2c273",
   "examples": {
     "count": 10,
     "source": "ai",
