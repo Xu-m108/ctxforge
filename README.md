@@ -6,7 +6,7 @@
 
 ## 目标方案（examples-only）
 
-> 当前仓库已完成评测 harness 和原型；examples-only 生产索引、top-5 模型选择与最终 floor 校准尚未全部接入，已实现部分见文末“当前状态”。
+> 评测 harness、examples-only 索引、top-5 模型选择、低分保险线和真实技能验证都已完成；安装器见下文“安装到项目”。
 
 ```text
 用户请求
@@ -47,15 +47,61 @@ ctxforge/
 └── README.md
 ```
 
-## OpenCode 插件
+## 安装到项目
 
-正式插件入口在：
+前置要求：
 
-```text
-skill-trigger-eval/plugin/
+- Node ≥ 20；
+- 一个 OpenAI 兼容的 embedding 服务（本地 `Qwen3-Embedding-0.6B` 或远程接口）；
+- 技能目录，每个技能一个子目录，至少包含 `SKILL.md`。
+
+一条命令：
+
+```bash
+node scripts/install.mjs \
+  --project /path/to/project \
+  --skills-dir /path/to/project/skills \
+  --build-index
 ```
 
-安装到项目：
+它会：
+
+1. 校验技能目录；
+2. 准备并校验索引；
+3. 把插件链接到 `<project>/.opencode/plugins/ctxforge`；
+4. 写入 `<project>/ctxforge.plugin.json`。
+
+索引有三种来源，按需选一种：
+
+| 方式 | 参数 | 说明 |
+| --- | --- | --- |
+| 现场构建 | `--build-index` | 调用 `build-vector-index.mjs`，需要 embedding 服务 |
+| 下载索引包 | `--download-index <url>` | 可配 `--index-sha256` 校验 |
+| 已有索引 | 不传 | 要求 `--index-dir` 下已有有效索引 |
+
+常用选项：
+
+```text
+--project <dir>            安装到哪个项目，默认当前目录
+--index-dir <dir>          索引目录，默认 <project>/.ctxforge/index
+--mode link|copy           插件安装方式，默认 link
+--min-score <n>            低分保险线，默认 0.35
+--embedding-url <url>      默认 http://127.0.0.1:8766/v1
+--embedding-model <name>   默认 Qwen3-Embedding-0.6B
+--embedding-dims <n>       默认 1024
+--hide-native              给技能加 metadata.opencode/autoinvoke: false
+--check                    只校验，不写入
+--dry-run                  只打印将执行的动作
+--force                    覆盖已有插件与配置
+```
+
+安装后校验：
+
+```bash
+node scripts/install.mjs --project /path/to/project --skills-dir /path/to/project/skills --check
+```
+
+手动安装（等价）：
 
 ```bash
 mkdir -p .opencode/plugins
@@ -78,6 +124,20 @@ ln -s /path/to/ctxforge/skill-trigger-eval/plugin .opencode/plugins/ctxforge
 ```
 
 插件只使用 examples-only 索引，固定返回 top-5 摘要，模型选中后才加载正文。详细说明见 [`skill-trigger-eval/plugin/README.md`](skill-trigger-eval/plugin/README.md)。
+
+## 打包
+
+```bash
+npm run plugin:pack
+```
+
+产物是 `ctxforge-opencode-plugin-0.3.0.tgz`（约 18KB，11 个文件），只包含插件运行所需文件。
+
+注意：
+
+- 这是插件包，不含索引，也不含 embedding 服务；
+- `opencode plugin add <spec>` 只接受 npm registry 或 git 规格；
+- 当前包仍是 `private: true`，没有发布到 npm，本地分发请用安装器、tarball 或软链。
 
 ## 快速开始
 

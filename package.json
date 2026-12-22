@@ -10,7 +10,9 @@
   "scripts": {
     "test": "node --test \"skill-trigger-eval/tests/**/*.test.js\"",
     "eval": "node skill-trigger-eval/eval/run-eval.mjs",
-    "vector-report": "node skill-trigger-eval/eval/vector-report.mjs"
+    "vector-report": "node skill-trigger-eval/eval/vector-report.mjs",
+    "plugin:install": "node scripts/install.mjs",
+    "plugin:pack": "npm pack ./skill-trigger-eval/plugin"
   },
   "license": "MIT"
 }

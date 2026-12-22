@@ -6,6 +6,27 @@
   "main": "index.js",
   "exports": "./index.js",
   "description": "OpenCode V2 插件：examples-only 技能检索、固定 top-5 候选与正文加载",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Xu-m108/ctxforge.git",
+    "directory": "skill-trigger-eval/plugin"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "*.js",
+    "README.md",
+    "ctxforge.plugin.example.json"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "skills",
+    "retrieval",
+    "embeddings"
+  ],
   "peerDependencies": {
     "@opencode/plugin": "*"
   }

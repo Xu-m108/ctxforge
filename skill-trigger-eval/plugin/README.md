@@ -9,7 +9,16 @@
 
 ## 安装
 
-把本目录链接或复制到项目的 `.opencode/plugins/`：
+推荐用仓库根目录的安装器（会自动校验技能、准备索引、写配置）：
+
+```bash
+node scripts/install.mjs \
+  --project /path/to/project \
+  --skills-dir /path/to/project/skills \
+  --build-index
+```
+
+也可以手动把本目录链接或复制到项目的 `.opencode/plugins/`：
 
 ```bash
 mkdir -p .opencode/plugins
@@ -46,13 +55,37 @@ ln -s /path/to/ctxforge/skill-trigger-eval/plugin .opencode/plugins/ctxforge
 
 ## 索引
 
-从 Release 下载 `ctxforge-index-20261220.zip`，解压出 `vectors.f32`、`meta.json` 到 `indexDir`。当前索引为 12000 条 examples-only 向量，SHA256：
+索引必须和 `skillsDir` 对应，并且维度与 `embedding.dimensions` 一致。
+
+### 用自己的技能构建
+
+```bash
+EMBEDDING_BASE_URL=http://127.0.0.1:8766/v1 \
+EMBEDDING_MODEL=Qwen3-Embedding-0.6B \
+EMBEDDING_DIMENSIONS=1024 \
+node skill-trigger-eval/scripts/build-vector-index.mjs \
+  --skills-dir /path/to/skills \
+  --out /path/to/.ctxforge/index \
+  --examples-only --force
+```
+
+### 使用仓库自带索引
+
+从 Release 下载 `ctxforge-index-20261220.zip`，解压出 `vectors.f32`、`meta.json` 到 `indexDir`。当前索引为 12000 条 examples-only 向量，对应仓库里的 1000 个合成技能，SHA256：
 
 ```text
 ecee4ddae105f8310e82b96865788ee0e2227eaaac2c32d2c5dbc6c4ce62942d
 ```
 
 查询时仍然需要 embedding 服务：可以用本机 `scripts/local-embedding-server.py`，也可以配置远程 OpenAI 兼容接口。
+
+## 打包
+
+```bash
+npm run plugin:pack
+```
+
+产物只包含 `*.js`、`README.md` 和 `ctxforge.plugin.example.json`，不含索引和评测数据。包字段里声明了 `repository`、`license` 和 `files`，但仍是 `private: true`，没有发布到 npm。
 
 ## 评测兼容
 
